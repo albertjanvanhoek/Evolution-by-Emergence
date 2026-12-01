@@ -52,8 +52,8 @@ Scope.  These results are close to arithmetic; the substance is in the setting.
 They are about persistence, not about what is owed.  A drained part fails, and
 by step 2 of `CORE.md` so does whatever depended on it; but a part the whole
 does not depend on gets no protection from these theorems.  Which parts have
-claims that may not be traded against the whole's gain is a value that has to
-be stated separately.  Not covered: power over what counts as evidence, rules
+claims that may not be traded against the whole's gain is the open question of
+scope (D7, D55).  Not covered: power over what counts as evidence, rules
 that are themselves captured, several powerful parties, and how power is
 gained or lost.
 -/

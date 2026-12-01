@@ -39,7 +39,8 @@ Results:
 
 Not covered: how removal routes work, coalitions that form and break, rulers
 who capture parties over time, and whether a rule is just.  Which interests
-count is a value, not a result (D7).  These results are close to their
+count is not settled by these results; for parts the network does not
+depend on it is open (D7).  These results are close to their
 definitions; they fix the shape of the claim.
 -/
 

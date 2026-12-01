@@ -6,7 +6,7 @@ This folder follows entry D32 in [DIALOGUE.md](../../DIALOGUE.md): what changes 
 |---|---|
 | [BUILDING_THE_FUTURE.md](BUILDING_THE_FUTURE.md) | The essay, in English |
 
-**Status:** a stance, not a result. Nothing here is proved in Lean. The essay states an orientation for the work in this repository and marks it as a value (D7).
+**Status:** a stance, not a result. Nothing here is proved in Lean. The essay states an orientation for the work in this repository and marks it as a stance, not a derivation (D55).
 
 **The idea in four lines.**
 1. When answers become cheap, the bottleneck moves from finding solutions to taking them up: adaptation, building, changing how we live.

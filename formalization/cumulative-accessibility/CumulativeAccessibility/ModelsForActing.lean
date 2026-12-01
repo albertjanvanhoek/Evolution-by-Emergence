@@ -68,7 +68,7 @@ work.  The cost of a distinction is modelled only for two worlds and two
 actions.  Not modelled: uncertainty within a representation state beyond a
 worst case over the conflated worlds, except for two worlds with a belief;
 changing purposes, time, and several holders; the simulations in `research/world-model/simulation/` test
-some of these.  Values enter only through `u`, which is an input (D7).  Core
+some of these.  Values enter only through `u`, an input to this module (D55).  Core
 Lean only.
 -/
 

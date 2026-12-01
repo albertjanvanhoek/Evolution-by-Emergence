@@ -137,7 +137,7 @@ This note supports the second view, with a reason the debate does not yet give. 
 - **The route still matters for remedy.** The outcome may be the same, but deception can often be found out through the person's own routes, while a neural intervention or a hidden shared layer may leave none. By `last_route_removal_seals`, influence that leaves no route to discovery deserves the strongest protection. So the criterion keeps the outcome in view and does not make every route equal.
 - **"Better" by whose measure.** A model works better relative to its holder's own aims and evidence. Otherwise "improving someone's model" becomes paternalism, and an enabling environment becomes control. The Special Rapporteur warns that states could use that duty to justify "authoritarian control over channels of communication and information" (A/76/380, para. 41). The repository's answer is the interval: correction needs links, but links that force conformity stop correcting (`full_conformity_cannot_correct`). Policing must stay correctable (D27).
 - **Not everything that misinforms is wrong.** Fiction, play, tact and comfort change models with consent or by convention. The consent criterion has to carry that, and it may not be enough on its own.
-- **Value, not theorem.** That the integrity of world models should be a matter of rights at all is *proposed*. Persistence is not goodness (D7).
+- **Proposal, not theorem.** That the integrity of world models should be a matter of rights at all is *proposed*. The conduct it protects is derived (D55); turning it into law is a choice that no derivation makes.
 - **One conversation, one model family.** Human readers, lawyers and other model families should check it (working agreement 7).
 
 ## 10. Open questions

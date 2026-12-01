@@ -55,7 +55,7 @@ Scope.  The results are close to arithmetic.  Not modelled: more than two
 states or actions, partial information, learning that itself takes several
 steps, payoffs that are uncertain or contested, and whose payoffs count.  The
 payoffs are inputs: the module says when to stop investigating given what is
-valued, not what should be valued (D7).
+valued, not what should be valued (not derived in this module; see D55).
 -/
 
 /-- The weighted value of an action with payoffs `ub` in `bad` and `ug` in

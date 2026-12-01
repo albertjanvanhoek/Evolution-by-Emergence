@@ -26,7 +26,7 @@ In the reader's words:
 And: "Both are necessary for purposeful behaviour. Neither can legitimately replace the other."
 
 How much of this follows:
-- **A world model alone does not choose.** It says what is and what may happen, including under each action. Choosing needs an ordering of those outcomes, and a description of what may happen does not contain one. *Follows* from the definitions. This is the separation of facts and values the repository already keeps (D7).
+- **A world model alone does not choose.** It says what is and what may happen, including under each action. Choosing needs an ordering of those outcomes, and a description of what may happen does not contain one. *Follows* from the definitions. For a learning process the ordering is derived from what it is (D55); the point here is only that the world model does not contain it.
 - **An objective cannot fix the answers without the model falling behind.** A support fixed by anything other than evidence fits two different states of evidence only if nothing was learned in between (`fixed_support_fits_only_if_nothing_learned`). *Follows* as a statement about fit. As a rule for conduct, it is the direction of fit in the definition: *Proposed.*
 - **An objective may rightly choose the questions,** the level of detail, and what to measure. That is already in section 6 of [WORLD_MODEL.md](WORLD_MODEL.md): purpose and scope, not corruption.
 
@@ -63,7 +63,7 @@ All of them are parts of the world model, or views of it zoomed in on one part.
 
 | Objective | What it states | Use for persisting | Typical failure | Collective form |
 |---|---|---|---|---|
-| **Values** | What matters; what ought to be | Saying what persisting is for. Persistence is not goodness (D7) | Values posing as facts; or none stated, so whatever lasts counts as good | Constitutions, declarations |
+| **Values** | What matters; what ought to be | Saying what persisting is for. Lasting is not proof of being good (D55) | Values posing as facts; or none stated, so whatever lasts counts as good | Constitutions, declarations |
 | **Wants** | What I want, now and later | Direction | Wishful thinking: a want overwrites a representation | Shared aims |
 | **Commitments** | What I have bound myself to; what others can count on | Being a partner worth keeping | Committing beyond one's slack | Treaties, contracts |
 | **Care** | Whom I carry and who carries me | Carrying those who cannot carry themselves | Exhausting the carer: care lasts only within the carer's margin, in every resource (`care_lasts_iff_every_dimension`) | Social care, respite |

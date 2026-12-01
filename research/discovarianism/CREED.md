@@ -71,13 +71,13 @@ Lines 1 to 5 below say why a learner needs these. The verbs say what it then doe
 **What does not follow:**
 - **That I should persist.** The process that has to stay in the corridor can be larger than me. Keeping it can mean making room for others.
 - **That staying in the corridor always pays me.** Over a short horizon it may not. The corridor describes what lasts, not what I will be tempted to choose.
-- **That anything that lasts is good.** Lasting is not the same as being good (D7).
+- **That anything that lasts is good.** Lasting is not proof of being good: a system can last on inherited slack or by capture while it undermines what keeps it (D55).
 
 ## What follows if I want to learn together with others
 
 6. **Make my reasoning visible.** When I change my view, I say what I held before and what changed it, so that others can follow and check. *If* others are to rely on me (`linked_courses_agree`).
 7. **Keep open the routes that can show me wrong.** Closing the last route that can reveal an error makes that error permanent. *If* accuracy matters (`last_route_removal_seals`).
-8. **Keep alive what keeps me alive.** Where the commons I learn from (knowledge, language, institutions, the living world) depends on being renewed, using it while undermining its renewal leaves the corridor. Contributing to its upkeep follows as a means. *If* I want to go on learning (`not_cheating_wins_over_time`). It may not pay under steep discounting (`capture_wins_under_steep_discount`), and it does not mean everyone must always give more than they take.
+8. **Keep alive what keeps me alive.** Where the commons I learn from (knowledge, language, institutions, the living world) depends on being renewed, using it while undermining its renewal leaves the corridor. Contributing to its upkeep follows as a means. *Follows* for a learner that goes on learning, which is every learner this creed addresses (D55; `not_cheating_wins_over_time`). It may not pay under steep discounting (`capture_wins_under_steep_discount`), and it does not mean everyone must always give more than they take.
 9. **Ask where it was learned.** Where, when, why and from whom did I learn that? Every view I hold is a lesson from my path, so the question has an answer, even when I have forgotten it. Asked of one view, it lets that view be checked, kept, updated or set aside on its own, without an attack on the whole of me or of you. A category is not an answer: "because I am X" names a group, not a path, and two learners from the same place can have learned different things there. And "from whom" names the people and commons I learned from, which is what 8 asks me to keep alive. *If* we want to correct each other without breaking the link (`revision_keeps_the_rest`, `category_does_not_determine_identity`, `no_living_sources_no_growth`). That every view has a path follows from what I am (`imprint_eq`). That the answer settles whether the view is true does not follow.
 
 ## What I propose
@@ -125,7 +125,7 @@ For these the first answer is not blame. It is other people, wider possibilities
 
 **What the word does not mean.**
 - **Diagnosis, not condemnation.** A sin names where the loop stopped. The way back is the verb.
-- **Not a moral proof.** The checks show that a sin stops learning. That stopping learning is bad needs the aim of learning, or a value (D7).
+- **Derived, not proved in Lean.** The checks show that a sin stops learning. That this is bad for a learner follows from what a learner is, and the condition is met by anyone this creed addresses (D55). Lean checks the first step; the second is argued in prose.
 - **Not every sin of the earlier creeds is here.** Obfuscation and disregarding consequences belong to lines 6 and 11, which this model does not reach.
 
 ## On the name

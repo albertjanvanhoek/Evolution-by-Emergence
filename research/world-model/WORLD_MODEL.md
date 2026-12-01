@@ -27,7 +27,7 @@ Three facts make it so.
 - **A model's content need not show that it has drifted.** For holders that experience anything, a model is usually experienced as how things are, not as a model. More generally, nothing in what a model says need signal that the world has moved away from it. Drift is found by testing, not by inspection.
 - **Holders run other models too.** Plans, wishes, norms, a self-image and a sense of belonging all shape what a holder attends to and believes. That is not wrong in itself (section 6). But it means a world model can bend toward what is wanted without any signal that it has.
 
-So a functional world model is an achievement, not a default. That makes the definition carry a responsibility. In the author's words: "The definition creates a responsibility." The definition makes the responsibility visible: once it is clear what keeps a world model functional, neglecting one's own, or passing on more certainty than one has, is no longer an accident but a choice. Taking the responsibility on is a value, not a deduction (D7, D25). It scales with capacity: those who can do more for a shared world model carry more.
+So a functional world model is an achievement, not a default. That makes the definition carry a responsibility. In the author's words: "The definition creates a responsibility." The definition makes the responsibility visible: once it is clear what keeps a world model functional, neglecting one's own, or passing on more certainty than one has, is no longer an accident but a choice. For a learning process, taking the responsibility on follows from what it is; that condition is met by anyone who can read this (D55; outside readers objected in D25). It scales with capacity: those who can do more for a shared world model carry more.
 
 ## 3. The definition
 
@@ -107,7 +107,7 @@ The first version said the other models "may consult it; none may overwrite it".
 
 **The rule, revised:** wishes, values and loyalties may guide what is asked and what is done, but must not count, by themselves, as evidence for what is the case; and where they shape the model, their influence should be visible.
 
-The repository practises this. Every claim in the creed is labelled *Follows*, *If* or *Proposed*, which makes visible where a value enters. And it keeps "persistence is not goodness" (D7).
+The repository practises this. Every claim in the creed is labelled *Follows*, *If* or *Proposed*, which makes visible where a value enters. And it keeps lasting apart from being good: a system can last on inherited slack or by capture (D55).
 
 Formally: a support fixed by something other than evidence fits two different states of evidence only if nothing was learned in between (`fixed_support_fits_only_if_nothing_learned`). The theorem does not know why the support is fixed. It says only that a fixed support falls behind as soon as the evidence moves.
 
@@ -209,7 +209,7 @@ These are its constituents. Each row has one **principal label** for the require
 | **10. Including oneself and others** | Model oneself, one's substrate and other holders where they affect the questions or actions at hand. | *If* those dependencies matter for the decision and the holder can model them (`cannot_certify_own_substrate`). | — |
 | **11. Upkeep** | Keep following the evidence, and pay for it. | *If* new information arrives, which happens even in a world that does not change, and keeping the model up is worth its cost. | *Follows:* a model that starts in fit and follows the evidence stays in fit (`following_evidence_keeps_fit`). Listening can cost more than it gains (step 4 of `CORE.md`, `ListeningCost`). |
 
-That anyone should maintain a functional world model at all is an aim. It is close to unavoidable for anything that wants to act well in a world it does not control, but it is stated, not derived (D7).
+That anyone should maintain a functional world model at all follows for anything that acts in a world it does not control and goes on acting there. That condition is met by every agent that can ask the question (D55).
 
 ## 11. The formal layer
 

@@ -4,7 +4,7 @@
 
 Albert Jan van Hoek, written with an AI assistant (D32 in [DIALOGUE.md](../../DIALOGUE.md)).
 
-**Status:** an essay and a stance, not a result of the theory. Nothing here is proved in Lean. It states an orientation for the work in this repository. Persistence is not goodness (D7), so the direction we choose is a value, and this essay says so openly.
+**Status:** an essay and a stance, not a result of the theory. Nothing here is proved in Lean. It states an orientation for the work in this repository. A learner's conduct is derived from what it is (D55), but this particular direction is not derived in this essay, and the essay says so openly.
 
 ---
 

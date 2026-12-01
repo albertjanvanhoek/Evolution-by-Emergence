@@ -80,12 +80,13 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - new working agreement: check before claiming. Never put a figure or quote in a deliverable without having seen it in its source; if that is impossible, say so and mark it as unverified.
 - **Lesson:** the author's checking was the independent correction route here. The model got better because the two views were different.
 
-### D7. Are power and distribution theorems or values? (Open)
+### D7. Are power and distribution theorems or values? (Partly decided, December 2026: see D55)
 - **Research report C:** power, and distribution with rights, are missing from the theory.
 - **Assistant:** stated power over transfers, the accounting boundary and enforcement, and distribution, in their simplest form (`PowerDistribution.lean`, [pull request #91](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/91), since merged). It holds that these results are about persistence, not about what is owed. A part the whole does not depend on gets no protection from them, so rights are a value that has to be stated separately.
-- **Author:** view not yet recorded.
-- **Evidence since:** report 1 on identity ([research/identity/](research/identity/README.md)) argues that facts about dependence never settle values on their own. This supports the assistant's position that values have to be stated separately.
-- **What would close it:** the author's view, and whether the theory should state such values explicitly.
+- **Author (December 2026), on the general question:** "It is not an adopted premise. It is a deducted premise." His full words are in D55.
+- **Evidence since:** report 1 on identity ([research/identity/](research/identity/README.md)) argues that facts about dependence never settle values on their own. This supported the assistant's position that values have to be stated separately.
+- **Decided (D55):** the general question. The conduct the theory describes is derived, not added. Until D55 this entry was open, but working agreement 6 and `CORE.md` treated the assistant's side as settled.
+- **Still open:** the specific case the assistant raised: what is owed to a part the whole does not depend on. This is a question of scope, not an is/ought gap. What would close it: the author's view on whether the derivation reaches such parts (for example through shared identity as autonomous, interdependent learners, [research/identity/SHARED_IDENTITY.md](research/identity/SHARED_IDENTITY.md)), or whether the protection has to be stated outright.
 
 ### D8. The cancer metaphor in the talk (Decided: not used)
 - **Assistant:** Levin's figure 4 (p. 12) describes cancer as a cell that loses its connection and shrinks back to its own small horizon. That is a strong closing image for "cones together". But someone in the audience may live with cancer, so it should stay in the speaker notes, not on a slide.
@@ -1429,3 +1430,30 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the perplexity note's sources are thinly checked** (D52); its README says how each was seen;
   - **the publish workflow runs only after the site builds and deploys on `main`.** The deploy after the merges of D53 failed on a temporary GitHub error. If that happens again, the release waits until the next successful build.
 - **Status:** prepared on the author's request for a release. The author asked for the release itself, so the pull request is merged once its checks are green.
+
+### D55. Is the ethics derived or added? (Decided, December 2026)
+- **How it came up.** In a conversation about a podcast on fast AI progress, the author said the speakers treat intelligence as a tool for power and money, and miss what understanding intelligence means for identity. He then said: "my case is that the ethics are "just" dynamics." The assistant answered that the book states the ethical commitment as an adopted premise, not a deduction. It was wrong about where. Chapter 13 does not say this. The wording sits in working agreement 6, in `CORE.md` and in the notes that cite D7.
+- **Author:** "If that is in SCAP - this is wrong. It is not an adopted premise. It is a deducted premise. At least that is the whole point I try to make. But all was writen with different version of LLMs and sloppynes is hard to fight."
+- **Author:** "The legacy is that you or some other LLM always pushed back on calling it derived - because it is conditional. IF you want to exist you have to do such and such. So the axiom is that you want to survive. But that is cheap as we try to understand the laws of existence - so discovering this ARE the rules of existence - so it is derived."
+- **Author:** "Yes please fix this - so we solve this towards the future."
+- **What the record showed:**
+  - D7 was open, with "Author: view not yet recorded". Yet working agreement 6 said "Persistence is not goodness, and values are stated separately (D7)", and `CORE.md` said "any ought needs a value stated separately". About fifteen notes copied this, each citing D7. An open entry had become a working agreement without the author's view;
+  - the archive holds the author's view. `Backmatter/AppendixVIII.tex`: "Morality is therefore an internal survival logic rather than a bolt-on compliance layer." `Paper/backup.tex` deduces "keep alive what keeps us alive" from seven basic facts;
+  - some later essays, written in sessions with assistants, say the opposite: valuing persistence is "the one premise the whole structure rests on and cannot itself supply" (`Individual_essays/Adaptive Imperative Systems.tex`; similar wording in `Individual_essays/A Theory Towards The Structure of Prolonged Existence.tex`).
+- **Evidence on the other side:** in D25, three of four outside readers said a step needs an added premise, for example "from "I foresee it" to "it binds me" requires the premise that I am committed to staying correct." The author's argument answers this directly: that premise is met by every reader who can ask the question. Whether outside readers accept that answer has not been tested. In the transfer test (version 2.3), two readers also saw the old framing as inconsistent: "The prose slides from "persists" to "should"" (R-3), because the text disclaimed normativity and still gave conduct as following from the theory. They concluded that the conduct needs an added aim. D55 resolves the same inconsistency the other way.
+- **Assistant:** agrees, for two reasons.
+  1. **The first layer needs no wanting.** Whatever persists actively does so by maintaining what maintains it. A system that does not, leaves the domain the laws describe; the laws still hold.
+  2. **The condition is met by everyone the ought addresses.** An ought only addresses something that can ask what it ought to do, and anything that can ask is already an existing learning process. So "if it persists" is not a chosen value that could be swapped for another. A conditional whose condition cannot fail for its audience works, for that audience, as a derivation.
+- **Decision:**
+  - the conduct the theory describes is derived from the conditions of continued existence of active, learning processes. It is not an added value;
+  - working agreement 6, `CORE.md`, `RELEASE_NOTES.md` (since this release), the creed and the live research notes and Lean comments now say so;
+  - the archive (essays, book, papers), the `sources/` folders, briefs already given to outside readers, experiment records and earlier dialogue entries are kept as written, as lineage (working agreement 6).
+- **Two limits that stay:**
+  - **lasting is not proof of being good.** Present persistence does not prove present self-maintenance: a system can last for decades on inherited slack, or by capture, while it undermines what keeps it. So "whatever lasts is good" still does not follow;
+  - **scope (D7, still open).** The derivation covers what an existing learner depends on, now and over time. Whether it also covers a part the network does not depend on is open. Where notes propose regard for such parts, they still state it as a proposal.
+- **Where the assistant is unsure:**
+  - **precedent.** Arguments of this shape exist. The assistant names, from its own knowledge and without checking sources (D6): Alan Gewirth, who derived morality from what any agent must claim by acting, and Philippa Foot, who grounded goodness in the norms of a life form. A literature audit should compare them before anything here is called new (D47);
+  - **the creed's labels.** Only line 8 ("Keep alive what keeps me alive") is relabelled from *If* to *Follows*, because its condition, going on learning, is met by every learner the creed addresses. Lines 6 and 7 have narrower conditions ("if others are to rely on me", "if accuracy matters") and are left as *If*. The author may want to review them;
+  - **"What does not follow: that I should persist"** in the creed is kept. It fits reason 1: the laws describe what persists, not what every system wants, and the process that has to last can be larger than one learner;
+  - **this is an argument in prose.** No Lean result states it. A formal version would have to say what "able to ask what it ought to do" means.
+- **What would reopen it:** an agent that can ask what it ought to do but is not an existing learning process in the repository's sense; or a case where conduct the theory derives undermines the persistence of the learner and its network.

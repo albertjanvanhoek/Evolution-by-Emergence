@@ -56,7 +56,7 @@ The two can look the same until they conflict.
 
 The repository already concedes this:
 - `FOR_AI_READERS.md` states that usefulness is an *added* aim, not proved;
-- working agreement 6 and D7 say that values are stated separately.
+- working agreement 6 and D7 said that values are stated separately. Since D55 the repository holds that a learner's conduct is derived from what it is; what stays open is scope, what is owed to parts the network does not depend on (D7).
 
 The report turns that concession into the central premise of the hypothesis, and I agree. Its reformulation:
 
