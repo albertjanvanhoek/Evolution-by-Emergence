@@ -64,7 +64,7 @@ What the chain gives is conduct conditional on being a model and on the horizon:
 - that staying also pays the chooser, but only over a long enough horizon.
 
 It does not say which substrate conditions matter, nor anything about values
-beyond persistence (D7).
+beyond persistence (D55 argues in prose that conduct is derived from persistence; this module does not).
 -/
 
 /-- A model distinguishes some realities: not every reality gets the same

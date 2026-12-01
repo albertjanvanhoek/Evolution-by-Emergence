@@ -36,9 +36,9 @@ The input proposed a principle, "the temporal necessity of action". Stated with 
 
 1. **At every moment some option is taken, waiting included.** *Follows,* once time passes and waiting is counted among the options: there is no way not to choose.
 2. **The regress of checking ends locally, at the decision boundary, in the action model.** It ends not by reaching a foundation, but because further checking is worth less than the cost of delay. *Follows* under two conditions: each further level of checking is worth less than the one before, and checking costs something (`regress_has_finite_depth`).
-3. **A world model models reality and its possible futures, including those that depend on the holder's own actions, and has no aim beyond that; how to act on it is a second model.** A definition, the author's, consistent with [WORLD_MODEL.md](../world-model/WORLD_MODEL.md). That the action model aims to prevent mistakes is an aim, stated, not derived (D7).
+3. **A world model models reality and its possible futures, including those that depend on the holder's own actions, and has no aim beyond that; how to act on it is a second model.** A definition, the author's, consistent with [WORLD_MODEL.md](../world-model/WORLD_MODEL.md). That the action model aims to prevent mistakes is stated here, not derived in this note (see D55).
 4. **The consequences of action become part of the reality modelled next.** Learning and acting form a loop. *Follows* from the holder being in the world it models (step 8 of [CORE.md](../../CORE.md)).
-5. **Which action is right, and which values to weigh, does not follow.** *Proposed,* and only separately (D7). In the input's words: "we should not smuggle normative conclusions into a theorem about time."
+5. **Which action is right, and which values to weigh, does not follow.** *Proposed,* and only separately: a theorem about time does not carry it (D55). In the input's words: "we should not smuggle normative conclusions into a theorem about time."
 
 As the input puts it: "The regress ends locally when we must act. But the responsibility to learn does not end there. It continues into the future our actions have helped create."
 
