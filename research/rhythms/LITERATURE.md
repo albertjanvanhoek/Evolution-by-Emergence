@@ -1,6 +1,6 @@
 # Literature check (5 December 2026)
 
-Done by the assistant after the first pilot, through a search tool. Abstracts and excerpts were read; no paper was read in full. This is a first check, not an audit (D47).
+Done by the assistant after the first pilot, through a search tool. Abstracts and excerpts were read; no paper was read in full. The authors and years given for Disco and U-Connect are from the assistant's knowledge; the excerpts named the protocols but not all their authors. This is a first check, not an audit (D47).
 
 ## Verdict
 
