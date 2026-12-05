@@ -1,0 +1,99 @@
+{
+ "pairs": {
+  "share_coprime": 0.6083,
+  "mean_inverse_gcd": 0.7312,
+  "one_over_zeta2": 0.6079
+ },
+ "regimes": {
+  "same 7": {
+   "groups": [
+    7
+   ],
+   "reached_90_in": 0,
+   "median_day90": null,
+   "max_share": 0.21,
+   "mean_contacts": 28.513
+  },
+  "same 8": {
+   "groups": [
+    8
+   ],
+   "reached_90_in": 0,
+   "median_day90": null,
+   "max_share": 0.17,
+   "mean_contacts": 24.937
+  },
+  "composite": {
+   "groups": [
+    2
+   ],
+   "reached_90_in": 0,
+   "median_day90": null,
+   "max_share": 0.565,
+   "mean_contacts": 24.801
+  },
+  "prime": {
+   "groups": [
+    1
+   ],
+   "reached_90_in": 20,
+   "median_day90": 21.0,
+   "max_share": 0.965,
+   "mean_contacts": 25.577
+  },
+  "mixed": {
+   "groups": [
+    1
+   ],
+   "reached_90_in": 20,
+   "median_day90": 17.0,
+   "max_share": 0.94,
+   "mean_contacts": 24.378
+  }
+ },
+ "connectors": {
+  "0": {
+   "groups": [
+    2
+   ],
+   "reached_90_in": 0,
+   "median_day90": null
+  },
+  "1": {
+   "groups": [
+    1
+   ],
+   "reached_90_in": 20,
+   "median_day90": 29.5
+  },
+  "2": {
+   "groups": [
+    1
+   ],
+   "reached_90_in": 20,
+   "median_day90": 26.0
+  },
+  "5": {
+   "groups": [
+    1
+   ],
+   "reached_90_in": 20,
+   "median_day90": 18.5
+  },
+  "10": {
+   "groups": [
+    1
+   ],
+   "reached_90_in": 20,
+   "median_day90": 20.0
+  }
+ },
+ "random_sets": {
+  "n_sets": 200,
+  "groups_equal_gcd_share": 1.0,
+  "n_gcd1_reaching_90": 187,
+  "n_gcd1_total": 187,
+  "R2_presence_only": 0.5801,
+  "R2_presence_plus_inv_gcd": 0.6081
+ }
+}
