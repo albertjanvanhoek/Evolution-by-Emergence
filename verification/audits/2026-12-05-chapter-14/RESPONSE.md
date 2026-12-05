@@ -2,7 +2,7 @@
 
 - **Review:** [REVIEW.md](REVIEW.md), by a reader from another model family, 5 December 2026. The author passed it on with the words: "hierbij een review van het nieuwe hoofdstuk".
 - **Reviewed head:** `0d923d6`. **Recommendation:** request changes before merging.
-- **Checks by the assistant:** every counterexample in R1, R2, R4, R5, R6 and R8 was recomputed with [check_counterexamples.py](check_counterexamples.py). All hold. This includes the gcd component count and the isomorphism of coprime rings with the ordinary cycle for all 2 ≤ n ≤ 40. The three new sources in R9 (S7, S9, S10) were read as pages and say what the review reports.
+- **Checks by the assistant:** the finite counterexamples in R1, R2, R4, R5, R6 and R8 were recomputed. In the first round the script printed results without assertions and missed some cases (the swap trajectory, the directed three-cycle, the edge removal in K₃,₃); the second review pointed this out. [check_counterexamples.py](check_counterexamples.py) now asserts every finite claim of both reviews and fails if one does not hold. It includes the gcd component count and the isomorphism of coprime rings with the ordinary cycle for all 2 ≤ n ≤ 40. The three new sources in R9 (S7, S9, S10) were read as pages and say what the review reports.
 
 ## Verdict
 
@@ -31,3 +31,24 @@ The review is right on every point it raises. The first draft said more than its
 - **One source URL contains a model name** (Rubinstein's page). Working agreement 5 asks for no model names in files. The URL is kept because a reader needs it to check the source; the author may decide otherwise.
 - **The reviewer's own script** (`pr159_counterexamples.py`) was not shared. The script here is the assistant's own, written from the review's text.
 - **The review was of one draft.** The rewritten chapter has not been reviewed. A second pass by the same or another reader would be the check that agreement 7 asks for.
+
+# Second round: response to REVIEW_2.md
+
+- **Review:** [REVIEW_2.md](REVIEW_2.md), the same reviewer, on head `e794478`. **Advice:** targeted corrections before merging. Seven of the ten first-round findings closed; R1, R5 and R8 partly open; four P2 findings (H1–H4) and two P3 points. The author passed it on without words of his own.
+- **Reviewer, on the revision:** "De herziening is wezenlijk beter." And on its own earlier advice: "Ik had nadrukkelijker moeten zeggen dat dit een aanvullende hypothese is, geen equivalente vertaling van jouw oorspronkelijke intuïtie."
+- **Checks:** the finite claims (H2 zero eigenvalue, H3 cycle gaps for 11, 12 and 13, H4 off-line zeros with self-adjoint ordinates, K₅ versus C₅) are now asserted in the script. The nonlinear stability claims in H2 are analytic and not checked by the script. The new sources (Boyd, Endres and Steiner, Leighton, the outline PDF) were not read by the assistant; the chapter marks them as read by the reviewer.
+
+| ID | Finding | Accepted? | What changed |
+| --- | --- | --- | --- |
+| H1 | The Hilbert–Pólya criterion is a stronger, separate hypothesis, not the author's | Yes | Two labelled conjectures: the author's expectation (open; not yet made into a test) and the reviewer's stronger hypothesis. Status: "not shown" in the partial exposition consulted; not refuted. A failure of the stronger hypothesis does not refute the author's. |
+| H2 | "Stable exactly when" is too strong outside the linear case | Yes | The reviewer's wording: exact for the linear system, sufficient for local asymptotic stability of a smooth nonlinear system; a zero eigenvalue needs more analysis, with the boundary example. |
+| H3 | "Same coprime step" does not control for size | Yes | Size effects stated with the cycle gaps for 11, 12 and 13; outcomes compared with an expectation fixed in advance per size, protocol, budget and noise model; fragmentation compared with φ(n)/(n−1). |
+| H4 | Matching ordinates does not force the critical line | Yes | The Hilbert–Pólya relation is stated in full (ρ = ½ + iλ for every non-trivial zero, λ in the spectrum of a self-adjoint H, and the converse), with the reviewer's off-line counterexample. |
+| P3 | A circulant need not be a single-step ring | Yes | Turner's result restated for a fixed set of steps, with K₅ as example and Leighton (1983) as source. |
+| P3 | The response overstated the script's coverage | Yes | Script rewritten with assertions and the missing cases; the coverage line above corrected. |
+
+## Where the assistant is unsure (second round)
+
+- **No disagreement with the findings.** The worst one is mine to own: in the first revision I wrote the reviewer's proposal under the heading "the author's prediction" and then reported that the evidence leans against it. That put a test in the author's mouth that he had not stated, which working agreement 3 forbids.
+- **The author's expectation is now explicitly untested.** Someone has to turn it into a test that can fail, ideally the author himself.
+- **The chapter has had two rounds from the same reviewer.** A reader from a third family, or a human mathematician, would be the next independent check.
