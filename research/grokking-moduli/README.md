@@ -7,3 +7,5 @@ The question: does the divisor arithmetic of D58 and D59 leave a mark on how a n
 - [PLAN.md](PLAN.md): the pre-registration, committed before any run of the study moduli.
 - [grokking.py](grokking.py): the trainer (numpy only).
 - `tuning.jsonl`: the tuning runs at n = 96 and n = 97, outside the study set.
+
+**Tuning so far (6 December, after midnight):** with the pre-registered starting settings none of the 4 tuning runs reached 99% test accuracy within 20 000 steps (test accuracy 0.40 to 0.75 at the end; about 115 seconds per run). By the plan, the next setting to try is weight decay 0.5, then 2.0. No study modulus has been run.
