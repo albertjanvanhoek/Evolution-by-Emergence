@@ -1460,3 +1460,34 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **this is an argument in prose.** No Lean result states it. A formal version would have to say what "able to ask what it ought to do" means;
   - **what lasts.** The assistant first read "eternal persistence" as a thing lasting forever, and added that nothing physical does. The author corrected this: what lasts is the dynamics, the verbs, not the things that carry them. Every thing is temporary; the pattern of maintaining, learning and passing on can outlast all of its carriers. So "persistence without end" in this repository means the persistence of the dynamics. This also fits the creed's "What does not follow: that I should persist": the learner need not last, the verbs must. The two theorems above are for one commons in a simple model; that the long-horizon result holds in larger networks is not shown.
 - **What would reopen it:** an agent that can ask what it ought to do but is not an existing learning process in the repository's sense; or a case where conduct the theory derives undermines the persistence of the learner and its network.
+
+### D56. A book chapter on primes, reciprocity and the Riemann hypothesis (Open, December 2026)
+- **How it came up.** In a conversation outside this repository, on the morning of 5 December 2026, the author asked: "Kan het zijn dat priemgetallen configuraties aangeven in een netwerk?" His first picture was of saturation: a prime as a border, with a new space of combinations above it. The conversation moved from primes in ring networks, through reciprocity and the spectrum, to ecosystems, scale and the Riemann hypothesis proof announced on 20 November 2026.
+- **Author, on what he saw:**
+  - "Ik ben het meest enthousiast dat het moet gaan om wederkerige netwerken"
+  - "omdat je menselijke netwerken wederkerig kunt maken. En als dat dus gebeurd krijg je stabiele structuren - - waarbij de priemen - efficientie punten zijn."
+  - "Maar dit is empirisch te testen - en de regels zijn uit te leggen."
+  - "het gaat ook om dat er stabiliteit is in schaal. Je kan netwerken in netwerken krijgen van verschillende schaal. Afdelingen in een bedrijf bijvoorbeeld."
+  - "wederkerigheid is te meten, net als alle andere onderdelen. En het is echt eenvoudig. Maar dan moeten soortgelijke relaties ook aanwezig zijn in ecosytemen."
+  - his prediction for the proof: "Ze moeten nog uitwerken wat het systeem is - maar waarschijnlijk - mijn voorspelling - gaat het dus over de wiskunde van deze punten"
+  - "de waarde is er al - en was er al. Het was alleen nog niet vertaald naar het algemene verhaal."
+- **Author, the request:** "Kan je de repo erbij pakken - en het boek nog eens lezen - en een hoofdstuk toevoegen ovder de Riemann?"
+- **Assistant, what it said along the way:**
+  - primes do not mark saturation but indivisibility: a ring of n nodes with step k falls into gcd(n, k) pieces, so a prime n allows no intermediate sub-groups. This holds only under symmetry (uniform rules);
+  - reciprocity (a symmetric matrix) keeps the eigenvalues real, which prevents oscillation. It then corrected itself: reciprocity alone is not enough, since mutually positive coupling can still run away (Allesina and Tang 2012). Stability needs reciprocity **and** self-limitation. The author's capture idea fits this;
+  - the classical proof says nothing new about networks. The network Riemann hypothesis (Ihara zeta, Ramanujan graphs) is a separate, older result. The relation is one of shared form, not of proof.
+- **Done:** [Chapters/Chapter_14.tex](Chapters/Chapter_14.tex), included after Chapter 13 in `Instructions_to_complile_the_book.tex`. It labels each claim as known, the author's reading, or conjecture; states the author's prediction about the proof in a testable form; lists empirical tests; and ends with a source list that says how each source was seen. The earlier chapters are unchanged.
+- **Corrections to what the assistant said in the conversation, found while checking sources for the chapter:**
+  - it said the verified result covers the generalised Riemann hypothesis. Reports of the Lean FRO and Mathlib statement say its scope is the Riemann hypothesis only; the generalised claim is in Alpöge's note but was not certified;
+  - it gave the predator explanation of the 13- and 17-year cicada cycles as "the common explanation". There are two competing hypotheses (predators, hybridisation), and Yoshimura's group favours hybridisation. Both rest on the same arithmetic;
+  - it presented nesting in mutualistic networks as stabilising. The literature is split (Thébault and Fontaine 2010; Bastolla et al. 2009, challenged by James et al. 2012; Allesina and Tang 2012 find nestedness lowers stability);
+  - it suggested the proof might follow the Hilbert–Pólya route. Alpöge's note names Stepanov's method (polynomials and multiplicity) as the starting point, with theta lifts between unitary groups and a relative trace formula among the tools. This cuts both ways for the author's prediction, and the chapter says so.
+- **Where the assistant is unsure or disagrees:**
+  - **the book version.** The repository holds the 2025 book (v0.88–0.90, 13 chapters plus 8.5). The September 2026 revision with 14 chapters and the new subtitle is not in the repository, so the chapter was added to the 2025 sources. It may need renumbering when the revision is added;
+  - **the full book does not compile,** before or after this change: `Chapters/Chapter_8_5.tex` uses an undefined `principle` environment. The new chapter compiles on its own with the book's preamble. The archive was not changed;
+  - **the website edition** (`docs/`, `mkdocs.yml`) does not yet have the chapter. Adding it would publish it on the next deploy; that is the author's call;
+  - **sources are thinly checked.** No paper was read in full; most were seen as abstracts through a search tool, and the Lean statement only through news reports. The chapter's source list says this per item;
+  - **novelty.** Almost everything labelled known is published. What the chapter adds is the reading through Evolution by Emergence. No literature audit has been done (D47);
+  - **the step from symmetric models to human networks** is the open empirical question, and the chapter's tests are unrun;
+  - **the chapter is in English** like the rest of the book, with the author's words quoted in Dutch and translated.
+- **Open:** the author's reading of the chapter; whether to add it to the website; whether it moves to the revised manuscript; an outside reader; a pilot of the tests in the chapter.

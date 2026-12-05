@@ -1,0 +1,231 @@
+\chapter{Primes, Reciprocity and Stable Structure: What the Riemann Hypothesis Shows a Network Theory}
+\label{ch:PrimesReciprocity}
+
+\noindent\textit{A note on this chapter.} This chapter was added in December 2026, more than a year after the rest of the book. It grew out of one morning's conversation between the author and an AI assistant, two weeks after a formal proof of the Riemann hypothesis was announced. The earlier chapters are kept as they were written. This one follows the working agreements of the repository: each result is labelled as \emph{known} (published and checked), as \emph{the author's reading} (an interpretation within Evolution by Emergence), or as a \emph{conjecture} (something that still has to be tested). The last section lists every source and how it was checked.
+
+\section{The question that started it}
+
+The author began with a thought about networks and prime numbers. A network has two systems that depend on each other: the number of nodes and the number of edges. In his words:
+
+\begin{quote}
+``Kan het zijn dat priemgetallen configuraties aangeven in een netwerk?''\\
+(``Could it be that prime numbers mark configurations in a network?'')
+
+``Ik weet niet - het lijkt zo obvious. Maar het zou elegant kunnen zijn om zo naar de getallen te kijken.''\\
+(``I don't know -- it seems so obvious. But it could be elegant to look at the numbers this way.'')
+\end{quote}
+
+His first picture was of saturation: below a prime, the possible configurations fill up; the prime marks a border; above it, a new space of combinations opens. That picture turned out to be partly wrong and partly right. What is wrong about it, and what is right, is the subject of this chapter. The short version: primes do not mark where a network is \emph{full}. They mark where a network \emph{cannot be divided}. And that property turns out to be tied to reciprocity, to stability, and, at a distance, to the Riemann hypothesis.
+
+\section{Primes as indivisibility, not saturation}
+
+\subsection{Why saturation is the wrong picture}
+\emph{Known.} Counting configurations is smooth. A network with $n$ nodes has at most $n(n-1)/2$ edges, and there are $2^{n(n-1)/2}$ labelled networks on $n$ nodes. The well-known transitions in random networks, such as the sudden appearance of a giant connected component, happen at smooth functions of $n$, not at primes. The maximal number of edges, $n(n-1)/2$, is even a product of two factors, so it is never prime once $n \geq 4$. The point of saturation is always a composite number.
+
+\subsection{What a prime does do: it forbids sub-structure}
+\emph{Known.} Put $n$ nodes on a ring and connect each node to the node $k$ steps further on. The network then falls apart into exactly $\gcd(n,k)$ separate pieces, each with $n/\gcd(n,k)$ nodes. With $n=12$ and $k=4$ you get four separate triangles; with $k=6$, six separate pairs. With $n=13$, every step $k$ from 1 to 12 gives one connected whole.
+
+So a composite number allows \emph{intermediate forms}: closed sub-groups of equal size, one for each divisor. A prime allows none. Every uniform rule either connects everything or nothing. This is not a pattern found by looking; it follows from the arithmetic of the ring, which is the arithmetic of the numbers modulo $n$.
+
+Two further results say the same thing in other ways:
+\begin{itemize}
+  \item \emph{Known.} Turner (1967) proved that a graph with a prime number of nodes, in which every node plays the same role (vertex-transitive), must be such a ring-type graph (a circulant). A prime leaves no room for other symmetric architectures.
+  \item \emph{Known, not checked here.} Networks can be built as products of smaller networks; a grid is the product of two paths. Networks that are not such a product are called \emph{prime graphs}, and every connected network has a unique decomposition into them under the Cartesian product (Sabidussi and Vizing, around 1960). This mirrors the unique factorisation of whole numbers.
+\end{itemize}
+
+\subsection{The condition: symmetry}
+\emph{Known.} None of this holds for an arbitrary network. A random network with 13 nodes can fall apart into pieces of 4, 4 and 5. The prime only matters when the network imposes equality: every node follows the same rule. The network then inherits the arithmetic of its symmetry group. Prime numbers are, in this sense, a property of the symmetry put on a network, not of networks as such. The more regular the network, the stronger the prime effect.
+
+\emph{The author's reading.} After this point the author put it in one line: ``Dus er is een relatie tussen structuur, netwerken en priemen'' (``So there is a relation between structure, networks and primes''). The bridge between the three is group theory. The cyclic groups of prime order are the simplest building blocks of symmetry: they cannot be broken into smaller symmetric parts.
+
+\section{Reciprocity keeps the spectrum on a line}
+
+\subsection{What reciprocity does mathematically}
+\emph{Known.} If every connection in a network works both ways (if A is connected to B, then B is connected to A), the matrix that describes the network is symmetric. A symmetric matrix always has real eigenvalues: they lie on one line. A directed network, with one-way connections, can have eigenvalues anywhere in the complex plane.
+
+This matters because the eigenvalues govern what the network does. Three examples:
+\begin{itemize}
+  \item \emph{Known, textbook.} In a connected reciprocal network, a group of agents that each adjust their opinion a little towards their contacts always converges to agreement. In directed networks this can fail: opinions can keep oscillating.
+  \item \emph{Known.} On a contact network, whether an epidemic can spread is set by the largest eigenvalue $\lambda_1$ of the adjacency matrix. Below a threshold of about $1/\lambda_1$ the infection dies out (Wang, Chakrabarti, Wang and Faloutsos, 2003; Chakrabarti et al., 2008).
+  \item \emph{Known.} How fast information mixes through a network is set by the gap between the largest and the second eigenvalue.
+\end{itemize}
+
+\subsection{Reciprocity in the earlier work}
+\emph{The author's reading.} The author had already argued, without this mathematics, that reciprocity is a stability condition. In \emph{The Structural Logic of Reciprocity} (February 2026, in the archive) he wrote that reciprocity ``functions as a stability condition: without it, the shared system becomes unsustainable.'' Chapter~\ref{ch:GameTheory} gives a related result: when broken links are repaired by forgiveness at rate $r$ and broken at rate $p$, the share of active links settles at $\pi = r/(p+r)$. In D37 of the dialogue record he said: ``Wederzijds gedrag houdt het het goedkoopst voor het systeem'' (``Mutual behaviour keeps it cheapest for the system''). The spectral facts above give that intuition a precise form: reciprocity is what keeps the network's modes on one line, so that disturbances do not turn into endless oscillation.
+
+In this conversation the author went one step further:
+\begin{quote}
+``Ik vind het leuk - omdat je menselijke netwerken wederkerig kunt maken. En als dat dus gebeurd krijg je stabiele structuren - - waarbij de priemen - efficientie punten zijn.''\\
+(``I like it -- because you can make human networks reciprocal. And if that happens you get stable structures -- where the primes are efficiency points.'')
+\end{quote}
+
+\section{Reciprocity is not enough: self-limitation}
+
+\emph{Known.} Ecology gives a warning. In 1972 Robert May showed that large random ecosystems are almost never stable. Allesina and Tang (2012) extended his result to structured interactions. They found that predator--prey interactions (signs $+/-$, opposite in each pair) stabilise large ecosystems, while mutualistic ($+/+$) and competitive ($-/-$) interactions destabilise them.
+
+This forces a correction to the simple story. Symmetric, mutually positive coupling keeps the eigenvalues real, so it prevents oscillation. But real eigenvalues can still be large and positive, and then the system grows without bound. Two parties that strengthen each other without limit are reciprocal and still unstable.
+
+What stabilises the opinion model above is that each agent's own state is pulled back towards the others: there is a built-in brake. In ecology the same role is played by self-regulation: each population limits its own growth.
+
+\emph{The author's reading.} This fits the repository's account of capture (see \texttt{DIALOGUE.md} and the notes on positive feedback): whatever gets positive feedback tends to grow exponentially, and the problem is feedback without a brake, even when the feedback is mutual. Two parties that keep enriching each other are reciprocal, and are still capture for their surroundings. The stability condition is therefore:
+\begin{quote}
+\textbf{Reciprocity and self-limitation together give stability.} Reciprocity prevents oscillation; self-limitation prevents runaway growth.
+\end{quote}
+
+\section{Efficiency has a ceiling}
+
+\emph{Known.} For networks in which every node has the same number of connections ($q+1$), there is a mathematical bound on how well the network can be connected for that number of edges. Networks that reach the bound are called \emph{Ramanujan graphs}: all their non-trivial eigenvalues are at most $2\sqrt{q}$ in size. They spread information about as fast as is possible with that few edges, and they stay connected when edges fail.
+
+\emph{Known.} Networks have their own zeta function, the Ihara zeta function. It is built from the \emph{prime cycles} of the network: closed paths that do not backtrack and are not a repetition of a shorter cycle. Sunada observed that a regular network is a Ramanujan graph \emph{if and only if} its Ihara zeta function satisfies an analogue of the Riemann hypothesis.
+
+\emph{The author's reading.} So in networks the Riemann hypothesis is not a statement about numbers. It is a statement about structure: the network is as well connected as it can be. And its ``primes'' are cycles, which are properties of edges, not of nodes. This fits the edge-first view of the book: what matters is what happens between nodes.
+
+\section{Stability across scale}
+
+The author added a further point:
+\begin{quote}
+``het gaat ook om dat er stabiliteit is in schaal. Je kan netwerken in netwerken krijgen van verschillende schaal. Afdelingen in een bedrijf bijvoorbeeld.''\\
+(``it is also about there being stability across scale. You can get networks inside networks at different scales. Departments in a company, for example.'')
+\end{quote}
+
+\emph{Known.} Three results speak to this.
+\begin{itemize}
+  \item For the Cartesian product of two networks, the eigenvalues of the whole are sums of the eigenvalues of the parts. If the parts are reciprocal, so is the whole. Stability, in this limited sense, is inherited from the smaller scale to the larger.
+  \item The zig-zag product (Reingold, Vadhan and Wigderson, 2002) builds large, well-connected networks out of small ones. In their words, the product inherits ``its expansion properties from both'' of the networks it combines. Repeating it gives well-connected networks of every size from one small one.
+  \item Marcus, Spielman and Srivastava (2015) proved that Ramanujan graphs (bipartite ones) exist for every degree above 2, and built them by repeatedly doubling a network (``2-lifts'') without losing the property. The best possible connectivity can be scaled up.
+\end{itemize}
+
+\emph{The author's reading.} Here primes and composites change roles. Prime-like units are the indivisible core: a team that does not split into cliques. Composite structures are the organisation: they are built from such units. A network of networks needs both. The risk sits at the seams: departments that are tightly connected inside but weakly connected to each other let information move fast within and slowly between. That is the silo problem, and it shows up in the spectrum as a small gap. The remedy suggested by the zig-zag construction is a few, well-spread, reciprocal links between units, for example rotating liaison roles. If the rotation uses a step that shares no divisor with the number of units, the prime logic of section 2 returns: no one keeps meeting the same partner.
+
+This fits the repository's description of levels as nested partial closures with reciprocal constraint, rather than boxes inside boxes. What this chapter adds is a language that says when such nesting is stable and when it is efficient.
+
+\section{The same relations in ecosystems}
+
+The author then asked whether such relations also exist in nature:
+\begin{quote}
+``wederkerigheid is te meten, net als alle andere onderdelen. En het is echt eenvoudig. Maar dan moeten soortgelijke relaties ook aanwezig zijn in ecosytemen.''\\
+(``reciprocity can be measured, like all the other parts. And it is really simple. But then similar relations must also be present in ecosystems.'')
+\end{quote}
+
+\emph{Known.} They are, and they have been measured.
+\begin{itemize}
+  \item \textbf{Architecture depends on the kind of relation.} Thébault and Fontaine (2010) showed that a highly connected, \emph{nested} architecture favours stability in mutualistic networks (pollination), while a \emph{compartmented}, weakly connected architecture favours stability in trophic networks (who eats whom). They found these architectures in real data. Compartments are the ecological version of departments.
+  \item \textbf{Nesting and biodiversity.} Bastolla and colleagues (2009) found that nested mutualistic networks reduce effective competition and allow more species to coexist. This is debated: James and colleagues (2012) challenged it, and Bastolla's group replied. Allesina and Tang (2012) also found that nestedness lowers the probability of local stability. The field has not settled the question.
+  \item \textbf{A prime in nature.} Periodical cicadas emerge only after 13 or 17 years. Two explanations compete. One is that a prime cycle rarely lines up with the cycles of predators. The other, favoured by Yoshimura and colleagues, is that a prime cycle rarely lines up with broods on other cycles, so it avoids hybridisation that would break up the synchronised mass emergence. Both explanations rest on the same arithmetic as the ring in section 2: cycles with no common divisor rarely meet. Both remain hypotheses.
+\end{itemize}
+
+\emph{The author's reading.} All three ingredients of the stability condition (reciprocity, self-limitation and nested or compartmented structure) can be read off ecological interaction matrices. That makes ecology a field where these ideas can be tested against existing data before they are taken to human organisations.
+
+\section{Order in chaos: universal patterns}
+
+\emph{Known.} In 1973 Hugh Montgomery studied how the zeros of the Riemann zeta function are spaced relative to each other. Freeman Dyson recognised his formula as the one for the eigenvalues of large random Hermitian matrices, the ``Gaussian Unitary Ensemble'' that physicists use to model chaotic quantum systems. Andrew Odlyzko later confirmed the match numerically for very large numbers of zeros. A Hermitian matrix is the complex version of a symmetric one: it is, in the sense of this chapter, reciprocal.
+
+\emph{Known.} The same statistics turn up elsewhere. Krbálek and \v{S}eba (2000) found them in the arrival times of buses on one line in Cuernavaca, Mexico, where drivers, who had no timetable, adjusted their speed using information about the bus ahead.
+
+\emph{The author's reading.} This is the clearest support for the author's sense that chaos and pattern belong together:
+\begin{quote}
+``de natuur is chaotisch en vol verandering - maar als patronen die je terug kunt vinden - met een betekenis - als convergentie punt - is dit erg waardevol''\\
+(``nature is chaotic and full of change -- but as patterns that you can find again -- with a meaning -- as a point of convergence -- this is very valuable'')
+\end{quote}
+Chaos combined with reciprocity does not give noise. It gives a pattern that recurs across very different systems. Mathematicians call this universality. The zeros of the zeta function behave like the spectrum of a reciprocal, chaotic system. Whether there is an actual system behind them is the old Hilbert--P\'olya question, which remains open.
+
+\section{The proof of November 2026: what is known and what is not}
+
+\emph{Known, as of 5 December 2026.}
+\begin{itemize}
+  \item On 20 November 2026, Levent Alp\"oge released a proof of the Riemann hypothesis as a Lean library of about 17 million lines, found while working with an AI system. His short note says the method also gives the generalised Riemann hypothesis.
+  \item On 21 November 2026 the Lean FRO and the Mathlib Initiative issued a joint statement that certifies the statement and proof of the Riemann hypothesis. Reports of that statement say its scope is the Riemann hypothesis itself, not the generalised claim.
+  \item The Clay Mathematics Institute called the announcement ``a moment of enormous historic significance'' and wrote that the journey to ``the required state of rigorous human understanding will undoubtedly be arduous''. It has not announced a prize decision.
+  \item No human-readable account of the proof has been published. Alp\"oge's note says he plans to write one and expects ``massive simplification''.
+  \item The note describes the method as a modification of Stepanov's method, the elementary route to the Riemann hypothesis for curves over finite fields, in which multiplicity plays a central role. It names iterated theta lifts between unitary groups and a relative trace formula among the tools. A trace formula relates a spectral side to a geometric side.
+\end{itemize}
+
+\emph{What this chapter does not claim.} The proof is not about networks, and it says nothing new about information sharing between people. The network version of the Riemann hypothesis (Ihara zeta functions and Ramanujan graphs) is a separate, older result. The link between reciprocity, a spectrum on one line, and efficient spreading was known in graph theory before November 2026. The relation between the classical Riemann hypothesis and the network ideas of this chapter is one of \emph{shared form}, not of proof.
+
+\emph{Conjecture: the author's prediction.} The author expects that when the proof is understood, it will turn out to be about ``de wiskunde van deze punten'' (``the mathematics of these points''): the points where structure converges. A testable version reads:
+\begin{quote}
+When a human-readable account of the proof appears, its core will turn out to be a reciprocal (self-adjoint or unitary) structure, or a symmetry, that forces the zeros onto the line, and not only a technical estimate.
+\end{quote}
+The note's description cuts both ways. A relative trace formula and unitary groups are structural, spectral tools. But the stated starting point, Stepanov's method, works with polynomials and multiplicity rather than with an operator whose eigenvalues are the zeros. The prediction can be checked when the exposition appears.
+
+\section{What this adds to Evolution by Emergence}
+
+The author summed up the morning this way:
+\begin{quote}
+``de waarde is er al - en was er al. Het was alleen nog niet vertaald naar het algemene verhaal.''\\
+(``the value is already there -- and was already there. It just had not yet been translated into the general story.'')
+\end{quote}
+
+The translation, as worked out in the conversation, has one core sentence and six steps.
+
+\begin{quote}
+\textbf{Core.} Reciprocal relations, maintained with self-limitation, are the structural condition under which a network shares information in a way that is stable, indivisible and efficient, and that condition can grow across scales without losing its quality.
+\end{quote}
+
+\begin{enumerate}
+  \item \textbf{A network is a pattern of relations, and what it can do is written in its spectrum.} How fast information spreads, whether a group reaches agreement, whether an epidemic takes off: these follow from the eigenvalues. \emph{Known.}
+  \item \textbf{Reciprocity and self-limitation give stability.} Reciprocity keeps the eigenvalues on a line (no oscillation); self-limitation keeps them from running away (no capture). \emph{Known as mathematics; the link to capture is the author's reading.}
+  \item \textbf{Primes mark indivisibility.} Under a uniform rule, a group of prime size cannot fall apart into closed sub-groups: one shared reality rather than several. \emph{Known for symmetric networks; ``one shared reality'' is the author's reading.}
+  \item \textbf{Efficiency has a ceiling.} There is a bound on how much connectivity a network can get per edge; Ramanujan graphs reach it, and that is the Riemann hypothesis for networks. \emph{Known.}
+  \item \textbf{Stability across scale.} Reciprocal networks can be nested, and their stability is inherited. Efficiency across scales needs reciprocal, well-spread links between the units, or seams form where information stalls. \emph{Known for specific constructions; that it is a growth principle for human and ecological networks is a conjecture.}
+  \item \textbf{Chaos with reciprocity converges to universal patterns.} The zeros of the zeta function, energy levels of chaotic systems and the buses of Cuernavaca share one statistics. \emph{Known; its meaning for persistence is the author's reading.}
+\end{enumerate}
+
+In the terms of D55 (the ethics is derived, not added): maintaining reciprocal relations is not moral advice added on top of the dynamics. In the models above it is the condition under which the network stays stable and connected. ``Keep alive what keeps you alive'' reads, in this chapter's language: keep the connections reciprocal and self-limiting, and the spectrum stays ordered. This is a reading of simple models, not a theorem about real networks.
+
+\section{How to test it}
+
+The author's response to the chain of ideas was: ``Maar dit is empirisch te testen - en de regels zijn uit te leggen'' (``But this can be tested empirically -- and the rules can be explained''). The rules, in plain words:
+\begin{enumerate}
+  \item make connections reciprocal: whoever gives information also gets some back;
+  \item add self-limitation: no relation, however mutual, may grow without bound;
+  \item use one equal rotation rule for everyone;
+  \item choose group size and step so that they share no divisor; a group of prime size makes every step safe;
+  \item prefer a few well-spread connections to many local ones.
+\end{enumerate}
+
+What is fixed by mathematics needs no test: with a fixed reciprocal rotation rule, information reaches everyone exactly when $\gcd(n,k)=1$. What is empirical:
+\begin{itemize}
+  \item \textbf{Robustness in practice.} People skip meetings, swap partners and forget. Does the advantage of a prime-sized group survive this noise? Compare groups of 12 and 13 with the same rotation rule; measure how fast a piece of information or a shared estimate reaches everyone, and whether sub-groups with their own ``truths'' form.
+  \item \textbf{Reciprocal versus directed.} Same number of connections, but in one condition two-way (conversation) and in the other one-way (messages without reply). Prediction: the reciprocal groups converge faster and more stably.
+  \item \textbf{Self-limitation.} Add a condition with mutual reinforcement but no brake (for example, pairs who earn more the more they agree). Prediction: reciprocity without self-limitation gives faster but less stable convergence, or lock-in.
+  \item \textbf{The spectrum as a predictor.} In existing communication data, measure the connectivity within and between departments. Prediction: the connectivity between units, not within them, predicts how fast the organisation as a whole learns. The same can be done on ecological interaction matrices.
+\end{itemize}
+
+\section{Where this chapter is unsure}
+
+\begin{itemize}
+  \item \textbf{The step from symmetric models to real networks.} The prime effect needs uniform rules. Real human networks have hubs, unequal ties and noise. How much survives is the empirical question, and it is open.
+  \item \textbf{The ecological evidence is mixed.} Whether nestedness helps or hurts mutualistic communities is debated (Bastolla et al.~2009; James et al.~2012; Allesina and Tang 2012). The cicada explanations are hypotheses.
+  \item \textbf{``Reciprocal'' is used in two senses.} In networks it means a symmetric adjacency matrix; for the zeta zeros it means a Hermitian (self-adjoint) operator. The second is a generalisation of the first, but the chapter uses one word for both.
+  \item \textbf{The proof is not understood yet.} The author's prediction is a bet. If the exposition shows a method with no reciprocal structure at its core, the prediction fails, and this chapter should say so in a later revision.
+  \item \textbf{Novelty.} Almost everything marked \emph{known} is textbook or published work. What this chapter adds is the reading of these results through Evolution by Emergence. No literature audit has been done to check whether that reading has been made before (D47).
+  \item \textbf{Written with an assistant in one session.} The text was drafted by the assistant from the conversation; the author has not yet commented on each section.
+\end{itemize}
+
+\section*{Sources and how they were checked}
+\addcontentsline{toc}{section}{Sources and how they were checked}
+
+Working agreement 1 asks that every figure, quote and attribution be seen in its primary source. No source was read in full. ``Abstract'' means the source's own abstract or first page was seen, mostly as text excerpts returned by a search tool; ``secondary'' means only reports about it were read; ``not checked'' means it is from the assistant's knowledge.
+
+\begin{itemize}
+  \item Alp\"oge, L. (20 November 2026). Note at \url{https://alpo.ge/remark.pdf}. Read through a tool that returns a summary of the page; the method description above is from that summary.
+  \item Clay Mathematics Institute (4 December 2026). \emph{Millennium Prize Problems update}. \url{https://www.claymath.org/news/millennium-prize-problems-update/}. Read (through the same summary tool); quotes are from it.
+  \item Lean FRO and Mathlib Initiative (21 November 2026). Joint statement on the proof. \emph{Secondary}: seen only through news reports (Neoteo, OfficeChai, TechFlow, Digg). The scope (RH, not GRH) is from those reports.
+  \item Allesina, S. and Tang, S. (2012). Stability criteria for complex ecosystems. \emph{Nature} 483:205--208. \emph{Abstract} (PubMed and arXiv:1105.2071).
+  \item Bastolla, U. et al. (2009). The architecture of mutualistic networks minimizes competition and increases biodiversity. \emph{Nature} 458:1018--1020. \emph{Abstract}. The challenge by James et al.~(2012) is \emph{secondary}: seen through the reply by Bastolla's group (arXiv:1301.3651, arXiv:1409.1683).
+  \item Chakrabarti, D. et al. (2008). Epidemic thresholds in real networks. \emph{ACM Transactions on Information and System Security} 10. \emph{Abstract}. Wang, Y. et al. (2003), SRDS: \emph{abstract}.
+  \item Krbálek, M. and \v{S}eba, P. (2000). The statistical properties of the city transport in Cuernavaca (Mexico) and random matrix ensembles. \emph{J. Phys. A} 33(26). \emph{Abstract} (arXiv:nlin/0001015).
+  \item Marcus, A., Spielman, D. and Srivastava, N. (2015). Interlacing families I: Bipartite Ramanujan graphs of all degrees. \emph{Annals of Mathematics} 182:307--325. \emph{Abstract}.
+  \item May, R. M. (1972). Will a large complex system be stable? \emph{Nature} 238. \emph{Secondary}, through Allesina and Tang; volume from the assistant's knowledge.
+  \item Montgomery, H. L. (1973). The pair correlation of zeros of the zeta function. Text excerpts of the paper seen; the remark that Dyson drew his attention to random matrices is in it. Odlyzko's numerical confirmation is \emph{secondary} (Conrey's lectures, arXiv:math/0401126; Connes, arXiv:2602.04022).
+  \item Reingold, O., Vadhan, S. and Wigderson, A. (2002). Entropy waves, the zig-zag graph product, and new constant-degree expanders. \emph{Annals of Mathematics} 155:157--187. \emph{Abstract}; the quoted phrase is from it.
+  \item Sunada's theorem on Ihara zeta functions and Ramanujan graphs. \emph{Secondary}: Wikipedia and several papers that state it (e.g.\ arXiv:0804.2305). Not read in Sunada's own paper.
+  \item Thébault, E. and Fontaine, C. (2010). Stability of ecological communities and the architecture of mutualistic and trophic networks. \emph{Science} 329:853--856. \emph{Abstract}.
+  \item Turner, J. (1967). Point-symmetric graphs with a prime number of points. \emph{J. Combinatorial Theory} 3:136--145. \emph{Secondary}: the result as stated in later papers.
+  \item Yoshimura, J. et al. (2009). Selection for prime-number intervals in a numerical model of periodical cicada evolution. \emph{Evolution} 63(1); Tanaka, Y. et al. (2009), \emph{PNAS} 106:8975--8979. \emph{Abstracts}.
+  \item \emph{Not checked}: Sabidussi and Vizing on prime factorisation of graphs; the convergence of consensus dynamics on connected undirected graphs; the spectrum of Cartesian products; Hilbert and P\'olya's proposal. These are standard results stated from the assistant's knowledge.
+  \item Van Hoek, A. J. (2026). \emph{The Structural Logic of Reciprocity}. In this repository, \texttt{pdf of content/}. Read.
+\end{itemize}
+
+\cleardoublepage
