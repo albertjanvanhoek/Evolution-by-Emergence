@@ -80,6 +80,7 @@ jobs:
             CumulativeAccessibility.LearningVerbs \
             CumulativeAccessibility.LongCollaboration \
             CumulativeAccessibility.LearningRatchet \
+            CumulativeAccessibility.RetentionHysteresis \
             CumulativeAccessibility.ExistenceLemmas \
             CumulativeAccessibility.PowerLayers \
             CumulativeAccessibility.CrossScaleLedger \
@@ -151,6 +152,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningVerbs.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LongCollaboration.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningRatchet.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetentionHysteresis.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ExistenceLemmas.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerLayers.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
