@@ -1,0 +1,57 @@
+{
+ "N": 1000000,
+ "near_threshold": 0.9,
+ "bands": [
+  {
+   "band": "3-100",
+   "share_prime": 0.2474,
+   "share_near_cohesive": 0.2474,
+   "share_near_cohesive_not_prime": 0.0,
+   "mean_cohesion": 0.6338,
+   "max_prime_gap": 8,
+   "max_near_cohesive_gap": 8
+  },
+  {
+   "band": "100-1000",
+   "share_prime": 0.1589,
+   "share_near_cohesive": 0.2011,
+   "share_near_cohesive_not_prime": 0.0422,
+   "mean_cohesion": 0.6097,
+   "max_prime_gap": 20,
+   "max_near_cohesive_gap": 14
+  },
+  {
+   "band": "1000-10000",
+   "share_prime": 0.1179,
+   "share_near_cohesive": 0.2196,
+   "share_near_cohesive_not_prime": 0.1017,
+   "mean_cohesion": 0.6081,
+   "max_prime_gap": 36,
+   "max_near_cohesive_gap": 18
+  },
+  {
+   "band": "10000-100000",
+   "share_prime": 0.0929,
+   "share_near_cohesive": 0.2127,
+   "share_near_cohesive_not_prime": 0.1198,
+   "mean_cohesion": 0.6079,
+   "max_prime_gap": 72,
+   "max_near_cohesive_gap": 22
+  },
+  {
+   "band": "100000-1000000",
+   "share_prime": 0.0766,
+   "share_near_cohesive": 0.2133,
+   "share_near_cohesive_not_prime": 0.1368,
+   "mean_cohesion": 0.6079,
+   "max_prime_gap": 114,
+   "max_near_cohesive_gap": 22
+  }
+ ],
+ "gap_check": {
+  "largest_gap_up_to_N": 114,
+  "at_prime": 492113,
+  "max_ratio_gap_over_sqrtp_lnp_for_p_ge_31": 0.3138,
+  "at_prime_for_max_ratio": 31
+ }
+}
