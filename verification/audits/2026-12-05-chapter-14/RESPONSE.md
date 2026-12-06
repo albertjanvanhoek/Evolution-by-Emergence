@@ -52,3 +52,29 @@ The review is right on every point it raises. The first draft said more than its
 - **No disagreement with the findings.** The worst one is mine to own: in the first revision I wrote the reviewer's proposal under the heading "the author's prediction" and then reported that the evidence leans against it. That put a test in the author's mouth that he had not stated, which working agreement 3 forbids.
 - **The author's expectation is now explicitly untested.** Someone has to turn it into a test that can fail, ideally the author himself.
 - **The chapter has had two rounds from the same reviewer.** A reader from a third family, or a human mathematician, would be the next independent check.
+
+# Third round: response to REVIEW_BUDGET.md
+
+- **Review:** [REVIEW_BUDGET.md](REVIEW_BUDGET.md), by a reader from another model family, on head `02c6ead`, answering [BRIEF_BUDGET.md](BRIEF_BUDGET.md). It covers only the section "A second reading: the proof as a budget". **Advice:** request changes; keep a shorter, corrected section. Two P1, eight P2 and one P3 findings. The author passed it on with the words: "And the review is here".
+- **Reviewer, in its own words:** "an admissible choice becomes a maximum capacity, arithmetic amplification becomes efficiency, and a particular error estimate becomes a general law for networks." And: "a proof can manage amplification and accumulated error in a way that is intelligible as a budget."
+- **Checks by the assistant:** B1, B3 and B7 are elementary and are now asserted in [check_budget_reading.py](check_budget_reading.py). For B2 and B5, the assistant read parts of the outline again through the summarising tool: the outline's one-sided criterion assumes that no twisted L-function vanishes in a box, and its main comparison uses a family that fills all but a share 4/b² of the target space, bounds on both sides, denominators, and a cofactor bounded from both sides. Bombieri (S4), Bombieri and Ghosh (S7), the longer guide's section I.8 and Theorem Le18 were read by the reviewer, not by the assistant; the chapter says so.
+
+| ID | Finding | Accepted? | What changed in the section |
+| --- | --- | --- | --- |
+| B1 (P1) | Linear gain against quadratic cost does not give a square root by itself | Yes | The false sentence is named and corrected: net gain gives m = A/(2B); only a separate budget gives √(X/B). The network test is now a hypothesis comparing the two models (B⁻¹ against B⁻¹ᐟ²), with what must be fixed in advance. |
+| B2 (P1) | Weights of one sign do not stop zeros from cancelling | Yes | Point 1 now states the condition: a twist whose L-functions have no zeros in a box, supplied by a zero-density result. The capture row, which used the same shortcut, is removed. |
+| B3 (P2) | The toy model mixes chain length, decay exponent and zero-free line | Yes | The toy names all three: m ≍ x^{1/k}, raw error x^{1−1/k}, normalised error x^{−1/k}; they coincide only for k = 2. Asserted in the script. |
+| B4 (P2) | An admissible chain length is called the longest | Yes | "A chain length at which the estimates fit the allowance; not shown to be a maximum." |
+| B5 (P2) | The product-formula floor is one ingredient, not the comparison | Yes | Point 2 names the completed Gram determinant, the almost-full family, the shared baseline and denominators; \|n\| ≥ 1; all archimedean embeddings. The analogy no longer claims to cover points 2–4 in an explanatory sense. |
+| B6 (P2) | Capture and nested closure are not established | Yes | Both rows removed, with the reason. "Primes as accounts" kept only as bookkeeping; "where efficiency is earned" and "½ is the efficiency point" withdrawn. |
+| B7 (P2) | No Euler product does not mean no prime accounts | Yes | Davenport–Heilbronn now described as a combination of two L-functions with non-multiplicative coefficients; the stronger claim is named as withdrawn. |
+| B8 (P2) | Test 1 has no fixed criterion | Yes | Moved to "Hypotheses for later" with what must be fixed first; survival in a case is not necessity. |
+| B9 (P2) | Test 2 retrieves a known method | Yes | Replaced by "Known background: Stepanov's method", from the reviewer's reading of Bombieri; no longer a prediction. |
+| B10 (P2) | "Windows" mixes the two developments | Yes | The sentence is gone; point 1 places the box in the complex plane, in the shortened proof. |
+| B11 (P3) | Provenance, integer floor, scope of the finite check | Yes | Formula cited to the longer guide (Theorem Le18); \|n\| ≥ 1; the check described as exact and finite, with no bearing on the theta estimates; versions read recorded for both readers. |
+
+## Where the assistant is unsure or disagrees (third round)
+
+- **No disagreement with the findings.** Two P1 errors were the assistant's own. B1 was also said to the author in conversation, before the section was written: that a square root follows from a linear gain against a quadratic cost "in any setting", and that network layers should scale with the square root of size. Both were wrong.
+- **The section is now much weaker than the author's proposal.** What survives is that the proof, like Stepanov's method, can be read as a budget. The author's line "de priemen - efficientie punten zijn" is not supported by this proof in that form. His view on that is not recorded.
+- **The revision has not been reviewed.** Three rounds have now come from readers of other model families; none from a human number theorist.
