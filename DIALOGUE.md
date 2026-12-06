@@ -1514,4 +1514,6 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **"energy levels".** The section reads the author's term as levels of a budget, because he defines it that way in the same sentence. If he also meant the spectral sense (Hilbert–Pólya), that is the reviewer's separate hypothesis and should stay separate;
   - **the tests are the assistant's.** The author asked for the reading to be worked out; whether he takes the three tests as his own is not recorded. The chapter says one of them could give his expectation about "de wiskunde van deze punten" a form that can fail, and labels that as the assistant's proposal;
   - **not reviewed.** The two earlier reviews did not see this section. A reader from another model family, or a number theorist, is the next check.
-- **Open:** the author's view on the reading and the tests; a review of the section; the literature check on Stepanov's method.
+- **Author, the next request:** "Schrijf een opdracht voor een lezer van een andere modelfamilie"
+- **Done:** [BRIEF_BUDGET.md](verification/audits/2026-12-05-chapter-14/BRIEF_BUDGET.md), a prompt for an adversarial review of the section by a reader from another model family. It asks the reader to read Rubinstein's outline in full, to check where the ½ comes from, to judge each row of the table, and to do the literature check on Stepanov's method itself.
+- **Open:** the author's view on the reading and the tests; the review asked for in the brief.
