@@ -1,7 +1,7 @@
 \chapter{Primes, Reciprocity and Stable Structure: What the Riemann Hypothesis Shows a Network Theory}
 \label{ch:PrimesReciprocity}
 
-\noindent\textit{A note on this chapter.} This chapter was added in December 2026, more than a year after the rest of the book. It grew out of one morning's conversation between the author and an AI assistant, two weeks after a formal proof of the Riemann hypothesis was announced. A first draft was reviewed adversarially the same day by a reader from another model family. The review found that several statements labelled \emph{known} failed on small counterexamples. A second review of the revision closed most findings and asked for four further corrections. This version includes both rounds; the reviews and the responses are in \texttt{verification/audits/2026-12-05-chapter-14/}. The earlier chapters are kept as they were written.
+\noindent\textit{A note on this chapter.} This chapter was added in December 2026, more than a year after the rest of the book. It grew out of one morning's conversation between the author and an AI assistant, two weeks after a formal proof of the Riemann hypothesis was announced. A first draft was reviewed adversarially the same day by a reader from another model family. The review found that several statements labelled \emph{known} failed on small counterexamples. A second review of the revision closed most findings and asked for four further corrections. This version includes both rounds; the reviews and the responses are in \texttt{verification/audits/2026-12-05-chapter-14/}. On 6 December a further section was added at the author's request (section~\ref{sec:budget}); it has not been reviewed. The earlier chapters are kept as they were written.
 
 Each claim is labelled as \emph{known} (a published result, with its conditions), as \emph{the author's reading} (an interpretation within Evolution by Emergence), or as a \emph{conjecture} (something still to be tested). The last section lists every source and how it was checked.
 
@@ -75,6 +75,7 @@ has a positive link in both directions between every pair, but its eigenvalues a
 \emph{Known, with its assumptions.} For a susceptible--infected--susceptible (SIS) process on a connected undirected network, with uniform infection rate $\beta$ and recovery rate $\delta$, Chakrabarti and colleagues (2008) derived, under a stated approximation, that infection dies out when $\beta/\delta < 1/\lambda_1(A)$, where $\lambda_1(A)$ is the largest adjacency eigenvalue. The network alone does not decide this; the rates do too.
 
 \subsection{Reciprocity in the earlier work}
+\label{sec:reciprocity-earlier}
 \emph{The author's reading.} The author had argued, without this mathematics, that reciprocity is a stability condition. In \emph{The Structural Logic of Reciprocity} (February 2026, in the archive) he wrote that reciprocity ``functions as a stability condition: without it, the shared system becomes unsustainable.'' Chapter~\ref{ch:GameTheory} gives a related result: when links break at rate $p$ and are repaired by forgiveness at rate $r$, the share of active links settles at $\pi = r/(p+r)$. In D37 of the dialogue record he said: ``Wederzijds gedrag houdt het het goedkoopst voor het systeem'' (``Mutual behaviour keeps it cheapest for the system''). In this conversation he went one step further:
 \begin{quote}
 ``Ik vind het leuk - omdat je menselijke netwerken wederkerig kunt maken. En als dat dus gebeurd krijg je stabiele structuren - - waarbij de priemen - efficientie punten zijn.''\\
@@ -145,6 +146,7 @@ The author then asked whether such relations also exist in nature:
 \emph{A limit on measurement.} A binary dataset of who interacts with whom does not give the strengths of interaction or self-regulation. The stability condition of section 5 needs those, either measured or from a fitted dynamical model. Reciprocity in the sense of ``a link exists both ways'' can be read off such data; stability cannot.
 
 \section{Statistical correspondences}
+\label{sec:stats}
 
 \emph{Known.} In 1973 Hugh Montgomery studied how the zeros of the Riemann zeta function are spaced. Freeman Dyson pointed out that Montgomery's formula is the pair correlation of eigenvalues of large random complex Hermitian matrices, the Gaussian Unitary Ensemble. Andrew Odlyzko later confirmed the match numerically.
 
@@ -160,6 +162,7 @@ The author then asked whether such relations also exist in nature:
 The same spacing statistics do recur in systems that look unrelated. What causes that, and whether reciprocity has a role, is open. Whether there is a self-adjoint operator $H$ whose spectrum gives every non-trivial zeta zero $\rho$ as $\rho = \tfrac12 + i\lambda$ with $\lambda$ an eigenvalue of $H$ is the old Hilbert--P\'olya question, also open. Self-adjointness makes each $\lambda$ real, and that puts every zero on the line.
 
 \section{The proof of November 2026: what is known and what is not}
+\label{sec:proof2026}
 
 \emph{Known, with dates.}
 \begin{itemize}
@@ -183,6 +186,68 @@ The same spacing statistics do recur in systems that look unrelated. What causes
 \end{quote}
 This criterion was written after partial exposition had appeared, so it is not a blind prediction. As of 5 December the route is \emph{not shown} in the partial exposition the assistant consulted. That is not a refutation: according to the second reviewer, Rubinstein's outline contains both a reduction to a prime-sum estimate and structural tools (Gram determinants, theta lifts), and an outline cannot show that no such operator appears anywhere. If the stronger hypothesis fails, the author's broader expectation is not thereby refuted.
 
+\section{A second reading: the proof as a budget}
+\label{sec:budget}
+
+\noindent\textit{Added on 6 December 2026, not yet reviewed.} The day after the reviews, the author read a summary of the proof and asked what story would make it understandable. He first said: ``Maar de truc is dus om er een ander passend verhaal bij te maken'' (``So the trick is to make a different story that fits''). Then he proposed one:
+\begin{quote}
+``Maar de context zou het verhaal kunnen creeeren vandaar dat ik je vraag in de context van EbE -want voor mij is dit een nieuwe mogelijke context - als je een toenemende complexiteit krijgt waarbij we vantevoren zeggen dat het gaat om energie niveaus - namelijk het toevoegen van efficienty om slack te creeeren om nieuwe complexiteit mogelijk te maken - dan is dit een context waarvan ik denk dat het zou passen.''\\
+(``But the context could create the story, which is why I ask you in the context of EbE -- because for me this is a new possible context -- if you get increasing complexity where we say beforehand that it is about energy levels -- namely adding efficiency to create slack to make new complexity possible -- then this is a context that I think would fit.'')
+\end{quote}
+``Energy levels'' here means levels of a budget, as the author defines them in the same sentence: efficiency creates slack, and slack pays for new complexity. It is not the eigenvalue sense of the Hilbert--P\'olya question (section~\ref{sec:stats}).
+
+In the same conversation the assistant proposed three tests for any story told about a proof. It must cover every step. It must say why look-alike functions without primes fail. And it must predict something that could turn out false. This section states the mechanism as far as the partial exposition shows it, gives the reading, and applies the three tests.
+
+\subsection{What the exposition says}
+\emph{From the partial exposition.} The four points below are from Rubinstein's outline of the shortened proof (version 1.5, 27 November 2026), read through a tool that returns summaries and short quotes. The outline is a work in progress and not refereed. It describes the shortened Lean development, not the original archive. The assistant has not checked it against the Lean source.
+\begin{enumerate}
+  \item \textbf{One side is enough.} The outline reduces the hypothesis to a one-sided bound for a sum over primes that are inert in an imaginary quadratic field. With Landau's lemma, an upper bound suffices. A sum whose weights all have one sign cannot hide a zero: a zero to the right of the line would have to show up as an excess. The outline uses a version of this localised to a box in the complex plane.
+  \item \textbf{A floor.} A nonzero integer is at least 1. For algebraic numbers, the outline says, the product formula plays this role. Applied to a Gram determinant, it weighs divisibility at the finite places (the primes) against size at the infinite place.
+  \item \textbf{A source of divisibility.} Derivatives of special functions are divisible by many primes. The outline states, from earlier work, that for every prime $p \equiv 3 \pmod 4$, $p^{\lfloor ap/(p^2-1)\rfloor}$ divides the $a$-th derivative of the lemniscate sine at 0. The assistant checked this numerically for every $a \le 160$ and every such prime below 60 (\texttt{check\_budget\_reading.py} in the audit folder). The proof itself uses a theta function on a curve with complex multiplication, not the lemniscate sine.
+  \item \textbf{The square root.} The proof chains $m$ theta lifts. Each lift adds the divisibility once more: a gain linear in $m$. The bounds on the costs that accumulate grow quadratically in $m$. The outline says that ``taking $m\asymp\sqrt x$ keeps these within the error budget''; dividing the main inequality by $m$ then gives the exponent $\tfrac12$. (Quotes as returned by the tool.)
+\end{enumerate}
+
+\subsection{The reading}
+\emph{The author's reading, worked out by the assistant at his request. The author has not yet commented on the details.}
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+In Evolution by Emergence & In the proof, as the outline describes it \\
+\midrule
+A ledger that must close & The product formula: gains in divisibility at the primes are paid for in size at the infinite place. \\
+Efficiency creates slack & Each lift adds the divisibility once more: a gain linear in $m$. \\
+New complexity has a cost & The accumulated costs grow quadratically in $m$. \\
+How much complexity a budget carries & $m \asymp \sqrt x$: the longest chain the budget allows. \\
+The balance point & $\tfrac12$: the exponent at which the budget closes. \\
+Capture & A zero right of the line: one mode growing faster than $\sqrt x$. With weights of one sign it cannot hide. \\
+Local closure inside global closure & The Euler product (one factor per prime) and the product formula (local books balance globally). \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+In this reading the critical line is not a property of single primes. It is where the budget for added structure closes. The primes are the accounts where the gains are booked. This sharpens the author's earlier line that ``de priemen - efficientie punten zijn'' (section~\ref{sec:reciprocity-earlier}): the efficiency point is $\tfrac12$, and the primes are where efficiency is earned.
+
+\subsection{Applying the three tests}
+\begin{enumerate}
+  \item \textbf{Does it cover every step?} Partly. It covers points 2 to 4 above. It says nothing about how the lifts are built, which takes most of the length: automorphic forms, Galois representations, and the theorems the outline rests on the formal proof. It also says nothing about why the bound is needed only on windows.
+  \item \textbf{Does it say why look-alikes fail?} There are functions with the same reflection symmetry as the zeta function but no Euler product, and they have zeros off the line (Davenport and Heilbronn; not checked here). The reading says where they fall outside the method: with no Euler product there are no prime accounts, so there is no ledger to pay for a bound. This describes what the method needs. It is consistent with those functions having off-line zeros, but it is not an independent explanation of why they do.
+  \item \textbf{Does it predict anything?} Not yet. A gain linear in $m$ against a cost quadratic in $m$ gives a square root in any setting; the arithmetic is generic. The reading has content only if it explains why the arithmetic of primes has this cost shape, or if it predicts something new. The tests in the next subsection are proposals for that.
+\end{enumerate}
+
+Three further limits. First, \textbf{scale, not time}: $x$ and $m$ are sizes. Nothing evolves, nothing is retained, and there is no ratchet and no hysteresis. Evolution by Emergence is mainly a theory of active persistence through renewal; this is fixed structure. The link is one of form, as with the Ihara zeta function and Ramanujan graphs earlier in this chapter. Second, \textbf{this is not the Hilbert--P\'olya route}: the budget bounds a sum over primes, not the spectrum of an operator, so it neither confirms nor refutes the stronger hypothesis of section~\ref{sec:proof2026}. Third, \textbf{it was written after the outline appeared}, so the fit of the table is not a prediction.
+
+\subsection{Tests that could fail}
+\emph{Conjecture.} Proposed by the assistant. Whether the author takes them as his own is not yet recorded.
+\begin{enumerate}
+  \item \textbf{Does the trade-off survive simplification?} Alp\"oge expects the proof to be simplified a great deal. If the budget reading describes the mathematics and not just the scaffolding, simpler proofs will still get the exponent $\tfrac12$ from a trade-off between added structure and its accumulated cost. In a toy version, a gain linear in $m$ against a cost growing like $m^k$ allows a chain of length about $x^{1/k}$ and gives the exponent $1/k$; the reading says that $k=2$ is where the $\tfrac12$ comes from. \emph{Counts against:} an accepted, complete proof in which the $\tfrac12$ is fixed with no such trade-off, for example by a symmetry or a spectral identity alone.
+  \item \textbf{The same balance over finite fields.} Alp\"oge's note calls the method a modification of Stepanov's (section~\ref{sec:proof2026}). Prediction: in Stepanov's method for curves over finite fields, the $\sqrt q$ also comes from balancing a gain that grows with a parameter against a cost that grows faster. \emph{Counts against:} if the $\sqrt q$ there has a different source. This is a check of the literature, not yet done.
+  \item \textbf{The same balance in networks.} Where each added layer of organisation brings a gain and a coordination cost, the reading predicts that layers are added while the marginal gain exceeds the marginal cost, and stop where the two meet. It predicts a square-root law only where the gain is linear and the cost quadratic in the number of layers. Test: measure the gain and the cost of each added layer directly, for example in supply networks (the subject of the loop-hysteresis brief, D57), and compare the observed number of layers with the point where the measured curves cross. \emph{Counts against:} networks that keep adding layers well past the crossing while performing as well, or stop well before it.
+\end{enumerate}
+
+If the first test holds, it also gives the author's expectation about ``de wiskunde van deze punten'' (section~\ref{sec:proof2026}) one form that can fail: the points would be the balance points of a budget. That is one possible form, proposed by the assistant, not the author's own statement of his expectation.
+
 \section{What this adds to Evolution by Emergence}
 
 The author summed up the morning this way:
@@ -205,6 +270,7 @@ The steps, each with its scope:
   \item \textbf{There is a spectral benchmark for connectivity per edge,} reached by Ramanujan graphs, with the caveats of section 6; it is the network analogue of the Riemann hypothesis. \emph{Known.}
   \item \textbf{Stability and efficiency are not inherited across scale by default;} they are kept by specific assembly rules and constructions. \emph{Known.} That organisations and ecosystems can use such rules to grow without losing quality is a \emph{conjecture}.
   \item \textbf{Very different systems share the same spacing statistics.} \emph{Known as observations.} That reciprocity is part of why is a \emph{conjecture}.
+  \item \textbf{The proof's square root can be read as the balance of a budget:} a gain per added layer of structure against a cost that grows faster (section~\ref{sec:budget}). \emph{The mechanism is from the partial exposition; the reading is the author's; whether it explains anything is a conjecture.}
 \end{enumerate}
 
 In the terms of D55 (the ethics is derived, not added): in the models above, keeping return paths open and keeping every mutual reinforcement below its brake is what stops a disturbance from growing. ``Keep alive what keeps you alive'' can be read in this language. That is a reading of simple models. These models do not by themselves say that a network learns well, which is where the tests below come in.
@@ -247,6 +313,7 @@ The rules, in plain words, as working hypotheses to test rather than results:
   \item \textbf{Novelty.} What is marked \emph{known} is published work. What the chapter adds is the reading through Evolution by Emergence. No literature audit has been done (D47).
   \item \textbf{The first draft said more than its sources.} An outside reader caught it within hours (see the audit folder). This version may still do so in places the review did not cover.
   \item \textbf{Written with an assistant.} The author has not yet commented on each section.
+  \item \textbf{The budget reading (section~\ref{sec:budget})} rests on one partial exposition, read through a summarising tool, of the shortened proof only. It has not been reviewed. Its square root is generic arithmetic until one of its tests is run.
 \end{itemize}
 
 \section*{Sources and how they were checked}
@@ -258,7 +325,7 @@ Working agreement 1 asks that every figure, quote and attribution be seen in its
   \item Alp\"oge, L. (20 November 2026). Note at \url{https://alpo.ge/remark.pdf}. \emph{Page}; also read by the reviewer.
   \item Lean FRO and Mathlib Initiative (21 November 2026). Joint statement, \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}. \emph{Page}; quote from it. Also read by the reviewer.
   \item Sutherland, A. (25--27 November 2026). Verification of the shorter RH and Dirichlet-GRH development, \url{https://math.mit.edu/~drew/shortgrh/}. \emph{Page}; also read by the reviewer.
-  \item Rubinstein, M. Exposition and verification page, \url{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/}. \emph{Page}. The outline PDF itself was read by the reviewer (version 1.5.7, dated 29 November), not by the assistant; the hub page lists version 1.5 of 27 November.
+  \item Rubinstein, M. Exposition and verification page, \url{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/}. \emph{Page}. The outline PDF itself was read by the reviewer (version 1.5.7, dated 29 November), not by the assistant; the hub page lists version 1.5 of 27 November. For section~\ref{sec:budget}: the outline's LaTeX source (version 1.5), at the same page, was read on 6 December through a summarising tool, which covered the first 100{,}000 of about 192{,}000 characters; the quotes are as the tool returned them. The divisibility formula for the lemniscate sine was recomputed (\texttt{check\_budget\_reading.py}).
   \item Clay Mathematics Institute (4 December 2026). \emph{Millennium Prize Problems update}, \url{https://www.claymath.org/news/millennium-prize-problems-update/}. \emph{Page}; quotes from it.
   \item Allesina, S. and Tang, S. (2012). Stability criteria for complex ecosystems. \emph{Nature} 483:205--208. \emph{Abstract}; full preprint read by the reviewer.
   \item Bastolla, U. et al. (2009). The architecture of mutualistic networks minimizes competition and increases biodiversity. \emph{Nature} 458:1018--1020. \emph{Abstract}. The challenge by James et al.~(2012) is \emph{secondary}, seen through replies by Bastolla's group (arXiv:1301.3651, arXiv:1409.1683).
@@ -274,7 +341,7 @@ Working agreement 1 asks that every figure, quote and attribution be seen in its
   \item Turner, J. (1967). Point-symmetric graphs with a prime number of points. \emph{J. Combinatorial Theory} 3:136--145. \emph{Secondary}: as stated in later papers. Leighton, F. T. (1983). Circulants and the characterization of vertex-transitive graphs. \emph{J. Res. National Bureau of Standards} 88, \url{https://doi.org/10.6028/jres.088.020}. \emph{Review} only (second review).
   \item Endres, S. and Steiner, F. Paper on the Berry--Keating operator (full title not seen), \url{https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.260/paper/09/tp09-7.pdf}. Cited by the second reviewer for the transformation between zeros and spectral parameters. \emph{Review} only.
   \item Yoshimura, J. et al. (2009). Selection for prime-number intervals in a numerical model of periodical cicada evolution. \emph{Evolution} 63(1); Tanaka, Y. et al. (2009), \emph{PNAS} 106:8975--8979. \emph{Abstracts}.
-  \item \emph{Not checked}: Sabidussi and Vizing on prime factorisation of graphs; the Alon--Boppana bound; consensus for $\dot x = -Lx$ and the step bound for $I-hL$ (standard results, also stated by the reviewer); the spectrum of Cartesian products; the Hilbert--P\'olya proposal.
+  \item \emph{Not checked}: Sabidussi and Vizing on prime factorisation of graphs; the Alon--Boppana bound; consensus for $\dot x = -Lx$ and the step bound for $I-hL$ (standard results, also stated by the reviewer); the spectrum of Cartesian products; the Hilbert--P\'olya proposal; the product formula for algebraic numbers; the Davenport--Heilbronn functions; how the $\sqrt q$ arises in Stepanov's method.
   \item Van Hoek, A. J. (2026). \emph{The Structural Logic of Reciprocity}. In this repository, \texttt{pdf of content/}. Read.
 \end{itemize}
 
