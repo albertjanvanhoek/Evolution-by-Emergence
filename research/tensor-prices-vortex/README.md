@@ -1,9 +1,33 @@
 # Tensor prices and the vortex model
 
-**Status: a brief only. Nothing is built.**
+**Status: partial execution; stopped at task 3's negative gate (8 December 2026).**
 
-The vortex model treats its costs as free parameters. A new preprint assigns prices to shared information using Euclidean geometry: one bit shared by a set of sites costs the mean width of their convex hull. This folder asks whether those prices can supply the costs of the vortex model, so that the costs follow from how an organization is laid out instead of being chosen.
+The vortex model treats its costs as free parameters. A new preprint assigns
+geometric prices to placed tensors. The restricted examples here have exact
+prices under its stated theorem, but **a zero price increment need not mean a
+free operation**. Copying a label to a midpoint gives a concrete counterexample
+to treating the increment as actual reference cost. The broader use of these
+prices as lower bounds remains possible.
 
-- [BRIEF.md](BRIEF.md): the task for a mathematician or modeller.
+- [BRIEF.md](BRIEF.md): the original task, unchanged (PR #166).
+- [TRANSLATION.md](TRANSLATION.md): every proposed counterpart, missing structure,
+  and arbitrary modelling choice.
+- [NOTE.md](NOTE.md): exact toy prices, the rank counterexample, a paid witness,
+  the limits of the repetition threshold and the stop decision.
+- [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
+- [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
+  [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
+- [Check script](scripts/check_tensor_prices.py) and [saved output](results/checks.json).
+
+From the repository root:
+
+```bash
+python research/tensor-prices-vortex/scripts/check_tensor_prices.py
+```
+
+No dynamics or diversity-benefit model has been run. No Lean result is added.
+The price evaluations assume the preprint's theorem; the rank obstruction is
+proved directly. This is a result about the proposed bridge, not an audit of the
+whole preprint or a refutation of every possible tensor-based vortex model.
 
 Why it was written, and the author's and the assistant's views: D62 in [DIALOGUE.md](../../DIALOGUE.md).

@@ -1,0 +1,116 @@
+{
+  "binary_procurement": {
+    "attained_cost": 1,
+    "catalogues_enumerated": 64,
+    "euclidean_price_increment": 0,
+    "least_cost_passing_z_cut": 1
+  },
+  "copy_witnesses": [
+    {
+      "paid_construction_equals_target": true,
+      "price_after": 2.0,
+      "price_before": 2.0,
+      "q": 2,
+      "source_cut_ranks_a_b_z": [
+        2,
+        2,
+        1
+      ],
+      "target_cut_ranks_a_b_z": [
+        2,
+        2,
+        2
+      ],
+      "two_copy_z_ranks": [
+        1,
+        4
+      ],
+      "with_returned_catalyst_z_ranks": [
+        2,
+        4
+      ]
+    },
+    {
+      "paid_construction_equals_target": true,
+      "price_after": 3.169925001442312,
+      "price_before": 3.169925001442312,
+      "q": 3,
+      "source_cut_ranks_a_b_z": [
+        3,
+        3,
+        1
+      ],
+      "target_cut_ranks_a_b_z": [
+        3,
+        3,
+        3
+      ],
+      "two_copy_z_ranks": [
+        1,
+        9
+      ],
+      "with_returned_catalyst_z_ranks": [
+        2,
+        6
+      ]
+    },
+    {
+      "paid_construction_equals_target": true,
+      "price_after": 4.0,
+      "price_before": 4.0,
+      "q": 4,
+      "source_cut_ranks_a_b_z": [
+        4,
+        4,
+        1
+      ],
+      "target_cut_ranks_a_b_z": [
+        4,
+        4,
+        4
+      ],
+      "two_copy_z_ranks": [
+        1,
+        16
+      ],
+      "with_returned_catalyst_z_ranks": [
+        2,
+        8
+      ]
+    }
+  ],
+  "geometry_arithmetic": "integer hull predicates; floating-point lengths and logarithms",
+  "geometry_invariance_controls": 49,
+  "heterogeneous_threshold_identity_cases": 1920,
+  "negative_gate": "task 3: zero score increment is not a free restriction",
+  "price_examples": {
+    "line_all_pairs": 4.0,
+    "line_shared": 2.0,
+    "square_all_pairs": 13.65685424949238,
+    "square_interior_copy": 4.0,
+    "square_mixture": 9.65685424949238,
+    "square_shared": 4.0,
+    "triangle_all_pairs": 12.0,
+    "triangle_exterior_copy": 7.0,
+    "triangle_four_valued": 12.0,
+    "triangle_interior_copy": 6.0,
+    "triangle_mixture": 10.0,
+    "triangle_shared": 6.0,
+    "triangle_wire_AB": 4.0
+  },
+  "randomness": "none",
+  "rank_arithmetic": "exact rational Gaussian elimination",
+  "scope": "finite witnesses; Euclidean formulas conditional on the preprint",
+  "status": "passed",
+  "threshold_sensitivity": {
+    "equivalent_workload_claimed": false,
+    "inline_cost": 4,
+    "retained_operational_cost": 5,
+    "retained_score_cost": 3
+  },
+  "triangle_independent_wire_cut_ranks": [
+    4,
+    4,
+    4
+  ]
+}
