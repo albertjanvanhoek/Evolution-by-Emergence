@@ -32,3 +32,5 @@ jobs:
         run: python research/tensor-prices-vortex/scripts/check_tensor_prices.py
       - name: Check the bridge and the gap (task 5)
         run: python research/tensor-prices-vortex/scripts/check_bridge.py
+      - name: Check the price of crossing (task 8)
+        run: python research/tensor-prices-vortex/scripts/check_crossing.py

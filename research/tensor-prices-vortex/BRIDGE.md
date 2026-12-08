@@ -88,7 +88,7 @@ The saving rule is an assumption, and no dynamic is simulated here (that is task
 
 The author asked what it costs to cross, since some people deny facts "to prevent something to be true or real" (D62).
 
-In this model, taking on a new label costs its distance, like any other learning, and **leaving a label costs nothing**: a local map at the site removes it, and the others keep sharing it (checked in `leaving_is_free`). So in this model, crossing to a fact that excludes an old belief costs no more than learning anything else. **Denial cannot be explained by the cost of acquiring a fact.** If there is a price of crossing, it lies in what is lost: the value of the ties that ran through the old label, and the structure that was built on it. The model has no value for ties and no structure that depends on a label, so it cannot price either. That is what H7 and task 8 of the brief add.
+In this model, taking on a new label costs its distance, like any other learning, and **leaving a label costs nothing**: a local map at the site removes it, and the others keep sharing it (checked in `leaving_is_free`). So in this model, crossing to a fact that excludes an old belief costs no more than learning anything else. **Denial cannot be explained by the cost of acquiring a fact.** If there is a price of crossing, it lies in what is lost: the value of the ties that ran through the old label, and the structure that was built on it. The model has no value for ties and no structure that depends on a label, so it cannot price either. That is what H7 and task 8 of the brief add; the result is in [CROSSING.md](CROSSING.md).
 
 ## Where I'm unsure or disagree
 
