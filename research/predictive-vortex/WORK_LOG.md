@@ -10,7 +10,7 @@ The author asked: "Please continue and implement this model/do the test".
 The target is learned compression, independently scored prediction, paid reuse,
 and transfer to untrained tasks. See [PLAN.md](PLAN.md) before changing anything.
 
-**Status: implemented; code committed before the study run (see below). Study results follow in a later commit.**
+**Status: implemented, run once as frozen, results in [RESULTS.md](RESULTS.md).**
 
 ## Checkpoints
 
@@ -85,4 +85,26 @@ In the feedback loop the retained learner can bankrupt itself: if the first task
 needs a rule outside its dictionary's reach, the raw search spends almost the
 whole 256 and earns nothing. The plan has no stopping rule beyond the budget, so
 this is kept as a possible failure mode, not fixed.
+
+### Study run
+
+- Code committed at `517d85d` before the run. Study run once:
+  `python research/predictive-vortex/scripts/pilot.py --study --write` (about 11 s).
+- After the run, one reporting field was added: the primary-test margin for the
+  other shared-world conditions, marked secondary. All other output was checked
+  identical to the first run.
+- Results: [RESULTS.md](RESULTS.md). Primary test positive (24 of 24 seeds);
+  net compression positive against the erased and rebuilt learners; feedback
+  positive for the retained learner but bankrupt in 6 of 24 seeds; the
+  algebraic learner wins at budget 512 and in the feedback loop; no gain in the
+  unrelated or random worlds; the price audit changes nothing.
+
+### Continue from here
+
+- Nothing is pending in the frozen plan. Possible next steps, none started:
+  a stopping rule for the search (to remove the bankruptcy failure), a second
+  cost machine to test how much the crossover with the algebraic learner depends
+  on the declared operation counts, and a richer family where the new tensor
+  theorem could matter. Each would be a new, separately frozen plan.
+- Merging is the author's call.
 

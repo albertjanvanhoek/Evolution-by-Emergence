@@ -718,6 +718,9 @@ def study():
         for kind in WORLDS:
             per_seed = [run_condition(s, kind, budget, h) for s in SEEDS]
             entry = {"summary": summarize_condition(per_seed)}
+            if kind == "shared" and (budget, h) != (128, 0.1):
+                # secondary reporting, added after the first run; not an endpoint
+                entry["margin_as_in_primary_test_secondary"] = primary_test(per_seed)
             if kind == "shared" and (budget, h) == (128, 0.1):
                 entry["primary_test"] = primary_test(per_seed)
                 raw_primary = per_seed

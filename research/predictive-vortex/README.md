@@ -1,6 +1,6 @@
 # Predictive compression and the vortex
 
-Status: a small synthetic pilot, planned before execution. No result yet.
+Status: a small synthetic pilot, run once as planned. Results in [RESULTS.md](RESULTS.md): the primary test is positive (24 of 24 seeds), the benefit depends on shared structure and on what recomputation costs, and an efficient solver that keeps nothing wins when it can afford to compute.
 
 The question is whether a learned, retained compression improves prediction and
 makes a later, previously untrained problem cheaper to solve after learning and
@@ -8,7 +8,9 @@ maintenance costs are counted. Income must be earned by prediction, not assigned
 to every newly constructed combination.
 
 - [PLAN.md](PLAN.md): frozen design, controls and failure criteria.
-- [WORK_LOG.md](WORK_LOG.md): progress and continuation instructions.
+- [RESULTS.md](RESULTS.md): results, controls and limits.
+- [WORK_LOG.md](WORK_LOG.md): progress, implementation choices and continuation instructions.
+- [scripts/pilot.py](scripts/pilot.py), [scripts/check_pilot.py](scripts/check_pilot.py), [results/study.json](results/study.json).
 
 This is a separate companion to [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
 It connects the [world-model compression hypothesis](../world-model/WORLD_MODEL.md#15-next-and-an-open-hypothesis)
