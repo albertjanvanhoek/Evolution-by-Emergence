@@ -4,7 +4,7 @@
 
 **Status: a brief only. Nothing is built or claimed.** The link between the two pieces of mathematics below is a hypothesis. It may fail, and a clear "no, and here is why" is a useful result.
 
-**Cost.** The author is cost-conscious. Tasks 1 to 4 are pen-and-paper work plus small scripts. Ask him before running anything large (task 5 or beyond).
+**Cost.** The author is cost-conscious. Tasks 1 to 5 are pen-and-paper work plus small scripts. Ask him before running anything large (task 6 or beyond).
 
 ## 1. The two pieces
 
@@ -45,6 +45,7 @@ Each is a guess, to be confirmed, sharpened or refuted.
 - **H3. Reuse is nearly free inside the hull.** The repetition threshold \((n-1)c>nr+h\) asks when a shared scaffold pays. If the reference cost \(r\) of a new user is the price increase of adding a copy of the label at its site, then \(r=0\) inside the hull and is bounded by the change in mean width outside it. This might derive when hierarchy pays from the placement of the users.
 - **H4. Monotones as ratchets.** Restrictions cannot raise a price. If free reorganizations are restrictions, organization with a higher price can only be reached by paid steps. That would make "paid retention" a statement about monotones, the way resource theories in physics work.
 - **H5. A new layer changes an exponent.** The headline result is a scaling exponent (how cost grows as size doubles). A new layer of organization in the vortex might show up as a change in such an exponent, not only as a lower cost.
+- **H6. One paid bridge opens a whole region: small steps and leaps.** Take two fields, each a cluster of sites with its own convex hull. The space between them lies in neither hull, so from inside either field it is not part of anyone's working space. A label shared across both fields costs the mean width of the joint hull, which is more than either field alone, and the extra grows with the distance between them: that is the bridge, and it is costly. Once it exists, every site inside the joint hull, including the whole space between the fields, can join that label at no extra price (the result quoted in 1b). So the hypothesis is that progress has two modes: many small, cheap steps just outside or inside an existing hull, and rare costly bridges that make a whole region reachable at once, followed by a burst of cheap results inside it. In vortex terms the bridge is paid retention and the region is unvisited organization whose accessibility rises: the paid-transfer criterion of 1a. The author reads this as a possible explanation of revolutions in science, as a mix of small progress and leaps (D62). Two limits: the zero price is for spreading an existing shared label to a new site, like adopting a tool, not for producing a new result there; and not every point between two fields is fertile.
 
 ## 3. Tasks
 
@@ -54,14 +55,17 @@ Do them in order. Stop and report after any task whose answer is "no".
 2. **A minimal model.** A handful of sites in \(\mathbb R^2\) or \(\mathbb R^3\). Organizations built from wires and shared labels only, where the theorem gives exact prices. Compute prices for: all pairwise links; one shared label; mixtures. Say which results are exact and which are only bounds.
 3. **The repetition threshold, priced.** Restate \((n-1)c>nr+h\) with \(c\), \(r\), \(h\) replaced by prices where possible (H3). Prove or refute a clean version. Give a witness: a concrete placement where the hypotheses hold and the conclusion is non-trivial.
 4. **The price of diversity.** Sharing costs more when the sites are spread out. Spread out sites may also catch more errors. Add a declared, simple benefit model (for example, independent errors detected), and ask whether an optimal spread exists. The benefit model is an assumption; say so.
-5. **Dynamics, only if 1 to 4 work and the author agrees.** The prices give a landscape and bounds, not motion. Propose the smallest dynamic on that landscape that reproduces the vortex loop: slack \(L_t\) pays for steps that raise price. Ask whether retained organization lowers the price of later steps (paid transfer), and whether stable configurations with occasional jumps appear.
-6. **Optional Lean.** Small finite results only, in core Lean without Mathlib, following the conventions in [CLAUDE.md](../../CLAUDE.md).
+5. **The bridge and the gap (H6).** Two clusters of sites at distance \(d\). Compute the price of one label shared across both against two separate labels, as a function of \(d\) and the size of each cluster. Then compute the marginal price of new sites joining that label in the space between. State the result as a paid-transfer inequality in the sense of 1a: when does paying for the bridge raise accessibility of unvisited sites enough to cover its cost? Give a witness. Then say what pattern this predicts over time (for example, a burst of results after a bridge) and what data could test it, such as citation records. Do not run that test without the author's go.
+6. **Dynamics, only if 1 to 5 work and the author agrees.** The prices give a landscape and bounds, not motion. Propose the smallest dynamic on that landscape that reproduces the vortex loop: slack \(L_t\) pays for steps that raise price. Ask whether retained organization lowers the price of later steps (paid transfer), and whether stable configurations with occasional jumps appear.
+7. **Optional Lean.** Small finite results only, in core Lean without Mathlib, following the conventions in [CLAUDE.md](../../CLAUDE.md).
 
 ## 4. What would count against the link
 
 - The vortex needs actual costs, and prices only give lower bounds that are far from them.
 - Every non-trivial step of the translation needs an arbitrary choice, such as where to put the sites.
 - Zero marginal cost inside the hull makes everything collapse to one shared label, so no trade-off is left unless it is put in by hand.
+- The bridge cost in task 5 does not grow with distance between fields, or the burst after a bridge is not predicted by the model without extra assumptions.
+- Known accounts of how science changes (for example on paradigm change, or on brokers who span gaps between groups) already contain the two-mode picture in a form this adds nothing to. Check before claiming anything here is new.
 - The free reorganizations of an organization are not restrictions, so H4 does not apply.
 - The asymptotic spectrum literature already contains the result, applied to networks of agents. Then cite it and say so.
 
@@ -69,7 +73,7 @@ Do them in order. Stop and report after any task whose answer is "no".
 
 In this folder:
 - `TRANSLATION.md`: the table from task 1;
-- `NOTE.md`: results of tasks 2 to 4, with each result's limits in the same sentence as the result;
+- `NOTE.md`: results of tasks 2 to 5, with each result's limits in the same sentence as the result;
 - scripts with fixed seeds, if any;
 - a section "Where I'm unsure or disagree".
 
