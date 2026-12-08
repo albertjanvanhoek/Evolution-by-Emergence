@@ -74,4 +74,5 @@ Unchanged in its results and its table. No Lean module was added in this release
 
 ## Since this release
 
+- **Loss of control, a reading note (D61).** [research/loss-of-control/](research/loss-of-control/README.md) reads a video on AI safety against the theory and names three challenges: irreversibility, deduction against training, and verification that can be recognised. No Lean result changed.
 - **The ethics is derived, not added (D55).** Working agreement 6, `CORE.md`, the creed, the live research notes and four Lean comments said that values are stated separately, citing D7, while D7 was still open. The author's view is now recorded: the conduct the theory describes is derived from the conditions of continued existence of a learning process. Two limits stay: the derivation is about persistence without end, so lasting for a while proves nothing; and what is owed to parts the network does not depend on is open (D7). No Lean result changed. The archive is kept as written. Section 7 above describes v23.3 as released.

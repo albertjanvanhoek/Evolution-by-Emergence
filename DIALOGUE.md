@@ -1460,3 +1460,15 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **this is an argument in prose.** No Lean result states it. A formal version would have to say what "able to ask what it ought to do" means;
   - **what lasts.** The assistant first read "eternal persistence" as a thing lasting forever, and added that nothing physical does. The author corrected this: what lasts is the dynamics, the verbs, not the things that carry them. Every thing is temporary; the pattern of maintaining, learning and passing on can outlast all of its carriers. So "persistence without end" in this repository means the persistence of the dynamics. This also fits the creed's "What does not follow: that I should persist": the learner need not last, the verbs must. The two theorems above are for one commons in a simple model; that the long-horizon result holds in larger networks is not shown.
 - **What would reopen it:** an agent that can ask what it ought to do but is not an existing learning process in the repository's sense; or a case where conduct the theory derives undermines the persistence of the learner and its network.
+
+### D61. What a video on losing control of AI asks of the theory (Open, December 2026)
+- **How it came up.** The author shared the transcript of a YouTube explainer on loss of control of AI and asked: "How does relate to EbE". After the assistant's answer he said: "Yes please write this in the repo."
+- **Assistant:** the video fits the theory in four places: grown, not built; AI building AI as learning to learn; the race as capture; narrow training changing what a model is. It challenges the theory in three:
+  1. **irreversibility:** the derivation is about persistence without end, and does not protect against a single loss that cannot be undone;
+  2. **deduction against training:** conduct may come from what training pushed, not from what a model can derive;
+  3. **verification that can be recognised:** a model that knows it is being tested can game the verification procedure.
+  It also found that the outside change PR #164 proposes has been done in practice (Wang et al. 2025), so a literature audit is needed before calling it new.
+- **Author:** view on the three challenges not yet recorded.
+- **Evidence:** two papers were checked (Betley et al. 2025; Wang et al. 2025). The video's own figures were not checked. See [research/loss-of-control/](research/loss-of-control/README.md).
+- **Decision:** none yet. The note is added as a reading note.
+- **What would close it:** the author's view on the three challenges, and a decision on whether irreversibility goes on the "Not yet formal" list in `CORE.md`.
