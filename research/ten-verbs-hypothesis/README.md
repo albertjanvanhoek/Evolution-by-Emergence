@@ -15,6 +15,7 @@
 | Checks that the fit replays the full belief vector exactly | [simulation/test_model.py](simulation/test_model.py) |
 | A brief for an independent review of this study | [briefs/REVIEW_BRIEF.md](briefs/REVIEW_BRIEF.md) |
 | **The next experiment:** a phenomenon-first brief for the modeller (no verbs named), and a separate analysis plan for after the model is frozen | [../incompatible-accounts/BRIEF.md](../incompatible-accounts/BRIEF.md); [briefs/ANALYSIS_PLAN_NEXT_EXPERIMENT.md](briefs/ANALYSIS_PLAN_NEXT_EXPERIMENT.md) |
+| Related: the verbs compared with seven virtues of informing, and a possible competing explanation for the next analysis | [../informing-and-learning/](../informing-and-learning/README.md) (D63) |
 | Unfinished, not run: the four-model comparison | [wip/](wip/README.md), with the plan in [simulation/PLAN_V2.md](simulation/PLAN_V2.md) |
 
 ## 1. The question
