@@ -160,8 +160,12 @@ the lower and upper bounds in that model match. No external site, arbitrary
 pre-shared resource, communication channel or refund is free here.
 
 This is a nontrivial witness for the failed H3 bridge, not a counterexample to the
-paper's price inequality. The missing distinction is which resources a party
-can access, which a single geometric price need not distinguish.
+paper's price inequality. The cut-flattening spectral point distinguishes X and
+Y even though the Euclidean price does not. Being geometrically between a and b
+does not give z access to their wire: in this model it has endpoints only at a
+and b. A physical implementation that lets z tap a passing wire for free would
+have different allowed operations or a different initial resource. That can be
+investigated, but it does not follow from the price formula.
 
 ## 4. The repetition threshold, priced only where justified (task 3)
 

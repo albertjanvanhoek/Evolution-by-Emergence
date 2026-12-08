@@ -6,10 +6,12 @@ on:
       - research/network-vortex-theory
     paths:
       - "research/network-vortex-theory/**"
+      - "research/tensor-prices-vortex/**"
       - ".github/workflows/network-vortex-research-check.yml"
   pull_request:
     paths:
       - "research/network-vortex-theory/**"
+      - "research/tensor-prices-vortex/**"
       - ".github/workflows/network-vortex-research-check.yml"
 
 jobs:
@@ -26,3 +28,5 @@ jobs:
         run: python research/network-vortex-theory/scripts/check_chain_dichotomy.py
       - name: Check paid transfer criterion
         run: python research/network-vortex-theory/scripts/check_transfer_criterion.py
+      - name: Check tensor-price witnesses and reuse obstruction
+        run: python research/tensor-prices-vortex/scripts/check_tensor_prices.py

@@ -81,7 +81,6 @@
   ],
   "geometry_arithmetic": "integer hull predicates; floating-point lengths and logarithms",
   "geometry_invariance_controls": 49,
-  "heterogeneous_threshold_identity_cases": 1920,
   "negative_gate": "task 3: zero score increment is not a free restriction",
   "price_examples": {
     "line_all_pairs": 4.0,

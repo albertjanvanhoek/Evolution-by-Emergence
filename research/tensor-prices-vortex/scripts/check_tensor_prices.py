@@ -165,7 +165,12 @@ def main() -> None:
         "triangle_four_valued": (diagonal_price(triangle, 4), 12),
         "square_all_pairs": (pairwise_price(square), 8 + 4 * math.sqrt(2)),
         "square_shared": (diagonal_price(square), 4),
-        "square_mixture": (diagonal_price(square) + 4 * math.sqrt(2), 4 + 4 * math.sqrt(2)),
+        "square_mixture": (
+            diagonal_price(square)
+            + diagonal_price([square[0], square[2]])
+            + diagonal_price([square[1], square[3]]),
+            4 + 4 * math.sqrt(2),
+        ),
         "square_interior_copy": (diagonal_price(square + [(1, 1)]), 4),
         "line_shared": (diagonal_price([a, b, z]), 2),
         "line_all_pairs": (pairwise_price([a, b, z]), 4),
@@ -270,13 +275,6 @@ def main() -> None:
     score_retained = c + h + n * r_score
     operational_retained = c + h + n * r_operation
     require(score_retained < inline < operational_retained, "Threshold did not reverse")
-    identity_cases = 0
-    for n, c, h in product(range(1, 5), range(1, 5), range(4)):
-        for refs in product(range(3), repeat=n):
-            require((n * c > c + h + sum(refs)) == ((n - 1) * c > h + sum(refs)),
-                    "Heterogeneous reference-cost identity failed")
-            identity_cases += 1
-
     print(json.dumps({
         "status": "passed",
         "scope": "finite witnesses; Euclidean formulas conditional on the preprint",
@@ -299,7 +297,6 @@ def main() -> None:
             "retained_operational_cost": operational_retained,
             "equivalent_workload_claimed": False,
         },
-        "heterogeneous_threshold_identity_cases": identity_cases,
         "negative_gate": "task 3: zero score increment is not a free restriction",
     }, indent=2, sort_keys=True))
 

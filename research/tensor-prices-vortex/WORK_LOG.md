@@ -7,6 +7,11 @@ Execution PR: [#167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/
 Brief: [BRIEF.md](BRIEF.md), inherited unchanged from PR #166,
 commit `f81757df0ecae64707d33db4382faf266ffec344`.
 
+**Current outcome: task 3 is a negative gate, with a proof and a paid witness.**
+Tasks 4–6 are deferred as instructed by the brief. The completed documents and
+checks are listed below. Resume by reviewing the operational model, not by
+assuming that zero price increment establishes free copying.
+
 The author asked to execute the brief and work on a PR with an external log so
 the work can continue across sessions. This branch is that record. No merge is
 authorized. No large experiment is authorized or needed for tasks 1–4.
@@ -59,13 +64,52 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   version of the repetition identity, and a threshold sensitivity example.
 - Ran `python research/tensor-prices-vortex/scripts/check_tensor_prices.py`:
   passed. It checks q=2,3,4 with exact rational ranks, 13 price examples,
-  49 geometry invariance controls, 64 resource catalogues and 1,920 threshold
-  identities. Output saved in `results/checks.json`.
+  49 geometry invariance controls, 64 resource catalogues and the threshold
+  sensitivity witness. Output saved in `results/checks.json`. The final script
+  reuses the already proved threshold algebra rather than duplicating its tests.
 - Tasks 4–6 have not been executed. This is the brief's prescribed stop after
   a negative result, not a token-limit interruption.
 - Next in this session: connect the script to the existing research CI, check
   the document links and summary claims, record the result in D62, and publish
   a final checkpoint. Do not start a diversity model or dynamic.
+
+### 2026-12-08 — integration and final handoff
+
+- The first mathematical checkpoint is commit `b8b02340ada75b26b2cfc435f2897cac7d0515f9`
+  on PR #167. Later commits refine and integrate that checkpoint; the PR head is
+  authoritative.
+- Updated the folder index, repository index, release notes and D62. The
+  original brief remains the record of the question. No main-branch change or
+  merge was made.
+- Added the witness script to the existing Network Vortex Research Checks
+  workflow and its path filter, so a change here runs the four cheap scripts.
+- Clarified the midpoint convention: z has no endpoint of the existing wire.
+  Treating a physical tap as free requires a changed operation model.
+- Verified locally: the new witness script passes; saved JSON matches a fresh
+  run; all three existing vortex scripts pass; 145 relative Markdown links in
+  the folder and front-door/release documents resolve; the README stays below
+  250 lines; the repository's release-metadata/front-door shell check passes;
+  `git diff --check` passes. These are local results. Remote CI is reported on
+  the PR, without implying that upstream mathematical proofs were audited.
+- No optional Lean module: the threshold identity already exists, and no Lean
+  toolchain is installed here. The finite obstruction is proved in the note and
+  checked with exact rational arithmetic; it is not labelled machine-proved.
+
+## Continuation instructions
+
+1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.
+2. Keep fixed which sites can act, which correlated resources are initially
+   present, and which outputs count as the same task. Decide whether the intended
+   application uses endpoint-only wires or additional access operations.
+3. If replacing the failed bridge, specify procurement and storage over a stated
+   horizon; compute actual route costs with and without retained structure,
+   including whether that structure must be returned. Keep H as a bound until an
+   attaining route is proved.
+4. Require the vortex's endogenous/slow/paid/reused/transferable criteria before
+   claiming a vortex result. No task-4 optimum or task-5 dynamic is established.
+5. Seek an outside mathematical reading of the counterexample and the chosen
+   operational semantics. The author's response and a broad connection remain
+   open in D62. Leave merging to the author.
 
 ## Where I'm unsure or disagree
 
