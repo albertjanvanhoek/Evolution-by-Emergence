@@ -47,3 +47,8 @@ proved directly. This is a result about the proposed bridge, not an audit of the
 whole preprint or a refutation of every possible tensor-based vortex model.
 
 Why it was written, and the author's and the assistant's views: D62 in [DIALOGUE.md](../../DIALOGUE.md).
+
+## Where this meets informing and learning (PR #168)
+
+[PR #168](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/168) (`research/informing-and-learning/`) compares an essay on passing information on well with the repository's account of learning: learning is about the nodes, informing about the edges. This folder models the edges. The links, each in its own model: NOTE.md's rank argument is a checked counterpart of that note's point that a relaying node cannot add information without a new input; BRIDGE.md prices targeting (a wire to whoever needs it costs its distance) and shows that targeting across fields starts with a forced leap; and CROSSING.md sets a limit on informing, since past a threshold stronger evidence does not change a choice that ties decide, while a shared way of checking claims does. Section 9 of that note has the details. Once both are merged, the link can become a relative one.
+
