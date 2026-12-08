@@ -9,7 +9,8 @@ free operation**. Copying a label to a midpoint gives a concrete counterexample
 to treating the increment as actual reference cost. The broader use of these
 prices as lower bounds remains possible.
 
-- [BRIEF.md](BRIEF.md): the original task, unchanged (PR #166).
+- [BRIEF.md](BRIEF.md): the task, in its updated version (from PR #166, merged
+  into this branch): H3 marked as failing, H6 and task 5 added after this result.
 - [TRANSLATION.md](TRANSLATION.md): every proposed counterpart, missing structure,
   and arbitrary modelling choice.
 - [NOTE.md](NOTE.md): exact toy prices, the rank counterexample, a paid witness,

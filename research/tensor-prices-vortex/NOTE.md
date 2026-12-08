@@ -4,7 +4,9 @@
 negative result: a zero increase in Euclidean tensor price does not make copying
 to a new site free under local restrictions.** The proposed substitution for the
 vortex's reference cost therefore fails in this model. As the brief directs, the
-execution stops at this gate. Task 4's benefit model and tasks 5–6 are not run.
+execution stops at this gate. Tasks 4 to 7 of the updated brief are not run
+(the brief now numbers them: 4 diversity, 5 the bridge and the gap, 6 dynamics,
+7 optional Lean).
 
 This does not rule out using the prices as lower bounds inside a richer vortex
 model. It does rule out deriving actual reference and retention costs from these
@@ -221,7 +223,7 @@ static price has no clock from which a maintenance charge could be recovered.
 
 **Task 3 verdict: no to the proposed actual-cost substitution.** A reference
 cost cannot be bounded above by (2) or (3) merely because the price difference
-is. Tasks 4–6 stop here, following the original brief's negative-result rule.
+is. Tasks 4–7 of the updated brief stop here, following its negative-result rule.
 
 ## 5. Hypotheses after this gate
 
@@ -231,6 +233,7 @@ is. Tasks 4–6 stop here, following the original brief's negative-result rule.
 | H2: commons as shared label | The algebraic distinction from independent pairwise indices is exact. The commons interpretation remains an application assumption. |
 | H3: nearly free reuse inside the hull | True for the price increment. False as a general claim of zero operational reference cost under restrictions, by the midpoint witness. |
 | H4: monotones as ratchets | Nonincrease under restrictions is a necessary obstruction. Equal price can hide an impossible transition; usefulness, maintenance and cumulative retention do not follow. |
+| H6: small steps and leaps (added to the brief after this execution) | Not tested. The brief now states it as a claim about actual costs: after a bridge, each step into the space between two fields costs less than it would have without it. This note's midpoint witness is why it can no longer rest on price increments alone. |
 | H5: new layer changes an exponent | Not tested. A fixed tensor under spatial dilation has linear price scaling; an exponent for a family of changing tasks is a different object. No inference from the companion paper's headline is made. |
 
 Task 4 has **no result**, positive or negative. A trade-off between spread and
@@ -264,9 +267,11 @@ prices as lower-bound certificates; do not identify their differences with K.
 For the finite wire model above, an endpoint-copying operation can be charged
 and attained exactly. That is a possible starting point, but it does not yet
 produce the vortex's endogenous retained structure or transfer to novelty.
-If such a model passes those tests, task 4 can add a declared diversity benefit.
-Task 5 would still need its own dynamics and the brief's approval before a large
-run. The first useful outside review is to check the rank witness, the fixed
+Task 5 of the updated brief (H6) asks for exactly such a model: the cost of a
+step into the space between two fields, with and without a bridge, with prices
+used only as lower bounds. If such a model passes those tests, task 4 can add a
+declared diversity benefit. Task 6 would still need its own dynamics and the
+author's approval before a large run. The first useful outside review is to check the rank witness, the fixed
 party convention and whether a different intended operational model repairs H3.
 
 ## Where I'm unsure or disagree

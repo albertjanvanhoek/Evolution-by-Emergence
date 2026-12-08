@@ -4,11 +4,15 @@
 
 Started 8 December 2026. Branch: `research/tensor-prices-execution`.
 Execution PR: [#167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
-Brief: [BRIEF.md](BRIEF.md), inherited unchanged from PR #166,
-commit `f81757df0ecae64707d33db4382faf266ffec344`.
+Brief: [BRIEF.md](BRIEF.md), first inherited from PR #166 at commit
+`f81757df0ecae64707d33db4382faf266ffec344`. The later version of the brief
+(PR #166 head `ce4c49f8`) is merged into this branch; PR #166 is closed. That
+version marks H3 as failing in the minimal model, citing this result, adds H6
+and a new task 5 (the bridge and the gap), and renumbers the old tasks 5 and 6
+as 6 and 7.
 
 **Current outcome: task 3 is a negative gate, with a proof and a paid witness.**
-Tasks 4–6 are deferred as instructed by the brief. The completed documents and
+Tasks 4–7 of the updated brief are deferred as instructed by the brief. The completed documents and
 checks are listed below. Resume by reviewing the operational model, not by
 assuming that zero price increment establishes free copying.
 
@@ -106,7 +110,10 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
    including whether that structure must be returned. Keep H as a bound until an
    attaining route is proved.
 4. Require the vortex's endogenous/slow/paid/reused/transferable criteria before
-   claiming a vortex result. No task-4 optimum or task-5 dynamic is established.
+   claiming a vortex result. No task-4 optimum, task-5 bridge result or task-6 dynamic is established. If
+   the author approves continuing, task 5 (H6) is the natural next task: reuse
+   the wire-buying model and compare a step into the gap with and without a
+   bridge.
 5. Seek an outside mathematical reading of the counterexample and the chosen
    operational semantics. The author's response and a broad connection remain
    open in D62. Leave merging to the author.
