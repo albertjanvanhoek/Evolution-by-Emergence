@@ -119,12 +119,37 @@ The author asked whether a bridge can be paid for by the slack that an earlier b
 
 **What it does not show.** Whether real fields have regions that keep earning, or whether spacing grows like this, is not tested. And an accelerating chain of positive feedback is also the shape of capture: the model shows how fast it can grow, not whether that growth is healthy for the wider network (the repository's distributed regulation is meant to address that).
 
-## 7. Next steps, all proposals
+## 7. Does a stepping stone change the leap?
 
-1. **A third field between the two.** Does a stepping stone change the forced leap, and when?
-2. **Bring in crossing.** Make the labels exclusive in part of the world, with ties that have value, and see whether lock-in appears as a stall the way the high-upkeep case stalls here.
-3. **Make the look-ahead endogenous.** In section 5 the decision horizon is fixed. Let it depend on slack, and see whether a poorer process keeps fewer sources and so slows itself down.
+BRIDGE.md proves that the first site combining fields A and B costs at least their distance, by any route, so a field C between them cannot make that cheaper in total. What it might change is the size of the largest single leap, and whether the steps on the way pay for themselves.
+
+**Setup** ([scripts/simulate_stepping_stone.py](scripts/simulate_stepping_stone.py), output in [results/stepping_stone.json](results/stepping_stone.json)). Two worlds with the same 13 columns between A and B, the same 39 valuable sites, the same value per site and the same total field income.
+- *Direct:* fields A and B, distance 14. Combinations A+B in the gap.
+- *Stepping stone:* field C (4 columns) in the middle, gaps of 4 and 5. Combinations A+C and C+B in the gaps, and A+B on C.
+
+| Setting | World | First A+B at | Largest single step | Value from combinations by period 20 / 40 |
+|---|---|---:|---:|---|
+| Stored slack | direct | 6 | 14 | 241 / 1021 |
+| Stored slack | stepping stone | 11 | 6 | 388 / 1168 |
+| No storage, β = 1, field income 6.5 | direct | never | none | 0 / 0 |
+| No storage, β = 1, field income 6.5 | stepping stone | 5 | 6 | 593 / 1373 |
+| Stored slack, horizon 10 | direct | never | none | 0 / 0 |
+| Stored slack, horizon 10 | stepping stone | 11 | 6 | 388 / 1168 |
+
+**What this shows, in this model:**
+- **The total is not cheaper.** In the stepping-stone world the route to the first A+B passes through A+C (cost 5), C+B (6) and A+B on C (5): 16, above the distance of 14, as BRIDGE.md requires.
+- **The largest leap is smaller.** 6 instead of 14. That is decisive where leaps fail: without stored slack, or with a short horizon, only the stepping-stone world ever reaches A+B.
+- **The steps pay on the way.** Even with stored slack and no horizon limit, where the direct world reaches A+B sooner (period 6 against 11), the stepping-stone world earns more by period 20 and by period 40, because its intermediate combinations start earning early.
+
+So a stepping stone does not avoid the leap; it splits it into steps that can each be afforded and that each earn. That is the small-steps-and-leaps picture again, one level up: the intermediate field turns one costly leap into a sequence of cheaper ones.
+
+**Limits.** The stepping-stone field is placed exactly in the middle; its own combinations are given the same value as A+B; both choices favour it. Field C's existence is assumed, not explained: the model does not say where stepping stones come from.
+
+## 8. Next steps, all proposals
+
+1. **Bring in crossing.** Make the labels exclusive in part of the world, with ties that have value, and see whether lock-in appears as a stall the way the high-upkeep case stalls here.
+2. **Make the look-ahead endogenous.** In section 5 the decision horizon is fixed. Let it depend on slack, and see whether a poorer process keeps fewer sources and so slows itself down.
 
 ## Where I'm unsure or disagree
 
-Section 4 answers the strongest objection partly, and section 6 shows the same three conditions decide whether bridges can pay for bridges. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.
+Section 4 answers the strongest objection partly, section 6 shows the same three conditions decide whether bridges can pay for bridges, and section 7 shows why stepping stones matter most where those conditions fail. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.

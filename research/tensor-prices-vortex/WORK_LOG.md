@@ -191,6 +191,18 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   slowing, and a horizon case shows where the chain does stop.
 - Findings in DYNAMICS.md section 6.
 
+### 2026-12-08 — a stepping stone
+
+- The author: "please continue".
+- New script `simulate_stepping_stone.py`: direct world against a world with a
+  third field in the middle, same valuable sites and field income. Output
+  `results/stepping_stone.json`, in CI.
+- Findings in DYNAMICS.md section 7: the stepping stone does not lower the
+  total cost of the first A+B (16 against a distance of 14), but halves the
+  largest single leap, so it alone reaches A+B without storage or with a short
+  horizon; with stored slack the direct leap reaches A+B sooner, but the
+  stepping-stone world earns more by periods 20 and 40.
+
 ## Continuation instructions
 
 1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.

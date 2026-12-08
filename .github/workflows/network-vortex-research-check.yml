@@ -38,3 +38,5 @@ jobs:
         run: python research/tensor-prices-vortex/scripts/simulate_vortex.py
       - name: Check the bridge cascade simulation
         run: python research/tensor-prices-vortex/scripts/simulate_cascade.py
+      - name: Check the stepping-stone simulation
+        run: python research/tensor-prices-vortex/scripts/simulate_stepping_stone.py
