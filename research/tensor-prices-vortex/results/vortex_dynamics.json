@@ -2,12 +2,18 @@
   "baseline": {
     "config": {
       "beta": 0.5,
+      "decide_horizon": 10,
       "gap": 6,
       "h1": 0.02,
       "h2": 0.02,
       "h_src": 0.05,
+      "max_payback": null,
       "periods": 150,
+      "retention": "fixed",
       "reuse": true,
+      "rule": "payback",
+      "start_full": false,
+      "storage": true,
       "v1": 0.2,
       "v2": 1.0
     },
@@ -531,6 +537,56 @@
       "wait_after_fields_full": 6
     }
   ],
+  "decided_retention": [
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 41,
+        "kept_at_end": 0,
+        "peak_kept_sources": 3,
+        "releases": 15
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": 41,
+      "h_src": 0.0
+    },
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 41,
+        "kept_at_end": 0,
+        "peak_kept_sources": 3,
+        "releases": 15
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": 41,
+      "h_src": 0.05
+    },
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 42,
+        "kept_at_end": 0,
+        "peak_kept_sources": 1,
+        "releases": 5
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": 43,
+      "h_src": 0.5
+    },
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 45,
+        "kept_at_end": 0,
+        "peak_kept_sources": 1,
+        "releases": 4
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": null,
+      "h_src": 1.5
+    }
+  ],
   "kept_vs_ablated": [
     {
       "ablated": {
@@ -641,6 +697,251 @@
       "horizon": 20,
       "reached_ablated": 2,
       "reached_kept": 0
+    }
+  ],
+  "spending_rules": [
+    {
+      "D=13": {
+        "combos_by_end": 36,
+        "fields_full_at": 31,
+        "first_combination_at": 37,
+        "first_combination_cost": 13.0,
+        "gap_full_at": 47,
+        "total_spent": 105.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 35,
+        "first_combination_at": 28,
+        "first_combination_cost": 4.0,
+        "gap_full_at": 33,
+        "total_spent": 36.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 31,
+        "first_combination_at": 34,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 41,
+        "total_spent": 63.0
+      },
+      "rule": "payback first, saves"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 36,
+        "fields_full_at": 31,
+        "first_combination_at": 37,
+        "first_combination_cost": 13.0,
+        "gap_full_at": 47,
+        "total_spent": 105.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 31,
+        "first_combination_at": 32,
+        "first_combination_cost": 3.0,
+        "gap_full_at": 36,
+        "total_spent": 35.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 31,
+        "first_combination_at": 34,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 41,
+        "total_spent": 63.0
+      },
+      "rule": "cheapest first, saves"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "payback first, no storage"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "cheapest first, no storage"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 36,
+        "fields_full_at": 0,
+        "first_combination_at": 6,
+        "first_combination_cost": 13.0,
+        "gap_full_at": 15,
+        "total_spent": 83.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 0,
+        "first_combination_at": 1,
+        "first_combination_cost": 3.0,
+        "gap_full_at": 4,
+        "total_spent": 13.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 0,
+        "first_combination_at": 3,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 10,
+        "total_spent": 41.0
+      },
+      "rule": "fields full at start, saves"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "fields full at start, no storage"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 0,
+        "first_combination_at": 0,
+        "first_combination_cost": 3.0,
+        "gap_full_at": 2,
+        "total_spent": 13.0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "fields full at start, no storage, beta 1"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 31,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 22.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 35,
+        "first_combination_at": 28,
+        "first_combination_cost": 4.0,
+        "gap_full_at": 33,
+        "total_spent": 36.0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": 31,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 22.0
+      },
+      "rule": "payback first, saves, horizon 5"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 31,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 22.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 35,
+        "first_combination_at": 28,
+        "first_combination_cost": 4.0,
+        "gap_full_at": 33,
+        "total_spent": 36.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 31,
+        "first_combination_at": 34,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 41,
+        "total_spent": 63.0
+      },
+      "rule": "payback first, saves, horizon 10"
     }
   ]
 }

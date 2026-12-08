@@ -34,7 +34,7 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
 | 3. Repetition threshold | Negative gate reached | Interior copying can have zero price increment but positive operational cost. Stop as directed by the brief. |
 | 4. Diversity benefit | Deferred by task 3 gate | No benefit model fitted or result claimed. |
 | 5. The bridge and the gap (H6) | Done in a declared model, at the author's request | [BRIDGE.md](BRIDGE.md): combining two fields at one site costs d(z,H_A)+d(z,H_B), so the first combination costs at least the distance between fields by any route, and later ones near a kept bridge at most 2\|z−c\|. Data test not run. |
-| 6. Dynamics | Done as a small deterministic simulation, at the author's request | [DYNAMICS.md](DYNAMICS.md): the derived costs in a vortex loop give punctuated growth, waits that grow with distance between fields, shorter waits with more slack, and a transfer test that passes at low upkeep and fails at high upkeep. The pattern depends on the spending rule (payback first, else save). |
+| 6. Dynamics | Done as a small deterministic simulation, at the author's request | [DYNAMICS.md](DYNAMICS.md): the derived costs in a vortex loop give punctuated growth, waits that grow with distance between fields, shorter waits with more slack, and a transfer test that passes at low upkeep and fails at high upkeep. The leap needs stored slack and a long enough horizon, not a particular buying order; an online retention rule keeps sources only while they have reuse ahead. |
 | 7. Optional Lean | Not started | Only for a useful small result after the mathematics is settled. |
 | 8. The price of crossing (H7) | Done in a declared accounting model | [CROSSING.md](CROSSING.md): if lost ties are worth more per period than the part of being wrong a person carries, not crossing is cheaper for them at every horizon and any evidence strength; ties through a shared method survive crossing; the window for crossing closes as dependent structure grows; externalized cost can flip the choice. Data test not run. |
 
@@ -162,6 +162,21 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   `results/vortex_dynamics.json`; rerun with `--write` to regenerate). In CI.
 - Not done: endogenous retention, other spending rules, a third field, crossing
   in the motion (DYNAMICS.md section 4).
+
+### 2026-12-08 — task 6 continued (spending rules, decided retention)
+
+- The author: "Yes please continue".
+- Added spending rules (cheapest first, no storage, payback horizons) and an
+  online retention rule (`retention="decide"`) to `simulate_vortex.py`. The
+  earlier results are unchanged; the saved baseline only gained the new
+  settings fields.
+- A first check failed: without storage, nothing grows from one seed, so "no
+  storage, no leap" was confounded. Added runs that start with full fields to
+  isolate the leap; the check now tests that.
+- Findings in DYNAMICS.md sections 4 and 5: the buying order does not decide
+  the leap; stored slack and a long enough horizon do. Decided retention is
+  about as good as the better fixed choice and avoids the high-upkeep stall;
+  it keeps at most three sources at once and none at the end.
 
 ## Continuation instructions
 

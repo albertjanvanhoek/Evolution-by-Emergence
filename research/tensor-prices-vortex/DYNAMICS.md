@@ -52,18 +52,55 @@ So retention passes the transfer test when its upkeep is low, and fails it when 
 **Shows, in this model:** the parts proved separately (cheap steps, a forced leap, cheap reuse after a kept bridge, upkeep as a cost of keeping) work together in one loop. They produce the punctuated pattern, the waiting time that grows with distance, the slack prediction, and a transfer test with success and failure cases.
 
 **Does not show:**
-- **That the patterns emerge rather than follow.** Most of them follow almost directly from the costs and from the spending rule (best payback first, save otherwise). A different rule, for example spending on the cheapest step first, might never save for the leap. The rule is a choice.
+- **That the patterns emerge rather than follow.** Most of them follow almost directly from the costs and from keeping unspent slack. Section 4 tests other spending rules.
 - **Anything about real fields.** Values, upkeep, grid and geometry are chosen. The grid is tiny.
-- **Endogenous retention.** Whether to keep a combination as a source is set by hand (kept or ablated), not decided by the process. The vortex asks for retention to be endogenous and slow; this run does not have that.
+- **Endogenous retention, in this section.** Here whether to keep a combination as a source is set by hand. Section 5 lets the process decide, with a declared rule; retention there is endogenous but not slow.
 - **Crossing and lock-in.** Labels here never exclude each other, so CROSSING.md's hysteresis does not appear in the motion.
 
-## 4. Next steps, all proposals
+## 4. Is the leap built in? Other spending rules
 
-1. **Let the process decide what to keep.** Each period, keep a combined site as a source only if its expected reuse pays for its upkeep: the repetition threshold, now decided online. Check whether the decisions match the threshold in BRIDGE.md.
-2. **Vary the spending rule.** Cheapest-first, payback-first and a fixed savings rate. Which rules ever make the leap, and how long do they wait?
-3. **A third field between the two.** Does a stepping stone change the forced leap, and when?
-4. **Bring in crossing.** Make the labels exclusive in part of the world, with ties that have value, and see whether lock-in appears as a stall the way the high-upkeep case stalls here.
+The strongest objection to section 2 was that the leap only happens because the spending rule (best payback first, otherwise save) was chosen to make it happen. So the same world was run under other rules. The results are in `spending_rules` of the output.
+
+| Rule | D = 3 | D = 7 | D = 13 |
+|---|---|---|---|
+| Payback first, saves (section 2) | leap at 28, gap full at 33 | leap at 34, full at 41 | leap at 37, full at 47 |
+| Cheapest first, saves | leap at 32, full at 36 | leap at 34, full at 41 | leap at 37, full at 47 |
+| Fields full at start, saves | leap at 1, full at 4 | leap at 3, full at 10 | leap at 6, full at 15 |
+| Fields full at start, no storage | no leap | no leap | no leap |
+| Fields full at start, no storage, β = 1 | leap at 0, full at 2 | no leap | no leap |
+| Steps must pay back within 5 periods | leap at 28 | no leap | no leap |
+| Steps must pay back within 10 periods | leap at 28 | leap at 34 | no leap |
+
+What this shows, in this model:
+- **The order of buying does not decide the leap.** Payback-first and cheapest-first make the leap at the same time for D = 7 and 13.
+- **Stored slack does.** "No storage" means unspent funds expire each period. Starting from full fields, without storage a leap happens only if one period's invested slack covers its cost: with β = 1 (4.32 a period) that is the narrowest gap (cost 3), never the wider ones. With storage, every distance is bridged; the wait grows with the distance. So the leap needs slack that is kept: a retained resource, not just a good rule.
+- **Short horizons block leaps.** A rule that buys only steps that pay back within P periods never makes a leap whose payback D/v₂ is longer than P. This is the same pattern as CROSSING.md, where a short horizon favours not crossing, and the core result that capture wins under a steep discount.
+- **A side effect to note.** Starting from one seed site per field, without storage nothing grows at all: even the first small step costs more than one period's slack. That depends on the chosen values and is not a result about leaps.
+
+These three conditions are close to arithmetic once the costs are known: a leap of cost K needs a fund that can reach K, and a horizon at least K/v₂. The run confirms that nothing else in the loop gets in the way.
+
+## 5. Letting the process decide what to keep
+
+In section 2, keeping combined sites as sources was set by hand. Here the process decides online. Each period, a kept source is released if the one-off savings it would still bring to unvisited gap sites are no more than its upkeep over 10 periods. A new combination is kept only if it passes the same test. This is the repetition threshold of BRIDGE.md applied as a rule, with a declared look-ahead of 10 periods. A released source is not taken back.
+
+| Source upkeep h_src | Gap full at: decided | fixed kept | fixed ablated | Most sources kept at once | Kept at the end |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 41 | 41 | 56 | 3 | 0 |
+| 0.05 | 41 | 41 | 56 | 3 | 0 |
+| 0.5 | 42 | 43 | 56 | 1 | 0 |
+| 1.5 | 45 | never | 56 | 1 | 0 |
+
+So, in this model:
+- **Deciding online is at least as good as the better fixed choice.** At low upkeep it matches keeping everything. At high upkeep, where keeping everything stalls, it still fills the gap, sooner than ablation.
+- **Retention is temporary and local.** The process never keeps more than three sources at once. Each is released once the sites near it are built, and none is kept at the end. A source that has no more reuse ahead is not worth its upkeep: the "single-use scaffolds should fail" item of the vortex simulation plan.
+- **The decision rule is a heuristic.** It adds up savings per target and ignores that targets also become sources for each other, and the look-ahead of 10 periods is chosen.
+
+## 6. Next steps, all proposals
+
+1. **A third field between the two.** Does a stepping stone change the forced leap, and when?
+2. **Bring in crossing.** Make the labels exclusive in part of the world, with ties that have value, and see whether lock-in appears as a stall the way the high-upkeep case stalls here.
+3. **Make the look-ahead endogenous.** In section 5 the decision horizon is fixed. Let it depend on slack, and see whether a poorer process keeps fewer sources and so slows itself down.
 
 ## Where I'm unsure or disagree
 
-The simulation is honest about its mechanics, but it is easy to read more into it than it holds. The punctuation is close to built in by the payback rule plus saving. What the run adds is that the pieces fit together without contradiction, that the transfer test can be run on them in the form the repository's plan asks for, and that it fails where it should. Next step 2 would test the strongest objection: that the leap only happens because the spending rule was chosen to make it happen.
+Section 4 answers the strongest objection partly. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.

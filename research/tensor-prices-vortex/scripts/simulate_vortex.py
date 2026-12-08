@@ -40,6 +40,12 @@ class Config:
     h_src: float = 0.05     # extra upkeep per combination kept as a source
     reuse: bool = True      # False: ablation, combinations are not sources
     periods: int = 150
+    rule: str = "payback"   # "payback" or "cheapest": which affordable step first
+    storage: bool = True    # False: unspent fund expires at the end of each period
+    max_payback: float | None = None  # if set, steps with a longer payback are never bought
+    retention: str = "fixed"  # "fixed" (kept iff reuse) or "decide" (online)
+    decide_horizon: int = 10  # periods of upkeep a kept source must earn back
+    start_full: bool = False  # start with both fields fully held (isolates the leap)
 
 
 @dataclass
@@ -47,6 +53,8 @@ class State:
     held_a: set = field(default_factory=set)
     held_b: set = field(default_factory=set)
     combos: set = field(default_factory=set)
+    kept: set = field(default_factory=set)
+    released: set = field(default_factory=set)
     fund: float = 0.0
 
 
@@ -67,8 +75,27 @@ def d_set(z: Point, holders) -> float:
 
 
 def sources(st: State, cfg: Config):
-    extra = st.combos if cfg.reuse else set()
+    if cfg.retention == "decide":
+        extra = st.kept
+    else:
+        extra = st.combos if cfg.reuse else set()
     return st.held_a | extra, st.held_b | extra
+
+
+def source_saving(c, st: State, cfg: Config, g) -> float:
+    """One-off savings on unvisited gap targets if c stays a source (declared heuristic)."""
+    src_a, src_b = sources(st, cfg)
+    wa, wb = (src_a - {c}) | set(), (src_b - {c}) | set()
+    wa = wa if wa else src_a
+    wb = wb if wb else src_b
+    total = 0.0
+    for z in g:
+        if z in st.combos:
+            continue
+        with_c = d_set(z, src_a | {c}) + d_set(z, src_b | {c})
+        without = d_set(z, wa) + d_set(z, wb)
+        total += max(0.0, without - with_c)
+    return total
 
 
 def candidates(st: State, cfg: Config, a, g, b):
@@ -84,30 +111,55 @@ def candidates(st: State, cfg: Config, a, g, b):
         if z not in st.combos:
             cost = d_set(z, src_a) + d_set(z, src_b)
             out.append((cost / cfg.v2, cost, z, "combine"))
-    out.sort(key=lambda c: (round(c[0], 12), round(c[1], 12), c[2]))
+    if cfg.max_payback is not None:
+        out = [c for c in out if c[0] <= cfg.max_payback + 1e-12]
+    if cfg.rule == "cheapest":
+        out.sort(key=lambda c: (round(c[1], 12), round(c[0], 12), c[2]))
+    else:
+        out.sort(key=lambda c: (round(c[0], 12), round(c[1], 12), c[2]))
     return out
 
 
 def run(cfg: Config) -> dict:
     a, g, b = geometry(cfg)
     st = State(held_a={(0, 1)}, held_b={(FIELD_W + cfg.gap + FIELD_W - 1, 1)})
+    if cfg.start_full:
+        st.held_a, st.held_b = set(a), set(b)
     events = []
     slack_series = []
+    kept_series = []
     for t in range(cfg.periods):
+        if cfg.retention == "decide":
+            for c in sorted(st.kept):
+                if source_saving(c, st, cfg, g) <= cfg.h_src * cfg.decide_horizon + 1e-12:
+                    st.kept.discard(c)
+                    st.released.add(c)
+                    events.append({"t": t, "kind": "release", "site": list(c), "cost": 0.0})
+        kept_series.append(len(st.kept))
         income = cfg.v1 * (len(st.held_a) + len(st.held_b)) + cfg.v2 * len(st.combos)
         upkeep = cfg.h1 * (len(st.held_a) + len(st.held_b)) + cfg.h2 * len(st.combos)
-        if cfg.reuse:
+        if cfg.retention == "decide":
+            upkeep += cfg.h_src * len(st.kept)
+        elif cfg.reuse:
             upkeep += cfg.h_src * len(st.combos)
         slack = income - upkeep
         slack_series.append(round(slack, 9))
+        if not cfg.storage:
+            st.fund = 0.0
         st.fund += cfg.beta * slack
         while True:
             cands = candidates(st, cfg, a, g, b)
             if not cands:
                 break
-            payback, cost, z, kind = cands[0]
-            if cost > st.fund + 1e-12:
-                break  # save for the best-payback step
+            if cfg.rule == "cheapest":
+                affordable = [c for c in cands if c[1] <= st.fund + 1e-12]
+                if not affordable:
+                    break
+                payback, cost, z, kind = affordable[0]
+            else:
+                payback, cost, z, kind = cands[0]
+                if cost > st.fund + 1e-12:
+                    break  # save for the best-payback step
             st.fund -= cost
             if kind == "step_A":
                 st.held_a.add(z)
@@ -115,16 +167,18 @@ def run(cfg: Config) -> dict:
                 st.held_b.add(z)
             else:
                 st.combos.add(z)
+                if cfg.retention == "decide" and source_saving(z, st, cfg, g) > cfg.h_src * cfg.decide_horizon + 1e-12:
+                    st.kept.add(z)
             events.append({"t": t, "kind": kind, "site": list(z), "cost": round(cost, 9)})
     return {"events": events, "slack": slack_series, "final_combos": len(st.combos),
-            "gap_sites": len(g)}
+            "gap_sites": len(g), "kept_series": kept_series, "kept_at_end": len(st.kept)}
 
 
 def summarize(cfg: Config, res: dict) -> dict:
-    ev = res["events"]
+    ev = [e for e in res["events"] if e["kind"] != "release"]
     steps = [e for e in ev if e["kind"] != "combine"]
     combos = [e for e in ev if e["kind"] == "combine"]
-    t_fields_full = max(e["t"] for e in steps) if steps else None
+    t_fields_full = max(e["t"] for e in steps) if steps else (0 if cfg.start_full else None)
     first = combos[0] if combos else None
     distance_between = cfg.gap + 1
     out = {
@@ -224,12 +278,62 @@ def main() -> None:
                          "ablated": {k: sa[k] for k in KEYS}})
     results["kept_vs_ablated"] = transfer
 
+    # Step 1 of DYNAMICS.md section 4: other spending rules.
+    rules = []
+    for name, kw in [
+        ("payback first, saves", dict()),
+        ("cheapest first, saves", dict(rule="cheapest")),
+        ("payback first, no storage", dict(storage=False)),
+        ("cheapest first, no storage", dict(rule="cheapest", storage=False)),
+        ("fields full at start, saves", dict(start_full=True)),
+        ("fields full at start, no storage", dict(start_full=True, storage=False)),
+        ("fields full at start, no storage, beta 1", dict(start_full=True, storage=False, beta=1.0)),
+        ("payback first, saves, horizon 5", dict(max_payback=5.0)),
+        ("payback first, saves, horizon 10", dict(max_payback=10.0)),
+    ]:
+        row = {"rule": name}
+        for gap in [2, 6, 12]:
+            sm = summarize(Config(gap=gap, **kw), run(Config(gap=gap, **kw)))
+            row[f"D={gap + 1}"] = {k: sm[k] for k in ["fields_full_at", "first_combination_at", "first_combination_cost", "gap_full_at", "combos_by_end", "total_spent"]}
+        rules.append(row)
+    results["spending_rules"] = rules
+
+    # Step 2: the process decides online which combined sites to keep as sources.
+    decide = []
+    for h_src in [0.0, 0.05, 0.5, 1.5]:
+        cfg = Config(h_src=h_src, retention="decide")
+        res_d = run(cfg)
+        sm = summarize(cfg, res_d)
+        fixed_kept = summarize(Config(h_src=h_src), run(Config(h_src=h_src)))
+        fixed_abl = summarize(Config(h_src=h_src, reuse=False), run(Config(h_src=h_src, reuse=False)))
+        decide.append({"h_src": h_src,
+                       "decide": {"gap_full_at": sm["gap_full_at"], "combos_by_end": sm["combos_by_end"],
+                                  "peak_kept_sources": max(res_d["kept_series"]), "kept_at_end": res_d["kept_at_end"],
+                                  "releases": sum(1 for e in res_d["events"] if e["kind"] == "release")},
+                       "fixed_kept_gap_full_at": fixed_kept["gap_full_at"],
+                       "fixed_ablated_gap_full_at": fixed_abl["gap_full_at"]})
+    results["decided_retention"] = decide
+
     snapshot = []
     for h_src in [0.0, 0.05, 0.5, 1.0]:
         snapshot.append(snapshot_transfer(6, h_src, horizon=20, gross=20.0))
     results["snapshot_transfer"] = snapshot
 
     # Regression checks on this run's outcomes (simulation results, not theorems).
+    by_rule = {r["rule"]: r for r in rules}
+    for key in ["D=3", "D=7", "D=13"]:
+        require(by_rule["payback first, saves"][key]["combos_by_end"] > 0, "with storage every distance is bridged")
+        require(by_rule["cheapest first, saves"][key]["combos_by_end"] > 0, "cheapest-first with storage also bridges")
+        require(by_rule["payback first, no storage"][key]["total_spent"] == 0, "from one seed, nothing grows without storage here")
+        require(by_rule["fields full at start, saves"][key]["combos_by_end"] > 0, "full fields with storage bridge every distance")
+        require(by_rule["fields full at start, no storage"][key]["combos_by_end"] == 0, "full fields without storage never leap here")
+    require(by_rule["fields full at start, no storage, beta 1"]["D=3"]["combos_by_end"] > 0, "enough per-period slack leaps without storage")
+    require(by_rule["fields full at start, no storage, beta 1"]["D=13"]["combos_by_end"] == 0, "but not across a wide gap")
+    require(by_rule["payback first, saves, horizon 5"]["D=7"]["combos_by_end"] == 0, "a short horizon blocks the leap")
+    for r in decide:
+        require(r["decide"]["gap_full_at"] is not None and r["decide"]["kept_at_end"] == 0, "decided retention fills the gap and ends with no sources")
+        best_fixed = min(x for x in [r["fixed_kept_gap_full_at"], r["fixed_ablated_gap_full_at"]] if x is not None)
+        require(r["decide"]["gap_full_at"] <= best_fixed + 2, "decided retention should be about as good as the better fixed choice")
     for r in by_gap:
         require(r["first_combination_cost"] >= r["distance_between_fields"] - 1e-9, "leap bound")
     later = [r for r in by_gap if r["wait_after_fields_full"] is not None and r["wait_after_fields_full"] >= 0]

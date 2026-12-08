@@ -28,7 +28,9 @@ prices as lower bounds remains possible.
 - [DYNAMICS.md](DYNAMICS.md): task 6. The derived costs in a small vortex loop:
   cheap steps, a saved-up leap, a burst; waits grow with distance between
   fields; keeping the bridge passes the transfer test at low upkeep and fails
-  at high upkeep. The pattern depends on the spending rule.
+  at high upkeep. The leap needs stored slack and a long enough horizon, not a
+  particular buying order; an online retention rule keeps sources only while
+  they have reuse ahead.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
