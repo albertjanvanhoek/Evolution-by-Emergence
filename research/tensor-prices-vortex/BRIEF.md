@@ -1,0 +1,81 @@
+# Mathematical brief: can tensor prices supply the costs of the vortex model?
+
+**For:** a mathematician or mathematical modeller, human or AI, with some background in tensors, convex geometry or complexity theory.
+
+**Status: a brief only. Nothing is built or claimed.** The link between the two pieces of mathematics below is a hypothesis. It may fail, and a clear "no, and here is why" is a useful result.
+
+**Cost.** The author is cost-conscious. Tasks 1 to 4 are pen-and-paper work plus small scripts. Ask him before running anything large (task 5 or beyond).
+
+## 1. The two pieces
+
+### 1a. The vortex model in this repository
+
+Read [research/network-vortex-theory/README.md](../network-vortex-theory/README.md) first, then sections 1 to 11 of [WORKING_THEORY.md](../network-vortex-theory/WORKING_THEORY.md) and the [theorem notes](../network-vortex-theory/theorem-notes/README.md).
+
+In short, its centre is: **retained organization becomes causal structure for future change.** The objects you need:
+
+- **Organization** as a hypergraph \(G=(V,E,\theta)\). This is a compression of relational organization, not a claim that reality is a graph.
+- **Accessibility** \(\mathcal A_T(S\mid G,R,\Gamma,q,B)\): what can be reached within horizon \(T\) given the organization \(G\), what is retained \(R\), the context \(\Gamma\) and a budget \(B\). Costed reachability is one special case: \(K_G(H;c)=\inf_{\pi:G\leadsto H}\mathbb E[\ell_c(\pi)]\).
+- **Keeping and using are separate costs:** \(M(R)\), the upkeep of what is retained, and \(K_R(Y)\), the cost of later building or using \(Y\).
+- **Paid transfer:** retaining \(X\) costs \(\mu_R(X)=M(R^+)-M(R^-)\), and counts only if it raises accessibility of some unvisited organization \(Y\) despite that cost.
+- **Repetition threshold:** a scaffold used \(n\) times, with inline cost \(c\), reference cost \(r\) and retention burden \(h\), pays for itself iff \((n-1)c>nr+h\).
+- **The vortex loop:** income \(I_t\), maintenance cost \(C_t\), slack \(L_t=I_t-C_t\); a fraction of slack funds exploration, and the reorganization rate is predicted not to fall as slack grows.
+
+**The gap this brief is about:** the costs \(c\), \(r\), \(h\), \(M\), \(\ell_c\) and \(C_t\) are free parameters. Nothing in the repository derives them from the structure of the organization itself.
+
+### 1b. Euclidean tensor prices
+
+The source is **OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*, preprint, 24 November 2026**, in the public repository `github.com/openai/math`, folder `preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026` (read at commit `231fff3d`). What follows was checked in its README, abstract and introduction only:
+
+- It builds on **Strassen's asymptotic spectrum of tensors**. A *spectral point* \(F\) assigns a non-negative number to each tensor on a fixed set of sites. It cannot increase under a linear map at each site (a *restriction*), it multiplies under tensor products, it adds under direct sums, and \(F(0)=0\), \(F(1)=1\). A *price* is a positive multiple of \(\log_2 F\).
+- **Theorem 1.1:** for tensors whose indices are placed at points of a real Hilbert space, there is a compatible price \(H\) such that a binary wire between \(u\) and \(v\) costs \(\|u-v\|\), and one \(q\)-valued label shared by a finite set of sites \(S\) costs \(W(S)\log_2 q\), where \(W(S)\) is the mean width of the convex hull of \(S\), normalized so a segment gets its length. For a triangle this is half the perimeter. The paper says this shared-label value is forced: every compatible system gives it.
+- One shared bit on a triangle costs half the perimeter; three independent bits, one per edge, cost the full perimeter.
+- Adding a copy of a shared label at a new site \(z\) raises the price by at most \((W(S\cup\{z\})-W(S))\log_2 q\). So a copy inside the convex hull, for example on a segment between existing copies, costs nothing extra.
+- Contracting wires gives a tensor whose price is at most the sum of their prices. The companion papers use this to compare a tensor with the networks that produce it, giving lower bounds for arithmetic circuits (the matrix multiplication exponent 9/4) and a bound on sunflower-free set families.
+- The price depends on the placement only through distances, and scales linearly with them.
+- **Status:** a preprint. No peer review is known to us. Its README says the Lean development covers a restricted case (a convex Euclidean chart with jointly convex diagonal prices). Read the paper itself before relying on any detail; this brief may have the nuances wrong.
+- **Earlier work it overlaps with:** mean width as a "diversity", a value on every finite set of points instead of just pairs (Bryant and Tupper, *Diversities and the geometry of hypergraphs*, DMTCS 16:2, 2014).
+
+## 2. The hypotheses
+
+Each is a guess, to be confirmed, sharpened or refuted.
+
+- **H1. Costs from geometry.** Put the parts of an organization (agents, components) at sites in a space, where distance stands for how different they are. Represent an organization as a placed tensor. Its price is then a lower bound on what any network that produces it must spend. That could replace some free cost parameters in 1a with derived ones.
+- **H2. A commons is a shared label.** A hyperedge of \(G\) in which many parts share one piece of organization is \(\Delta_S\), priced \(W(S)\). A set of pairwise links is a product of wires, priced by total length. The vortex model treats both as edges. The prices tell them apart.
+- **H3. Reuse is nearly free inside the hull.** The repetition threshold \((n-1)c>nr+h\) asks when a shared scaffold pays. If the reference cost \(r\) of a new user is the price increase of adding a copy of the label at its site, then \(r=0\) inside the hull and is bounded by the change in mean width outside it. This might derive when hierarchy pays from the placement of the users.
+- **H4. Monotones as ratchets.** Restrictions cannot raise a price. If free reorganizations are restrictions, organization with a higher price can only be reached by paid steps. That would make "paid retention" a statement about monotones, the way resource theories in physics work.
+- **H5. A new layer changes an exponent.** The headline result is a scaling exponent (how cost grows as size doubles). A new layer of organization in the vortex might show up as a change in such an exponent, not only as a lower cost.
+
+## 3. Tasks
+
+Do them in order. Stop and report after any task whose answer is "no".
+
+1. **Translation table.** For every object in 1a, give its counterpart in 1b, or write "no counterpart" and why. Be explicit about what a site, a placement, a label, a restriction and a contraction would mean in an organization. Name the choices that are arbitrary.
+2. **A minimal model.** A handful of sites in \(\mathbb R^2\) or \(\mathbb R^3\). Organizations built from wires and shared labels only, where the theorem gives exact prices. Compute prices for: all pairwise links; one shared label; mixtures. Say which results are exact and which are only bounds.
+3. **The repetition threshold, priced.** Restate \((n-1)c>nr+h\) with \(c\), \(r\), \(h\) replaced by prices where possible (H3). Prove or refute a clean version. Give a witness: a concrete placement where the hypotheses hold and the conclusion is non-trivial.
+4. **The price of diversity.** Sharing costs more when the sites are spread out. Spread out sites may also catch more errors. Add a declared, simple benefit model (for example, independent errors detected), and ask whether an optimal spread exists. The benefit model is an assumption; say so.
+5. **Dynamics, only if 1 to 4 work and the author agrees.** The prices give a landscape and bounds, not motion. Propose the smallest dynamic on that landscape that reproduces the vortex loop: slack \(L_t\) pays for steps that raise price. Ask whether retained organization lowers the price of later steps (paid transfer), and whether stable configurations with occasional jumps appear.
+6. **Optional Lean.** Small finite results only, in core Lean without Mathlib, following the conventions in [CLAUDE.md](../../CLAUDE.md).
+
+## 4. What would count against the link
+
+- The vortex needs actual costs, and prices only give lower bounds that are far from them.
+- Every non-trivial step of the translation needs an arbitrary choice, such as where to put the sites.
+- Zero marginal cost inside the hull makes everything collapse to one shared label, so no trade-off is left unless it is put in by hand.
+- The free reorganizations of an organization are not restrictions, so H4 does not apply.
+- The asymptotic spectrum literature already contains the result, applied to networks of agents. Then cite it and say so.
+
+## 5. What to deliver
+
+In this folder:
+- `TRANSLATION.md`: the table from task 1;
+- `NOTE.md`: results of tasks 2 to 4, with each result's limits in the same sentence as the result;
+- scripts with fixed seeds, if any;
+- a section "Where I'm unsure or disagree".
+
+## 6. Guardrails
+
+- **Check before claiming.** Every statement about the paper must be checked in the paper. Every claim of novelty needs a literature check first, starting with work on the asymptotic spectrum of tensors and on diversities.
+- **Keep the vortex's own guardrail.** A formalization has drifted if it cannot tell apart ordinary state dependence, paid retained causal structure, and positive transfer to later novelty (see the end of the vortex README).
+- **Analogy is not result.** A matching word ("cost", "network", "share") is not a matching object. Say which matches are formal and which are only suggestive.
+- **Write plainly.** Short sentences. Define every symbol.
