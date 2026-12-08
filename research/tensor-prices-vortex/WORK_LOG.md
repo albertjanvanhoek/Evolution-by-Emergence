@@ -203,6 +203,20 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   horizon; with stored slack the direct leap reaches A+B sooner, but the
   stepping-stone world earns more by periods 20 and 40.
 
+### 2026-12-08 — crossing and lock-in in motion
+
+- The author: "PLease continue".
+- New script `simulate_lockin.py`: CROSSING.md's accounting per site inside the
+  bridge loop; only crossed A sites can serve as A's side of a bridge. Output
+  `results/lockin.json`, in CI.
+- A first run had a bug: ties gained to B were not reduced by the shared-method
+  share, so sites crossed before any evidence, to gain ties. Fixed before any
+  result was recorded.
+- Findings in DYNAMICS.md section 8: too little shared method gives full
+  lock-in and no bridging; enough gives crossing within two periods; late facts
+  leave holdouts and cost value; externalized loss can block crossing; seeing
+  others cross makes 3 to 4 more sites cross than frozen ties.
+
 ## Continuation instructions
 
 1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.

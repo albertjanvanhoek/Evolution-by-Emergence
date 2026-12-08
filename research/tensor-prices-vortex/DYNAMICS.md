@@ -145,11 +145,44 @@ So a stepping stone does not avoid the leap; it splits it into steps that can ea
 
 **Limits.** The stepping-stone field is placed exactly in the middle; its own combinations are given the same value as A+B; both choices favour it. Field C's existence is assumed, not explained: the model does not say where stepping stones come from.
 
-## 8. Next steps, all proposals
+## 8. Crossing and lock-in in motion
 
-1. **Bring in crossing.** Make the labels exclusive in part of the world, with ties that have value, and see whether lock-in appears as a stall the way the high-upkeep case stalls here.
-2. **Make the look-ahead endogenous.** In section 5 the decision horizon is fixed. Let it depend on slack, and see whether a poorer process keeps fewer sources and so slows itself down.
+This joins the two halves of the work: how knowledge grows (bridges) and why it sometimes does not (crossing).
+
+**Setup** ([scripts/simulate_lockin.py](scripts/simulate_lockin.py), output in [results/lockin.json](results/lockin.json)).
+- Field A believes p, field B believes not-p, and the two exclude each other. From period t_fact on, p is shown false.
+- Each period, every A site still holding p uses the accounting of CROSSING.md: a tie within A is worth 1, a tie to a site in B 0.1, a share m of ties runs through a shared way of checking claims and survives crossing, being wrong costs 4 per period of which a share e falls on others, and what rests on p grows by 0.2 per period held.
+- Acquiring not-p costs the distance to the nearest site that already holds it (BRIDGE.md), so crossing can spread from site to site.
+- Each site has its own horizon, from 2 to 24 periods (sites nearer B look further ahead; a declared choice).
+- Bridging into the gap works as in section 2, but only crossed A sites can serve as A's side of a combination. So until some A site crosses, nothing can be bridged.
+
+**Results:**
+
+| Varied | Setting | A sites that cross (of 12) | Gap combinations (of 18) | Value from combinations |
+|---|---|---:|---:|---:|
+| Shared method m | 0, 0.5 or 0.8 | 0 | 0 | 0 |
+| Shared method m | 0.95 | 12 | 18 | 2013 |
+| Fact appears at (m = 0.95) | 0 / 10 / 20 / 40 / 80 | 12 / 12 / 11 / 11 / 9 | 18 each | 2013 / 1945 / 1782 / 1422 / 702 |
+| Share of loss on others e (m = 0.8) | 0 | 12 | 18 | 2013 |
+| Share of loss on others e (m = 0.8) | 0.5 or 0.9 | 0 | 0 | 0 |
+| Others' crossing seen (m = 0.95), fact at 0 / 20 / 40 | yes | 12 / 11 / 11 | | |
+| Others' crossing seen (m = 0.95), fact at 0 / 20 / 40 | no, ties frozen | 9 / 8 / 7 | | |
+
+What this shows, in this model:
+- **Lock-in blocks growth, not just belief.** With too little shared method, no A site ever crosses, even when the fact is known from the start, and the whole gap stays unbuilt. In section 6, a high-upkeep chain stalled after the first bridge. Here the process stalls before the first bridge, for a different reason: the ties that run through the wrong belief.
+- **A shared way of checking claims unlocks it.** Between m = 0.8 and m = 0.95 the outcome flips from nobody crossing to everybody crossing within two periods. The evidence is the same in both cases.
+- **Late facts leave holdouts.** The longer p has been held before it is shown false, the more sites never cross (0, then 1, then 3 of 12), because what rests on p has grown. That is CROSSING.md's hysteresis in motion. The value lost grows faster: mostly from the delay, partly from holdouts.
+- **Pushing the cost of being wrong onto others can block everything.** With the same shared method (m = 0.8), sites cross when they carry the whole loss and none cross when half falls on others.
+- **Crossing spreads.** When sites see others cross, ties gained rise, ties lost fall and acquiring the new label gets closer; 3 or 4 more sites cross than when each site's tie accounting stays frozen. This is a tipping cascade, the crossing counterpart of section 6's bridges paying for bridges.
+
+**Limits.** Every value is chosen, and the sharp flip between m = 0.8 and 0.95 depends on them. Sites only cross towards not-p, never back. B does not respond to A, and A as a group does not punish or welcome crossers beyond the tie accounting. Horizons are fixed and tied to position by choice. No real group, issue or person is modelled.
+
+## 9. Next steps, all proposals
+
+1. **Make the look-ahead endogenous.** In sections 5 and 8 horizons are fixed. Let it depend on slack, and see whether a poorer process keeps fewer sources and so slows itself down.
+2. **Let B and the group respond.** In section 8 only A's sites decide. Let B welcome or ignore crossers, and let A raise or lower the price of leaving, and see when the cascade still tips.
+3. **A synthesis note.** Map what is now derived, what is declared and what is only simulated onto the vortex spine of the network-vortex README, so the next step is chosen from the whole picture.
 
 ## Where I'm unsure or disagree
 
-Section 4 answers the strongest objection partly, section 6 shows the same three conditions decide whether bridges can pay for bridges, and section 7 shows why stepping stones matter most where those conditions fail. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.
+Section 4 answers the strongest objection partly, section 6 shows the same three conditions decide whether bridges can pay for bridges, section 7 shows why stepping stones matter most where those conditions fail, and section 8 shows lock-in stopping growth before the first bridge. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.

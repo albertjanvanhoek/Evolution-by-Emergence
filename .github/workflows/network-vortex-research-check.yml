@@ -40,3 +40,5 @@ jobs:
         run: python research/tensor-prices-vortex/scripts/simulate_cascade.py
       - name: Check the stepping-stone simulation
         run: python research/tensor-prices-vortex/scripts/simulate_stepping_stone.py
+      - name: Check the lock-in simulation
+        run: python research/tensor-prices-vortex/scripts/simulate_lockin.py
