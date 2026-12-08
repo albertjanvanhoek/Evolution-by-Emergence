@@ -217,6 +217,14 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   leave holdouts and cost value; externalized loss can block crossing; seeing
   others cross makes 3 to 4 more sites cross than frozen ties.
 
+### 2026-12-08 — synthesis
+
+- The author: "So what does this mean? Lets do the synthesis".
+- Added SYNTHESIS.md: today's results mapped onto the vortex spine with their
+  status, five plain-language conclusions, what changed, what is not shown,
+  and next steps in order (outside reader, literature audit, data test if
+  approved, model gaps, Lean last). No new result.
+
 ## Continuation instructions
 
 1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.

@@ -37,6 +37,9 @@ prices as lower bounds remains possible.
   steps that can each be afforded and that each earn. Section 8: crossing in
   motion; without enough shared method, lock-in stops growth before the first
   bridge; late facts leave holdouts; crossing spreads once some cross.
+- [SYNTHESIS.md](SYNTHESIS.md): what all of this adds to the vortex, link by
+  link, with the status of each claim (proved, assumed, simulated, pilot, open)
+  and the next steps in order.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
