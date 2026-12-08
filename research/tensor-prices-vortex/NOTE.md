@@ -233,7 +233,7 @@ is. Tasks 4–7 of the updated brief stop here, following its negative-result ru
 | H2: commons as shared label | The algebraic distinction from independent pairwise indices is exact. The commons interpretation remains an application assumption. |
 | H3: nearly free reuse inside the hull | True for the price increment. False as a general claim of zero operational reference cost under restrictions, by the midpoint witness. |
 | H4: monotones as ratchets | Nonincrease under restrictions is a necessary obstruction. Equal price can hide an impossible transition; usefulness, maintenance and cumulative retention do not follow. |
-| H6: small steps and leaps (added to the brief after this execution) | Not tested. The brief now states it as a claim about actual costs: after a bridge, each step into the space between two fields costs less than it would have without it. This note's midpoint witness is why it can no longer rest on price increments alone. |
+| H6: small steps and leaps (added to the brief after this execution) | Not testable with price increments, by the midpoint witness. Tested afterwards as task 5 with actual costs in a declared wire-buying model: see [BRIDGE.md](BRIDGE.md). |
 | H5: new layer changes an exponent | Not tested. A fixed tensor under spatial dilation has linear price scaling; an exponent for a family of changing tasks is a different object. No inference from the companion paper's headline is made. |
 
 Task 4 has **no result**, positive or negative. A trade-off between spread and

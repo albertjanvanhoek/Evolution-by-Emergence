@@ -11,8 +11,10 @@ version marks H3 as failing in the minimal model, citing this result, adds H6
 and a new task 5 (the bridge and the gap), and renumbers the old tasks 5 and 6
 as 6 and 7.
 
-**Current outcome: task 3 is a negative gate, with a proof and a paid witness.**
-Tasks 4–7 of the updated brief are deferred as instructed by the brief. The completed documents and
+**Current outcome: task 3 is a negative gate, with a proof and a paid witness.
+Task 5 (H6, the bridge and the gap) is done at the author's request, in a
+declared wire-buying model: [BRIDGE.md](BRIDGE.md).** Tasks 4, 6 and 7 remain
+deferred. The completed documents and
 checks are listed below. Resume by reviewing the operational model, not by
 assuming that zero price increment establishes free copying.
 
@@ -29,8 +31,9 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
 | 2. Minimal model | Complete | Exact wire/diagonal/product scores and contraction bounds in [NOTE.md](NOTE.md). |
 | 3. Repetition threshold | Negative gate reached | Interior copying can have zero price increment but positive operational cost. Stop as directed by the brief. |
 | 4. Diversity benefit | Deferred by task 3 gate | No benefit model fitted or result claimed. |
-| 5. Dynamics | Not started | Requires successful gates and separate approval before an expensive run. |
-| 6. Optional Lean | Not started | Only for a useful small result after the mathematics is settled. |
+| 5. The bridge and the gap (H6) | Done in a declared model, at the author's request | [BRIDGE.md](BRIDGE.md): combining two fields at one site costs d(z,H_A)+d(z,H_B), so the first combination costs at least the distance between fields by any route, and later ones near a kept bridge at most 2\|z−c\|. Data test not run. |
+| 6. Dynamics | Not started | Requires the author's approval before an expensive run. |
+| 7. Optional Lean | Not started | Only for a useful small result after the mathematics is settled. |
 
 ## Checkpoints
 
@@ -98,6 +101,26 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
 - No optional Lean module: the threshold identity already exists, and no Lean
   toolchain is installed here. The finite obstruction is proved in the note and
   checked with exact rational arithmetic; it is not labelled machine-proved.
+
+### 2026-12-08 — task 5 (the bridge and the gap)
+
+- The author asked: "please do step 5".
+- Model: NOTE.md's wire-buying model extended to two labels, one per field.
+- Result: the theorem K = d(z,H_A) + d(z,H_B), proved by flattening ranks across
+  cuts plus max-flow min-cut, with a constructive upper bound. Consequences: the
+  first combination costs at least the distance between fields by any route;
+  later ones near a kept bridge cost at most twice their distance to it;
+  keeping the bridge pays when (n−1)(D−2ρ) > h, the repetition threshold with
+  derived c and r and a declared h.
+- Checks: `python research/tensor-prices-vortex/scripts/check_bridge.py` passes
+  (exact ranks on all 15 cuts at five sites, exact construction of the target,
+  brute-force minimum cost on five configurations, leap and reuse numbers,
+  prices as lower bounds). Output saved in `results/bridge_checks.json`; the
+  script fails if a later run differs from it. Added to the research CI.
+- A first run failed on a slip in the test route (one step missing); the route
+  was fixed, not the model.
+- Not done: the data test of section 5 of BRIDGE.md (needs the author's go),
+  dynamics (task 6), q > 2, a third field between the two.
 
 ## Continuation instructions
 

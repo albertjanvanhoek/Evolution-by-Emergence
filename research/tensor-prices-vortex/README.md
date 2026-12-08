@@ -1,6 +1,7 @@
 # Tensor prices and the vortex model
 
-**Status: partial execution; stopped at task 3's negative gate (8 December 2026).**
+**Status: partial execution (8 December 2026). Task 3 is a negative gate; task 5
+(the bridge and the gap) is done in a declared cost model.**
 
 The vortex model treats its costs as free parameters. A new preprint assigns
 geometric prices to placed tensors. The restricted examples here have exact
@@ -15,15 +16,21 @@ prices as lower bounds remains possible.
   and arbitrary modelling choice.
 - [NOTE.md](NOTE.md): exact toy prices, the rank counterexample, a paid witness,
   the limits of the repetition threshold and the stop decision.
+- [BRIDGE.md](BRIDGE.md): task 5. In a wire-buying model, the first site that
+  combines two fields costs at least the distance between them by any route;
+  after it, nearby combinations are cheap. Prices are only lower bounds.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
-- [Check script](scripts/check_tensor_prices.py) and [saved output](results/checks.json).
+- Check scripts and saved output: [check_tensor_prices.py](scripts/check_tensor_prices.py)
+  ([output](results/checks.json)) and [check_bridge.py](scripts/check_bridge.py)
+  ([output](results/bridge_checks.json)).
 
 From the repository root:
 
 ```bash
 python research/tensor-prices-vortex/scripts/check_tensor_prices.py
+python research/tensor-prices-vortex/scripts/check_bridge.py
 ```
 
 No dynamics or diversity-benefit model has been run. No Lean result is added.
