@@ -160,6 +160,10 @@
       }
     }
   },
+  "leaving_is_free": {
+    "leaving_costs_wires": 0,
+    "others_still_share_label": true
+  },
   "tensor_witness": {
     "constructed_target_exactly": true,
     "cut_demands_with_z_inside": {

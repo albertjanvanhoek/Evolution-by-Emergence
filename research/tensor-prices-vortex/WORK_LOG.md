@@ -34,6 +34,7 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
 | 5. The bridge and the gap (H6) | Done in a declared model, at the author's request | [BRIDGE.md](BRIDGE.md): combining two fields at one site costs d(z,H_A)+d(z,H_B), so the first combination costs at least the distance between fields by any route, and later ones near a kept bridge at most 2\|z−c\|. Data test not run. |
 | 6. Dynamics | Not started | Requires the author's approval before an expensive run. |
 | 7. Optional Lean | Not started | Only for a useful small result after the mathematics is settled. |
+| 8. The price of crossing (H7) | Not started; brief written | Added at the author's request. BRIDGE.md section 7: leaving a label is free in the current model, so a price of crossing must come from lost ties and dependent structure, which the model does not yet have. |
 
 ## Checkpoints
 
@@ -121,6 +122,17 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   was fixed, not the model.
 - Not done: the data test of section 5 of BRIDGE.md (needs the author's go),
   dynamics (task 6), q > 2, a third field between the two.
+
+### 2026-12-08 — the price of crossing (H7, task 8)
+
+- The author asked why crossing has a price, since some people deny facts, and
+  then: "Yes add this".
+- Added BRIDGE.md section 7, a check `leaving_is_free` (results file
+  regenerated deliberately), H7 and task 8 in BRIEF.md, and a D62 entry.
+- Finding: in the current wire model, leaving a label costs nothing, so denial
+  cannot come from the cost of acquiring a fact. Task 8 adds exclusive labels,
+  a declared value of ties, dependent structure and a horizon.
+- Not done: task 8 itself.
 
 ## Continuation instructions
 

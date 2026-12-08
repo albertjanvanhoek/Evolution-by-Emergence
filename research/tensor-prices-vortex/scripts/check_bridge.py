@@ -184,11 +184,25 @@ def leap_and_steps() -> dict:
     }
 
 
+# 4. Leaving a label costs nothing in this model.
+
+def leaving_is_free() -> dict:
+    a1, a2, s = range(3)
+    member = diagonal(3, (a1, a2, s), 2)
+    left = local_map(member, s, [[1, 1]])  # sum over s's value: s drops out
+    rest = diagonal(3, (a1, a2), 2)
+    require(left.dims == rest.dims and left.entries == rest.entries,
+            "after s leaves, the others must still share the label, at no wire cost")
+    require(rank(flatten(left, (s,))) == 1, "s must hold nothing correlated after leaving")
+    return {"leaving_costs_wires": 0, "others_still_share_label": True}
+
+
 def main() -> None:
     result = {
         "tensor_witness": tensor_witness(),
         "combinatorial_minimum": combinatorial_checks(),
         "leap_and_steps": leap_and_steps(),
+        "leaving_is_free": leaving_is_free(),
     }
     out = Path(__file__).resolve().parent.parent / "results" / "bridge_checks.json"
     text = json.dumps(result, indent=2, sort_keys=True) + "\n"

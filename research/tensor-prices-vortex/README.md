@@ -19,6 +19,9 @@ prices as lower bounds remains possible.
 - [BRIDGE.md](BRIDGE.md): task 5. In a wire-buying model, the first site that
   combines two fields costs at least the distance between them by any route;
   after it, nearby combinations are cheap. Prices are only lower bounds.
+  Section 7: in this model leaving a belief costs nothing, so a price of
+  crossing (and denial) must come from lost ties; task 8 of the brief asks
+  for that.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
