@@ -34,3 +34,5 @@ jobs:
         run: python research/tensor-prices-vortex/scripts/check_bridge.py
       - name: Check the price of crossing (task 8)
         run: python research/tensor-prices-vortex/scripts/check_crossing.py
+      - name: Check the dynamic vortex simulation (task 6)
+        run: python research/tensor-prices-vortex/scripts/simulate_vortex.py

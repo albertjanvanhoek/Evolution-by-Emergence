@@ -14,8 +14,9 @@ as 6 and 7.
 **Current outcome: task 3 is a negative gate, with a proof and a paid witness.
 Task 5 (H6, the bridge and the gap) is done at the author's request, in a
 declared wire-buying model: [BRIDGE.md](BRIDGE.md). Task 8 (H7, the price of
-crossing) is done in a declared accounting model: [CROSSING.md](CROSSING.md).**
-Tasks 4, 6 and 7 remain deferred. The completed documents and
+crossing) is done in a declared accounting model: [CROSSING.md](CROSSING.md).
+Task 6 (dynamics) is done as a small deterministic simulation: [DYNAMICS.md](DYNAMICS.md).**
+Tasks 4 and 7 remain deferred. The completed documents and
 checks are listed below. Resume by reviewing the operational model, not by
 assuming that zero price increment establishes free copying.
 
@@ -33,7 +34,7 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
 | 3. Repetition threshold | Negative gate reached | Interior copying can have zero price increment but positive operational cost. Stop as directed by the brief. |
 | 4. Diversity benefit | Deferred by task 3 gate | No benefit model fitted or result claimed. |
 | 5. The bridge and the gap (H6) | Done in a declared model, at the author's request | [BRIDGE.md](BRIDGE.md): combining two fields at one site costs d(z,H_A)+d(z,H_B), so the first combination costs at least the distance between fields by any route, and later ones near a kept bridge at most 2\|z−c\|. Data test not run. |
-| 6. Dynamics | Not started | Requires the author's approval before an expensive run. |
+| 6. Dynamics | Done as a small deterministic simulation, at the author's request | [DYNAMICS.md](DYNAMICS.md): the derived costs in a vortex loop give punctuated growth, waits that grow with distance between fields, shorter waits with more slack, and a transfer test that passes at low upkeep and fails at high upkeep. The pattern depends on the spending rule (payback first, else save). |
 | 7. Optional Lean | Not started | Only for a useful small result after the mathematics is settled. |
 | 8. The price of crossing (H7) | Done in a declared accounting model | [CROSSING.md](CROSSING.md): if lost ties are worth more per period than the part of being wrong a person carries, not crossing is cheaper for them at every horizon and any evidence strength; ties through a shared method survive crossing; the window for crossing closes as dependent structure grows; externalized cost can flip the choice. Data test not run. |
 
@@ -146,6 +147,21 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   fractions; P3 on 26,400 combinations); output saved in
   `results/crossing_checks.json`. Added to the research CI.
 - Not done: group responses, dynamics, data.
+
+### 2026-12-08 — task 6 (dynamics)
+
+- The author chose "Task 6: dynamic vortex" when asked how to continue.
+- Read the existing plan in `research/network-vortex-theory/simulations/README.md`
+  first and followed it: kept against ablated at the same gross budget, held-out
+  unvisited targets, upkeep counted, failure cases kept.
+- First parameter choice gave fields so rich that the leap was never saved
+  for; values were lowered (v1 0.2, v2 1, upkeep 0.02) so that per-period slack
+  is comparable to the leap. Both choices are declared in DYNAMICS.md.
+- Checks: `python research/tensor-prices-vortex/scripts/simulate_vortex.py`
+  (regression checks on outcomes; fails if output differs from
+  `results/vortex_dynamics.json`; rerun with `--write` to regenerate). In CI.
+- Not done: endogenous retention, other spending rules, a third field, crossing
+  in the motion (DYNAMICS.md section 4).
 
 ## Continuation instructions
 
