@@ -105,3 +105,14 @@ All proposals. None started.
 - **The mapping and section 5 are one assistant's reading.** Working agreement 7: models of the same family tend to share conclusions. A reader from outside should look.
 - **No new formal result.** The theorems cited are existing ones, and each holds in its own simple model. The data processing point is cited from memory.
 - **No literature audit yet.**
+
+## 9. Where this meets the tensor-prices work (PR #167)
+
+The author: "Yes - the two have to come together somewhere. So please assure it does." The work in [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167) (`research/tensor-prices-vortex/`) models edges directly: shared labels carried by wires that cost their length. Three links, each scoped to its own model:
+
+1. **Section 5's point has a checked counterpart there.** NOTE.md in #167 proves that local operations at the sites cannot raise a flattening rank, so a new copy of a shared label needs a new wire: a new resource from outside. That is the tensor form of "a node that only relays cannot add information; to improve what passes through it, it has to bring something new". It is a proof in that model, not a check of the data processing inequality itself, which still needs its source.
+2. **The outward virtues get a price.** In #167's wire model, targeting (opening a link to someone who needs it) costs the distance to them (BRIDGE.md, lemma). Targeting across fields is a bridge: the first combination of two fields costs at least the distance between them by any route. Amplifying is spreading one shared label to many sites, which is also why they share its errors (section 6 here). The proof in BRIDGE.md needs two routes that share no wire: redundancy in this note's second sense, independent routes.
+3. **Informing has a limit.** CROSSING.md in #167 finds, in a declared accounting model, that when the ties a person would lose by accepting a fact outweigh the part of being wrong they carry, stronger evidence does not change their choice. Past that point, informing better (explaining, amplifying, repeating) does not help. What helps is a shared way of checking claims, so ties survive the change. That is close to Hygiene and creed line 9. And section 6's remark that repeating a false message makes it more firmly held matches the hysteresis result there (P4).
+
+These are links in words between two models. Neither PR tests them together. Once both are merged, the link above can become a relative one.
+
