@@ -95,7 +95,31 @@ So, in this model:
 - **Retention is temporary and local.** The process never keeps more than three sources at once. Each is released once the sites near it are built, and none is kept at the end. A source that has no more reuse ahead is not worth its upkeep: the "single-use scaffolds should fail" item of the vortex simulation plan.
 - **The decision rule is a heuristic.** It adds up savings per target and ignores that targets also become sources for each other, and the look-ahead of 10 periods is chosen.
 
-## 6. Next steps, all proposals
+## 6. Can bridges pay for bridges?
+
+The author asked whether a bridge can be paid for by the slack that an earlier bridge generates, and so on in a chain. A bridge earns nothing itself; it makes the combinations in its gap cheap, and those earn income. So the chain is: bridge, cheap combinations, more income, more slack, savings, next bridge.
+
+**Setup** ([scripts/simulate_cascade.py](scripts/simulate_cascade.py), output in [results/cascade.json](results/cascade.json)). Six fields in a row with five gaps between them. To isolate the chain, the fields earn nothing: only combinations in the gaps earn (v₂ = 1 per period, upkeep 0.07). A starting fund pays the first bridge only. Every later bridge must be paid from slack that earlier bridges made possible. Same spending rule as before: best payback first, otherwise save.
+
+| Case | Bridges made | Leap costs | Waits between leaps |
+|---|---:|---|---|
+| Equal spacing (distance 7 each) | 5 of 5 | 7, 7, 7, 7, 7 | 18, 3, 2, 2 |
+| Doubling spacing | 5 of 5 | 3, 5, 9, 17, 33 | 13, 6, 4, 5 |
+| Spacing growing faster than doubling | 5 of 5 | 3, 4, 7, 19, 73 | 13, 4, 5, 7 |
+| Doubling spacing, value capped at 3 per gap | 5 of 5 | 3, 5, 9, 17, 33 | 11, 5, 6, 7 |
+| High upkeep (each kept site costs as much as it earns) | 1 of 5 | 7 | none |
+| No slack invested (β = 0) | 1 of 5 | 7 | none |
+| Doubling spacing, steps must pay back within 20 periods | 4 of 5 | 3, 5, 9, 17 | 13, 6, 4 |
+
+**What this shows, in this model:**
+- **Yes, bridges can pay for bridges.** With positive net slack and savings, every gap is bridged, and from the second bridge on nothing else pays for them.
+- **Three regimes, as expected.** With equal spacing the waits shrink: the chain accelerates. With doubling spacing they level off. When distances grow faster than total income (spacing growing faster than doubling, or a fixed value per gap), the waits grow: the chain slows.
+- **Slowing is not stopping.** Opened regions keep earning and stored slack keeps growing, so the fund eventually reaches any bridge cost. In this model the chain stops only when net slack is zero or negative (high upkeep), when nothing is invested (β = 0), or when the horizon is shorter than a bridge's payback (the horizon of 20 periods stops it before the bridge of cost 33). These are the same three conditions as in section 4.
+- **A modelling choice that matters.** A wider gap here holds more combination sites, so a far bridge opens a bigger region. That is why doubling spacing still levels off. Capping the value per gap removes that effect, and then the chain slows.
+
+**What it does not show.** Whether real fields have regions that keep earning, or whether spacing grows like this, is not tested. And an accelerating chain of positive feedback is also the shape of capture: the model shows how fast it can grow, not whether that growth is healthy for the wider network (the repository's distributed regulation is meant to address that).
+
+## 7. Next steps, all proposals
 
 1. **A third field between the two.** Does a stepping stone change the forced leap, and when?
 2. **Bring in crossing.** Make the labels exclusive in part of the world, with ties that have value, and see whether lock-in appears as a stall the way the high-upkeep case stalls here.
@@ -103,4 +127,4 @@ So, in this model:
 
 ## Where I'm unsure or disagree
 
-Section 4 answers the strongest objection partly. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.
+Section 4 answers the strongest objection partly, and section 6 shows the same three conditions decide whether bridges can pay for bridges. The leap does not depend on the order in which steps are bought; it depends on stored slack and a long enough horizon. But those conditions are close to arithmetic, so the run confirms rather than discovers them. What the simulation adds is that the pieces fit together without contradiction, that the transfer test can be run in the form the repository's plan asks for and fails where it should, and that a simple online retention rule keeps sources only while they have reuse ahead. Everything rests on chosen values, a tiny grid and declared rules.

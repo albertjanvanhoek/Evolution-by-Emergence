@@ -178,6 +178,19 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   about as good as the better fixed choice and avoids the high-upkeep stall;
   it keeps at most three sources at once and none at the end.
 
+### 2026-12-08 — can bridges pay for bridges? (cascade)
+
+- The author asked whether a bridge can be paid for by slack that an earlier
+  bridge generates, in a chain, and then: "Yes please add".
+- New script `simulate_cascade.py` (six fields, fields earn nothing, a
+  starting fund pays the first bridge only). Output `results/cascade.json`,
+  in CI.
+- A first check failed: the assistant expected that a fixed value per gap with
+  doubling distances would stop the chain. It only slows it, because opened
+  regions keep earning and stored slack keeps growing. The check now tests
+  slowing, and a horizon case shows where the chain does stop.
+- Findings in DYNAMICS.md section 6.
+
 ## Continuation instructions
 
 1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.

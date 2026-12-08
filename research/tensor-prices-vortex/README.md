@@ -30,7 +30,9 @@ prices as lower bounds remains possible.
   fields; keeping the bridge passes the transfer test at low upkeep and fails
   at high upkeep. The leap needs stored slack and a long enough horizon, not a
   particular buying order; an online retention rule keeps sources only while
-  they have reuse ahead.
+  they have reuse ahead. Section 6: bridges can pay for later bridges; the
+  chain accelerates, levels off or slows with the spacing, and stops only
+  without positive stored slack or with too short a horizon.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
@@ -38,7 +40,8 @@ prices as lower bounds remains possible.
   ([output](results/checks.json)) and [check_bridge.py](scripts/check_bridge.py)
   ([output](results/bridge_checks.json)), and [check_crossing.py](scripts/check_crossing.py)
   ([output](results/crossing_checks.json)), and [simulate_vortex.py](scripts/simulate_vortex.py)
-  ([output](results/vortex_dynamics.json)).
+  ([output](results/vortex_dynamics.json)), and [simulate_cascade.py](scripts/simulate_cascade.py)
+  ([output](results/cascade.json)).
 
 From the repository root:
 
@@ -47,6 +50,7 @@ python research/tensor-prices-vortex/scripts/check_tensor_prices.py
 python research/tensor-prices-vortex/scripts/check_bridge.py
 python research/tensor-prices-vortex/scripts/check_crossing.py
 python research/tensor-prices-vortex/scripts/simulate_vortex.py
+python research/tensor-prices-vortex/scripts/simulate_cascade.py
 ```
 
 No dynamics or diversity-benefit model has been run. No Lean result is added.
