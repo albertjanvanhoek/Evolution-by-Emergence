@@ -62,7 +62,7 @@ These five conditions (keep a surplus, look far enough ahead, keep what will be 
 - **Anything about real science, people or groups.** Every model is small and declared, and no data were used.
 - **That the new tensor theorem is needed.** The prices are valid lower bounds and a valid audit, but in every model so far they play no causal role.
 - **That anything is new.** The cut-and-flow argument, the accounting of crossing and the self-financing loop all resemble existing work, and no literature audit has been done (D47).
-- **Compressions building on compressions on earned income.** The #169 review showed the pilot's positive results hold with no new dictionary entries at all. That loop needs its own test, in a world where later compressions can be reused.
+- **Compressions building on compressions.** The #169 review showed the pilot's positive results hold with no new dictionary entries at all. The follow-up test ([PR #170](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/170)) tested exactly this in a world built for reuse, and its decisive criterion was met: a fixed starting dictionary did just as well (0 of 24 seeds at the primary budget). A newly learned rule did open a task in rare cases (removing it made the task fail), but too rarely to matter, and a solver that keeps nothing solved almost everything once it could afford to compute. So this link of the vortex is, so far, tested and not demonstrated.
 - **An independent view.** Every piece was designed, run and summarized by assistants of one model family (working agreement 7).
 
 ## 5. Next steps, in the order I would take them
