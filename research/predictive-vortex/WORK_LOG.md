@@ -10,7 +10,7 @@ The author asked: "Please continue and implement this model/do the test".
 The target is learned compression, independently scored prediction, paid reuse,
 and transfer to untrained tasks. See [PLAN.md](PLAN.md) before changing anything.
 
-**Status: implemented, run once as frozen, results in [RESULTS.md](RESULTS.md).**
+**Status: implemented, run as frozen, corrected after an adversarial review; results in [RESULTS.md](RESULTS.md).**
 
 ## Checkpoints
 
@@ -107,4 +107,33 @@ this is kept as a possible failure mode, not fixed.
   on the declared operation counts, and a richer family where the new tensor
   theorem could matter. Each would be a new, separately frozen plan.
 - Merging is the author's call.
+
+### Adversarial review and corrections (9 December 2026)
+
+An adversarial review on the PR (by a session that helped write the plan; not
+independent) found three problems. All three were checked and confirmed:
+
+1. RESULTS.md misstated the unrelated-world feedback control: the algebraic
+   learner goes from 1.0 to 17.7 solved there. Corrected.
+2. The compression cycle is not isolated: with promotion off, the primary
+   margin still holds (24 of 24) and feedback improves. Added two exploratory
+   controls after the review (`promote=False`; use of later-acquired rules,
+   1 of 93 solutions). Claims narrowed.
+3. Two gaps in the work ledger, treated as implementation bugs:
+   - the rebuilt learner's uncharged trial elimination is replaced by a
+     declared bound (`gauss_bound`, 263 for 16 records), with a check that the
+     bound holds;
+   - source checking now charges reads of the active columns and labels and
+     the XORs (+20 units per seed).
+
+The first run's output is kept as `results/study_run1.json`. The study was rerun
+(`--study --write`); no endpoint changed. In the feedback loop the rebuilt learner
+now solves 0.13 instead of 0.21 and never goes bankrupt; mean source learning is
+660.6 instead of 640.6.
+
+### Continue from here
+
+- To test the intended loop (new compressions enabling the next), the world must
+  give later rules something to build on, and the test must check that they are
+  reused. That is a new, separately frozen plan, not a change to this one.
 
