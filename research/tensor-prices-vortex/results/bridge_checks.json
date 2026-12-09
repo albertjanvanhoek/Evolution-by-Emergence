@@ -1,0 +1,187 @@
+{
+  "combinatorial_minimum": [
+    {
+      "case": "one holder each, z between",
+      "min_cost": 4.0,
+      "predicted": 4.0,
+      "wires": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "case": "one holder each, z off the line",
+      "min_cost": 7.211102550928,
+      "predicted": 7.211102550928,
+      "wires": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "case": "relay site available",
+      "min_cost": 7.211102550928,
+      "predicted": 7.211102550928,
+      "wires": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "case": "two holders in A",
+      "min_cost": 5.2360679775,
+      "predicted": 5.2360679775,
+      "wires": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "case": "holder of both labels nearby",
+      "min_cost": 2.0,
+      "predicted": 2.0,
+      "wires": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "leap_and_steps": {
+    "cheapest_first_combination": {
+      "cost": 10.198039027186,
+      "site": [
+        5,
+        1
+      ]
+    },
+    "distance_between_fields": 10.0,
+    "first_combination_cost_by_site": {
+      "(1, 1)": 10.469598700511,
+      "(2, 1)": 10.298325725798,
+      "(3, 1)": 10.233345472034,
+      "(4, 1)": 10.205868155916,
+      "(5, 1)": 10.198039027186,
+      "(6, 1)": 10.205868155916,
+      "(7, 1)": 10.233345472034,
+      "(8, 1)": 10.298325725798,
+      "(9, 1)": 10.469598700511
+    },
+    "paid_transfer_threshold": [
+      {
+        "smallest_n_where_retention_pays": 2,
+        "upkeep_h": 0
+      },
+      {
+        "smallest_n_where_retention_pays": 2,
+        "upkeep_h": 5
+      },
+      {
+        "smallest_n_where_retention_pays": 4,
+        "upkeep_h": 20
+      }
+    ],
+    "price_as_lower_bound": [
+      {
+        "actual_cost": 10.198039027186,
+        "price_increment": 8.198039027186,
+        "ratio_actual_to_price": 1.243961,
+        "site": [
+          5,
+          1
+        ]
+      },
+      {
+        "actual_cost": 10.298325725798,
+        "price_increment": 8.298325725798,
+        "ratio_actual_to_price": 1.241012,
+        "site": [
+          2,
+          1
+        ]
+      },
+      {
+        "actual_cost": 10.298325725798,
+        "price_increment": 8.298325725798,
+        "ratio_actual_to_price": 1.241012,
+        "site": [
+          8,
+          1
+        ]
+      }
+    ],
+    "price_tight_for_single_site_fields": true,
+    "small_step_route_cost": 10.828427124746,
+    "steps_after_bridge": {
+      "(4, 1)": {
+        "with_bridge": 2.0,
+        "without": 10.205868155916
+      },
+      "(5, 0)": {
+        "with_bridge": 2.0,
+        "without": 10.0
+      },
+      "(5, 2)": {
+        "with_bridge": 2.0,
+        "without": 10.0
+      },
+      "(6, 1)": {
+        "with_bridge": 2.0,
+        "without": 10.205868155916
+      }
+    }
+  },
+  "leaving_is_free": {
+    "leaving_costs_wires": 0,
+    "others_still_share_label": true
+  },
+  "tensor_witness": {
+    "constructed_target_exactly": true,
+    "cut_demands_with_z_inside": {
+      "(0, 1, 2, 4)": 0,
+      "(0, 1, 3, 4)": 0,
+      "(0, 1, 4)": 1,
+      "(0, 2, 3, 4)": 0,
+      "(0, 2, 4)": 0,
+      "(0, 3, 4)": 0,
+      "(0, 4)": 1,
+      "(1, 2, 3, 4)": 0,
+      "(1, 2, 4)": 0,
+      "(1, 3, 4)": 0,
+      "(1, 4)": 1,
+      "(2, 3, 4)": 1,
+      "(2, 4)": 1,
+      "(3, 4)": 1,
+      "(4,)": 2
+    }
+  }
+}
