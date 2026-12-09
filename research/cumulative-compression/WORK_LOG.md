@@ -5,7 +5,7 @@
 9 December 2026. Branch `research/cumulative-compression`, based on main
 `7911ad0`. Companion to PR #169 (predictive vortex) and PR #167 (tensor prices).
 
-**Status: plan frozen; Amendment 1 committed; code committed before the study run.**
+**Status: run once; verdict not demonstrated; results in [RESULTS.md](RESULTS.md).**
 
 ## How it came up
 
@@ -68,6 +68,23 @@ unchanged.
     ones used, at least 0. Simpler bound = distance from the new output to the
     nearest site of the stored tensors.
 
-## Next
+## Study run
 
-Run the study once (`--study --write`); report the decisive criterion first.
+- Code committed at `c8cf031` before the run. Run once:
+  `python research/cumulative-compression/scripts/cumulative.py --study --write`
+  (about 11 s).
+- Decisive criterion: the fixed initial dictionary performs just as well at every
+  budget (0 of 24 seeds meet the margin at B = 128; 3 of 24 at the exploratory
+  B = 256; 5 of 24 at 512). Verdict: not demonstrated.
+- Mechanism seen in rare cases: removing a later-acquired rule made the task fail
+  in 3 of 4 cases at 128 and 16 of 21 at 256.
+- The strong solver solves almost everything from B = 256 on. The resource loop
+  never takes off. The tensor bound is tighter than the simpler bound in 3 of 47
+  constructions.
+
+## Continue from here
+
+Nothing is pending in this plan. RESULTS.md lists what a fairer next test would
+need (recomputing expensive relative to reuse; a learning budget separate from
+answering; inference before combinations). Each would be a new frozen plan.
+Merging is the author's call.
