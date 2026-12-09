@@ -225,6 +225,13 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
   and next steps in order (outside reader, literature audit, data test if
   approved, model gaps, Lean last). No new result.
 
+### 2026-12-09 — plain verbs
+
+- The author asked for "a proper verb assignment" instead of names of people,
+  and how to keep node and edge perspectives apart.
+- Added PLAIN_VERBS.md: named methods as plain verbs, and the vortex's verbs by
+  carrier (node, edge, group, whole network), with how the carriers connect.
+
 ## Continuation instructions
 
 1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.

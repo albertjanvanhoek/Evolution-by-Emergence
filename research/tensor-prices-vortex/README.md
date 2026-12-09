@@ -40,6 +40,9 @@ prices as lower bounds remains possible.
 - [SYNTHESIS.md](SYNTHESIS.md): what all of this adds to the vortex, link by
   link, with the status of each claim (proved, assumed, simulated, pilot, open)
   and the next steps in order.
+- [PLAIN_VERBS.md](PLAIN_VERBS.md): every named method used here as a plain
+  verb (what it changes, what stays the same), and the vortex's own verbs sorted
+  by what carries them: node, edge, group or whole network.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
