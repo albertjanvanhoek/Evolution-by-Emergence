@@ -43,6 +43,9 @@ prices as lower bounds remains possible.
 - [PLAIN_VERBS.md](PLAIN_VERBS.md): every named method used here as a plain
   verb (what it changes, what stays the same), and the vortex's own verbs sorted
   by what carries them: node, edge, group or whole network.
+- [OPTIMAL.md](OPTIMAL.md): the best strategy in a compact vortex, found exactly
+  and written in plain verbs; where it differs from the simple rules; and a band
+  where the node's own best choice and the collective best choice disagree.
 - [SOURCES.md](SOURCES.md): pinned primary sources and reading limits.
 - [WORK_LOG.md](WORK_LOG.md): progress, checks and where to resume on
   [PR #167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167).
@@ -53,7 +56,8 @@ prices as lower bounds remains possible.
   ([output](results/vortex_dynamics.json)), and [simulate_cascade.py](scripts/simulate_cascade.py)
   ([output](results/cascade.json)), and [simulate_stepping_stone.py](scripts/simulate_stepping_stone.py)
   ([output](results/stepping_stone.json)), and [simulate_lockin.py](scripts/simulate_lockin.py)
-  ([output](results/lockin.json)).
+  ([output](results/lockin.json)), and [optimal_strategy.py](scripts/optimal_strategy.py)
+  ([output](results/optimal_strategy.json)).
 
 From the repository root:
 
@@ -65,6 +69,7 @@ python research/tensor-prices-vortex/scripts/simulate_vortex.py
 python research/tensor-prices-vortex/scripts/simulate_cascade.py
 python research/tensor-prices-vortex/scripts/simulate_stepping_stone.py
 python research/tensor-prices-vortex/scripts/simulate_lockin.py
+python research/tensor-prices-vortex/scripts/optimal_strategy.py
 ```
 
 No dynamics or diversity-benefit model has been run. No Lean result is added.

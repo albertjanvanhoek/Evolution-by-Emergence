@@ -232,6 +232,19 @@ authorized. No large experiment is authorized or needed for tasks 1–4.
 - Added PLAIN_VERBS.md: named methods as plain verbs, and the vortex's verbs by
   carrier (node, edge, group, whole network), with how the carriers connect.
 
+### 2026-12-09 — the best strategy
+
+- The author asked to "calculated/find an optimal strategy - and optimize it and
+  translate it into normal verbs".
+- New script `optimal_strategy.py`: exact backward computation over a compact
+  vortex (save, cross, bridge, extend, release), two goals (own, collective),
+  compared with the simple rules. Output `results/optimal_strategy.json`, in CI.
+- Two corrections before results were saved: a tie loss had been charged in
+  cases that start already crossed; and a first check expected crossing at a
+  tie loss of 5, which failed because in those runs being wrong ate the whole
+  surplus (kept as the "trap" case).
+- Findings in OPTIMAL.md.
+
 ## Continuation instructions
 
 1. Read the verdict and proof in NOTE.md sections 2–4 and the translation table.
