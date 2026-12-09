@@ -285,6 +285,14 @@ def gauss(records, led: Ledger):
     return len(pivots), mask, pivots
 
 
+def gauss_bound(n_records: int) -> float:
+    """Declared upper bound on gauss() cost, known without solving: reads, then
+    per pivot 2 + 1 + 10 tests + 10 XORs (one block each per 64 records) + 1,
+    consistency 2, extraction up to 10. For 16 records: 263."""
+    nb = blocks(n_records)
+    return (N + 1) * nb + N * (2 + 1 + N * (1 + nb) + 1) + 2 + N
+
+
 def rowspace_basis(records):
     """Echelon basis of the input rows (no charge: used only after charging)."""
     basis = []
@@ -319,7 +327,9 @@ def search(ep: Episode, led: Ledger, dictionary, include_raw=True):
     cache = {}
     tried = set()
 
-    def try_mask(m, access):
+    used = {"entries": ()}
+
+    def try_mask(m, access, entries=()):
         if m in tried:
             return False
         need = 1 + access + max(0, popcount(m) - 1) * nb + nb + prediction_cost(m)
@@ -331,19 +341,24 @@ def search(ep: Episode, led: Ledger, dictionary, include_raw=True):
             led.op("dict_access", access)
         v = mask_vector(m, cols, led, nb, cache)
         led.op("compare", nb)
+        if v == lab:
+            used["entries"] = entries
         return v == lab
 
     D = list(dictionary)
     try:
         for d in D:
-            if try_mask(d, 1):
+            if try_mask(d, 1, (d,)):
+                search.last_entries = used["entries"]
                 return d, "dict_single"
         for a, b in combinations(D, 2):
-            if try_mask(a ^ b, 2):
+            if try_mask(a ^ b, 2, (a, b)):
+                search.last_entries = used["entries"]
                 return a ^ b, "dict_pair"
         for d in D:
             for i in range(N):
-                if try_mask(d ^ (1 << i), 1):
+                if try_mask(d ^ (1 << i), 1, (d,)):
+                    search.last_entries = used["entries"]
                     return d ^ (1 << i), "dict_input"
         if include_raw:
             for w in range(0, N + 1):
@@ -352,7 +367,9 @@ def search(ep: Episode, led: Ledger, dictionary, include_raw=True):
                     if try_mask(m, 0):
                         return m, "raw"
     except OutOfBudget:
+        search.last_entries = ()
         return None, "exhausted"
+    search.last_entries = ()
     return None, "not_found"
 
 
@@ -427,7 +444,9 @@ def run_episode(arm, ep, budget, h, state, history):
                 kind = "upkeep_exhausted"
             else:
                 led.op("upkeep", upkeep)
+                search.last_entries = ()
                 mask, kind = search(ep, led, state["dict"])
+                info["used_later_rule"] = any(e not in state.get("sources", []) for e in search.last_entries)
         elif arm == "erased":
             mask, kind = search(ep, led, [])
         elif arm == "rebuilt":
@@ -435,10 +454,9 @@ def run_episode(arm, ep, budget, h, state, history):
             for past, solved in history:
                 if not solved:
                     continue
-                # reserve enough for the cheapest useful search afterwards
-                trial = Ledger(1e9)
-                gauss(past.labelled()[:16], trial)
-                if not led.can(trial.spent + 40):
+                # reserve enough for the cheapest useful search afterwards;
+                # affordability uses a declared bound, never an uncharged trial
+                if not led.can(gauss_bound(16) + 40):
                     info["partial_rebuild"] = True
                     break
                 _, m, _ = gauss(past.labelled()[:16], led)
@@ -467,7 +485,7 @@ def run_episode(arm, ep, budget, h, state, history):
     promoted = False
     if arm == "retained" and mask is not None:
         gain = len(ys) - bits
-        if acc >= SOLVED and gain - RULE_BITS > 0 and mask not in state["dict"] \
+        if state.get("promote", True) and acc >= SOLVED and gain - RULE_BITS > 0 and mask not in state["dict"] \
                 and len(state["dict"]) < DICT_MAX and led.can(PROMOTE_COST):
             led.op("promote", PROMOTE_COST)
             state["dict"].append(mask)
@@ -490,8 +508,15 @@ def learn_sources(world):
     for ep in world["sources"]:
         led = Ledger(1e9)
         rank, mask, _ = gauss(ep.fit, led)
-        ok_check = mask is not None and all(parity(mask, x) == y for x, y in ep.check)
-        led.op("compare", 1)
+        ok_check = False
+        if mask is not None:
+            w = popcount(mask)
+            nbc = blocks(len(ep.check))
+            led.op("read", (w + 1) * nbc)          # active input columns and labels
+            if w > 1:
+                led.op("xor", (w - 1) * nbc)
+            led.op("compare", nbc)
+            ok_check = all(parity(mask, x) == y for x, y in ep.check)
         if ok_check:
             preds = predict_with_mask(ep, mask, led)
         else:
@@ -599,7 +624,7 @@ def hadamard_witness(max_sites=5):
 ARMS = ["retained", "erased", "rebuilt", "algebraic"]
 
 
-def run_condition(seed, kind, budget, h, audit=True):
+def run_condition(seed, kind, budget, h, audit=True, promote=True):
     world = build_world(seed, kind)
     src, dictionary, src_cost = learn_sources(world)
     history = [(ep, s["accuracy"] >= SOLVED) for ep, s in zip(world["sources"], src)]
@@ -608,7 +633,8 @@ def run_condition(seed, kind, budget, h, audit=True):
         w = build_world(seed, kind)            # fresh episode objects per arm
         learn_sources(w)                       # reveal source labels identically
         hist = [(ep, ok) for (ep, _), ok in zip([(e, None) for e in w["sources"]], [x[1] for x in history])]
-        state = {"dict": list(dictionary) if arm == "retained" else []}
+        state = {"dict": list(dictionary) if arm == "retained" else [],
+                 "sources": list(dictionary), "promote": promote}
         rows = []
         for p, eps in enumerate(w["passes"]):
             for j, ep in enumerate(eps):
@@ -622,7 +648,7 @@ def run_condition(seed, kind, budget, h, audit=True):
     return res
 
 
-def run_feedback(seed, kind, conversion, h=0.1, start=256.0, cap=256.0):
+def run_feedback(seed, kind, conversion, h=0.1, start=256.0, cap=256.0, promote=True):
     world = build_world(seed, kind)
     src, dictionary, src_cost = learn_sources(world)
     history_ok = [s["accuracy"] >= SOLVED for s in src]
@@ -631,7 +657,8 @@ def run_feedback(seed, kind, conversion, h=0.1, start=256.0, cap=256.0):
         w = build_world(seed, kind)
         learn_sources(w)
         hist = list(zip(w["sources"], history_ok))
-        state = {"dict": list(dictionary) if arm == "retained" else []}
+        state = {"dict": list(dictionary) if arm == "retained" else [],
+                 "sources": list(dictionary), "promote": promote}
         fund, solved, credit, spent = start, 0, 0.0, 0.0
         rows = []
         for eps in w["passes"]:
@@ -742,6 +769,18 @@ def study():
                 if any(ea[k] != eb[k] for k in keys):
                     same = False
     results["dependency_test"] = {"identical_without_price_audit": same}
+    # Exploratory controls added after the adversarial review (not endpoints).
+    expl = {}
+    fixed = [run_condition(s, "shared", 128, 0.1, promote=False) for s in SEEDS]
+    expl["no_new_dictionary_entries_primary"] = primary_test(fixed)
+    expl["no_new_dictionary_entries_mean_novel_solved"] = summarize_condition(fixed)["retained"]["mean_novel_solved"]
+    fbf = [run_feedback(s, "shared", 4, promote=False)["retained"] for s in SEEDS]
+    expl["no_new_dictionary_entries_feedback_mean_solved_of_18"] = round(sum(r["solved_of_18"] for r in fbf) / len(fbf), 4)
+    expl["no_new_dictionary_entries_feedback_seeds_repaid"] = sum(1 for r in fbf if r["net_after_source_and_work"] > 0)
+    novel = [e for r in raw_primary for e in r["arms"]["retained"]["episodes"] if e["pass"] == 0]
+    expl["primary_novel_solutions"] = sum(1 for e in novel if e["solved"])
+    expl["primary_novel_solutions_using_a_later_acquired_rule"] = sum(1 for e in novel if e["solved"] and e.get("used_later_rule"))
+    results["exploratory_after_review"] = expl
     for conv in [4, 0]:
         for kind in WORLDS:
             per = [run_feedback(s, kind, conv) for s in SEEDS]

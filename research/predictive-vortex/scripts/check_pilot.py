@@ -35,6 +35,22 @@ def main():
                     if e["price"] is not None:
                         assert e["price"]["price"] <= e["price"]["wire_upper_bound"] + 1e-9
             assert r["arms"]["retained"]["dictionary_final"] <= P.DICT_MAX
+    # 3b. Ledger completeness (after review): the declared elimination bound holds,
+    # and source checking is charged.
+    import random as _r
+    rng = _r.Random(7)
+    for _ in range(300):
+        recs = [(rng.randrange(1 << P.N), rng.randrange(2)) for _ in range(16)]
+        led = P.Ledger(1e9)
+        P.gauss(recs, led)
+        assert led.spent <= P.gauss_bound(16), "elimination exceeded its declared bound"
+    w0 = P.build_world(0, "shared")
+    src, _, _ = P.learn_sources(w0)
+    for s, ep in zip(src, w0["sources"]):
+        if s["mask"] is not None:
+            led = P.Ledger(1e9)
+            P.gauss(ep.fit, led)
+            assert s["work"] > led.spent, "source checking must be charged"
     # 4. The price audit does not change anything else.
     a = P.run_condition(1, "shared", 128, 0.1, audit=True)
     b = P.run_condition(1, "shared", 128, 0.1, audit=False)
