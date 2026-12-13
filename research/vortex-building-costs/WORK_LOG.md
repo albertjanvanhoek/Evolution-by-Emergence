@@ -33,3 +33,16 @@ The enumerator generates all valid three-date schedules including waits. The com
 Ran `python3 census.py --write` from [09d8872](https://github.com/albertjanvanhoek/Evolution-by-Emergence/commit/09d8872c8189f0e412546b7d5944a3077b85465d). No execution errors. The [primary row](summary.csv) gives a joint interval for all 125 starts, but **zero out of 125 meet the stricter two-decision criterion**. At duration 2, two labelled starts (one symmetry class) pass both. At duration 4, eighteen (two classes) do. These were prelisted sensitivities, with no change to the primary verdict. The empty upkeep case gives 83, so giving away maintenance can substantially change what we see.
 
 This revealed a limit of the planned controls. A perturbation to purchase two can leave it affordable but cause a shortfall at purchase three. Losing by the deadline establishes an effect somewhere along the route. It need not show that the immediately following purchase was blocked. Also, the graph at zero openings is a donor of valuable initial capital. A strict interval alone does not mean all investment is internally funded.
+
+## 5 · Post-search derivation, explicitly selected
+
+The passing positive-upkeep case at service duration 2 is the star with its hub at one end of the service pair. That suggested reducing the problem to parallel paths. It also exposed a weakness: the starting money in the date test can contribute to all three purchases. I now ask for a different, stronger witness with just enough opening funds for one link and a genuine subsequent cash-flow constraint.
+
+Exploratory choices after the census:
+
+- Earn on a continuous service clock. The price of serving one fixed pair drops once, permanently. The final goal is indefinite solvency while delivering that service. No required links or terminal diameter. Permit waits, any missing link, cash carryover and free demolition without salvage. The post-change contract must be met even if no more modifications occur.
+- Compare each of the two funding and two construction effects separately. For a demanding comparison waive **all** added upkeep for each disabled system. Count the best achievable time in any order. The clock counts units of delivered service. Construction is paid in work but takes no service time.
+- The step costs on that star should be a = 1/2 + ln 3, b = 1/2 + ln(8/3), c = 1/2 + ln(5/2). Initial exploration by calculator gave a time of 7.53049 at upkeep 0.01 versus 7.60198 with one construction effect removed and that contributor's upkeep refunded. Waiving *all* upkeep in this control allows 7.40415, so the stronger comparison fails there. The proposed analytic interval is b/(1/3−h) + c/(1/2−2h) ≤ T < 5b. Use h = 1/400 and T = 7.37 inside this interval, with the post-cut price 0.45. Both the settings and the prices were chosen for an existence proof. They are not independent predictions.
+- Check every alternative through three purchases and bound the cost of a fourth. Test whether any discontinuous cost law or extra opening funds remove the conclusion. Verify the proposed inequalities with rational enclosures.
+
+This is a new post-search question. It does not revise the planned zero. The changes from the planned test and all choices above must travel with the example.
