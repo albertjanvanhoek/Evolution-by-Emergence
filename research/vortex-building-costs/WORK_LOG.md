@@ -23,3 +23,7 @@ The one-target result also follows from elementary cuts. A useful application sh
 Pinned the [finite test](PLAN.md) before writing or running the enumerator. The key thought is to take the work of changing a network seriously as a load on that network. In the incremental protocol, the candidate cost is a difference of log determinants. This predicts path independence of total construction work and makes a check on double counting possible. The service account remains separate.
 
 Read the contexts of [#160](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/160), [#172](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/172) and [#173](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/173). Here selection means choosing a physical modification under a budget. Neither learning a method nor hysteresis is assumed or tested. The demand here stays fixed while the capability being tested is broader.
+
+## 3 · Implementation before results
+
+The enumerator generates all valid three-date schedules including waits. The comparison unit is a labelled starting tree. We also group the duplicates up to permutation preserving the service pair as a set. Exact reserve comparisons reduce to the sign of a rational plus the logarithm of a positive rational. Bounds from the series for twice the inverse hyperbolic tangent certify each strict comparison. The script stops if it cannot decide. A separate grounded voltage solve checks the graph formulas. No outcome was used to set the plan.
