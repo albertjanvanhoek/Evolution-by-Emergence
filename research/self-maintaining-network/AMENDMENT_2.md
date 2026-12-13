@@ -79,3 +79,16 @@ All runs: 400 time units, step 0.1, 5 seeds each. Expected computing time: minut
 - One grid, one wear rate, one cost. Jobs and seasons are random but have fixed rates.
 - Exploration is blind: new links go to random free spots at the edge. No network plans or predicts.
 - The premium (10%) and the debt limit (5) are chosen, not derived.
+
+## Change after a smoke test, before the study run (13 December 2026)
+
+**What happened.** With the rules above, a smoke test (seed 0; one network, and four networks open) ended with every network dead within about 60 time units. The physics and energy-book checks passed.
+
+**Cause.** A network served every reachable job at a full unit of flow, even over thin new links. A path of new links (conductance 0.2) costs 5 per step to carry a unit of flow, against a payment of 3 per step. The losses drained the balance before the links could grow, and then upkeep could no longer be paid.
+
+**Change.** Each served job is now carried at the volume x that maximises its payment minus its dissipation: x = min(1, f·pay / (2R)), where f is the season factor and R the job's resistance. Payment is paid per unit delivered, so it scales with x. No job is carried at a loss. A thin route carries a little flow, earns a little, and its links grow if the flow is worth it. The patience rule no longer triggers; it is left in the code. Nothing else changed: not the parameters, the tests, the predictions or the failure criteria.
+
+**Seen in the smoke test after the change** (seeds 0 and 1, before the study run):
+- some networks die early (one network, seed 0);
+- others grow from their seed and cover the whole grid within about 80 time units, after which their balance runs into thousands;
+- in lean seasons a network shrinks its links sharply and regrows them afterwards.
