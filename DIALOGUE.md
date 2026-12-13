@@ -1473,3 +1473,13 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the number D68.** Open pull requests also append to this file, and #172 and #174 add entries without a number. The number may need changing on merge.
 - **The author's view** on the review and on the brief is not yet recorded.
 - **What would reopen it:** a published model that already answers the four questions; or a result in which a self-maintaining network serving one fixed job keeps reach beyond what its material explains.
+- **First run (13 December 2026).** An outside modeller froze a design and ran it ([RESULTS.md](research/self-maintaining-network/RESULTS.md)): a survival threshold of 2d√(uδ); pruning under one fixed job; loops kept when demand switches faster than links wear; a saving on adapting to a new pair along the trained backbone.
+- **The assistant's review of the first run.** Three problems, each checked with the modeller's code ([AMENDMENT_1.md](research/self-maintaining-network/AMENDMENT_1.md), section "Why"): in the main runs the balance sat at its cap, and wear with free rebuilding gave identical results; the pruning followed from the chosen growth exponent; and the saving came from a viability test that charged upkeep on links that decay at no cost. The brief's own "free structure" arm switched off wear and cost together, so it could not show the first problem. The brief's README, which states the expected answer, sat in the same folder as the brief.
+- **The author, 13 December 2026:** "Ok the other model ran out of credits - can you do the rest?"
+- **Amendment 1** ([results](research/self-maintaining-network/RESULTS_AMENDMENT_1.md)), frozen before running: energy near the threshold, a paid against a free-rebuilding arm, three growth exponents, payoff as net energy over the whole window. Results:
+  - paying decides survival and, near the threshold, thins the network. Among networks that survive in both arms, it hardly changes the loops;
+  - reach under one fixed job depends on the growth exponent, not on who pays;
+  - a changing world needs more energy to survive (S3: twice the fixed job's threshold);
+  - kept structure paid for itself in 2 of 24 cells, on the large grid with growth in proportion to flow, by 1 to 3%. With the original exponent it never did.
+- **Where the assistant is unsure (amendment):** it designed, predicted, ran and reported the amendment itself (working agreement 7). The free arm cannot die, so part of the survival difference is built in. One wear rate and one cost; L2 left out; surplus energy above the cap is still discarded.
+- **The author's view** on the results is not yet recorded.

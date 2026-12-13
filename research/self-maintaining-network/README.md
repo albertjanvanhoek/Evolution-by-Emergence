@@ -1,9 +1,13 @@
 # A network that must remake itself
 
-**Status:** one brief, nothing built yet (13 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
+**Status:** brief, first run and Amendment 1 done (13 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
+
+**In short:** having to pay for itself decides whether the network lives, and near the edge makes it thinner. It hardly changes which links it keeps; the growth rule does. Kept structure paid for itself once, by 1 to 3%. See [RESULTS_AMENDMENT_1.md](RESULTS_AMENDMENT_1.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
 - [check_174_review.py](check_174_review.py): two checks from the review that led here.
+- First run, by an outside modeller: [LITERATURE.md](LITERATURE.md), [DESIGN.md](DESIGN.md), [simulate.py](simulate.py), [RESULTS.md](RESULTS.md).
+- [AMENDMENT_1.md](AMENDMENT_1.md), [amendment.py](amendment.py), [RESULTS_AMENDMENT_1.md](RESULTS_AMENDMENT_1.md): a follow-up after a review of the first run, by the assistant (not independent).
 
 ## Where this comes from
 
@@ -60,4 +64,4 @@ If 1 to 3 hold and 4 holds somewhere, the reading for Evolution by Emergence wou
 - **Sources checked.** The bibliographic details of the papers in the brief were checked against publisher or repository pages. Some abstracts were read. No full text was read. The brief asks the modeller for exact passages.
 - **Not known to the assistant:** whether a network that pays its own upkeep from its own flow has already been modelled, and whether it keeps reach for flows it was not shaped by.
 - **Related:** pull request #160 has a brief on loops and hysteresis in the same family of models. A modeller may share code between the two, but the runs and failure criteria are separate.
-- **Who builds it:** another modeller, from the brief (D47, D51). The assistant chose not to build it.
+- **Who built it:** an outside modeller ran the first study. The assistant ran Amendment 1 after that modeller could not continue.
