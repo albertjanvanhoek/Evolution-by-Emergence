@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="500" viewBox="0 0 1160 500" font-family="DejaVu Sans, Arial, sans-serif">
+  <title>Fixed 0–4 only. Can the network cover the payment cut after 4.20 service units?</title>
+  <desc>A five-node network strengthens the three connections to vertex 4. A possible connection between 1 and 2 stays unused. A feasible eight-stage route finishes before 4.195. Seven stages require more than 4.202. With no construction help from other links, at least 4.274 is required even with free upkeep.</desc>
+  <rect x="1" y="1" width="1158" height="498" rx="14" fill="#f8fafc" stroke="#cfdae0"/>
+  <g fill="#132f42">
+    <text x="34" y="46" font-weight="700" font-size="25">Fixed 0–4 link only · Financing indirect upgrades</text>
+    <text x="34" y="75" font-size="17">The selected payment cut comes at 4.20 units of service time. Direct reinforcement is excluded here.</text>
+    <path d="M32 98 H1128 M417 118 V457" stroke="#c6d3db"/>
+    <text x="34" y="139" font-size="18" font-weight="700">A fixed load between 0 and 4</text>
+    <g fill="none" stroke-linecap="round">
+      <path d="M69 264 L217 181 M69 264 H365 M69 264 L217 318 M69 264 L217 393" stroke="#425e74" stroke-width="5"/>
+      <path d="M365 264 L217 181 M365 264 L217 318 M365 264 L217 393" stroke="#007e76" stroke-width="8"/>
+    </g>
+    <path d="M217 318 V393" stroke-width="4" stroke-dasharray="7 5" stroke="#ad4e24"/>
+    <g stroke="#f8fafc" stroke-width="3">
+      <circle cx="69" cy="264" r="20" fill="#193c56"/><circle cx="365" cy="264" r="20" fill="#193c56"/>
+      <circle cx="217" cy="181" r="18" fill="#516b81"/><circle cx="217" cy="318" r="18" fill="#516b81"/><circle cx="217" cy="393" r="18" fill="#516b81"/>
+    </g>
+    <g font-size="18" font-weight="700" text-anchor="middle" fill="#fff">
+      <text x="69" y="270">0</text><text x="365" y="270">4</text><text x="217" y="187">3</text><text x="217" y="324">1</text><text x="217" y="399">2</text>
+    </g>
+    <path d="M38 447 h27" stroke="#425e74" stroke-width="5"/><text x="75" y="452" font-size="15">Base links</text>
+    <path d="M192 447 h27" stroke="#007e76" stroke-width="8"/><text x="229" y="452" font-size="15">Upgraded together</text>
+    <path d="M38 475 h27" stroke-width="4" stroke-dasharray="7 5" stroke="#ad4e24"/><text x="75" y="480" font-size="15">Link in the separate construction test</text>
+    <text x="447" y="139" font-size="18" font-weight="700">Bounds on time to solvency</text>
+    <rect x="632" y="164" width="463" height="240" fill="#f5ece6"/>
+    <path d="M632 164 V327 M632 358 V404" stroke="#ad4e24" stroke-dasharray="6 4" stroke-width="2"/>
+    <g font-size="15.5" font-weight="700">
+      <text x="451" y="189" fill="#006860">Eight stages</text>
+      <text x="451" y="270">Seven or fewer</text>
+      <text x="451" y="348">No help from other links, free upkeep</text>
+    </g>
+    <g stroke-linecap="round" fill="none" stroke-width="4">
+      <path d="M600 212 H458 m10 -8 -10 8 10 8" stroke="#007e76"/>
+      <path d="M645.5 291 H1089 m-10 -8 10 8 -10 8 M1064 372 H1089 m-10 -8 10 8 -10 8" stroke="#405c74"/>
+    </g>
+    <circle cx="600" cy="212" r="6" fill="#007e76"/>
+    <circle cx="645.5" cy="291" r="6" fill="#405c74"/><circle cx="1064" cy="372" r="6" fill="#405c74"/>
+    <g font-size="16">
+      <text x="650" y="218" fill="#006860">Achieved in less than 4.1947</text>
+      <text x="659" y="280">More than 4.2023 required</text>
+      <text x="1045" y="378" text-anchor="end">More than 4.2746 required</text>
+    </g>
+    <path d="M458 404 H1095 M458 404 v6 M632 404 v6 M748 404 v6 M864 404 v6 M980 404 v6 M1095 404 v6" fill="none" stroke="#668095"/>
+    <g font-size="15" text-anchor="middle">
+      <text x="458" y="429">4.17</text><text x="632" y="429" fill="#a1441b" font-weight="700">4.20</text>
+      <text x="748" y="429">4.22</text><text x="864" y="429">4.24</text><text x="980" y="429">4.26</text><text x="1095" y="429">4.28</text>
+      <text x="632" y="450" font-weight="700" fill="#a1441b">Price falls</text>
+    </g>
+    <text x="450" y="478" font-size="14" fill="#425e74">Arrows show bounds on the fastest time. Each stage sets a higher earning rate.</text>
+  </g>
+</svg>
