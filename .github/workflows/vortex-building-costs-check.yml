@@ -31,3 +31,5 @@ jobs:
         run: python crosscheck.py
       - name: Reproduce the one-destination cut calculation
         run: python target.py
+      - name: Verify the transfer bounds and the unused service connection
+        run: python transfer.py

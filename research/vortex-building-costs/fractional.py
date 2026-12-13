@@ -90,7 +90,8 @@ def ceil(x):
 
 def relaxed(n=GRID, stages=7):
     """Lower bounds, in integer ticks of 1/SCALE. No sampling of strategies."""
-    need(work(START)[0] > K[1] and saving(START)-FEE > F(3,8))
+    need(START > ROUTE[0] and END == F(223,531) and FREE_END == F(11,27))
+    need(work(START)[0] > K[1] and rate(ROUTE[0]) > F(3,8))
     us = grid(START, END, n)
     wl, wh, v = [], [], []
     for u in us:
