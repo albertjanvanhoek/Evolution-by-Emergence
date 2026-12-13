@@ -1,0 +1,29 @@
+name: Vortex construction and timing checks
+
+on:
+  pull_request:
+    paths:
+      - "research/vortex-building-costs/**"
+      - ".github/workflows/vortex-building-costs-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/vortex-building-costs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Replay all five-vertex starts
+        run: python census.py
+      - name: Verify the whole-link interventions
+        run: python persistence.py
+      - name: Check the eight-stage construction and seven-stage lower bound
+        run: python fractional.py
