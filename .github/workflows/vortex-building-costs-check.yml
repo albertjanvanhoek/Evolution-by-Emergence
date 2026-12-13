@@ -29,3 +29,5 @@ jobs:
         run: python fractional.py
       - name: Cross-check seven stages in reciprocal margin coordinates
         run: python crosscheck.py
+      - name: Reproduce the one-destination cut calculation
+        run: python target.py

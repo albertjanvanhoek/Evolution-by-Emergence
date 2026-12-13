@@ -78,3 +78,7 @@ Wrote [the timing result](THEOREM.md) and [the fractional reduction](FRACTIONAL.
 ## 11 · Second numerical route
 
 The first remote workflow ran successfully. Because the deadline lies close to the seven-stage bound, I wrote a different discretization, logarithm evaluation and minimum calculation. It bounds the seven-stage time below by 4.202135791 at 16,384 cells. The coarser 8,192-cell run gave 4.2002953, still above 4.20. The check is useful against a numerical mistake, but both implementations share the analytic model and author.
+
+## 12 · Earlier tensor calculation and references
+
+Restored the original destination calculation and its 3,375 small comparisons in reproducible form. Added a limitation for two destinations and a map of [primary sources](SOURCES.md). The geometry paper, the physical model and the historical examples support different statements. The strongest calculation here does not depend on a tensor preprint.
