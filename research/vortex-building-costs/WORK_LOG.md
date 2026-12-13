@@ -112,3 +112,11 @@ Stopped the initial slow arithmetic run from entry 15 after the bounded-denomina
 ## 17 · Final replay and scope
 
 Ran all six commands listed in the [overview](README.md) together from the research directory. All passed, including regeneration checks for the eight tables. Both timing calculations place seven stages outside the deadline. The arithmetic for the transfer test passed on all ten configurations from the base to the endpoint. Checked the diagram and relative links. The original plan, evidence and failed primary result remain in place. The overview separates the specific deadline, the near-limit proof, and the claims that still require an independent reader. The root dialogue records the author's request and leaves his reading of the result open.
+
+## 18 · Review of the interpretation
+
+The author forwarded a review of [the original version](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/174/commits/51f494ea946500453ac9a54e5c0f05dd6a92c3f0). The reviewer explicitly disclaimed independence. The central objections are that resistance is already in the construction rule, the paid link is frozen, upkeep changed substantially, and the deadline selects the stage count. The first line gave these qualifications too little weight.
+
+I reproduced the three symmetric outlays in the review, counting an active addition to 04 as one extra fee. A simpler asymmetric route suggests a stronger objection. Add one unit on 04 and only one third on 34. This permits 12 to keep its original resistance. Check the actual cash flow, optional removal, the trial budget and a route using only the paid link at a still higher cap. Separate a fixed-target comparison from the largest affordable size when varying upkeep.
+
+A new question suggested by the review is how much of any effect can survive dropping the commissioning law entirely. Price an ordinary second unit flow on the retained network, with no dismantling or construction in the trial. Look for an explicit bound with 04 adjustable and an escape when sufficient direct capacity is available. This is a different test, proposed after review. It cannot change the census or validate the earlier interpretation.
