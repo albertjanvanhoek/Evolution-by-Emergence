@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "research/vortex-building-costs/**"
+      - "research/self-rebuilding-network/**"
       - ".github/workflows/vortex-building-costs-check.yml"
 
 permissions:
@@ -35,3 +36,6 @@ jobs:
         run: python transfer.py
       - name: Check direct reinforcement, upkeep thresholds and the other loads
         run: python review.py
+      - name: Check two-site renewal accounting only
+        working-directory: research/self-rebuilding-network
+        run: python check_accounting.py

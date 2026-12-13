@@ -4,6 +4,12 @@
 
 The author forwarded a review of [the original PR](https://github.com/albertjanvanhoek/Evolution-by-Emergence/tree/51f494ea946500453ac9a54e5c0f05dd6a92c3f0/research/vortex-building-costs). The reviewer reproduced the calculations, challenged the interpretation and explicitly disclaimed independence. The earlier headline overstated what the example tells us about a network acquiring new abilities. This note checks the objections and then asks a different question about operating the same network on a second load.
 
+## A more basic objection about self-production
+
+The author later pointed to [the rebuilding robot](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/7911ad0ad8f5a58ebad8d6587a37b537feffbc5b/Individual_essays/The%20artihmetic%20of%20staying%20alive.tex). This model inherits a durable star and a planner with advance knowledge. Even the newest link remains in place if its fee goes unpaid. Accounting failure rules out a policy without causing any physical component to disappear. Work delivered over the network helps buy upgrades, but the network need never assemble a replacement for the collector, controls, boundary or transport system itself.
+
+Making a per-link fee larger would still leave those objects standing. A credible test should remove every old component, allow only what the predecessor made to act next cycle, and check whether an additional copy can do so independently. The [brief](../self-rebuilding-network/BRIEF.md) asks for that test. The [accounting note](../self-rebuilding-network/README.md) gives a counterexample to using total slack alone as its endpoint. The original timing calculation supplies no evidence of autopoiesis.
+
 ## 1. One change to the model
 
 The [original follow-up](FRACTIONAL.md) fixed all four inherited links. Allow extra conductance $d$ on the paid link 04, up to a cap $D$. Charge for it by the same incremental law and charge one extra upkeep fee $h$ if $d>0$. Retain $h=1/400$, future price $p=0.45$, grant $K=1/2+\ln 3$ and deadline 4.20. All other rules stay fixed.
