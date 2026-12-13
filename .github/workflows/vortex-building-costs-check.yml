@@ -33,3 +33,5 @@ jobs:
         run: python target.py
       - name: Verify the transfer bounds and the unused service connection
         run: python transfer.py
+      - name: Check direct reinforcement, upkeep thresholds and the other loads
+        run: python review.py
