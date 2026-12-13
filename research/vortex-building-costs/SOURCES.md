@@ -27,3 +27,13 @@
 - [#167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167), [#169](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/169), [#170](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/170), [#171](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/171) and [#173](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/173) motivate separating an accounting gain, a useful retained resource, the discovery of a new method and reinvestment. This branch neither reruns those studies nor changes their verdicts.
 
 An external reader should check the charging law, the timing theorem, the reduction over cross-links and the numerical lower bound independently. For a priority review, also search staged capital accumulation, time-optimal investment, energy-constrained network design and optimal partitions. No such broad audit has been completed.
+
+## Follow-up prompted by the review
+
+Hiroyuki Tasaki, [*Convergence rates of approximate sums of Riemann integrals*](https://doi.org/10.1016/j.jat.2008.10.005), Journal of Approximation Theory 161 (2009), 477–490. [Theorem 1.2 on page 478](https://tsukuba.repo.nii.ac.jp/record/18653/files/JAT_161-2.pdf#page=2) gives the leading error for optimal lower sums of a continuously differentiable function. Apply it to $-f$, with $f=1/r$ in [the timing calculation](THEOREM.md). Maximizing the lower sum of $-f$ minimizes the upper sum of $f$. Consequently in the smooth example
+
+$$
+\lim_{m\to\infty}m(T_m-T_*)=\tfrac12\left(\int_K^W\sqrt{|f'(w)|}\,dw\right)^2.
+$$
+
+This places the inverse dependence on the number of stages within an established and sharper mathematical result. It does not derive the graph's cost law, identify its efficient configurations or justify a claim of priority for the financing reduction. This targeted check is separate from the broader literature audit called for above.

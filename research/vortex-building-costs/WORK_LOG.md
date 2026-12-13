@@ -128,3 +128,9 @@ A new question suggested by the review is how much of any effect can survive dro
 The roughly 0.026 figure is the point where two fixed construction costs cross. The budget fails earlier. The displayed route loses long-run solvency at a much lower fee. The original upkeep of 0.1 would preclude all lasting configurations in the fixed-04 model at the new price.
 
 For the separate operational question, the capacity of the direct link determines how much flow must use other paths. With at most one extra unit on 04, any network meeting the service price can carry at least two of the other three unit loads individually for less than 1.95 each, including upkeep. An algebraic bound gives this without a financing rule. A weighted-cofactor check covered 382 qualifying cases on a 648-case grid. No inference about untried construction, compounding or innovation follows from that operational comparison.
+
+## 20 · Scope and prior result
+
+The operational bound suggests a sharper classification. Count how many of the three leaf pairs must have strictly lower resistance in a solvent configuration as the cap on 04 increases. The minimum falls from three to two at 133/178 and from two to zero at 221/179. These are counts of gross resistance changes. The separate net bound at cap one includes upkeep. [The review response](REVIEW.md) gives the proof and endpoint examples.
+
+A targeted check located [Tasaki (2009), Theorem 1.2](SOURCES.md). Applied to the negative reciprocal margin it gives the leading constant in the optimal partition error. The inverse dependence on the number of stages is already covered by this stronger result. No complete priority audit was attempted.

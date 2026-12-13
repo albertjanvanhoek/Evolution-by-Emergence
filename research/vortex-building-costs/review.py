@@ -60,7 +60,7 @@ def direct():
         need(abs(r['12']-F(pair,100)) < F(1,200))
         print('symmetric', d, 'outlay', f'{work.value():.8f}', 'R12', r['12'])
         if d:
-            need(can_finish(d, graph) < 3)
+            need(can_finish(d, graph) < (F(2679,1000) if d == HALF else F(319,1000)))
 
     # Any solvent configuration under d <= 1 costs more than the grant.
     lower = Cost(F(11,18), F(20,9)*F(11,9))
@@ -89,7 +89,8 @@ def fee_artifact():
     graph = {'04': ONE, '14': x, '24': x, '34': x, '12': y}
     r, _, fees = inspect(graph)
     need(fees == 5*H and r['04']+fees == P)
-    need(can_finish(ONE, graph) < F(1,2))
+    need(can_finish(ONE, graph) < F(375,1000))
+    need(interval(Cost(3*H+(TARGET-y)/2,1+(TARGET-y)*2/(1+2*y)))[0] > B)
     for e in PAIRS:
         remaining = TARGET-graph.get(e,ZERO)
         trial = Cost(fees+H+remaining/2, 1+r[e]*remaining)
@@ -142,6 +143,18 @@ def service():
     for i in '123':
         r, _, _ = inspect({i+'4': x})
         need(all(r[e] == (2-saving if i in e else 2) for e in PAIRS))
+    # Least capacities at which one pair, then every pair, may be unchanged.
+    d1 = 1/(P-2*H)-1-HALF
+    d2 = 1/(P-H)-1
+    need(d1 == F(133,178) and d2 == F(221,179))
+    g = {'04':d1, '34':ONE}
+    r, _, fees = inspect(g)
+    need(r['04']+fees == P and r['12'] == 2 and r['13'] == r['23'] < 2)
+    need(can_finish(d1,g) < 2)
+    r, w, fees = inspect({'04':d2})
+    need(r['04']+fees == P and all(r[p] == 2 for p in PAIRS))
+    need(interval(w)[1] < K[0])
+    print('direct capacity thresholds for gross savings', d1, d2)
     # All boundary choices absent/full and an intermediate spoke size.
     # This is a finite sanity check of the general inequality in REVIEW.md.
     count = 0
