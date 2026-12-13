@@ -30,6 +30,10 @@ jobs:
           python-version: "3.13"
       - name: Check reserve thresholds and tensor examples
         run: python check_ebe_tensor.py
+      - name: Check the four information policies and replay the example strategies
+        run: |
+          python -B persistence/check.py
+          python -B persistence/witnesses.py
       - name: Check archived evidence and reproduce the interactive map
         run: |
           cd evidence
