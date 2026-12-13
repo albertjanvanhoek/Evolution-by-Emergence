@@ -82,3 +82,11 @@ The first remote workflow ran successfully. Because the deadline lies close to t
 ## 12 · Earlier tensor calculation and references
 
 Restored the original destination calculation and its 3,375 small comparisons in reproducible form. Added a limitation for two destinations and a map of [primary sources](SOURCES.md). The geometry paper, the physical model and the historical examples support different statements. The strongest calculation here does not depend on a tensor preprint.
+
+## 13 · A separate test of paid transfer
+
+The working theory (§§8–11 and 19) asks whether retaining the improvement opens access to an unvisited organization under matched gross budgets after upkeep. A better earning rate alone leaves this question open. A stronger question suggested by the equal-spoke solution is whether structure carried forward can help a task that has **zero immediate benefit for the job paying the bills**.
+
+Use any unused link between two of the interior leaves, for example 12. Compare the cost of making a fixed conductance there, then removing all added spokes for free. This gives both arms the same end graph. The original branch can dismantle what it just built instead of keeping it. Charge one unit of upkeep before the probe and one on the target, with gross budget 1/4 for each arm. These are separate counterfactual trials, never extra income in the operating calculation. Equal voltages suggest no operating gain from 12. The anticipated construction resistance on 12 is twice one minus twice the current spoke parameter u. Check the first upkeep jump as well as later changes, and allow arbitrary detours.
+
+This is an additional question after seeing the example. Also check when a symmetric state is necessary under a restriction on record stages. At a deadline with slack the time bound alone need not force that state.
