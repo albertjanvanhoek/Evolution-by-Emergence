@@ -46,3 +46,9 @@ Exploratory choices after the census:
 - Check every alternative through three purchases and bound the cost of a fourth. Test whether any discontinuous cost law or extra opening funds remove the conclusion. Verify the proposed inequalities with rational enclosures.
 
 This is a new post-search question. It does not revise the planned zero. The changes from the planned test and all choices above must travel with the example.
+
+## 6 · Existence proof check
+
+The continuous calculation passed the rational interval checks in [persistence.py](persistence.py). The [table](survival.csv) reports times along a viable three-purchase route if the initial price persisted. The proof separately excludes a fourth purchase by the cut, including after any free dismantling. The model pays for delivered service, has no interest or borrowing, and never gives away construction work. The smallest control time exceeds the full time by about 0.067 service units. At the selected cut, an extra 0.01 of initial capital preserves the separation and 0.02 defeats it. A second construction protocol also admits a window with its own first-link price and deadline.
+
+This is conditional necessity of **finite** successive improvements. After the third link the best response can be to stop. The argument needs neither a learned controller nor increasing information content. It concerns a protocol that permits only whole upgrades at decision points.
