@@ -27,3 +27,9 @@ Read the contexts of [#160](https://github.com/albertjanvanhoek/Evolution-by-Eme
 ## 3 · Implementation before results
 
 The enumerator generates all valid three-date schedules including waits. The comparison unit is a labelled starting tree. We also group the duplicates up to permutation preserving the service pair as a set. Exact reserve comparisons reduce to the sign of a rational plus the logarithm of a positive rational. Bounds from the series for twice the inverse hyperbolic tangent certify each strict comparison. The script stops if it cannot decide. A separate grounded voltage solve checks the graph formulas. No outcome was used to set the plan.
+
+## 4 · First run of the committed program
+
+Ran `python3 census.py --write` from [09d8872](https://github.com/albertjanvanhoek/Evolution-by-Emergence/commit/09d8872c8189f0e412546b7d5944a3077b85465d). No execution errors. The [primary row](summary.csv) gives a joint interval for all 125 starts, but **zero out of 125 meet the stricter two-decision criterion**. At duration 2, two labelled starts (one symmetry class) pass both. At duration 4, eighteen (two classes) do. These were prelisted sensitivities, with no change to the primary verdict. The empty upkeep case gives 83, so giving away maintenance can substantially change what we see.
+
+This revealed a limit of the planned controls. A perturbation to purchase two can leave it affordable but cause a shortfall at purchase three. Losing by the deadline establishes an effect somewhere along the route. It need not show that the immediately following purchase was blocked. Also, the graph at zero openings is a donor of valuable initial capital. A strict interval alone does not mean all investment is internally funded.
