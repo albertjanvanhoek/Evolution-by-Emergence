@@ -2,6 +2,8 @@
 
 The network delivers a service for a fixed payment. It can also carry a separate flow that commissions an additional link. **The service is paid by a customer. The commissioning flow is paid by the network.** Both consume work. Better organization can change both bills.
 
+The [review response](REVIEW.md) separates an operating consequence of limited direct capacity from reductions in construction costs that follow from the pricing rule. Strengthening the paid link itself was excluded from the first example. Allowing it can leave an entire test pair unaffected.
+
 ## A pricing rule and its limits
 
 We use a connected undirected graph with positive conductance on present edges. Fix a ground vertex, write $b_e$ for the oriented incidence vector of a pair with the ground coordinate removed, and let $L$ be the grounded conductance Laplacian. For a balanced unit source and sink at pair $d$, the potential solves $Lv=b_d$. Total dissipated power is

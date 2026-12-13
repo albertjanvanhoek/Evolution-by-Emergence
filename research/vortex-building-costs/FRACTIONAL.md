@@ -1,6 +1,6 @@
-# A network where eight earning stages are necessary and sufficient
+# Eight earning stages at 4.20 with the paid link fixed
 
-**Scope.** This is a designed example with continuously adjustable conductances, known future prices, an inherited working network and a fixed service. All constants are illustrative. The deadline was chosen after exploratory calculations. The count was then bounded over every permitted policy. See [the sequence of decisions](WORK_LOG.md) and [the general timing theorem](THEOREM.md).
+**Scope.** Eight stages are necessary and sufficient for this selected deadline only under the stated restrictions, including fixed conductance on 04, low upkeep and the chosen construction law. [The direct-link comparison](REVIEW.md) reduces the count to one or zero when that restriction is relaxed. The design assumes continuously adjustable additions, known future prices, an inherited working network and a fixed service. All constants are illustrative. The deadline was chosen after exploratory calculations. The count was then bounded over every permitted policy. See [the sequence of decisions](WORK_LOG.md) and [the general timing theorem](THEOREM.md).
 
 ## 1. The job and the accounting
 

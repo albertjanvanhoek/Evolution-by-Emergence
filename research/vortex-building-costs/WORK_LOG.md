@@ -134,3 +134,9 @@ For the separate operational question, the capacity of the direct link determine
 The operational bound suggests a sharper classification. Count how many of the three leaf pairs must have strictly lower resistance in a solvent configuration as the cap on 04 increases. The minimum falls from three to two at 133/178 and from two to zero at 221/179. These are counts of gross resistance changes. The separate net bound at cap one includes upkeep. [The review response](REVIEW.md) gives the proof and endpoint examples.
 
 A targeted check located [Tasaki (2009), Theorem 1.2](SOURCES.md). Applied to the negative reciprocal margin it gives the leading constant in the optimal partition error. The inverse dependence on the number of stages is already covered by this stronger result. No complete priority audit was attempted.
+
+## 21 · Revision after review
+
+Reframed the overview, timing figure, proof introductions and PR description around the restrictions and counterexamples. Numbered the dialogue entry D68 and added a short note under “Since this release”. The reviewer's view is distinguished from the author's own view. No comment has been submitted on the reviewer's behalf.
+
+Reran the original six commands and the new review script locally. All seven passed. The research workflow also ran all seven checks successfully on the preceding proof commit. It tests this study only. No repository-wide Lean or independent proof verification is implied.

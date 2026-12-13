@@ -1,6 +1,6 @@
-# Can an upgrade open an option the network has never used?
+# Construction savings at a fixed budget with the paid link frozen
 
-**Yes, under a specific test of access.** In [the five-node model](FRACTIONAL.md) there are three possible links between the interior leaves. The paying job never calls for any of them explicitly. Take the same small budget at the beginning and again during service. A particular change using **any one** of those links is initially out of reach. By the time the network can pay for survival it must have made each of the three changes affordable in a separate trial. It could not already have built that much of even one of them.
+**With link 04 fixed, low upkeep, resistance-based construction prices and free removal, the same trial budget can cover a specified end graph that initially costs too much.** This is a construction cost comparison. [Strengthening 04](REVIEW.md) can defeat it. In [the five-node model](FRACTIONAL.md) there are three possible links between the interior leaves. The paying job never calls for any of them explicitly. Take the same small budget at the beginning and again during service. A particular change using **any one** of those links is initially out of reach. By the time the network can pay for survival it must have made each of the three changes affordable in a separate trial. It could not already have built that much of even one of them.
 
 This is a consequence of a designed model. The probe, its size and its budget were chosen after studying the model. The three options need never actually be exercised. [The stronger result near the fastest possible transition](REPEATED.md) asks how often access must improve.
 
@@ -45,7 +45,7 @@ Measuring the operating resistance alone would therefore predict the cost of the
 
 The same gross budget opens a further interval of untried targets at every step of [this route](schedule.csv). Restoring the previous conductance for free before the test removes that interval. Later upgrades pay the same retention fee because upkeep is per active link. The initial upgrade pays a higher fee. If the construction price ignored every other added link, the log term would instead be $\ln(1+2t)$ throughout this route and the transfer gain would disappear. The service itself rewards the spokes, which also happen to help with this different construction job.
 
-## 4. Every survivor gains an untried option at the selected deadline
+## 4. The construction comparison at 4.20 with 04 fixed
 
 Set $t=0.11$ and $T=4.20$. Allow unlimited stages, partial links, every build order, saving cash and dismantling. The next steps cover asymmetric routes too.
 
@@ -110,4 +110,4 @@ The same $0.25$ lies strictly between them. The argument works simultaneously fo
 
 ## 5. Precisely what follows
 
-At 4.20 every survivor must improve its margin and gain access to all three unvisited targets in separate tests. A survivor might gain access on spending the opening grant. The analysis does not force eight separate transfer events at 4.20. The displayed route has them. The proof for all routes permits partial experiments below the stated size and does not guarantee that 12 has zero service value on an asymmetric route. It also leaves open how the system would choose, learn about or value the new options. All three are counterfactual opportunities.
+At 4.20 in the restricted design, every survivor must improve its margin and make the three target configurations separately affordable by using its retained structure as scaffolding. A survivor might gain access on spending the opening grant. The analysis does not force eight separate transfer events at 4.20. The displayed route has them. The proof for all routes permits partial experiments below the stated size and does not guarantee that 12 has zero service value on an asymmetric route. It also leaves open how the system would choose, learn about or value the new options. All three are counterfactual opportunities.

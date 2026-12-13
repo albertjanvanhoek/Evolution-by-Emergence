@@ -1,30 +1,31 @@
-# Can survival force a network to gain options it never tried?
+# Reinvestment under a deadline in a five-site network
 
-**A network can have just one job and still have to become better at doing something else.** In this five-site example it earns its living by carrying a fixed load. To stay solvent after a payment cut, it has to improve its service repeatedly. In doing so it must also make a previously unaffordable connection possible, even when given exactly the same budget to build it. Nothing in the contract pays for that connection.
+**In this designed example the selected deadline requires eight earning stages when link 04 is fixed, one when it can gain a unit of conductance, and zero when it can gain 1.25 units.** The same grant, prices and upkeep apply in all three cases. This sensitivity to the available upgrades changes the interpretation of [the original claim](https://github.com/albertjanvanhoek/Evolution-by-Emergence/tree/51f494ea946500453ac9a54e5c0f05dd6a92c3f0/research/vortex-building-costs).
 
-This is a conditional mathematical result from an exploratory model, with a choice of prices, construction rule and timing. It is a candidate mechanism for [the vortex in EbE](../../CORE.md). The arguments still need outside review.
+The [initial census](CENSUS.md) found **0 of 125** starting trees meeting its stricter primary criterion. Everything about the payment cut below is a selected follow-up. The [review response](REVIEW.md) gives the counterexamples, checks the reviewer's cost table and derives a narrower conclusion about serving other loads.
 
-![The five-node service network and bounds on the fastest time to solvency. Eight earning stages fit before 4.20. Seven cannot.](timing.svg)
+## What changes when the paid link can be strengthened?
 
-## Why the same structure does two things
+The network is paid to carry a fixed load from 0 to 4. It has an opening grant. It can keep operating savings to pay for upgrades. Payment falls from 1 to 0.45 at service time 4.20. An earning stage is a new highest net rate actually used to finance the transition.
 
-The network keeps what it saves on transporting a load from 0 to 4. It must pay the work of installing each upgrade. Delivering that work uses the network too. A retained link can therefore **increase the rate of saving** on the usual job and **decrease the cost** of building a different link.
+| Extra conductance allowed on 04 | Minimum earning stages | A route that works |
+|---|---:|---|
+| 0 | 8 | Strengthen three indirect paths in steps. Eight earning stages fit before 4.1947. Seven require more than 4.2023. |
+| 0.5 | 1 | Strengthen 04, earn for less than 2.679 and finish the indirect paths. |
+| 1 | 1 | Strengthen 04, earn for 0.33501 or less, then add a single spoke on 34. This leaves 12 unchanged. |
+| 1.25 | 0 | The grant covers direct reinforcement. All three other pairs can remain unchanged. |
 
-There is a useful accounting check. Under [this construction rule](NETWORK.md) the total work for the same final graph is independent of build order if nothing is discarded. The timing of improvements still matters because it changes how quickly the network can earn that work. Counting a cheaper future purchase as present income would count a gain twice.
+[Why one stage is enough and necessary in the middle rows](REVIEW.md) · [Why the fixed-link case takes eight](FRACTIONAL.md)
 
-The green links are the upgrades on one successful route. The dashed link 12 is an unused alternative. On that route its endpoints have equal voltage. Installing it would save exactly zero on the paying job. Yet the upgrades make it cheaper to install.
+![Fixed 04 only. The three green spokes are strengthened together. The dashed link is a counterfactual construction test. Seven stages miss the selected deadline.](timing.svg)
 
-## What is forced, and what is merely possible?
+## Two different questions about the other links
 
-| Question | Result in this model |
-|---|---|
-| How often must a better margin be used to earn the next investment? | [Eight earning stages](FRACTIONAL.md) at a cut time of 4.20. A feasible route finishes before 4.1947. Every route with seven or fewer needs more than 4.2023. A stage is a new highest net earning rate used over time. |
-| Could the network do this if each link had to be built without help from the other upgrades? | Even with free upkeep and arbitrarily many stages, it needs more than 4.2746. The same service income mechanism remains available. |
-| Does access to an unvisited target improve for **every** survivor? | [Yes at 4.20](TRANSFER.md). Test the same end graph on a separate gross budget of 0.25, including upkeep. It costs over 0.256 at the start and under 0.247 at a later earning state. A survivor cannot have built that much of this link earlier, even if it dismantled it. This holds separately for each of three possible links. |
-| Must access improve repeatedly? | [Yes for sufficiently tight deadlines](REPEATED.md). For any finite count there is a range of deadlines forcing that many ordered gains in both earnings and access. This uses increasingly fine distinctions between strengths of the same type of link. |
-| Does 4.20 force eight gains in access? | The [example route](transfer.csv) has them. The all-routes proof at 4.20 forces eight **earning stages** and at least one gain in access compared with the base. |
+**Can it build a particular configuration more cheaply?** The [chosen construction rule](NETWORK.md) prices delivery of construction work by effective resistance. More conductance can only reduce or preserve that part of the bill. For fixed 04 the [construction test](TRANSFER.md) uses existing upgrades as scaffolding and then removes them for free. Under its selected fees and budget, a previously unaffordable end graph becomes affordable. [Repeated gains](REPEATED.md) distinguish finer strengths of the same link as the deadline tightens. This measures a cost reduction within an existing set of operations. It cannot establish acquisition of a new method or function.
 
-The unused connections are separate tests of what can be done. The operating network gets no extra money from those tests. A fixed rule with full foresight can carry out the successful route. There is no requirement to invent a method, learn the future, or keep improving once the lower price is affordable.
+**Can the retained network serve other loads more cheaply?** A [separate post-review calculation](REVIEW.md#5-a-different-test-that-needs-no-construction-law) keeps all links in place. If 04 can gain at most one unit, any network meeting the price can serve at least two of the three leaf pairs separately for less than 1.95 each after upkeep, compared with 2 initially. Limited direct capacity forces some use of indirect paths. This conclusion needs no rule for construction, financing or timing. It also holds for a static design. Sufficient direct capacity removes the guarantee.
+
+For [EbE](../../CORE.md), this separates two possible explanations. The pressure to reinvest frequently comes from the time available to compound savings. The benefit to other loads comes from which paths have to be shared. Either question can be studied without assuming learning or open-ended innovation.
 
 ## How we got here
 
@@ -45,12 +46,14 @@ python3 fractional.py
 python3 crosscheck.py
 python3 target.py
 python3 transfer.py
+python3 review.py
 ```
 
-The [workflow](../../.github/workflows/vortex-building-costs-check.yml) runs the same checks. The census, persistence, fractional and transfer scripts compare the generated tables byte for byte with their committed copies. Use `--write` with those four only when deliberately regenerating them. The [second timing calculation](crosscheck.py) uses a different grid, logarithm evaluation and minimum calculation. Both timing calculations rely on the same reduction from all physical strategies to a bound on earnings. The small [destination check](target.py) uses floating point. The network decision bounds use rational arithmetic.
+The [review checks](review.py) cover the direct-link examples, upkeep thresholds and the operating comparison. The [workflow](../../.github/workflows/vortex-building-costs-check.yml) runs the same checks. The census, persistence, fractional and transfer scripts compare the generated tables byte for byte with their committed copies. Use `--write` with those four only when deliberately regenerating them. The [second timing calculation](crosscheck.py) uses a different grid, logarithm evaluation and minimum calculation. Both timing calculations rely on the same reduction from all physical strategies to a bound on earnings. The small [destination check](target.py) uses floating point. The network decision bounds use rational arithmetic.
 
 ## Where I'm unsure or disagree
 
-The pressure to acquire options here comes from the cost of being too slow. The strongest conclusion needs both a unique most efficient configuration at each relevant outlay and a different task that becomes cheaper along those configurations. A comparably fast design with no transfer would defeat this explanation in another system. A fixed time penalty for changing, limited precision or nonrecoverable operating savings could sharply restrict it.
-
-For an independent review, start by trying to beat the bound with a cheaper asymmetric design, a dismantled trial or a route that banks cash. Then check whether the separate test of access matches the intended meaning of the vortex. No claim of priority, biological necessity or open-ended innovation is made.
+- The original example froze the most direct improvement. Allowing it changes the answers. In another system the cap would need an independent physical justification.
+- The positive follow-up used upkeep 0.0025 per service unit. The primary census used 0.1 per interval, forty times as large for its one-unit interval. At 0.1 the new lower payment cannot sustain any permitted fixed-04 design. [The distinct thresholds](REVIEW.md#3-which-upkeep-threshold) separate solvency, affordability and relative cost.
+- The deadline, trial size and trial budget were selected. The construction law makes discounts possible by design. A fixed rule with free planning and arbitrarily precise changes suffices. Once solvent, the network can stop changing.
+- The same investigator designed and ran the study. The plan records chronology. The forwarded review disclaimed independence. The [literature check](SOURCES.md) identifies a stronger prior result for the timing asymptotics. No claim of priority, independent verification or general necessity follows.

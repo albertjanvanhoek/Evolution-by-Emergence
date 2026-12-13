@@ -1,6 +1,6 @@
-# How many times must a system improve before it can survive?
+# Timing of reinvestment under an increasing earning rate
 
-A conditional result about financing changes to a service network. The mathematical claim is about the number of times a better way of operating must actually be used to earn the means of changing again. The network example was designed after [the census](CENSUS.md). No empirical regularity or priority claim is implied.
+This model of compounding assumes that upgrades can be financed from operating savings, with an increasing attainable earning rate and no installation delay. The mathematical claim is about the number of times a better way of operating must actually be used to earn the means of changing again. The network example was designed after [the census](CENSUS.md). No empirical regularity or priority claim is implied.
 
 ## 1. An operating margin has two effects
 
@@ -58,10 +58,14 @@ So close to the fastest feasible transition the required number of record stages
 
 **What breaks this conclusion.** Give every financed update a fixed extra delay $\delta>0$ during which no revenue accrues, with the deadline now counting those delays. With one such delay per stage and no other costs of delay, the time of the best $m$-stage implementation is $T_m+m\delta$ for exactly $m$ stages. The excess over $T_*$ is at least $l(W-K)^2/(2m)+m\delta$. Now only finitely many stage counts can be competitive. A minimum conductance increment, finite precision, costly search or installation delays can limit the effect. A sufficiently large grant pays for the whole change at once.
 
+### Prior result on optimal partitions
+
+For a continuously differentiable $f$, [Tasaki (2009), Theorem 1.2](SOURCES.md) applied to $-f$ gives the stronger limit $m(T_m-T_*)\to(\int_K^W \sqrt{|f'(w)|}\,dw)^2/2$. This identifies the leading constant once the timing problem is reduced to optimal upper sums. Eight is specific to the chosen cut and the fixed-04 design. [Changing the direct capacity](REVIEW.md) can reduce the minimum to one or zero at that same cut.
+
 ## 4. How this bears on the vortex
 
 The [core account](../../CORE.md) asks for improved slack and wider access to subsequent change. The quantity $r(w)$ is a best attainable net earning rate at a given outlay. A vertical gain in that curve accelerates financing. A change in the cost of the next structure affects how much work is required to reach a given capability. Both can arise from one physical change. [The network proof](FRACTIONAL.md) derives the curve and switches the two effects down separately.
 
-A rise in margin can pay for *more of the same kind of change*. The fractional example proves that such repeated improvements can become necessary under time pressure. [A separate argument](REPEATED.md) connects speed to improved access to an unvisited task. It has a fixed set of possible links, one service and a fixed rule. It does not show invention of new methods, the appearance of a new level of organization, an increase in the unbounded space of possibilities, or a necessity to keep innovating after solvency. This distinguishes the result from a demonstration of the full hypothesis.
+A rise in margin can pay for *more of the same kind of change*. The fractional example proves that such repeated improvements can become necessary under time pressure. [A separate argument](REPEATED.md) connects speed to a lower price for building other strengths of the same kind of link, with the direct link fixed. It has a fixed set of possible links, one service and a fixed rule. It does not show invention of new methods, the appearance of a new level of organization, an increase in the unbounded space of possibilities, or a necessity to keep innovating after solvency. This distinguishes the result from a demonstration of the full hypothesis.
 
 A possible empirical test is to measure costs and margins from separate interventions, estimate the attainable frontier on training cases, then predict the minimum number of productive stages at new deadlines. If a credible route lies above the measured rate bound, the proposed bound fails. If the frontier cannot be traversed without extra work, the predicted optimum is too optimistic. The theorem alone supplies neither measurement.

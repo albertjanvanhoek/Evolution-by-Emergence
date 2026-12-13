@@ -1,6 +1,6 @@
-# One funded link, two subsequent purchases and a permanent price change
+# Whole links with the paid connection fixed and a permanent payment cut
 
-An **exploratory** proof using the star singled out by a [planned sensitivity check](CENSUS.md). It changes the goal and timing of that test. It is not a rescue of the primary outcome.
+An **exploratory** proof using the star singled out by a [planned sensitivity check](CENSUS.md). It changes the goal and timing of that test. Its conclusion depends on restricting the available upgrades. The last section gives a half-link counterexample. See also [the subsequent review](REVIEW.md) for what happens in the fractional follow-up when 04 may be strengthened.
 
 ## Rules and result
 
