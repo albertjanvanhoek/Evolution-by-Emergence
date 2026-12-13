@@ -140,3 +140,9 @@ A targeted check located [Tasaki (2009), Theorem 1.2](SOURCES.md). Applied to th
 Reframed the overview, timing figure, proof introductions and PR description around the restrictions and counterexamples. Numbered the dialogue entry D68 and added a short note under “Since this release”. The reviewer's view is distinguished from the author's own view. No comment has been submitted on the reviewer's behalf.
 
 Reran the original six commands and the new review script locally. All seven passed. The research workflow also ran all seven checks successfully on the preceding proof commit. It tests this study only. No repository-wide Lean or independent proof verification is implied.
+
+## 22 · The author's objection about the robot
+
+The author forwarded a second criticism while the checks were running. It is more basic than the cost law. The original model optimizes a lasting service network. The robot in [The Arithmetic of Staying Alive](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/7911ad0ad8f5a58ebad8d6587a37b537feffbc5b/Individual_essays/The%20artihmetic%20of%20staying%20alive.tex) has to produce a whole next working system each cycle. Its ability to harvest next time depends on this cycle's success. The planner, the unchanged base, free persistence and accounting failure in this PR miss that causal test. Raising a fee does not supply it.
+
+Read the essay's last section as well. The essay explicitly sets aside spatial delivery, assumes a working seed and distinguishes its accounting example from a population with reproducing variants. The new question is whether a larger total surplus can coincide with a loss of access because delivery to the point of rebuilding is limited. I will separate a worked accounting check from a brief for an independent implementation. No result from this service-network study establishes self-production.
