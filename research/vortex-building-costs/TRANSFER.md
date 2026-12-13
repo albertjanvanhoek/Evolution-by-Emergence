@@ -35,7 +35,15 @@ It increases with $t$ and decreases strictly with $u>0$. The jump in upkeep from
 | After four upgrades paid for by service | 0.13478 |
 | After all eight upgrades paid for by service | 0.15312 |
 
-The same gross budget opens a further interval of untried targets at every step of [this route](schedule.csv). Restoring the previous conductance for free before the test removes that interval. Later upgrades pay the same retention fee because upkeep is per active link. The initial upgrade pays a higher fee. If the construction price ignored every other added link, the log term would instead be $\ln(1+2t)$ throughout this route and the transfer gain would disappear. Removing only links unused by the paid job would miss this effect entirely.
+Along these equal-spoke configurations, eliminating $u$ gives a direct relation between measurements on two different pairs,
+
+$$
+R_{12}=\frac83-\frac{2}{3R_{04}} .
+$$
+
+Measuring the operating resistance alone would therefore predict the cost of the untried connection under this symmetry and charging rule. This identity need not hold on an asymmetric network.
+
+The same gross budget opens a further interval of untried targets at every step of [this route](schedule.csv). Restoring the previous conductance for free before the test removes that interval. Later upgrades pay the same retention fee because upkeep is per active link. The initial upgrade pays a higher fee. If the construction price ignored every other added link, the log term would instead be $\ln(1+2t)$ throughout this route and the transfer gain would disappear. The service itself rewards the spokes, which also happen to help with this different construction job.
 
 ## 4. Every survivor gains an untried option at the selected deadline
 

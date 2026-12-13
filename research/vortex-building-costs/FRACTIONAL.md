@@ -82,7 +82,7 @@ The count is eight distinct productive margins used for financing, followed by t
 
 ## 5. Seven stages fail
 
-We bound **all** real-valued switch points, not only those on a grid. The timing theorem reduces every candidate with at most seven record stages to a partition in work. To ease the competitor's task, give it $F(0.210514)>K$ at the start. Use 1,024 equal intervals in $u$ from 0.210514 to $u_*$, with work nodes $w_i=F(u_i)$.
+We bound **all** real-valued switch points, including the ones between grid points. The timing theorem reduces every candidate with at most seven record stages to a partition in work. To ease the competitor's task, give it $F(0.210514)>K$ at the start. Use 1,024 equal intervals in $u$ from 0.210514 to $u_*$, with work nodes $w_i=F(u_i)$.
 
 Round every internal switch **down** to its preceding work node $w_i$ and give it the rate at the **next** node $w_{i+1}$. Merge collapsed intervals. At any work level, the original segment covering that level started in a cell whose rounded start has already been reached. The rounded schedule is either in that cell's segment at a rate at least as large, or in a later segment with an even higher rate. It can only finish sooner. The discarded initial part of a partition can likewise only help. This is the direction required for a lower bound.
 
@@ -103,7 +103,7 @@ $$
 \beta T\ge \sum_i \frac{F_\alpha(u_{i+1})-F_\alpha(u_i)}{S(u_{i+1})}.
 $$
 
-The lower bounds in [feedback.csv](feedback.csv) are deliberately optimistic. At $\alpha=0$ the right side exceeds **4.27466**. Even $\alpha=0.1$ requires more than **4.22080**. A smaller discount cannot help, since every incremental price is then weakly higher by resistance monotonicity. At $\alpha=1$ the bound exceeds 3.75263, so even full construction assistance requires reinvesting **more than 89.3%** of gross savings at this deadline, under a common fractional cap. This is a necessary bound, not an estimate of the minimum sufficient share.
+The lower bounds in [feedback.csv](feedback.csv) are deliberately optimistic. At $\alpha=0$ the right side exceeds **4.27466**. Even $\alpha=0.1$ requires more than **4.22080**. A smaller discount cannot help, since every incremental price is then weakly higher by resistance monotonicity. At $\alpha=1$ the bound exceeds 3.75263, so even full construction assistance requires reinvesting **more than 89.3%** of gross savings at this deadline, under a common fractional cap. This is a necessary bound. The minimum sufficient share may be larger.
 
 The comparison allows changing the entire design at every investment. It does not show that both effects are indispensable at *every individual fractional step*. That stronger local claim is restricted to the separate [whole-link example](WHOLE.md).
 
