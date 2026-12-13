@@ -17,3 +17,9 @@ Candidate mechanism: use one transport network for ordinary service and for deli
 ## Where I'm unsure or disagree
 
 The one-target result also follows from elementary cuts. A useful application should survive losing its tensor terminology. Even an exact finite example of a network changing itself would leave the necessity of indefinite innovation and any claims about nature open.
+
+## 2 · Choice of test
+
+Pinned the [finite test](PLAN.md) before writing or running the enumerator. The key thought is to take the work of changing a network seriously as a load on that network. In the incremental protocol, the candidate cost is a difference of log determinants. This predicts path independence of total construction work and makes a check on double counting possible. The service account remains separate.
+
+Read the contexts of [#160](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/160), [#172](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/172) and [#173](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/173). Here selection means choosing a physical modification under a budget. Neither learning a method nor hysteresis is assumed or tested. The demand here stays fixed while the capability being tested is broader.
