@@ -18,6 +18,58 @@ The first point has two distinct mechanisms: existing structure shapes what is s
 
 This is a candidate architecture, not a claim that every network learns, that feedback improves its models, or that all such processes reduce to synaptic weight changes.
 
+## 1a. The forward evolution of structure
+
+The author further clarifies:
+
+> But what we have is a forward loop in structure, which creates structure, which creates structure. Which means there is an evolution in structure - and there must be stable and less stable structure. etcetera
+
+The primary object is the forward history of organization, not a feedback controller with a belief state. Existing structures, together with accessible inputs and resources, give rise to structures that can participate in producing further structures. Feedback is a causal process inside that history; consequences at one time affect later organization. The epistemic case is a specialization in which some of the organization supports inference and testing.
+
+### Generativity, inheritance and differential persistence
+
+Let \(S_t\) denote retained organization at the chosen boundary (one network or a collective). A general transition kernel is
+
+\[
+S_{t+1}\sim \mathsf{T}(\cdot\mid S_t,E_t,K_t,C_t,b_t),
+\qquad
+\mathcal{A}_t(S_t)=\operatorname{supp}\mathsf{T}(\cdot\mid S_t,E_t,K_t,C_t,b_t).
+\]
+
+For a finite model, \(\mathcal A_t\) is the set of one-step successors with positive probability. Accessibility depends on the environment and resources, not just the graph. For continuous models use an appropriate reachable set or probability of reaching a neighbourhood. A structure may change the probability of a successor or make a previously inaccessible successor possible. Longer-horizon accessibility must propagate the joint state.
+
+Distinguish generation (organization makes candidate organization possible), retention (products remain available), and use (products become inputs, tools, channels or constraints on subsequent generation). These operations need not be disjoint or sequential. If \(S=(X,\Gamma)\), where \(X\) are available structures and \(\Gamma\) their realized generative mechanisms, a transition can change both \(X\) and \(\Gamma\). A fixed microscopic transition law is compatible with evolving effective generators. No change of physical law is required.
+
+A small witness: suppose the only allowed combinations are \(a+b\to c\) and \(c+d\to e\), with \(a,b,d\) initially available. If the first operation generates a retained \(c\), the second becomes accessible; if \(c\) cannot be generated or retained until the second operation, that route to \(e\) is unavailable. This is a conditional example, not a proof of open-ended accumulation. General histories branch and recombine. Record causal enabling dependencies rather than treating temporal succession as parentage.
+
+### What is stable?
+
+Specify a unit \(m\) (motif, relation, function or recurrent process), a detection criterion \(\phi_m(S)\), a perturbation distribution, boundary and timescale. Define
+
+\[
+\tau_m=\inf\{k\geq1:\phi_m(S_{t+k})=0\},\qquad
+P_m(h)=\Pr(\tau_m>h\mid\phi_m(S_t)=1).
+\]
+
+This measures uninterrupted persistence under the chosen criterion. Recovery, recurrence, robustness and reproduction into other carriers require distinct measurements. A dynamic pattern can persist while its components change; an exact graph can remain unchanged while its function is lost. Stability is not the absence of structural change. Differential persistence compares \(P_m(h)\) for variants under matched conditions. Selection requires variation and differential contribution to subsequent organization; persistence bias and differential reproduction are distinct routes. The model permits but does not guarantee variation or differential stability. Equal stability is a valid null case.
+
+| Property | Question |
+|---|---|
+| Persistence | Does the structure or process remain available? |
+| Generativity | What new structures, functions or routes does it make accessible, at what cost? |
+| Correctability | Can relevant errors still be detected and revised? |
+| Epistemic performance | Does it improve inference or action on independently assessed tasks? |
+
+A stable structure can be sterile; a short-lived structure can be a necessary scaffold; a generative structure can spread errors; an accurate structure can be expensive to maintain. There is no general monotone ordering of these properties. Stability in a present niche does not guarantee stability under change. Stability can be collective: structures may maintain one another in a cycle without being independently stable. The resource ledger must include supporting processes.
+
+### Consequence for research
+
+First investigate what the networks generate and retain, before labelling any transition learning. Measure survival curves of identifiable motifs or functions, descendants and recombination, retained capacity after activity reset, conditional accessibility with and without an enabling structure, and full maintenance and generation costs. Targeted removal or replacement, with sham controls and matched resources, can distinguish causal enabling dependencies from temporal succession. Include transient scaffolds and stable but unproductive organization as controls. Compare with a fixed effective generator under matched capacity; a model whose successor structure is fully pre-scripted has not demonstrated endogenous generative dynamics.
+
+Then investigate epistemically constructive or destructive interactions. An inaccurate account may be structurally stable because its surrounding network regenerates it or because correction pathways disappear. A corrective procedure may become a retained generator of future corrections. The unit that persists may be a pattern distributed across people, tools and records.
+
+This connects to the EbE vortex: a retained product becomes parent material and can change what can be tried next. A vortex turn additionally requires paid-for gains in slack and accessibility as specified in the core. Structural succession alone proves neither learning nor cumulative progress; selection alone proves neither accuracy nor self-financing. Whether these properties arise together is the research question.
+
 ## 2. Epistemic distinctions
 
 | Object | Role |
