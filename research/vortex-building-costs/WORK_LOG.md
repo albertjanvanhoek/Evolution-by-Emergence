@@ -74,3 +74,7 @@ The candidate generalization is that the minimum time on a nested frontier equal
 ## 10 · Proof after calculation
 
 Wrote [the timing result](THEOREM.md) and [the fractional reduction](FRACTIONAL.md). The critical steps are the lower bound for arbitrary cross-links, the separate comparison with cheaper upkeep on one or two active upgrades, and a relaxation of continuous switching points in the direction favourable to the competitor. A one-dimensional frontier would be insufficient without an affordable path traversing it. A fixed rule remains enough to implement the example. There is no claim of novelty or independent certification.
+
+## 11 · Second numerical route
+
+The first remote workflow ran successfully. Because the deadline lies close to the seven-stage bound, I wrote a different discretization, logarithm evaluation and minimum calculation. It bounds the seven-stage time below by 4.202135791 at 16,384 cells. The coarser 8,192-cell run gave 4.2002953, still above 4.20. The check is useful against a numerical mistake, but both implementations share the analytic model and author.

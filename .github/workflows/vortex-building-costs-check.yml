@@ -27,3 +27,5 @@ jobs:
         run: python persistence.py
       - name: Check the eight-stage construction and seven-stage lower bound
         run: python fractional.py
+      - name: Cross-check seven stages in reciprocal margin coordinates
+        run: python crosscheck.py

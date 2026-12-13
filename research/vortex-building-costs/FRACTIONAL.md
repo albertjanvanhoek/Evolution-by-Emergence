@@ -110,3 +110,15 @@ The comparison allows changing the entire design at every investment. It does no
 ## 7. Numerical scope
 
 All decision tests in the scripts use rational arithmetic. For $r\ge1$ put $z=(r-1)/(r+1)$. Truncating $\ln r=2\sum_{k\ge0}z^{2k+1}/(2k+1)$ after $n$ terms leaves between zero and $2z^{2n+1}/((2n+1)(1-z^2))$. For $r<1$ invert and negate. The saved decimals are outward bounds. This checks arithmetic conditional on the mathematical reduction. The proof and code still require independent review.
+
+### A second calculation of the narrow separation
+
+[crosscheck.py](crosscheck.py) uses a separate implementation and the same analytic frontier. Partition $y=1/r$ into 16,384 equal intervals, descending from $1/r(F(0.210514))$ to $20/11$. Compute the corresponding work by $R=1-3h-1/y$, $x=(1-R)/(4R-1)$ and $w=3x/2+3\ln(1+x)-\ln R$. A switch whose work is anywhere in cell $i$ receives credit for that cell's largest starting work and highest rate. A switch into cell $j$ pays only to its smallest end work. For $i<j$ this bounds the time below by
+
+$$
+y_{i+1}(w_j^{\rm lo}-w_{i+1}^{\rm hi}).
+$$
+
+Repeated switches within one cell may be discarded, since time there is nonnegative and the next step already starts at the most favourable end of that cell. Unlike the main calculation the relaxation can omit a whole cell of work at each switch. This is safe for a lower bound. For each stage count the recurrence minimizes affine functions of the lower end work. The slopes decrease while query positions increase, so a queue of lines suffices. A small version cross-checks each minimum by full enumeration.
+
+For this check alone, expand $-\ln(1-z)$ in powers of $z\le 14/25$ through degree 64. In trillionths, flooring each successive power costs less than $1/(1-z)<3$ and flooring the divided term loses less than one more unit. The geometric remainder is below one unit. Each logarithm therefore loses less than 257 units, and 1,100 units cover all four plus the material term. Everything else uses integers or fractions. The resulting lower bound rounded down is **4.202135791**, again above 4.20. Both methods share the proof reducing physical policies to earning levels. Neither is an independent review of that proof.
