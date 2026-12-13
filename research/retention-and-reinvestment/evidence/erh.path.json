@@ -1,0 +1,34 @@
+{
+  "export": "ExtendedRiemannHypothesis",
+  "sha256": "496f3f5c8d6c1e6eabbbbdccc66b1eeece90d519477a00db25fe74515adb46ea",
+  "paths": {
+    "OAI.NumberTheory.ERH.extended_riemann_hypothesis": [
+      "OAI.NumberTheory.ERH.extended_riemann_hypothesis",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.arithmeticBound",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.ColdPrice.exists_pf",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.localProductFormula",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis": [
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.arithmeticBound",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.ColdPrice.exists_pf",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.localProductFormula",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.GRH.generalized_riemann_hypothesis": [
+      "OAI.NumberTheory.GRH.generalized_riemann_hypothesis",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.arithmeticBound",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.ColdPrice.exists_pf",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.localProductFormula",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ]
+  }
+}

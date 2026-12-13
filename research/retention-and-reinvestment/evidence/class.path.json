@@ -1,0 +1,33 @@
+{
+  "export": "ClassicalABC",
+  "sha256": "cc285f15a6f4141e1078a8e87a9182932f175a30af24362ebade5f63fd496f3c",
+  "paths": {
+    "OAI.NumberTheory.ABC.abc": [
+      "OAI.NumberTheory.ABC.abc",
+      "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul",
+      "OAI.NumberTheory.ABC.finite_obstruction",
+      "OAI.NumberTheory.ABC.Cost.no_transport",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul": [
+      "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul",
+      "OAI.NumberTheory.ABC.finite_obstruction",
+      "OAI.NumberTheory.ABC.Cost.no_transport",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.abc.variants.quality": [
+      "OAI.NumberTheory.ABC.abc.variants.quality",
+      "OAI.NumberTheory.ABC.abc",
+      "OAI.NumberTheory.ABC.abc.variants.lt_constant_mul",
+      "OAI.NumberTheory.ABC.finite_obstruction",
+      "OAI.NumberTheory.ABC.Cost.no_transport",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ]
+  }
+}
