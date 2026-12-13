@@ -1460,3 +1460,18 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **this is an argument in prose.** No Lean result states it. A formal version would have to say what "able to ask what it ought to do" means;
   - **what lasts.** The assistant first read "eternal persistence" as a thing lasting forever, and added that nothing physical does. The author corrected this: what lasts is the dynamics, the verbs, not the things that carry them. Every thing is temporary; the pattern of maintaining, learning and passing on can outlast all of its carriers. So "persistence without end" in this repository means the persistence of the dynamics. This also fits the creed's "What does not follow: that I should persist": the learner need not last, the verbs must. The two theorems above are for one commons in a simple model; that the long-horizon result holds in larger networks is not shown.
 - **What would reopen it:** an agent that can ask what it ought to do but is not an existing learning process in the repository's sense; or a case where conduct the theory derives undermines the persistence of the learner and its network.
+
+### D67. Is there a budget at which newly kept rules pay? (Open, December 2026)
+
+- **How it came up.** The author shared the transcript of a video on "epiplexity" and asked what it was about. The assistant traced it to Finzi et al. (2026), which defines the structural information a learner with limited compute can extract. The author: "so it circles around the same ideas", then "Interesting - so this is a useful paper. How would you apply it in #169/#170 and perhaps #171?"
+- **Assistant.** The most useful step was to map, in #170's world, the budgets at which a growing library could beat both the fixed library and a learner that computes from scratch. #170's results said its budgets "mostly missed" that window.
+- **Author:** "Ok do the one thing you suggests"
+- **Author:** "you must have access to the repo - please try again"
+- **Evidence.** [research/budget-window/](research/budget-window/README.md) runs #170's code unchanged at every budget from 8 to 600, on 48 new seeds.
+  - The window lies between 88 and 192 work units per task. At 196 the strong solver takes over.
+  - Inside the window the growing library gains at most 0.77 reuse tasks per seed. In 92% of these cases the task fails without the rule learned after the sources.
+  - No budget passes #170's criterion: at best 9 of 48 seeds against both other learners, where 36 are needed.
+  - #170's world generator never returns for seed 217 in the unrelated world. Seeds 100 to 123 are not affected.
+- **Assistant's view.** #170 did not fail only because of its budgets. The world leaves kept rules little room: they can only matter below the cost of computing from scratch, and there they buy less than one task in eight. A follow-up would need a world where computing from scratch costs much more than combining kept rules. That is untested.
+- **Status.** Open. The author's view on the result is not yet recorded. Fixing the generator bug in #170 is his call.
+- **What would change it:** a budget, or a fair change to #170's costs, at which the growing library passes the frozen criterion; or an error in this analysis.
