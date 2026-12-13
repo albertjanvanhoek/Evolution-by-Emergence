@@ -1,0 +1,19 @@
+# Work log · When a network builds its successor
+
+13 December 2026. A research branch from main at 7911ad0. The question and tests are exploratory. Each checkpoint records the status at that time.
+
+## 1 · Question before calculation
+
+The author asked for a search for a conceptual advance towards the vortex, with the work documented as it proceeds. The open problem here is how the same retained structure might generate the means for a later change **and** change the work required to make that change. Can both effects be necessary even after allowing alternative routes?
+
+Starting points:
+
+- [DynamicVortex.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/DynamicVortex.lean) explicitly leaves the connection between extra slack and widened search to an application.
+- [The existing bridge](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167) prices access for independent binary labels. A change of measurement can make its one-target bound exact. This says nothing by itself about income.
+- [The pilot](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/169), [the growing dictionary](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/170) and [the retention study](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/171) motivate testing against competent alternatives. A fixed rule can keep updating. A first success can use up capital.
+
+Candidate mechanism: use one transport network for ordinary service and for delivering the inputs needed to change the network. Compute both costs from its actual state. Look for failure as well as success. No search has run at this checkpoint.
+
+## Where I'm unsure or disagree
+
+The one-target result also follows from elementary cuts. A useful application should survive losing its tensor terminology. Even an exact finite example of a network changing itself would leave the necessity of indefinite innovation and any claims about nature open.
