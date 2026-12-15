@@ -162,7 +162,7 @@ def critical(name, cap, regime="U", lam=0.0, lo=1.0, hi=400.0, rel=1e-12):
     return dict(H_c=h, pi=pi, inv_N=h * load)   # N* = Phi / inv_N
 
 
-def critical_equal(name, cap, harvest=12.0, regime="U", lam=0.0, rel=1e-12):
+def critical_equal(name, cap, harvest=15.0, regime="U", lam=0.0, rel=1e-12):
     """Sensitivity ceiling E: maximum min(H c_n, phi); phi_c where the radius is one."""
     states = arm(name)[0]
     c = capacity(states, cap)
@@ -196,7 +196,8 @@ def summary(name, res):
                by_size=by_size)
     at15 = [(s.code, p) for s, p in zip(states, pi) if s.n == 15]
     tot15 = fsum(p for _, p in at15)
-    out["share_within_15"] = {code: p / tot15 for code, p in at15}
+    # A charge can leave no 15-site networks in the equilibrium mix: shares undefined.
+    out["share_within_15"] = {code: (p / tot15 if tot15 > 0 else float("nan")) for code, p in at15}
     return out
 
 

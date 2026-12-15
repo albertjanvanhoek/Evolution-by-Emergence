@@ -29,7 +29,7 @@ $$N^*=\frac{\Phi}{H_c\sum_i \pi_i c_i}.$$
 
 This is a large-population (expected-count) treatment. It ignores fluctuations and the chance that a small population dies out by accident. Report $N^*$ relative to arm R.
 
-**Sensitivity (E): equal shares per network.** Each network's maximum harvest is $\min(Hc_n,\varphi)$ with one common $\varphi$, so crowding hits large networks first. Use $H=12$. Find $\varphi^*$ where the spectral radius is one, then $N^*=\Phi/\sum_i\pi_i\min(Hc_i,\varphi^*)$.
+**Sensitivity (E): equal shares per network.** Each network's maximum harvest is $\min(Hc_n,\varphi)$ with one common $\varphi$, so crowding hits large networks first. Use $H=12$ (changed to $H=15$, Addendum 1). Find $\varphi^*$ where the spectral radius is one, then $N^*=\Phi/\sum_i\pi_i\min(Hc_i,\varphi^*)$.
 
 ## The charge for a choice
 
@@ -66,3 +66,7 @@ For each arm, regime, $\lambda$ and cap: $H_c$, $N^*/N^*_R$, the mix by size, th
 - The pool rule is one of many. E is one alternative; competition for space, correlated shocks or a growing $\Phi$ are not modelled.
 - Recipes are still supplied in advance. Discovering an alternative is not priced; only recording or holding a choice is.
 - Expected counts only; no finite-population noise.
+
+## Addendum 1 (before any result was read)
+
+The first full run stopped in sensitivity E. At cap 9 a harvest of 12 is below the critical harvest of rings (about 12.27, seen in the code check), so without crowding the population already dies out and E has no equilibrium. E now uses $H=15$, the higher harvest PR #178 also used as a sensitivity. The run before had also stopped once on a summary that divided by an empty 15-site class (a charge can leave no 15-site networks); such shares are now reported as undefined. No prediction, threshold or other setting is changed.
