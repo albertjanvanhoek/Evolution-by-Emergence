@@ -306,7 +306,8 @@ class Sim:
         unmet = int(sum(1 for n in range(len(jobs)) if not (served[n] and x[n] > 1e-12)))
         if self.step_i % int(round(1.0 / dt)) == 0:
             self.series.append(dict(
-                t=round(t + dt, 2), season=f < 1.0,  # state at the end of this step B=self.B.round(4).tolist(),
+                # state at the end of this step
+                t=round(t + dt, 2), season=f < 1.0, B=self.B.round(4).tolist(),
                 conductance=[round(float(self.C[self.owner == k].sum()), 4) for k in range(K)],
                 reach=[self._reach(k) for k in range(K)], volume=vol.round(5).tolist(),
                 served=[int(sum(1 for n in S if sell[n] == k and x[n] > 1e-12)) for k in range(K)],
