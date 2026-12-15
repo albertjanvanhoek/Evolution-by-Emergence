@@ -137,6 +137,28 @@ The other predictions, seeds and criteria are unchanged.
 
 **Cost.** The timing runs took 17 s (`v` = 0), 37 s (`v` = 2) and 184 s (`v` = 4, `L` = 100). The full design projects to about 2.5 hours on two cores, above the 90-minute limit, so the author is asked before the main run.
 
+## Addendum 3 (15 December 2026, before the main run): a pilot for informativeness
+
+**Why.** Asked to approve 2.5 hours, the author replied: "Do we need such long runs? We need to make sure this will actual bring what we hope". The assistant answered that it can make sure the test is *able* to answer, not that it answers yes. It ran a pilot on seeds 900 to 911, which the main run never uses (`pilot5.py`, `pilot5_results.json`, 275 seconds).
+
+**Growth** (`L` = 50, seeds 900 to 904, to time 200). Kept sites at 200 among the 3 seeds that survived the start:
+
+| `v` | 0.5 | 1 | 1.5 | 2 | 4 |
+|---|---|---|---|---|---|
+| kept sites | 48–75 | 114–137 | 225–266 | 309–333 | 389–395 |
+
+- Kept sites settle by time 50 to 100 in every case.
+- `v` = 4 is at the ceiling and is the most expensive (89–106 s per run).
+- Seeds 900 and 902 died before serving anything, at every `v`: the start-up lottery.
+
+**Vortex** (`v` ∈ {0, 2}, seeds 900 to 905). **No pair enrolled.** At t_c = 50 every functioning network had at most 8 free edges next to it (0 or 1 at `v` = 2). The balances at `v` = 2 were 76,000 to 101,000. Exploration had already bought every reachable edge, and money was abundant. So, as designed, the vortex test cannot be run in this world either.
+
+**What this shows before any main run:**
+- Here growth is limited by needs, not money.
+- A self-financing loop can only be tested where money is the bottleneck.
+
+**Decision:** pending the author.
+
 ## Limits known before running
 
 - `v` is put in by hand. Needs have no content beyond their pay and distance.
