@@ -1507,3 +1507,28 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - the single-network comparisons rest on 4 or 5 surviving pairs, and the durability test on 3 seeds;
   - one memory length, equal to the forced season.
 - **The author's view** on the results is not yet recorded.
+
+### D69. The robot's counterfactual: what did we test? (Open, December 2026)
+
+- **The author, 15 December 2026,** shared a model of the self-rebuilding robot ([research/robot-counterfactual](research/robot-counterfactual/README.md)) with a post. Its headline: "The robot that saved its energy died. The robot that spent it rebuilding an idle partner survived." Its conclusion: "There are two ways to carry a surplus into the future. You can preserve energy, or you can preserve the structure that makes future energy available." and "Structure is a way of storing future possibilities."
+- **The assistant checked it** ([RESULTS.md](research/robot-counterfactual/RESULTS.md)):
+  - the numbers reproduce exactly;
+  - the headline holds for one history, not in general: at 11 cycles storing wins, 27 of 400 against 8;
+  - moving only the freeze to cycle 2 kills both robots;
+  - the ranking flips with the recycler's saving, the battery size and the rule after cycle 1.
+
+  The assistant then added a robot that weighs possible futures: it knows the rules and what is left in the season, not the order. Its best first move is always to rebuild the helper, and it roughly doubles survival over the better fixed rule (14.5% against 6.75% at 11 cycles; 41.5% against 25% with a battery of 3).
+- **The author:** "Yes please. But what did we test? Did we simulate reality - and have a counterfactual that proofs that reality is the more viable option? (or can we proof that reality has a twin?)"
+- **The assistant's answer.**
+  - **We did not simulate reality.** In Amendments 2 and 3, and in the robot, we built small worlds with chosen rules. "Reality" in Amendment 3 was a label for the fullest of those worlds.
+  - **Paired runs give exact cause and effect only inside such a world:** same history, one change. Nothing here proves that reality is the more viable option.
+  - **"Reality" was also not the most viable on every measure.** In Amendment 3 it kept the most networks alive, but produced and saved less than the worlds without the free rider or without policing. In the robot, the winner depends on the horizon.
+  - **"More viable" needs a definition** before it can be tested: whose survival, for how long, and how many.
+- **On a twin.** Two readings, both useful:
+  1. **Inside a model, reality often has an equally viable twin.** In 60 of 400 robot histories both first choices survive, and the best and second-best first moves score 50% and 45% at 6 cycles. Viability is not unique: there are several ways to Rome.
+  2. **Outside a model, reality's counterfactual can never be observed.** The way to test against reality is to build a calibrated twin: a model fitted to real data, run with one thing changed, as public health does for the impact of vaccination. The measles example in the self-maintenance working note fits: population immunity is maintained structure, and a twin without vaccination tests "keep alive what keeps you alive" on real data.
+- **Where the assistant is unsure:**
+  - not independent;
+  - the advantage of weighing futures depends on the season having a known make-up, and was not tested in a world without such patterns;
+  - the number D69 may change on merge.
+- **The author's view** on the answer is not yet recorded.
