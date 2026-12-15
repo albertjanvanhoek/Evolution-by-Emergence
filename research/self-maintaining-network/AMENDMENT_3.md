@@ -80,3 +80,15 @@ Everything not listed is as in `AMENDMENT_2.md` and `emergence.py`, including th
 - One grid, one wear rate, one cost, one memory length (τ = 30).
 - "Reality" is still a toy: blind exploration, no prediction, no contracts beyond cost plus 10%, no new networks being born.
 - The assistant chose the measures, predictions and the reading of the author's request.
+
+## Addendum after the run: the memory rule was mis-specified; variant 3b (15 December 2026)
+
+**What the frozen run showed.** With memory as written above, every network died: 0 of 40 single networks and 0 of 80 networks in the four-network worlds. Without memory, on the same world histories, 9 of 40 and 56 of 80 survived. The durability test could not be read, because no network with memory reached time 200.
+
+**Why.** The rule rebuilt a link according to the larger of its value now and its remembered value, *in the growth term*. So a link whose flow had fallen kept **growing** as if it still paid, while its memory lagged 30 time units behind. Example (one network, π = 3, seed 1): with income steady, total conductance rose from 78 to 905 between time 75 and 85, the savings of 3,816 ran out, and the network collapsed by time 119. This is not "keep alive what keeps you alive". It is "keep investing in what used to pay". The frozen result stands as the result for that rule.
+
+**Variant 3b, frozen before it runs.** Memory **keeps without growing**. A link whose remembered value exceeds its upkeep (m_e > uδ) is rebuilt at least enough to replace its wear (δ·C_e), paid from savings. Growth still follows only the value it brings now:
+
+  rebuild rate = max( C_e · max(0, δ + β (Q_e²/C_e² − uδ)),  δ·C_e if m_e > uδ else 0 ).
+
+Everything else is as in this plan: the same arms, worlds, seeds, measures, predictions and failure criteria. The memory average uses the exact form (1 − e^(−dt/τ)), as in the code of the first run. Results go to `emergence3b_results.json`.
