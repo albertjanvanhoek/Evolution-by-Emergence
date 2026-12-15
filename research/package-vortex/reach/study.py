@@ -25,6 +25,9 @@ from analyse import YEAR, is_base, load  # noqa: E402
 RESULTS = HERE / "results"
 DATES = [dt.datetime(y, m, 1, tzinfo=dt.timezone.utc).timestamp() for y in range(2018, 2027) for m in (1, 7)]
 SAMPLE, BATCH = 2000, 250
+# Change after the first run (D86): dated builds start in late 2017, so a two-year window of them exists
+# only from about 2020. The live-node sensitivity therefore uses the 12 dates from 2021-01-01 on.
+LIVE_FROM = dt.datetime(2021, 1, 1, tzinfo=dt.timezone.utc).timestamp()
 
 
 def prepare(recs):
@@ -95,6 +98,8 @@ def run(prep, live_only):
     rng = np.random.default_rng(0)
     rows = []
     for t in DATES:
+        if live_only and t < LIVE_FROM:
+            continue
         names, g = snapshot(prep, t, live_only)
         mr, md, ef = reach_efficiency(g, rng)
         day = dt.datetime.fromtimestamp(t, dt.timezone.utc).date().isoformat()
