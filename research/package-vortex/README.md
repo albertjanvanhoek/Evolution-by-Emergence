@@ -10,6 +10,8 @@
 
 **The literature (D83).** [literature/](literature/RESULTS.md) looks at the coupled system: Python tools named in PubMed Central papers. Their share rose in every life-science field, and using papers combine more of them; new tools did not spread faster than old ones.
 
+**The return direction (D84).** [return-flow/](return-flow/RESULTS.md) asks whether science gives tools back. It does, more each year, but less than it draws, and packages that cite a paper are depended on less than others.
+
 **Synthesis (D81).** [SYNTHESIS.md](SYNTHESIS.md) brings the four studies together with the models in #178, #180, #181 and #182.
 
 **Follow-up (D78).** [rsi/](rsi/RESULTS.md) fits the idea-production form of a working paper on recursive self-improvement to the same data. The feedback ratio is about 0.47, the steady regime, and the share of builds spent on keeping existing packages rose from 74% to about 90%.
