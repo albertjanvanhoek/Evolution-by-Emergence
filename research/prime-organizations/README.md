@@ -69,6 +69,16 @@ At this budget the alternative survives six of fifteen possible contiguous shock
 
 [Changing shape also costs work](MOTION.md). At 15 sites the five-reversal target is the cheapest to reach from the regular shape under squared travel. The three-reversal target costs almost three times as much to reach directly. The reversal count alone cannot price motion. These are consequences of explicit transport and capacity assumptions. They do not establish that physical robots can execute the schedule.
 
+### What happens when size itself can change?
+
+Start with one regular 17-site network. Let daughters inherit their layout or occasionally change size or shape. Every parent must pay for its entire next generation. Only at 15 sites is there an extra layout. **Exchanging one equally priced option for another changes whether extinction is certain** under the specified branching process at cap 9 and harvest parameter 12.250 to 12.255.
+
+![One extra option at 15 sites changes the chance of indefinite survival from zero to at least 0.028 percent.](population/survival.svg)
+
+The [counterfactual and proof](population/SURVIVAL.md) use the same size proposals and the same number of layouts in both populations. The resource interval was chosen after exploring the model. The survival bounds assume independent future patches for complete daughters.
+
+The broader [planned comparison](population/DESIGN.md) found **no robust preference for composite sizes**. After 100 generations, averaging over 19 resource caps, exact alternatives raise the composite share by 0.19 percentage points relative to regular rings. Giving every size the same three construction rules lowers it by 0.72 points. With free delivery, changing the number of exact layouts alone leaves the entire process of sizes unchanged. [Results, proof and reproducible tables](population/RESULTS.md).
+
 ## Reproduce
 
 From the repository root with Python 3.10 or later, standard library only, run
@@ -84,6 +94,9 @@ python3 -c 'from count105 import family; family()'
 python3 rebuild.py
 python3 repair_figure.py > /tmp/ebe-rebuild.svg
 python3 figure.py > /tmp/ebe-fifteen.svg
+python3 -m population.report /tmp/ebe-population
+python3 -m population.certificate
+python3 -m population.figure > /tmp/ebe-survival.svg
 ```
 
 [polygons.py](polygons.py) prints the census. It uses cyclotomic divisibility for closure, groups words under all congruences, computes minimum distances between groups and searches the resulting graph. Each turn is an integer multiple of $\pi/n$, so even the count of distinct one-site histograms is exact. The census uses floating point only for displayed prices. The separate distance checks and transport calculations also use floating point. The search grows exponentially. Use the dedicated [first](count105.py) and [second](check105.py) counts for 105.
