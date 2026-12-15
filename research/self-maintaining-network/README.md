@@ -1,6 +1,6 @@
 # A network that must remake itself
 
-**Status:** brief, first run and Amendments 1 to 5 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D72.
+**Status:** brief, first run and Amendments 1 to 5 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D73.
 
 **In short (after Amendment 4, which repaired the accounting the external review found faulty):**
 - A self-maintaining network can grow from a seed to fill its world, but a single network is a lottery: most never land a job before their start-up money runs out.

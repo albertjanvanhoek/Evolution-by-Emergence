@@ -1593,7 +1593,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - whether to ask an outside reader to check Amendment 4 (working agreement 7);
   - merging #175 and then #176 (his call).
 
-### D72. A vortex test that can answer, with needs that kept things create (Open, December 2026)
+### D73. A vortex test that can answer, with needs that kept things create (Open, December 2026)
 
 - **How it came up.** After Amendment 4 (D70), the author asked: "There are new PRs on the repo. read them and tell me how they try to do the same." The assistant compared #177 (D71, the needs loop) with the vortex test. In #177's terms, Amendment 4's world had `v` = 0: building created no new demand. That explains why its vortex test found nothing to buy.
 - **Author:** "Yes update and improve the vortex towards (please reread all the latest PRs to make sure you include the latest insights)"
@@ -1630,5 +1630,5 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the self-financing found here rests on `v`:** where kept things create no needs (`v` = 0), the same investment mostly did not pay. So the loop the author calls the vortex needs both halves: money that buys reach, and reach that creates needs;
   - **one assistant did all of this** (working agreement 7).
 - **The author's view of the results:** not yet recorded.
-- **Numbering:** D71 is used by #177. This entry takes D72 so that the two do not collide.
+- **Numbering:** D71 is used by #177 and D72 by #178. This entry was first written as D72 and renumbered to D73 on 15 December 2026 to clear the clash with #178 (at the author's request). Commit messages before that date still say D72.
 - **Still open:** a world where needs alone cannot carry the network everywhere, to test whether investment opens what would otherwise stay closed; whether the needs themselves can arise from what kept things do, rather than `v` being put in; an outside reader; whether the needs loop belongs in CORE.md's step 5 (also asked in D71).

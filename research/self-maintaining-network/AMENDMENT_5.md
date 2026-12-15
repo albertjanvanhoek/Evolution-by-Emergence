@@ -1,6 +1,6 @@
 # Amendment 5: a vortex test that can answer, with needs that kept things create
 
-**Status:** frozen before any code or run (15 December 2026). D72 in [DIALOGUE.md](../../DIALOGUE.md).
+**Status:** frozen before any code or run (15 December 2026). D73 in [DIALOGUE.md](../../DIALOGUE.md) (first numbered D72; renumbered to clear a clash with #178, a cross-reference change only).
 
 **Who:** the assistant. Not independent (working agreement 7).
 
