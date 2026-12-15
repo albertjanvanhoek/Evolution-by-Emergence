@@ -1,6 +1,6 @@
 # Progress in an open commons: an overall synthesis
 
-*Synthesis note · D81, rewritten for D85 · 15 December 2026 · written by the assistant on the author's request; no outside reader has checked it. The first version is in the git history.*
+*Synthesis note · D81, rewritten for D85, extended for D86 · 16 December 2026 · written by the assistant on the author's request; no outside reader has checked it. The first version is in the git history.*
 
 ## The question
 
@@ -15,6 +15,8 @@ The author's own words frame this note.
 
 **At every level we could measure, R is below one.** It is below one for a package, for the channel, and for the loop between the commons and the science that uses it. Nothing here amplifies itself for long. **The commons grows anyway, because it is open:** new people, new problems and new fields keep arriving, and their use of the commons grows fast. **What lasts spends most of its work keeping alive what others rely on.** New layers draw more than their size for a few years and then settle. The vortex, read as "the commons makes building faster", does not show. Read as "the commons couples to more of the world and is used in larger combinations", it does.
 
+**But the network gains reach.** The author's "shared capacity" shows up as a network property: links grow faster than packages, and what a typical package can use grows about 19% a year (D86). No part reproduces above one, yet each part can use more of the whole every year.
+
 This is the evidence of one software channel (conda-forge), one literature (PubMed Central) and several small models. All of it is correlation, and all of it is the work of assistants. No human expert has read it.
 
 ## R at each level
@@ -27,6 +29,16 @@ This is the evidence of one software channel (conda-forge), one literature (PubM
 | Commons and science, coupled | new tools per science-born tool, one generation later | about 0.26 (0.16 to 0.39) after word-like names are removed; the pre-registered 2.9 rests on word matches | D85 |
 
 The only R above one is local and temporary: a new layer filling up. That fits the author's D74 remark: R per unit below one, with a compression factor, while overall capacity grows.
+
+## Reach: where the delta lives (D86)
+
+| Measure, conda-forge 2018–2026 | Value |
+|---|---|
+| Links against nodes | links ∝ nodes to the power 1.24; links per package 2.6 → 4.2 |
+| Mean reach (packages a package can use) | about 13 → 52; about +19% a year; ×1.65 per doubling of the network |
+| Network efficiency | 0.17 → 0.21, flat after 2024 |
+
+The delta is in the connections, not the counts. Reach grows slower than the network (elasticity 0.73), so each package reaches a smaller share of the whole, and closeness has stopped improving. Growing networks often densify, so this shows the delta exists without showing that EbE explains it.
 
 ## What keeps it growing
 
@@ -60,9 +72,10 @@ Tools that come out of science reach papers more often than other new tools: 55%
 
 1. **Lasting sits at or below R = 1.** R above one belongs to the filling phase of a new layer, not to the steady state. This revises the reading of the needs loop in #177.
 2. **Progress is a property of an open network.** Neither the channel nor its loop with science amplifies itself. Growth needs a steady supply from outside: people, problems and fields. A closed commons with these R values would stall.
-3. **A lasting commons mostly keeps alive what keeps it alive.** Each addition adds upkeep, and the loop pays only while what is added lowers the cost of what comes next by more than it costs to keep. The rising share of upkeep is the measured side of that balance. A model of self-improvement that counts all input as research leaves this term out.
-4. **Roots and leaves differ.** What others build on and what people use are different routes of feeding the commons. Science feeds the second more than the first.
-5. **Learning raises capacity only where it reaches what limits it.** In the models (#180, #181, #182), learning that only adds to a menu, without changing how the menu is searched, gave small gains and sometimes harm. This matches the author's phrase in D71, letting kept things "improve the search itself". It is untested in a model where the search itself learns.
+3. **The gain is reach, not reproduction.** What grows faster than the parts is what each part can use: links per part and reach per part rise as the network grows (D86). This is the measurable form of the author's "shared capacity". Whether it grows faster than in networks without the commons' feedback is untested.
+4. **A lasting commons mostly keeps alive what keeps it alive.** Each addition adds upkeep, and the loop pays only while what is added lowers the cost of what comes next by more than it costs to keep. The rising share of upkeep is the measured side of that balance. A model of self-improvement that counts all input as research leaves this term out.
+5. **Roots and leaves differ.** What others build on and what people use are different routes of feeding the commons. Science feeds the second more than the first.
+6. **Learning raises capacity only where it reaches what limits it.** In the models (#180, #181, #182), learning that only adds to a menu, without changing how the menu is searched, gave small gains and sometimes harm. This matches the author's phrase in D71, letting kept things "improve the search itself". It is untested in a model where the search itself learns.
 
 ## Models
 
@@ -85,9 +98,10 @@ Tools that come out of science reach papers more often than other new tools: 55%
 ## Next steps
 
 1. Ask an outside reader, ideally someone who studies software ecosystems or science of science, to check the studies and this note.
-2. Repeat the coupled R with a name test fixed in advance: count papers that cite each tool's own paper, rather than papers that name it.
-3. Pre-register a model in which what is kept changes the search itself, against designed and frozen controls.
-4. With the author, decide which of the open pull requests to merge, combine or close.
+2. Grow a comparison network without the commons' feedback (same links per newcomer, targets at random among older packages) and compare its reach with D86's.
+3. Repeat the coupled R with a name test fixed in advance: count papers that cite each tool's own paper, rather than papers that name it.
+4. Pre-register a model in which what is kept changes the search itself, against designed and frozen controls.
+5. With the author, decide which of the open pull requests to merge, combine or close.
 
 ## Studies and verdicts
 
@@ -101,5 +115,6 @@ Tools that come out of science reach papers more often than other new tools: 55%
 | D83, the vortex in the literature | [literature/](literature/RESULTS.md) | C1 unresolved, C2 unresolved, C3 held, C4 held |
 | D84, the return direction | [return-flow/](return-flow/RESULTS.md) | A1 held, A4 held, B1 held, B2 against |
 | D85, the coupled R | [coupled-r/](coupled-r/RESULTS.md) | C1 held; C2 held as pre-registered but not credible (exploratory R about 0.26) |
+| D86, reach in the network | [reach/](reach/RESULTS.md) | N1 held, N2 held, N3 held (unresolved for live packages) |
 
 The working paper used in D78 is the Anthropic Institute's *Recursive self-improvement and the pace of AI progress* (Working Paper No. 2026-04), read through its abstract and a summary of its PDF; the assistant is built by its publisher.

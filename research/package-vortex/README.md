@@ -14,7 +14,9 @@
 
 **The coupled R (D85).** [coupled-r/](coupled-r/RESULTS.md) puts the loop between the commons and science in one unit. The pre-registered estimate is above one, but it rests on tools named after ordinary words; without them it is about 0.26.
 
-**Synthesis (D81, rewritten for D85).** [SYNTHESIS.md](SYNTHESIS.md) is the overall account of all the studies, with the models in #178, #180, #181 and #182.
+**Reach (D86).** [reach/](reach/RESULTS.md) looks for the delta in the network. Links grow faster than packages, and what a typical package can use grows about 19% a year.
+
+**Synthesis (D81, rewritten for D85, extended for D86).** [SYNTHESIS.md](SYNTHESIS.md) is the overall account of all the studies, with the models in #178, #180, #181 and #182.
 
 **Follow-up (D78).** [rsi/](rsi/RESULTS.md) fits the idea-production form of a working paper on recursive self-improvement to the same data. The feedback ratio is about 0.47, the steady regime, and the share of builds spent on keeping existing packages rose from 74% to about 90%.
 
