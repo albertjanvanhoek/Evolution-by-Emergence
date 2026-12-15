@@ -105,6 +105,30 @@ class Arithmetic(unittest.TestCase):
         self.assertEqual(reachable(graph, 4), {0, 1057, 3171, 5285})
         self.assertEqual(reachable(graph, 5), {0, 1057, 3171, 4681, 5285})
 
+    def test_published_tables(self):
+        base = Path(__file__).parent
+        c, f = count105.layer_counts()
+        proof = (base / "COUNT105.md").read_text()
+        for size, quantity in Counter(c.values()).items():
+            fixed = sum(f[key] for key, value in c.items() if value == size)
+            self.assertIn(f"| {size} | {quantity:,} | {fixed} |", proof)
+        with (base / "census.csv").open() as file:
+            table = {int(row[0]): row for row in list(csv.reader(file))[1:]}
+        for line in (base / "README.md").read_text().splitlines():
+            if not line.startswith("| ") or not line[2].isdigit():
+                continue
+            fields = [v.strip().replace(",", "") for v in line.split("|")[1:-1]]
+            n = int(fields[0])
+            self.assertEqual(fields[1], f"{n*sin(pi/(2*n)):.6f}")
+            if n == 105:
+                counts = count105.report()
+                self.assertEqual(list(map(int, fields[2:])),
+                                 [counts["shapes"], counts["at_3"], 7])
+            else:
+                row = table[n]
+                self.assertEqual(fields[2:], [row[3], row[7] if n % 3 == 0 else "1",
+                                              row[-1]])
+
     def test_two_counts(self):
         report = count105.report()
         raw, fixed, _, _, e1 = check105.second_count()
