@@ -346,7 +346,13 @@ def s1_steady_states(spec: GraphSpec, e_in: float = 9.0, n_starts: int = 40) -> 
             M = float(c.sum())
             upkeep = U_DEFAULT * DELTA_DEFAULT * M
             loops, n_act = count_loops(spec.n_nodes, spec.edges, full, thresh=1e-9)
+            # below the cap the same support is steady with every conductance scaled by
+            # k(B)/k(cap); the energy needed is R1/s + u*delta*M1*s for scale s <= 1
+            s_opt = min(1.0, math.sqrt(r_eff / (U_DEFAULT * DELTA_DEFAULT * M)))
+            cost_under_cap = r_eff / s_opt + U_DEFAULT * DELTA_DEFAULT * M * s_opt
+            b_opt = B_REF * (phi * s_opt) / (1.0 - phi * s_opt)
             rows.append(dict(mask=mask, edges=idx.tolist(), n_edges=n_act, loops=loops,
+                             least_energy_under_cap=cost_under_cap, balance_at_least=b_opt,
                              conductances=np.round(c, 10).tolist(), M=M, R=r_eff,
                              max_real_eigenvalue=lam, map_spectral_radius=float(np.max(np.abs(mev))),
                              stability=stab, upkeep_at_steady_state=upkeep,
@@ -356,8 +362,10 @@ def s1_steady_states(spec: GraphSpec, e_in: float = 9.0, n_starts: int = 40) -> 
     return dict(e_in=e_in, balance_cap=spec.b_max, phi_at_cap=phi, k=k, starts_per_support=n_starts,
                 supports_tried=(1 << m) - 1, solutions=len(rows), stable_solutions=len(stable),
                 within_budget_stable=sum(r["within_budget_at_e_in"] for r in stable),
-                best_stationary_energy_needed=min((r["energy_needed"] for r in rows), default=None),
-                best_stable_energy_needed=min((r["energy_needed"] for r in stable), default=None),
+                best_energy_needed_at_cap=min((r["energy_needed"] for r in rows), default=None),
+                best_stable_energy_needed_at_cap=min((r["energy_needed"] for r in stable), default=None),
+                best_stationary_energy_needed=min((r["least_energy_under_cap"] for r in rows), default=None),
+                best_stable_energy_needed=min((r["least_energy_under_cap"] for r in stable), default=None),
                 solutions_list=rows)
 
 
@@ -433,7 +441,9 @@ def checks() -> str:
     paths = [r for r in st["solutions_list"] if r["n_edges"] == 3 and r["loops"] == 0]
     assert len(paths) == 3 and all(max(abs(c - k) for c in r["conductances"]) < 1e-9 for r in paths)
     assert all(r["stability"] == "stable" for r in paths)
-    msgs.append(f"S1: the three shortest paths are steady states with C = k = {k:.4f} on each link, stable")
+    assert abs(st["best_stable_energy_needed"] - 6.0) < 1e-9, st["best_stable_energy_needed"]
+    msgs.append(f"S1: the three shortest paths are steady states with C = k = {k:.4f} on each link, stable; "
+                "below the cap the best stable path needs exactly the static bound 6")
     PLANNER_LOG.clear()
     return "Checks: " + "; ".join(msgs)
 
