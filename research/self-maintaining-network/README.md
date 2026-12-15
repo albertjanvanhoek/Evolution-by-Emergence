@@ -2,7 +2,7 @@
 
 **Status:** brief, first run and Amendments 1 to 3 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
 
-**In short:** a self-maintaining network can grow from a seed to fill its world, and slack emerges when its rule does not waste. Memory that keeps what paid, without growing it, holds more structure through lean seasons; memory that keeps growing what paid kills. Wealth concentrates by itself; policing makes free riding a loss and keeps more networks alive, at a cost in output. See [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md) and [RESULTS_AMENDMENT_3.md](RESULTS_AMENDMENT_3.md).
+**In short (corrected 15 December 2026 after an external review):** a self-maintaining network can grow from a seed to fill its world, and slack emerges when its rule does not waste. Memory that keeps growing what used to pay kills every network; memory that maintains without growing holds more structure through lean seasons. Honest open routing keeps more networks alive than going it alone. The four-network comparisons are provisional: the energy accounting lets some physical losses go unfunded, unevenly by arm. The first run's L2 results are invalid (the graphs are not planar). See [the review and response](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
 - [check_174_review.py](check_174_review.py): two checks from the review that led here.

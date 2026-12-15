@@ -1506,6 +1506,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - the corrected memory rule was designed after seeing the frozen result;
   - the single-network comparisons rest on 4 or 5 surviving pairs, and the durability test on 3 seeds;
   - one memory length, equal to the forced season.
+- **Corrections:** an external review found errors and defects in this work; see D70.
 - **The author's view** on the results is not yet recorded.
 
 ### D69. The robot's counterfactual: what did we test? (Open, December 2026)
@@ -1514,21 +1515,43 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **The assistant checked it** ([RESULTS.md](research/robot-counterfactual/RESULTS.md)):
   - the numbers reproduce exactly;
   - the headline holds for one history, not in general: at 11 cycles storing wins, 27 of 400 against 8;
-  - moving only the freeze to cycle 2 kills both robots;
+  - ~~moving only the freeze to cycle 2 kills both robots~~ (wrong: the assistant's example `FGGRG` also moved the rich day; the post's `FGRGG` is the clean intervention and its reversal stands; corrected after the review, D70);
   - the ranking flips with the recycler's saving, the battery size and the rule after cycle 1.
 
-  The assistant then added a robot that weighs possible futures: it knows the rules and what is left in the season, not the order. Its best first move is always to rebuild the helper, and it roughly doubles survival over the better fixed rule (14.5% against 6.75% at 11 cycles; 41.5% against 25% with a battery of 3).
+  The assistant then added a robot that weighs possible futures: it knows the rules and what is left in the season, not the order. Its best first move is always to rebuild the helper, and it does better than the two fixed rules tested (14.5% against 6.75% at 11 cycles; 41.5% against 25% with a battery of 3). It does not beat every fixed rule: "rebuild, then charge first" ties it at 6 cycles (corrected, D70).
 - **The author:** "Yes please. But what did we test? Did we simulate reality - and have a counterfactual that proofs that reality is the more viable option? (or can we proof that reality has a twin?)"
 - **The assistant's answer.**
   - **We did not simulate reality.** In Amendments 2 and 3, and in the robot, we built small worlds with chosen rules. "Reality" in Amendment 3 was a label for the fullest of those worlds.
   - **Paired runs give exact cause and effect only inside such a world:** same history, one change. Nothing here proves that reality is the more viable option.
-  - **"Reality" was also not the most viable on every measure.** In Amendment 3 it kept the most networks alive, but produced and saved less than the worlds without the free rider or without policing. In the robot, the winner depends on the horizon.
+  - **"Reality" was also not the most viable.** In Amendment 3 it kept 60 of 80 networks alive, fewer than honest open routing (62; the first version of this entry wrongly said it kept the most). It also produced and saved less than the worlds without the free rider or without policing. In the robot, the winner depends on the horizon.
   - **"More viable" needs a definition** before it can be tested: whose survival, for how long, and how many.
 - **On a twin.** Two readings, both useful:
-  1. **Inside a model, reality often has an equally viable twin.** In 60 of 400 robot histories both first choices survive, and the best and second-best first moves score 50% and 45% at 6 cycles. Viability is not unique: there are several ways to Rome.
+  1. **Inside a model, reality can have a twin.** Corrected after the review (D70): both first choices survive in 3 of 20 histories at 6 cycles and 2 of 400 at 11 (the earlier "60 of 400" repeated the 3 of 20). In 80 of 400 histories the two robots reach exactly the same state and share every future from then on. The two first moves do not have the same chance of surviving.
   2. **Outside a model, reality's counterfactual can never be observed.** The way to test against reality is to build a calibrated twin: a model fitted to real data, run with one thing changed, as public health does for the impact of vaccination. The measles example in the self-maintenance working note fits: population immunity is maintained structure, and a twin without vaccination tests "keep alive what keeps you alive" on real data.
 - **Where the assistant is unsure:**
   - not independent;
   - the advantage of weighing futures depends on the season having a known make-up, and was not tested in a world without such patterns;
   - the number D69 may change on merge.
 - **The author's view** on the answer is not yet recorded.
+
+### D70. External review of pull request #176 (Open, December 2026)
+
+- **The author, 15 December 2026,** shared an external review of #176 at revision `f9b8ab1` ([REVIEW.md](verification/audits/2026-12-15-pr176/REVIEW.md)). Its recommendation: request changes before merge. Its bottom line: "The robot study establishes that different choices can converge to one state, and that changing the decision rule can reverse the preferred first move. The network study gives credible evidence of coexistence under shared routing within the implemented rules. The evidence for a self-financing expansion cycle remains open."
+- **The assistant checked the main claims** and found every checked claim correct. Its response is in [RESPONSE.md](verification/audits/2026-12-15-pr176/RESPONSE.md). Errors by the assistant that the review caught:
+  - calling the post's freeze example confounded;
+  - "beats any fixed rule";
+  - the twin counts;
+  - "reality kept the most networks alive";
+  - marking F1 as not triggered;
+  - treating balanced money books as balanced energy;
+  - reading untested explanations into the results.
+
+  Defects in the first run: the L2 graphs are not planar, so their results are invalid; the S1 list of steady states is incomplete; the planner misses feasible states.
+- **What the review shows about working agreement 7:** the assistant's own adversarial reviews of #174 and #176 caught some problems. A reader from outside caught more, including errors in the assistant's corrections.
+- **Corrected in this revision:** the robot results, D69, Amendment 3's verdicts (with a corrections block), a notice on the first run's results, the README and the PR summary. Historical results are kept, with the corrections marked.
+- **Open, for the author to decide:**
+  - repair the energy accounting (may opposite flows cancel?), then rerun the affected arms;
+  - fix or withdraw the first run's L2, S1 enumeration and planner;
+  - define "alive";
+  - whether to run the reviewer's decisive test of a self-financing vortex.
+- **The author's view** is not yet recorded.

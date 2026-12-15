@@ -2,7 +2,7 @@
 in the world of robot_counterfactual.py (unchanged; standard library only).
 
 Run:  python anticipate.py           prints the comparison table (exact fractions)
-      python anticipate.py --check   also asserts every number in RESULTS.md
+      python anticipate.py --check   also asserts the 20 comparison cells and the best first move
 
 Three ways of choosing, all under the same rules and the same 20 or 400 equally
 weighted weather histories:
@@ -111,7 +111,9 @@ def main():
             assert got == vals, (key, got, vals)
             best = max(rows[key]["by_first"], key=rows[key]["by_first"].get)
             assert best == (True, 0), (key, best)
-        print("\nOK. All numbers in RESULTS.md checked; the best first choice is A+B in every case.")
+        print("\nOK. The 20 comparison cells (both fixed rules, first choice known, weighs futures, clairvoyant)\n"
+              "and the best first choice (A+B) are checked. Other numbers in RESULTS.md come from\n"
+              "robot_counterfactual.py or from the external review, as marked there.")
 
 
 if __name__ == "__main__":

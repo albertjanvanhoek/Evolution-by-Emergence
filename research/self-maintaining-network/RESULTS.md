@@ -1,5 +1,14 @@
 # Results: Can a Self-Maintaining Network Widen What It Can Reach?
 
+> **Notice (15 December 2026): parts of this file are superseded. It is kept as written.**
+> - **The 33–75% saving on adapting to a new pair is a measurement artefact.** The viability test charged upkeep on links that decay at no cost ([AMENDMENT_1.md](AMENDMENT_1.md)).
+> - **The L2 graphs are not planar, so the L2 results, including the 8–43× reach figure, are invalid.** Seed 0 has 1,119 edges on 100 nodes, where a planar graph has at most 294, and many nodes share coordinates. With a corrected triangulation, the reviewer's sensitivity check gave ratios of 0.21 to 2.33 (not rechecked here).
+> - **The S1 list of steady states is incomplete,** and the outside planner misses feasible states (for example, it calls S1 infeasible at energy 6.0001; reviewer's findings, not rechecked here).
+> - **The closure threshold 2d√(uδ) is a static bound,** not the survival threshold of the local rule. The reviewer reports that a run at 6.05 collapses (not rechecked here).
+>
+> See the external review and response in [verification/audits/2026-12-15-pr176](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
+
+
 **Code:** [`simulate.py`](simulate.py) (run `python simulate.py`, elapsed `172.64 s` on Python 3.13 + NumPy, fixed seeds, frozen specification in [`DESIGN.md`](DESIGN.md)).
 **Literature check:** [`LITERATURE.md`](LITERATURE.md).
 
