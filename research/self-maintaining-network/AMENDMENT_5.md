@@ -100,6 +100,43 @@ Everything not listed is as in `emergence4.py` (the repaired accounting).
 - **Smoke test** on seeds 900 and 901 only. Any change it forces is recorded in an addendum here before the main run.
 - **Expected cost:** about 400 run-equivalents, an estimated 30 to 60 minutes on two cores. If the smoke test projects more than 90 minutes, the assistant asks the author before running.
 
+## Addendum 1 (15 December 2026, before the main run; forced by the regression test)
+
+**What happened.** The last regression test, one growing run at `v` = 2 on the 20 × 20 grid, did not finish in 20 minutes. A watchdog showed why. Under the frozen rule every newly served job created `v` new needs. A need whose ends lie inside the area the network already covers is served in the very next step, at no search cost. So with `v` > 1 the open jobs doubled every step: 2,359 to 3,876 in one step at time 34.6. The dispatch then stalled.
+
+**Why the frozen rule was wrong for this test.** #177's loop assumes that meeting a need takes search. Under the frozen rule, needs inside the covered area were met for free, so kept things could multiply without the network reaching anything new.
+
+**Change.** A kept thing is now a **newly connected destination**: the first served job ending at a site where this network has never delivered before. That site creates a Poisson number of needs, mean `v`, once. The draws are keyed by seed and site. Everything else in a need is as frozen: it starts at that site, ends 2 to 8 steps away, has mean life `L`, and pays π per step.
+
+**Consequences:**
+- The number of kept things is bounded by the world (400 sites), so runs stay finite.
+- #177's bound still holds: each kept thing creates `v` needs on average, and each need can create at most one kept thing, so `R` ≤ `v`.
+- `R̂` is redefined accordingly: `R̂ = v × (needs that opened a new site) / (needs resolved by 400)`. `θ` (needs met / resolved) is still reported.
+
+The predictions, outcomes, seeds and criteria are unchanged.
+
+## Addendum 2 (15 December 2026, before the main run; forced by the timing test)
+
+**What happened.** After Addendum 1, three timing runs (seed 4) went to time 400:
+- `v` = 4, `L` = 100;
+- `v` = 2, `L` = 50, aimed search;
+- `v` = 0, `L` = 50.
+
+All three had a connected reach of 400, the whole world, by time 100, **including `v` = 0**. The surplus from the home market keeps buying thin exploration links. They fade below the threshold in about 10 time units, but are replaced as fast. So connected reach measured exploration spending, not structure the network keeps.
+
+**What I saw.** These runs also showed the kept sites (destinations delivered to): 41 at `v` = 0, 327 at `v` = 2 and 388 at `v` = 4. I record this because it reveals the direction of G3 for one seed before the main run.
+
+**Change.** The primary measure of reach is now **kept sites**: the sites this network has delivered to at least once (Addendum 1's kept things).
+- "Goes on" means at least 200 kept sites, half the world, by time 400.
+- V1 compares kept sites at t_c + 40.
+- Connected reach is still reported, as a secondary measure, with this caveat.
+
+**Consequence for G1.** Outside jobs end only in the home market (41 sites). So at `v` = 0 the kept sites cannot exceed 41, and G1 now holds **by construction**. It is reported, but it is no longer a test.
+
+The other predictions, seeds and criteria are unchanged.
+
+**Cost.** The timing runs took 17 s (`v` = 0), 37 s (`v` = 2) and 184 s (`v` = 4, `L` = 100). The full design projects to about 2.5 hours on two cores, above the 90-minute limit, so the author is asked before the main run.
+
 ## Limits known before running
 
 - `v` is put in by hand. Needs have no content beyond their pay and distance.
