@@ -1,0 +1,13 @@
+# Package vortex
+
+**What.** A pre-registered test of whether a real reuse ecosystem shows the vortex of [#177](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/177): does each kept thing yield more than one kept thing (R > 1), and does that rate fall as the network grows (dilution)? The ecosystem is conda-forge. A package's "offspring" are later packages that depend on it, with each new package splitting one unit of credit over its parents.
+
+**Status.** Done once, on 15 December 2026. Plan and code were committed before the run; exploratory follow-ups are marked. No human reader has checked it. Dialogue entry: D74.
+
+**Result, with its limits.** Under the main measure, every 2019–2023 cohort gained 0.20 to 0.39 reuse offspring per package within three years, all well below 1 (V1 failed). The per-capita rate fell as the stock grew (V2 held, ρ = −0.95). Being reused went with being maintained (V4 held, correlation only). The depth test was inconclusive (V3). This measures reuse attribution in one packaging channel, not what causes a package to exist, and V1 was close to decided by the design (see RESULTS.md). The channel persists and grows on steady input from outside it, not by self-amplification.
+
+**Read.**
+1. [PLAN.md](PLAN.md): the frozen plan, definitions, predictions and limits.
+2. [RESULTS.md](RESULTS.md): results, sensitivities, exploratory follow-ups, and where the assistant is unsure.
+
+**Run.** `python3 analyse.py --check` runs the toy-channel tests. The full run needs the two conda-forge index files; RESULTS.md says how.

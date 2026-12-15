@@ -1460,3 +1460,25 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **this is an argument in prose.** No Lean result states it. A formal version would have to say what "able to ask what it ought to do" means;
   - **what lasts.** The assistant first read "eternal persistence" as a thing lasting forever, and added that nothing physical does. The author corrected this: what lasts is the dynamics, the verbs, not the things that carry them. Every thing is temporary; the pattern of maintaining, learning and passing on can outlast all of its carriers. So "persistence without end" in this repository means the persistence of the dynamics. This also fits the creed's "What does not follow: that I should persist": the learner need not last, the verbs must. The two theorems above are for one commons in a simple model; that the long-horizon result holds in larger networks is not shown.
 - **What would reopen it:** an agent that can ask what it ought to do but is not an existing learning process in the repository's sense; or a case where conduct the theory derives undermines the persistence of the learner and its network.
+
+### D74. Does a real reuse ecosystem show the vortex? (Open, December 2026)
+- **Numbering.** Open pull requests use numbers up to D73 (D71 is #177, D72 is #178, D73 is #176). This entry is D74 so that it does not clash with them when they are merged.
+- **How it came up.** After a review of #178, the author asked: "PLeas clear the clash - and suggest a better contribution for EbE - what would bear on the main thesis?" The assistant suggested three things. The first was to measure the vortex's R (#177: a network grows by itself only while each kept thing yields more than one, R = v·θ·φ > 1, with dilution) in a real reuse ecosystem.
+- **Author:** "Can you do 1 - Can you do the full research?"
+- **What was done** ([research/package-vortex/](research/package-vortex/README.md)):
+  - the ecosystem is conda-forge (`noarch` and `linux-64`, 35,057 package names). Other indexes (CRAN, PyPI bulk data, npm, GitHub) were not reachable from this environment;
+  - a package's offspring are later packages that depend on it in their first 30 days; each new package splits one unit of credit over its parents; a set of 69 runtimes and toolchain packages counts as outside supply;
+  - the plan, four predictions (V1 to V4) and six sensitivities were frozen in `PLAN.md` before any outcome was computed, and the code was committed before the run. A rerun from a clean copy gave identical outputs.
+- **Results:**
+  - **V1 failed.** Packages born in 2019 to 2023 gained 0.20 to 0.39 reuse offspring each within three years; every cohort's 95% interval lies below 1;
+  - **V2 held.** The offspring rate per package fell from about 0.17–0.21 to about 0.04–0.05 per half-year as the stock grew nearly sixfold (Spearman ρ = −0.95, 16 half-years);
+  - **V3 inconclusive** (generation depth against R);
+  - **V4 held, as a correlation.** In every cohort, packages that were reused were more often still maintained;
+  - the channel still grew, linearly, on a steady flow of births and 13–22% newcomers with no parent inside it; the top 1% of parents took 47% of all credit.
+- **Assistant:**
+  - at the level of packages this commons is not a self-amplifying vortex. It persists on steady input from outside the channel: upstream software, and the people who package and maintain it. Dilution, which #177 includes, is strong;
+  - this does not count against the needs loop. It says the package is probably the wrong carrier for R: the learning and the choice to package happen in people and upstream projects that this data does not see;
+  - V1 was close to decided by the design, and the assistant did not see that before freezing. Fractional credit sums to the number of births, so a cohort can reach R = 1 only if births grow fast enough to give each member a full credit. An exploratory benchmark with credit spread evenly also stays below 1. With unit credit (sensitivity S2) three of five cohorts are above 1.
+- **Author:** view on the results not yet recorded.
+- **Where the assistant is unsure:** whether conda-forge, a channel that repackages code written elsewhere, can test a claim about learning at all; whether the base set and the 30-day window are right; and whether a measure at the level of maintainers would be the better test. A reader who knows packaging ecosystems, and an outside model, should check the definitions (working agreement 7).
+- **What would settle more:** the same measure on a source ecosystem (PyPI, CRAN or npm), and a measure on people rather than packages: does each active maintainer bring in more than one new active maintainer?
