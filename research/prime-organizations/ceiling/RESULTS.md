@@ -2,7 +2,7 @@
 
 *D75 · 15 December 2026 · model calculations, open for independent review*
 
-**Status.** The [design](DESIGN.md) and predictions were committed before any calculation; the code was committed before the run. Addendum 1 in the design records two fixes made before any result was read. A second run from a clean folder gave identical output files. No human reader has checked this.
+**Status.** The [design](DESIGN.md) and predictions were committed before any calculation; the code was committed before the run. Addendum 1 in the design records two fixes made before any result was read. A second run from a clean folder gave identical output files on the same machine; on the CI machine the last digits differ, within 10⁻⁵. No human reader has checked this.
 
 **In one paragraph.** PR #178 found that swapping one equally priced layout at 15 sites turns certain extinction into a small chance of surviving forever, in a world where every daughter gets a fresh resource patch. Under one shared resource flow, that contrast disappears. Every arm settles where each network has on average one daughter, and the swap changes how many networks the same flow carries by only 0.08%. When the two layouts compete in one population, the one that is cheaper on average holds 0.7 points more of the 15-site networks. Having all 51 exact layouts available for free adds at most 0.14% capacity, and at large caps it costs a little instead. A charge for holding a choice in common, priced by the rule from the reading note, erases that gain already at the smallest price tried. Kept as a standing index, it costs 2% to 7% of capacity and, at the highest price, leaves no network at a composite size. These are results of one model with an unmeasured price factor λ; they show what a ceiling and a price on shared choice do here, not what they do in nature.
 
@@ -77,8 +77,8 @@ From `research/prime-organizations`, standard library only:
 
 ```sh
 python3 -B -m unittest ceiling.test_ceiling
-python3 -B -m ceiling.run /tmp/ceiling && diff -ru ceiling/data /tmp/ceiling
+python3 -B -m ceiling.run /tmp/ceiling && python3 -B -m ceiling.compare ceiling/data /tmp/ceiling
 python3 -B -m ceiling.figure /tmp/ceiling.png      # needs matplotlib
 ```
 
-The run takes about a minute.
+The run takes about a minute. The equilibrium mixes come from nearly singular linear systems, so their last digits differ between machines; `ceiling.compare` checks agreement to a relative 10⁻⁵, and the verdicts exactly.

@@ -47,4 +47,4 @@ jobs:
       - name: Reproduce the shared-ceiling comparisons
         run: |
           python -B -m ceiling.run "$RUNNER_TEMP/ceiling" > /dev/null
-          diff -ru ceiling/data "$RUNNER_TEMP/ceiling"
+          python -B -m ceiling.compare ceiling/data "$RUNNER_TEMP/ceiling"
