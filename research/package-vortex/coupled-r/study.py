@@ -170,7 +170,7 @@ def analyse():
 def check():
     import numpy as np
     assert distinct("pytorch-metric-learning") and distinct("km3pipe") and distinct("recordlinkage")
-    assert not distinct("album") and not distinct("aggregate")
+    assert not distinct("album") and not distinct("watchme") and distinct("aggregate")  # 9 letters: distinct by the rule
     assert term(dict(pypi="scanpy", cohort=2018)) == '"scanpy"[body] AND python[body] AND 2018:2021[pdat]'
     rows = [dict(cohort=y, k=k, hits=[1]) for y in COHORTS for k in (10, 30)]
     q = {y: 0.05 for y in COHORTS}
