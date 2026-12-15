@@ -1,0 +1,7 @@
+Ordinary motor competitor, idle competitor, deletion (sim seconds)
+45.387435 188.03406 327.947057
+Hypothetical refresh process. Active rate 1/30 per second.
+T 45.387, next refresh 0.779733, mean consecutive renewals 3.5399, 100 in a row 1.56526e-11
+correct active, stale active, inactive 0.227763 0.033682 0.738556
+T 188.034, next refresh 0.998104, mean consecutive renewals 526.3171, 100 in a row 0.827109
+correct active, stale active, inactive 0.786264 0.19509 0.018646

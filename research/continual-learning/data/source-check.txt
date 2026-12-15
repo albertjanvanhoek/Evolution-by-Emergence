@@ -1,0 +1,10 @@
+45 remembered memory memory
+46 remembered motor layer memory
+188 remembered motor layer memory
+189 remembered motor layer fly
+327 remembered motor layer fly
+328 forgotten motor layer fly
+Light 0.04 present ((), 'remembered', 'memory') removed ((), 'missing', 'fly')
+Light 1.0 present ((1,), 'seen', 'memory') removed ((), 'missing', 'fly')
+6 mm control ((), 'remembered', 'memory') ((), 'remembered', 'memory')
+Passed. Isolated memory update and arbitration only.
