@@ -1554,4 +1554,41 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - fix or withdraw the first run's L2, S1 enumeration and planner;
   - define "alive";
   - whether to run the reviewer's decisive test of a self-financing vortex.
-- **The author's view** is not yet recorded.
+- **The author, 15 December 2026,** answered the four open questions by choosing these options:
+  - "Repair, then rerun (Recommended)";
+  - "Allow cancelling (Recommended)" (opposite flows may cancel);
+  - "Yes, after the repair (Recommended)" (run the reviewer's vortex test);
+  - "Fix and rerun them" (the first run's broken parts).
+
+  The options were written by the assistant, which also marked its recommendations. His view beyond these choices is not recorded.
+- **The assistant then froze [AMENDMENT_4.md](research/self-maintaining-network/AMENDMENT_4.md) before any code or run, and carried it out.**
+
+  Results: [RESULTS_AMENDMENT_4.md](research/self-maintaining-network/RESULTS_AMENDMENT_4.md) and [RESULTS_FIRSTRUN_V2.md](research/self-maintaining-network/RESULTS_FIRSTRUN_V2.md). All are provisional, being the same assistant's work.
+  - **Accounting repaired:**
+    - no unfunded loss in 420 runs;
+    - per-step identity to 2·10⁻¹¹;
+    - reproduction exact, and stable to rounding.
+  - **The R3 contrasts keep their direction:**
+    - honest open routing keeps more networks functioning than solo (more in 16 of 20 worlds, fewer in 0);
+    - policing turns the free rider's gain (+487) into a loss (−2,791);
+    - memory keeps more structure in lean seasons but changes no survival.
+  - **A single network is a lottery** (4 or 5 of 20): most never land a job.
+  - **The vortex test could barely be run.**
+    - At pay 4 every network that was still functioning already owned the whole grid at clone time.
+    - Where money was actually invested (5 pairs), it paid back in 3, and the full criterion held in 1.
+    - By the frozen rule it counts against self-financing (4 of 16), but mostly on pairs where nothing could be invested.
+  - **First run:**
+    - the L2 graphs are now planar, and their headline findings survive;
+    - S1 has 11 steady states, of which none with a loop is stable;
+    - the planner is exact at the tangency;
+    - the 12 loops in the literature benchmark were unconverged (the converged network is a tree);
+    - static and local thresholds coincide at the defaults, but differ at u = δ = 1 (6.10 against 6.63), confirming the reviewer's point.
+  - **The assistant's own slips:**
+    - a pre-run edit dropped the balance from the time series (found before any results; fixed; rerun);
+    - the "cost under the cap" was first computed only at the cap (corrected);
+    - a first reproduction check loaded libraries in the wrong order.
+- **Where the assistant qualifies its own earlier summary:** the README said "slack emerges when its rule does not waste". In the repaired runs that holds only for networks that survive: the survivors end with large savings, around 20,000. But 15 or 16 of 20 single networks never earn anything, so slack is the exception, not the rule.
+- **Still open, for the author:**
+  - whether to redesign the vortex test so it can answer the question: a larger world, enrolment on money above the reserve, and an unsaturated reach measure;
+  - whether to ask an outside reader to check Amendment 4 (working agreement 7);
+  - merging #175 and then #176 (his call).

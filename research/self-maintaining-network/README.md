@@ -1,8 +1,13 @@
 # A network that must remake itself
 
-**Status:** brief, first run and Amendments 1 to 3 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
+**Status:** brief, first run and Amendments 1 to 4 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68 and D70.
 
-**In short (corrected 15 December 2026 after an external review):** a self-maintaining network can grow from a seed to fill its world, and slack emerges when its rule does not waste. Memory that keeps growing what used to pay kills every network; memory that maintains without growing holds more structure through lean seasons. Honest open routing keeps more networks alive than going it alone. The four-network comparisons are provisional: the energy accounting lets some physical losses go unfunded, unevenly by arm. The first run's L2 results are invalid (the graphs are not planar). See [the review and response](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
+**In short (after Amendment 4, which repaired the accounting the external review found faulty):**
+- A self-maintaining network can grow from a seed to fill its world, but a single network is a lottery: most never land a job before their start-up money runs out.
+- Honest open routing keeps more networks functioning than going it alone (more in 16 of 20 paired worlds, fewer in 0). Policing turns free riding from a gain into a loss.
+- Memory that maintains without growing keeps more structure through lean seasons, but changes no network's survival.
+- The direct test of a self-financing vortex could barely be run in this world. Where money was actually invested (5 pairs), it paid itself back in 3 and fully financed a further round in 1. The question stays open.
+- The first run's broken parts are repaired ([RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md)). All results are the assistant's and provisional. See [the review and response](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
 - [check_174_review.py](check_174_review.py): two checks from the review that led here.
@@ -10,6 +15,8 @@
 - [AMENDMENT_1.md](AMENDMENT_1.md), [amendment.py](amendment.py), [RESULTS_AMENDMENT_1.md](RESULTS_AMENDMENT_1.md): a follow-up after a review of the first run, by the assistant (not independent).
 - [AMENDMENT_2.md](AMENDMENT_2.md), [emergence.py](emergence.py), [emergence_report.py](emergence_report.py), [sanity_cap.py](sanity_cap.py), [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md): a new model with emergence, innovation and collaboration, by the assistant (not independent).
 - [AMENDMENT_3.md](AMENDMENT_3.md), [emergence3.py](emergence3.py), [emergence3_report.py](emergence3_report.py), [RESULTS_AMENDMENT_3.md](RESULTS_AMENDMENT_3.md): reality and same-history counterfactuals, by the assistant (not independent).
+- [AMENDMENT_4.md](AMENDMENT_4.md), [emergence4.py](emergence4.py), [emergence4_report.py](emergence4_report.py), [RESULTS_AMENDMENT_4.md](RESULTS_AMENDMENT_4.md): repaired accounting, reruns and a direct test of the vortex, by the assistant (not independent).
+- [firstrun_v2.py](firstrun_v2.py), [firstrun_v2_compare.py](firstrun_v2_compare.py), [RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md): the first run's broken parts repaired and rerun (Amendment 4, Part 4).
 
 ## Where this comes from
 
