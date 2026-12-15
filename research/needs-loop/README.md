@@ -85,7 +85,29 @@ For the same reason, "goes on" in this note means "reached the stop". The simula
 ### Two ways out of the dilution
 
 - **Look nearby (B1e).** This works only while the neighbourhood stays small. If it grows with the total, even slowly, the stall comes back later (B4). It also assumes that answers are nearby. If only a share of the needs has a nearby answer, `v` counts only that share.
-- **Let kept things improve the search itself (B1f).** Here tries gain power in step with the number of kept things. That strength was chosen, not derived. Weaker tools only postpone the stall.
+- **Let kept things improve the search itself (B1f).** Here tries gain power in step with the number of kept things. That strength was chosen, not derived. Weaker tools only postpone the stall; the next section shows by how much.
+
+### Learning to learn: how strong does it have to be?
+
+The author read B1f as second-order evolution: "learning leads to more capacities to learn - an R of learning capacity" (D71). This section was added after that remark. It is **exploratory**, not in the plan ([followup_tools.py](followup_tools.py)).
+
+Let the power of each try grow as `K^g`. With `g` = 1, 1% more kept things make each try 1% more powerful. Search is everywhere, kept things earn, 50 runs each, stopped at 20 000.
+
+| `v` | `g` | Median final size | Runs that reach 20 000 |
+|---|---|---|---|
+| 2 | 0 (no learning to learn) | 533 | 0 |
+| 2 | 0.5 | 1261 | 0 |
+| 2 | 0.8 | 9503 | 0 |
+| 2 | 1 | – | 50 of 50 |
+| 2 | 1.5 | – | 50 of 50 |
+| 0.9 | 1.5 | 85 | 0 |
+
+Inside this model:
+
+- **It has to keep pace.** With `g` below 1, learning to learn delays the stall, sometimes by a lot, and does not prevent it. From `g` = 1 it can.
+- **It cannot replace new needs.** However good the search becomes, `R` never exceeds `v`. A perfect learner with too little left to learn still stops (last row).
+
+**What is not modelled.** `g` is put in by hand, and learning capacity is not a thing of its own here: it cannot be lost, forgotten or become outdated. A real "R of learning capacity" would count how much new learning capacity one unit of it creates before it is lost. That needs a model with two kinds of kept things, answers and ways of learning, each helping to make the other. [Cumulative reproduction](../cumulative-reproduction/THEORY.md) (section 7) already has the condition for two coupled kinds at fixed rates: each can be too weak to go on alone, while together they go on, if the help between them is strong enough.
 
 ## What it adds here, and what it does not
 
@@ -126,6 +148,7 @@ cd research/needs-loop
 python circuits.py        # Part A, about 2 minutes on two cores, needs numpy
 python needs_loop.py      # Part B, about half a minute, standard library only
 python followup_b3.py     # the check on the two failed cells
+python followup_tools.py  # how strong learning to learn has to be, exploratory
 python figure.py          # needs matplotlib
 ```
 

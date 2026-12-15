@@ -1474,6 +1474,8 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the pilot of D65 (pull request #170) points the other way** for learned compressions: a newly learned method opening a new task was not demonstrated there;
   - **little here is likely to be new.** The closest neighbour found is the urn model of Tria and others (2013). No literature audit has been done (D47);
   - **one assistant wrote the plan, the code and the note** (working agreement 7).
-- **Author's view of the results:** not yet recorded.
+- **Author, on the second way out of the dilution** (let kept things improve the search itself; the assistant had said this seemed close to his second-order evolution): "Interesting - as this sounds as 2nd order evolution - and is for me the secret sauce of learning - as learning leads to more capacities to learn - an R of learning capacity"
+- **Assistant, in answer:** agrees that this is the loop that counts in the model, with two limits. An exploratory check ([followup_tools.py](research/needs-loop/followup_tools.py)) varied how fast search power grows with what is kept. Below "in step" it only delays the stall. And it cannot replace new needs: `R` never exceeds the number of needs per kept thing. The check does not yet contain an R of learning capacity, because capacity there cannot be lost. That would take a model with two coupled kinds, answers and ways of learning.
+- **Author's view of the other results** (dilution, the tipping point): not yet recorded.
 - **What would change it:** a measured number of needs per invention in a real record; a model in which needs follow from what things do; or an outside reader who finds that the result is already known.
-- **Still open:** the author's view; an outside reader; whether step 5 of [CORE.md](CORE.md) should mention dilution. Merging is the author's call.
+- **Still open:** the author's view of the other results; a model with an R of learning capacity; an outside reader; whether step 5 of [CORE.md](CORE.md) should mention dilution. Merging is the author's call.
