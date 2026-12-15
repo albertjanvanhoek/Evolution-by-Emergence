@@ -47,10 +47,7 @@ All regression tests passed before the run:
 
 Over 340 runs, the largest values were: unfunded loss 0, identity gap 1.3·10⁻¹⁰, books residual 7.4·10⁻⁹.
 
-**Reproduction.** The results were made at commit `550fc20`. A later bug fix for the vortex rework stops exploration from buying beyond the money above the reserve. `emergence5_spotcheck.py` reruns 10 random runs with the current code:
-- the 7 networks that ever served are identical field by field;
-- the 3 start-up casualties end with slightly different leftovers (one link fewer bought);
-- no outcome changes.
+**Reproduction.** `emergence5_spotcheck.py` reruns 10 random runs with the current code and compares them field by field: all 10 identical, start-up casualties included. A bug fix made later for the vortex rework, which stops exploration from overspending with costly links, is active only in that costly-link world (Addendum 5).
 
 ## Growth (G): 20 seeds per cell, to time 150
 

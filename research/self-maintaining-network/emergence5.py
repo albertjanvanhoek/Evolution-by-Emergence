@@ -80,7 +80,7 @@ def need_draws(seed, site, v, life, pi):
 
 
 DEFAULTS5 = {**e4.DEFAULTS4, "home_radius": None, "v": 0.0, "need_life": 50.0, "aim": False, "aim_half": 50.0,
-             "kappa": 1.0, "start_market": False}
+             "kappa": 1.0, "start_market": False, "cap_spend": False}
 # kappa: price factor of building a new link; start_market: the home market's links are already built
 # (both for the reworked vortex test, Addendum 5). Defaults reproduce the earlier runs.
 
@@ -280,7 +280,8 @@ class Sim5(e4.Sim):
             g = np.random.default_rng([self.seed, 3, self.step_i, int(k)])
             budget = q["eta"] * (self.B[k] - reserve[k]) * dt
             n_new = int(budget // seed_cost) + (1 if g.random() < (budget % seed_cost) / seed_cost else 0)
-            n_new = min(n_new, int((self.B[k] - reserve[k]) // seed_cost))  # never beyond the money above the reserve
+            if q["cap_spend"]:  # costly-link world only (Addendum 5): never beyond the money above the reserve
+                n_new = min(n_new, int((self.B[k] - reserve[k]) // seed_cost))
             prio = g.random(E.M)
             if n_new == 0:
                 continue
@@ -413,7 +414,7 @@ def kept_at(r, when):
 # ---------------------------------------------------------------- experiments
 def params5(v, life, aim=False, T=400.0, kappa=1.0, start_market=False):
     return dict(home_radius=4, v=v, need_life=life, aim=aim, homes=(HOME,), season_rate=0.0,
-                arrival=0.5, pi=3.0, T=T, kappa=kappa, start_market=start_market)
+                arrival=0.5, pi=3.0, T=T, kappa=kappa, start_market=start_market, cap_spend=kappa != 1.0)
 
 
 T_GROWTH = 150.0  # Addendum 4

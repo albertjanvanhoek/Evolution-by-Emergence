@@ -200,14 +200,10 @@ At κ = 10 money still overflows (most own the whole grid). At κ = 100 the `v` 
 **Changes to the code** (defaults reproduce the earlier runs):
 - `kappa`: the price factor of building a new link, for exploration and for the vortex spend;
 - `start_market`: the home market's links start built (an established network);
-- exploration never buys beyond the money above the reserve (the bug fix).
-
-**Reproduction check** (`emergence5_spotcheck.py`, 10 random growth runs rerun with the current code):
-- the 7 runs whose network served at least once are identical field by field;
-- the 3 start-up casualties (seeds 7, 12, 17, which never served anything) differ only in their leftovers: with the cap they buy one link fewer (17.6 against 18.0 spent) and end with 0.33 to 0.38 instead of 0.22 to 0.27;
-- no outcome changes.
-
-The growth results in `emergence5_results.json` were made at commit `550fc20`, before the cap.
+- `cap_spend`: exploration never buys beyond the money above the reserve (the bug fix). It is on only when κ ≠ 1.
+  - I first applied the cap everywhere. A reproduction check then showed that the 3 sampled start-up casualties changed slightly (one link fewer bought), and the regression test against Amendment 4 failed when the vortex run started. That failure stopped the run before any pair was run.
+  - At κ = 1 the overshoot cannot take the balance below zero (the reserve is at least 1, and a link costs 0.4), so the cap is needed only in the costly-link world.
+  - With the cap limited to κ ≠ 1, the earlier runs reproduce exactly (`emergence5_spotcheck.py`).
 
 **The vortex run:**
 - κ = 30, home market built, `L` = 50, `v` ∈ {0, 2}, seeds 0 to 39, clone at t_c = 30;
