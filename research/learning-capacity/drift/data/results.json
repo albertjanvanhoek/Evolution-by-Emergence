@@ -1,0 +1,752 @@
+{
+ "verdicts": {
+  "D1": {
+   "verdict": "holds",
+   "late_keep_minus_erase": [
+    -4.882812499999999e-05,
+    0.00030517578125,
+    0.000244140625,
+    1.2207031249999997e-05,
+    -1.2207031249999997e-05
+   ]
+  },
+  "D2": {
+   "verdict": "against",
+   "late_keep_minus_freeze": [
+    -0.0185791015625,
+    -0.02529296875,
+    -0.025146484375,
+    -0.015710449218750002
+   ],
+   "lower": [
+    -0.021242663045520097,
+    -0.02812322542397616,
+    -0.027969459271919957,
+    -0.018480666843531376
+   ]
+  },
+  "D3": {
+   "verdict": "against",
+   "late_keep_minus_freeze_mu_0_to_0_1": [
+    0.00010986328124999924,
+    -0.0185791015625,
+    -0.02529296875,
+    -0.025146484375
+   ],
+   "at_0_2": -0.015710449218750002
+  },
+  "D4": {
+   "verdict": "against",
+   "delta": -0.07880859375,
+   "lo": -0.08203109213547558,
+   "hi": -0.07558609536452443
+  }
+ },
+ "settings": [
+  {
+   "w": 6,
+   "mu": 0.0,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 111.963134765625,
+     "trials": 1515.6591796875,
+     "issue": 21.566650390625,
+     "unused": 210.81103515625
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 101.02880859375,
+     "trials": 1519.6513671875,
+     "issue": 21.298828125,
+     "unused": 218.02099609375
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 108.369140625,
+     "trials": 1515.6982421875,
+     "issue": 21.50634765625,
+     "unused": 214.42626953125
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1553.53515625,
+     "issue": 19.162109375,
+     "unused": 287.302734375
+    },
+    "designer": {
+     "relevant_share": 0.2266845703125,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.5615234375,
+     "issue": 27.4990234375,
+     "unused": 199.939453125
+    }
+   },
+   "mean_menu_at_fork": 1.80615234375
+  },
+  {
+   "w": 6,
+   "mu": 0.02,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.9279341582246147,
+     "core": 720.0,
+     "copies": 115.58349609375,
+     "trials": 1512.0361328125,
+     "issue": 22.06005859375,
+     "unused": 210.3203125
+    },
+    "erase": {
+     "relevant_share": 0.9296519756647479,
+     "core": 720.0,
+     "copies": 103.815673828125,
+     "trials": 1516.1328125,
+     "issue": 21.740234375,
+     "unused": 218.311279296875
+    },
+    "freeze": {
+     "relevant_share": 0.4956780227120908,
+     "core": 720.0,
+     "copies": 109.6435546875,
+     "trials": 1519.580078125,
+     "issue": 22.67919921875,
+     "unused": 208.09716796875
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1550.93359375,
+     "issue": 19.177978515625,
+     "unused": 289.888427734375
+    },
+    "designer": {
+     "relevant_share": 0.236273193359375,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1511.298828125,
+     "issue": 27.25,
+     "unused": 201.451171875
+    }
+   },
+   "mean_menu_at_fork": 1.827392578125
+  },
+  {
+   "w": 6,
+   "mu": 0.05,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.853446797039651,
+     "core": 720.0,
+     "copies": 118.154052734375,
+     "trials": 1512.623046875,
+     "issue": 22.4462890625,
+     "unused": 206.776611328125
+    },
+    "erase": {
+     "relevant_share": 0.8545118229182723,
+     "core": 720.0,
+     "copies": 105.612548828125,
+     "trials": 1516.974609375,
+     "issue": 22.048095703125,
+     "unused": 215.36474609375
+    },
+    "freeze": {
+     "relevant_share": 0.2857811890204241,
+     "core": 720.0,
+     "copies": 112.6025390625,
+     "trials": 1522.2763671875,
+     "issue": 23.55126953125,
+     "unused": 201.56982421875
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.0322265625,
+     "issue": 19.08642578125,
+     "unused": 288.88134765625
+    },
+    "designer": {
+     "relevant_share": 0.229644775390625,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.3955078125,
+     "issue": 27.250244140625,
+     "unused": 200.354248046875
+    }
+   },
+   "mean_menu_at_fork": 1.876708984375
+  },
+  {
+   "w": 6,
+   "mu": 0.1,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.7666098807495741,
+     "core": 720.0,
+     "copies": 119.3349609375,
+     "trials": 1514.2705078125,
+     "issue": 22.719970703125,
+     "unused": 203.674560546875
+    },
+    "erase": {
+     "relevant_share": 0.766722091132493,
+     "core": 720.0,
+     "copies": 107.80224609375,
+     "trials": 1518.568359375,
+     "issue": 22.306640625,
+     "unused": 211.32275390625
+    },
+    "freeze": {
+     "relevant_share": 0.23184354000253582,
+     "core": 720.0,
+     "copies": 115.5322265625,
+     "trials": 1524.1884765625,
+     "issue": 23.9970703125,
+     "unused": 196.2822265625
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1553.8935546875,
+     "issue": 18.943603515625,
+     "unused": 287.162841796875
+    },
+    "designer": {
+     "relevant_share": 0.22388916015625,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1514.20703125,
+     "issue": 27.016357421875,
+     "unused": 198.776611328125
+    }
+   },
+   "mean_menu_at_fork": 1.925537109375
+  },
+  {
+   "w": 6,
+   "mu": 0.2,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.657989501953125,
+     "core": 720.0,
+     "copies": 119.787109375,
+     "trials": 1514.736328125,
+     "issue": 23.61474609375,
+     "unused": 201.86181640625
+    },
+    "erase": {
+     "relevant_share": 0.6580055665421519,
+     "core": 720.0,
+     "copies": 109.110595703125,
+     "trials": 1518.30078125,
+     "issue": 23.15673828125,
+     "unused": 209.431884765625
+    },
+    "freeze": {
+     "relevant_share": 0.23096244715244965,
+     "core": 720.0,
+     "copies": 117.802734375,
+     "trials": 1523.130859375,
+     "issue": 24.550048828125,
+     "unused": 194.516357421875
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.849609375,
+     "issue": 18.939697265625,
+     "unused": 288.210693359375
+    },
+    "designer": {
+     "relevant_share": 0.232196044921875,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1513.51171875,
+     "issue": 27.178955078125,
+     "unused": 199.309326171875
+    }
+   },
+   "mean_menu_at_fork": 1.96337890625
+  },
+  {
+   "w": 4,
+   "mu": 0.0,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 75.4765625,
+     "trials": 1540.896484375,
+     "issue": 17.661865234375,
+     "unused": 225.965087890625
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 70.063232421875,
+     "trials": 1541.4794921875,
+     "issue": 17.721923828125,
+     "unused": 230.7353515625
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 74.8681640625,
+     "trials": 1538.994140625,
+     "issue": 17.6767578125,
+     "unused": 228.4609375
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1553.275390625,
+     "issue": 18.641845703125,
+     "unused": 288.082763671875
+    },
+    "designer": {
+     "relevant_share": 0.0902099609375,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1515.3134765625,
+     "issue": 26.666259765625,
+     "unused": 198.020263671875
+    }
+   },
+   "mean_menu_at_fork": 1.247802734375
+  },
+  {
+   "w": 4,
+   "mu": 0.02,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.7777079108938173,
+     "core": 720.0,
+     "copies": 96.649658203125,
+     "trials": 1531.09375,
+     "issue": 19.119384765625,
+     "unused": 213.13720703125
+    },
+    "erase": {
+     "relevant_share": 0.8053411442960793,
+     "core": 720.0,
+     "copies": 83.573974609375,
+     "trials": 1534.4072265625,
+     "issue": 18.893798828125,
+     "unused": 223.125
+    },
+    "freeze": {
+     "relevant_share": 0.3859568169946021,
+     "core": 720.0,
+     "copies": 84.1259765625,
+     "trials": 1532.423828125,
+     "issue": 20.51708984375,
+     "unused": 222.93310546875
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1554.2236328125,
+     "issue": 18.9765625,
+     "unused": 286.7998046875
+    },
+    "designer": {
+     "relevant_share": 0.09197998046875,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1515.291015625,
+     "issue": 27.149169921875,
+     "unused": 197.559814453125
+    }
+   },
+   "mean_menu_at_fork": 1.402099609375
+  },
+  {
+   "w": 4,
+   "mu": 0.05,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.6819282412502752,
+     "core": 720.0,
+     "copies": 109.756103515625,
+     "trials": 1523.4873046875,
+     "issue": 20.1708984375,
+     "unused": 206.585693359375
+    },
+    "erase": {
+     "relevant_share": 0.695624591236102,
+     "core": 720.0,
+     "copies": 93.806396484375,
+     "trials": 1528.1455078125,
+     "issue": 19.78271484375,
+     "unused": 218.265380859375
+    },
+    "freeze": {
+     "relevant_share": 0.14190289741581832,
+     "core": 720.0,
+     "copies": 93.5302734375,
+     "trials": 1528.748046875,
+     "issue": 22.26025390625,
+     "unused": 215.46142578125
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.4375,
+     "issue": 19.041015625,
+     "unused": 288.521484375
+    },
+    "designer": {
+     "relevant_share": 0.09161376953125,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1513.2109375,
+     "issue": 27.262939453125,
+     "unused": 199.526123046875
+    }
+   },
+   "mean_menu_at_fork": 1.558837890625
+  },
+  {
+   "w": 4,
+   "mu": 0.1,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.6114300770215869,
+     "core": 720.0,
+     "copies": 116.022705078125,
+     "trials": 1518.1806640625,
+     "issue": 21.19921875,
+     "unused": 204.597412109375
+    },
+    "erase": {
+     "relevant_share": 0.6157184394393092,
+     "core": 720.0,
+     "copies": 100.740478515625,
+     "trials": 1523.2314453125,
+     "issue": 20.752685546875,
+     "unused": 215.275390625
+    },
+    "freeze": {
+     "relevant_share": 0.09431073768157221,
+     "core": 720.0,
+     "copies": 102.861328125,
+     "trials": 1526.6171875,
+     "issue": 23.357177734375,
+     "unused": 207.164306640625
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.55859375,
+     "issue": 19.13525390625,
+     "unused": 288.30615234375
+    },
+    "designer": {
+     "relevant_share": 0.091729736328125,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.5849609375,
+     "issue": 27.2578125,
+     "unused": 200.1572265625
+    }
+   },
+   "mean_menu_at_fork": 1.71435546875
+  },
+  {
+   "w": 4,
+   "mu": 0.2,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 0.516827392578125,
+     "core": 720.0,
+     "copies": 119.203857421875,
+     "trials": 1517.07421875,
+     "issue": 22.271728515625,
+     "unused": 201.4501953125
+    },
+    "erase": {
+     "relevant_share": 0.517096602680454,
+     "core": 720.0,
+     "copies": 105.5751953125,
+     "trials": 1522.068359375,
+     "issue": 21.725341796875,
+     "unused": 210.631103515625
+    },
+    "freeze": {
+     "relevant_share": 0.09105222236620449,
+     "core": 720.0,
+     "copies": 113.0419921875,
+     "trials": 1526.224609375,
+     "issue": 24.0224609375,
+     "unused": 196.7109375
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1554.2216796875,
+     "issue": 18.98095703125,
+     "unused": 286.79736328125
+    },
+    "designer": {
+     "relevant_share": 0.08665771484375,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1514.046875,
+     "issue": 27.158203125,
+     "unused": 198.794921875
+    }
+   },
+   "mean_menu_at_fork": 1.884033203125
+  },
+  {
+   "w": 12,
+   "mu": 0.0,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.98828125,
+     "trials": 1520.1513671875,
+     "issue": 25.6376953125,
+     "unused": 194.22265625
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 110.95654296875,
+     "trials": 1522.44921875,
+     "issue": 25.17919921875,
+     "unused": 201.4150390625
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.7802734375,
+     "trials": 1519.0556640625,
+     "issue": 25.70751953125,
+     "unused": 195.45654296875
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.1748046875,
+     "issue": 19.113037109375,
+     "unused": 288.712158203125
+    },
+    "designer": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.111328125,
+     "issue": 27.372802734375,
+     "unused": 200.515869140625
+    }
+   },
+   "mean_menu_at_fork": 1.996337890625
+  },
+  {
+   "w": 12,
+   "mu": 0.02,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.992431640625,
+     "trials": 1519.5,
+     "issue": 25.61669921875,
+     "unused": 194.890869140625
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 110.920166015625,
+     "trials": 1522.0107421875,
+     "issue": 25.1328125,
+     "unused": 201.936279296875
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.8388671875,
+     "trials": 1519.8251953125,
+     "issue": 25.59228515625,
+     "unused": 194.74365234375
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.6494140625,
+     "issue": 19.156005859375,
+     "unused": 288.194580078125
+    },
+    "designer": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.529296875,
+     "issue": 27.308349609375,
+     "unused": 200.162353515625
+    }
+   },
+   "mean_menu_at_fork": 1.997314453125
+  },
+  {
+   "w": 12,
+   "mu": 0.05,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.99365234375,
+     "trials": 1519.521484375,
+     "issue": 25.6328125,
+     "unused": 194.85205078125
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 111.077880859375,
+     "trials": 1521.83984375,
+     "issue": 25.181396484375,
+     "unused": 201.90087890625
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.794921875,
+     "trials": 1519.904296875,
+     "issue": 25.63818359375,
+     "unused": 194.66259765625
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.408203125,
+     "issue": 19.172119140625,
+     "unused": 288.419677734375
+    },
+    "designer": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.4033203125,
+     "issue": 27.381103515625,
+     "unused": 200.215576171875
+    }
+   },
+   "mean_menu_at_fork": 1.99658203125
+  },
+  {
+   "w": 12,
+   "mu": 0.1,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.992919921875,
+     "trials": 1520.0703125,
+     "issue": 25.5146484375,
+     "unused": 194.422119140625
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 110.99462890625,
+     "trials": 1522.1953125,
+     "issue": 25.058349609375,
+     "unused": 201.751708984375
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.7802734375,
+     "trials": 1519.8857421875,
+     "issue": 25.498046875,
+     "unused": 194.8359375
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.5673828125,
+     "issue": 19.050537109375,
+     "unused": 288.382080078125
+    },
+    "designer": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1512.58203125,
+     "issue": 27.291259765625,
+     "unused": 200.126708984375
+    }
+   },
+   "mean_menu_at_fork": 1.996337890625
+  },
+  {
+   "w": 12,
+   "mu": 0.2,
+   "per_arm": {
+    "keep": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.98681640625,
+     "trials": 1519.1904296875,
+     "issue": 25.64599609375,
+     "unused": 195.1767578125
+    },
+    "erase": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 110.9521484375,
+     "trials": 1521.328125,
+     "issue": 25.186279296875,
+     "unused": 202.533447265625
+    },
+    "freeze": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 119.765625,
+     "trials": 1519.5634765625,
+     "issue": 25.666259765625,
+     "unused": 195.004638671875
+    },
+    "singles": {
+     "relevant_share": 0.0,
+     "core": 720.0,
+     "copies": 0.0,
+     "trials": 1552.24609375,
+     "issue": 19.20166015625,
+     "unused": 288.55224609375
+    },
+    "designer": {
+     "relevant_share": 1.0,
+     "core": 720.0,
+     "copies": 120.0,
+     "trials": 1511.9521484375,
+     "issue": 27.3759765625,
+     "unused": 200.671875
+    }
+   },
+   "mean_menu_at_fork": 1.99609375
+  }
+ ]
+}
