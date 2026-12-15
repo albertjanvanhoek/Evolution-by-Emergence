@@ -1,0 +1,1188 @@
+{
+  "negative": [
+    {
+      "arm": "acquire A",
+      "bill": {
+        "copies": 0,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 8,
+        "unused": 22
+      },
+      "generation": 0,
+      "plate": [
+        0,
+        1
+      ],
+      "prior": [],
+      "pulse_answer_remaining": [
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          1,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          1,
+          "collector"
+        ],
+        [
+          1,
+          "feed"
+        ],
+        [
+          1,
+          "controller"
+        ],
+        [
+          1,
+          "copier"
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "keep A",
+      "bill": {
+        "copies": 1,
+        "core": 12,
+        "intake": 43,
+        "issue": 0,
+        "trials": 28,
+        "unused": 2
+      },
+      "generation": 1,
+      "plate": [
+        0,
+        6
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          21
+        ],
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          0,
+          10
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ]
+      ],
+      "success": false,
+      "successor": [
+        [
+          2,
+          "collector"
+        ],
+        [
+          2,
+          "feed"
+        ],
+        [
+          2,
+          "controller"
+        ],
+        [
+          2,
+          "copier"
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "erase A",
+      "bill": {
+        "copies": 0,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 28,
+        "unused": 2
+      },
+      "generation": 1,
+      "plate": [
+        0,
+        6
+      ],
+      "prior": [],
+      "pulse_answer_remaining": [
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          0,
+          10
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ],
+        [
+          [
+            6
+          ],
+          1,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          2,
+          "collector"
+        ],
+        [
+          2,
+          "feed"
+        ],
+        [
+          2,
+          "controller"
+        ],
+        [
+          2,
+          "copier"
+        ],
+        [
+          2,
+          [
+            0,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "restore A",
+      "bill": {
+        "copies": 1,
+        "core": 12,
+        "intake": 43,
+        "issue": 0,
+        "trials": 28,
+        "unused": 2
+      },
+      "generation": 1,
+      "plate": [
+        0,
+        6
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          21
+        ],
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          0,
+          10
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ]
+      ],
+      "success": false,
+      "successor": [
+        [
+          2,
+          "collector"
+        ],
+        [
+          2,
+          "feed"
+        ],
+        [
+          2,
+          "controller"
+        ],
+        [
+          2,
+          "copier"
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    }
+  ],
+  "positive": [
+    {
+      "arm": "acquire A",
+      "bill": {
+        "copies": 0,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 8,
+        "unused": 22
+      },
+      "generation": 0,
+      "plate": [
+        0,
+        1
+      ],
+      "prior": [],
+      "pulse_answer_remaining": [
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          1,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          1,
+          "collector"
+        ],
+        [
+          1,
+          "feed"
+        ],
+        [
+          1,
+          "controller"
+        ],
+        [
+          1,
+          "copier"
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "keep A",
+      "bill": {
+        "copies": 1,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 28,
+        "unused": 1
+      },
+      "generation": 1,
+      "plate": [
+        2,
+        7
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          0,
+          45
+        ],
+        [
+          [
+            2
+          ],
+          1,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ],
+        [
+          [
+            6
+          ],
+          0,
+          5
+        ],
+        [
+          [
+            7
+          ],
+          1,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          2,
+          "collector"
+        ],
+        [
+          2,
+          "feed"
+        ],
+        [
+          2,
+          "controller"
+        ],
+        [
+          2,
+          "copier"
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "erase A",
+      "bill": {
+        "copies": 0,
+        "core": 12,
+        "intake": 43,
+        "issue": 0,
+        "trials": 28,
+        "unused": 3
+      },
+      "generation": 1,
+      "plate": [
+        2,
+        7
+      ],
+      "prior": [],
+      "pulse_answer_remaining": [
+        [
+          [
+            0
+          ],
+          0,
+          55
+        ],
+        [
+          [
+            1
+          ],
+          0,
+          45
+        ],
+        [
+          [
+            2
+          ],
+          1,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ],
+        [
+          [
+            6
+          ],
+          0,
+          5
+        ]
+      ],
+      "success": false,
+      "successor": [
+        [
+          2,
+          "collector"
+        ],
+        [
+          2,
+          "feed"
+        ],
+        [
+          2,
+          "controller"
+        ],
+        [
+          2,
+          "copier"
+        ]
+      ]
+    },
+    {
+      "arm": "restore A",
+      "bill": {
+        "copies": 1,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 28,
+        "unused": 1
+      },
+      "generation": 1,
+      "plate": [
+        2,
+        7
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          0,
+          45
+        ],
+        [
+          [
+            2
+          ],
+          1,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ],
+        [
+          [
+            6
+          ],
+          0,
+          5
+        ],
+        [
+          [
+            7
+          ],
+          1,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          2,
+          "collector"
+        ],
+        [
+          2,
+          "feed"
+        ],
+        [
+          2,
+          "controller"
+        ],
+        [
+          2,
+          "copier"
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "AB",
+      "bill": {
+        "copies": 2,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 16,
+        "unused": 12
+      },
+      "generation": 2,
+      "plate": [
+        0,
+        7
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          21
+        ],
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          1,
+          2
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          3,
+          "collector"
+        ],
+        [
+          3,
+          "feed"
+        ],
+        [
+          3,
+          "controller"
+        ],
+        [
+          3,
+          "copier"
+        ],
+        [
+          3,
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "A",
+      "bill": {
+        "copies": 1,
+        "core": 12,
+        "intake": 43,
+        "issue": 0,
+        "trials": 28,
+        "unused": 2
+      },
+      "generation": 2,
+      "plate": [
+        0,
+        7
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          21
+        ],
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          0,
+          10
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ]
+      ],
+      "success": false,
+      "successor": [
+        [
+          3,
+          "collector"
+        ],
+        [
+          3,
+          "feed"
+        ],
+        [
+          3,
+          "controller"
+        ],
+        [
+          3,
+          "copier"
+        ],
+        [
+          3,
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "B",
+      "bill": {
+        "copies": 1,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 12,
+        "unused": 17
+      },
+      "generation": 2,
+      "plate": [
+        0,
+        7
+      ],
+      "prior": [
+        [
+          2,
+          7
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            2,
+            7
+          ],
+          1,
+          21
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          10
+        ],
+        [
+          [
+            0
+          ],
+          1,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          3,
+          "collector"
+        ],
+        [
+          3,
+          "feed"
+        ],
+        [
+          3,
+          "controller"
+        ],
+        [
+          3,
+          "copier"
+        ],
+        [
+          3,
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            7
+          ]
+        ]
+      ]
+    },
+    {
+      "arm": "empty",
+      "bill": {
+        "copies": 0,
+        "core": 12,
+        "intake": 43,
+        "issue": 0,
+        "trials": 28,
+        "unused": 3
+      },
+      "generation": 2,
+      "plate": [
+        0,
+        7
+      ],
+      "prior": [],
+      "pulse_answer_remaining": [
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            1
+          ],
+          0,
+          10
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          9
+        ],
+        [
+          [
+            3
+          ],
+          0,
+          8
+        ],
+        [
+          [
+            4
+          ],
+          0,
+          7
+        ],
+        [
+          [
+            5
+          ],
+          0,
+          6
+        ],
+        [
+          [
+            6
+          ],
+          0,
+          5
+        ]
+      ],
+      "success": false,
+      "successor": [
+        [
+          3,
+          "collector"
+        ],
+        [
+          3,
+          "feed"
+        ],
+        [
+          3,
+          "controller"
+        ],
+        [
+          3,
+          "copier"
+        ]
+      ]
+    },
+    {
+      "arm": "restore B",
+      "bill": {
+        "copies": 2,
+        "core": 12,
+        "intake": 43,
+        "issue": 1,
+        "trials": 16,
+        "unused": 12
+      },
+      "generation": 2,
+      "plate": [
+        0,
+        7
+      ],
+      "prior": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "pulse_answer_remaining": [
+        [
+          [
+            0,
+            1
+          ],
+          1,
+          21
+        ],
+        [
+          [
+            0
+          ],
+          1,
+          11
+        ],
+        [
+          [
+            2,
+            7
+          ],
+          1,
+          2
+        ],
+        [
+          [
+            2
+          ],
+          0,
+          1
+        ]
+      ],
+      "success": true,
+      "successor": [
+        [
+          3,
+          "collector"
+        ],
+        [
+          3,
+          "feed"
+        ],
+        [
+          3,
+          "controller"
+        ],
+        [
+          3,
+          "copier"
+        ],
+        [
+          3,
+          [
+            2,
+            7
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            7
+          ]
+        ]
+      ]
+    }
+  ],
+  "primary": {
+    "P1": 1,
+    "both_B": 405,
+    "chains": 175,
+    "first": 1365,
+    "founder": 21,
+    "lose_B": 15,
+    "lose_C": 10,
+    "neither_B": 840,
+    "q0": 7,
+    "q1": 7,
+    "q2": 7,
+    "second": 6720,
+    "solo_lose_C": 105,
+    "solo_win_C": 525,
+    "starts": 274560,
+    "vs_sub_loss": 57,
+    "vs_sub_win": 63,
+    "win_B": 105,
+    "win_C": 645
+  }
+}
