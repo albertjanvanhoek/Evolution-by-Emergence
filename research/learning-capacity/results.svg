@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="DejaVu Sans, sans-serif" role="img">
+<title>Paid tests widen immediate coverage. The mean advantage peaks at 0.321.</title>
+<rect width="1200" height="540" fill="white"/>
+<text x="34.00" y="49.00" text-anchor="start" font-size="29" font-weight="700" fill="#132940">What changes when the robot keeps a learned test?</text>
+<text x="34.00" y="82.00" text-anchor="start" font-size="18" font-weight="400" fill="#495F72">Twelve terminals, two hidden contacts and the same 43 work units per generation.</text>
+<path d="M34.00,103.00 L1164.00,103.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<path d="M538.00,127.00 L538.00,505.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="34.00" y="146.00" text-anchor="start" font-size="21" font-weight="700" fill="#132940">A   One round</text>
+<text x="34.00" y="176.00" text-anchor="start" font-size="16" font-weight="400" fill="#495F72">Wirings identified out of 66 in seven pulses</text>
+<text x="570.00" y="146.00" text-anchor="start" font-size="21" font-weight="700" fill="#132940">B   The following generations</text>
+<text x="570.00" y="176.00" text-anchor="start" font-size="16" font-weight="400" fill="#495F72">Extra distinct methods per first method kept, on average</text>
+<path d="M183.00,209.00 L183.00,423.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="183.00" y="447.00" text-anchor="middle" font-size="15" font-weight="400" fill="#495F72">0</text>
+<path d="M273.00,209.00 L273.00,423.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="273.00" y="447.00" text-anchor="middle" font-size="15" font-weight="400" fill="#495F72">10</text>
+<path d="M363.00,209.00 L363.00,423.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="363.00" y="447.00" text-anchor="middle" font-size="15" font-weight="400" fill="#495F72">20</text>
+<path d="M453.00,209.00 L453.00,423.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="453.00" y="447.00" text-anchor="middle" font-size="15" font-weight="400" fill="#495F72">30</text>
+<text x="34.00" y="238.00" text-anchor="start" font-size="16" font-weight="400" fill="#132940">Singles</text>
+<path d="M183.00,233.00 L372.00,233.00" stroke="#006E69" stroke-width="14" stroke-dasharray="none"/>
+<path d="M372.00,221.00 L372.00,245.00" stroke="#132940" stroke-width="3" stroke-dasharray="none"/>
+<text x="382.00" y="238.00" text-anchor="start" font-size="16" font-weight="700" fill="#006E69">21</text>
+<text x="34.00" y="293.00" text-anchor="start" font-size="16" font-weight="400" fill="#132940">One probe</text>
+<path d="M183.00,288.00 L408.00,288.00" stroke="#006E69" stroke-width="14" stroke-dasharray="none"/>
+<path d="M417.00,276.00 L417.00,300.00" stroke="#132940" stroke-width="3" stroke-dasharray="none"/>
+<text x="427.00" y="293.00" text-anchor="start" font-size="16" font-weight="700" fill="#006E69">25</text>
+<text x="34.00" y="348.00" text-anchor="start" font-size="16" font-weight="400" fill="#132940">Two touching</text>
+<path d="M183.00,343.00 L408.00,343.00" stroke="#006E69" stroke-width="14" stroke-dasharray="none"/>
+<path d="M417.00,331.00 L417.00,355.00" stroke="#132940" stroke-width="3" stroke-dasharray="none"/>
+<text x="427.00" y="348.00" text-anchor="start" font-size="16" font-weight="700" fill="#006E69">25</text>
+<text x="34.00" y="403.00" text-anchor="start" font-size="16" font-weight="400" fill="#132940">Two disjoint</text>
+<path d="M183.00,398.00 L453.00,398.00" stroke="#006E69" stroke-width="14" stroke-dasharray="none"/>
+<path d="M462.00,386.00 L462.00,410.00" stroke="#132940" stroke-width="3" stroke-dasharray="none"/>
+<text x="472.00" y="403.00" text-anchor="start" font-size="16" font-weight="700" fill="#006E69">30</text>
+<path d="M34.00,485.00 L58.00,485.00" stroke="#006E69" stroke-width="11" stroke-dasharray="none"/>
+<text x="70.00" y="490.00" text-anchor="start" font-size="15" font-weight="400" fill="#132940">Fixed rule</text>
+<path d="M212.00,475.00 L212.00,495.00" stroke="#132940" stroke-width="3" stroke-dasharray="none"/>
+<text x="224.00" y="490.00" text-anchor="start" font-size="15" font-weight="400" fill="#132940">Best possible tree</text>
+<path d="M623.00,424.00 L1135.00,424.00" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="610.00" y="429.00" text-anchor="end" font-size="14" font-weight="400" fill="#495F72">0.0</text>
+<path d="M623.00,367.80 L1135.00,367.80" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="610.00" y="372.80" text-anchor="end" font-size="14" font-weight="400" fill="#495F72">0.1</text>
+<path d="M623.00,311.60 L1135.00,311.60" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="610.00" y="316.60" text-anchor="end" font-size="14" font-weight="400" fill="#495F72">0.2</text>
+<path d="M623.00,255.40 L1135.00,255.40" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="610.00" y="260.40" text-anchor="end" font-size="14" font-weight="400" fill="#495F72">0.3</text>
+<path d="M623.00,199.20 L1135.00,199.20" stroke="#DDE5E9" stroke-width="1" stroke-dasharray="none"/>
+<text x="610.00" y="204.20" text-anchor="end" font-size="14" font-weight="400" fill="#495F72">0.4</text>
+<text x="623.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">0</text>
+<text x="687.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">4</text>
+<text x="751.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">8</text>
+<text x="815.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">12</text>
+<text x="879.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">16</text>
+<text x="943.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">20</text>
+<text x="1007.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">24</text>
+<text x="1071.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">28</text>
+<text x="1135.00" y="447.00" text-anchor="middle" font-size="14" font-weight="400" fill="#495F72">32</text>
+<polyline points="623,424.00 639,387.51 655,352.70 671,323.04 687,299.35 703,281.30 719,268.02 735,258.60 751,252.16 767,247.96 783,245.44 799,244.12 815,243.67 831,243.84 847,244.45 863,245.36 879,246.47 895,247.73 911,249.07 927,250.48 943,251.92 959,253.38 975,254.85 991,256.32 1007,257.79 1023,259.25 1039,260.70 1055,262.14 1071,263.56 1087,264.98 1103,266.38 1119,267.77 1135,269.14" stroke="#006E69" stroke-width="4" fill="none"/>
+<path d="M815.00,243.67 L815.00,424.00" stroke="#495F72" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M635.00,391.92 L643.00,391.92" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M635.00,374.05 L643.00,374.05" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M639.00,391.92 L639.00,374.05" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="639.00" cy="382.98" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<path d="M651.00,366.14 L659.00,366.14" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M651.00,339.61 L659.00,339.61" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M655.00,366.14 L655.00,339.61" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="655.00" cy="352.88" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<path d="M683.00,318.68 L691.00,318.68" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M683.00,282.35 L691.00,282.35" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M687.00,318.68 L687.00,282.35" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="687.00" cy="300.52" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<path d="M747.00,279.54 L755.00,279.54" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M747.00,235.97 L755.00,235.97" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M751.00,279.54 L751.00,235.97" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="751.00" cy="257.76" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<path d="M811.00,279.80 L819.00,279.80" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M811.00,234.83 L819.00,234.83" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M815.00,279.80 L815.00,234.83" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="815.00" cy="257.32" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<path d="M1003.00,293.93 L1011.00,293.93" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1003.00,250.38 L1011.00,250.38" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1007.00,293.93 L1007.00,250.38" stroke="#A44B0D" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="1007.00" cy="272.16" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<circle cx="815.00" cy="243.67" r="4" fill="#006E69" stroke="#006E69" stroke-width="2.5"/>
+<text x="828.00" y="226.67" text-anchor="start" font-size="16" font-weight="700" fill="#006E69">Peak 0.321 at round 12</text>
+<path d="M570.00,485.00 L595.00,485.00" stroke="#006E69" stroke-width="4" stroke-dasharray="none"/>
+<text x="605.00" y="490.00" text-anchor="start" font-size="15" font-weight="400" fill="#132940">Exact</text>
+<circle cx="698.00" cy="485.00" r="4.5" fill="white" stroke="#A44B0D" stroke-width="2.5"/>
+<text x="711.00" y="490.00" text-anchor="start" font-size="15" font-weight="400" fill="#132940">Simulation ± 1.96 SE</text>
+<text x="1136.00" y="490.00" text-anchor="end" font-size="15" font-weight="400" fill="#495F72">Rounds since fork</text>
+</svg>
