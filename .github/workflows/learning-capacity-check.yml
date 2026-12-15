@@ -17,7 +17,7 @@ permissions:
 jobs:
   learning-capacity:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     defaults:
       run:
         working-directory: research/learning-capacity
@@ -38,3 +38,7 @@ jobs:
           python3 -B figure.py "$out" > "$out.svg"
           diff -ru data "$out"
           diff -u results.svg "$out.svg"
+      - name: Recompute the drifting-world study (D77)
+        run: |
+          python3 -B -m drift.run "$RUNNER_TEMP/drift"
+          diff -ru --exclude=explore.json drift/data "$RUNNER_TEMP/drift"

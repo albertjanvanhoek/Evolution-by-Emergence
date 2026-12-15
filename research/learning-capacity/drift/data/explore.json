@@ -1,0 +1,63 @@
+{
+ "w=6, mu=0.0": {
+  "keep": {
+   "solved_per_round": 0.361279296875,
+   "probe_pulses_per_round": 1.316845703125,
+   "probe_answer_no": 0.42396825985390635,
+   "single_pulses_per_round": 4.995166015625
+  },
+  "freeze": {
+   "solved_per_round": 0.359375,
+   "probe_pulses_per_round": 1.295361328125,
+   "probe_answer_no": 0.423159561234875,
+   "single_pulses_per_round": 5.018603515625
+  },
+  "designer": {
+   "solved_per_round": 0.460498046875,
+   "probe_pulses_per_round": 2.0,
+   "probe_answer_no": 0.6847412109375,
+   "single_pulses_per_round": 4.300439453125
+  }
+ },
+ "w=6, mu=0.05": {
+  "keep": {
+   "solved_per_round": 0.377685546875,
+   "probe_pulses_per_round": 1.413623046875,
+   "probe_answer_no": 0.5226071638285379,
+   "single_pulses_per_round": 4.884521484375
+  },
+  "freeze": {
+   "solved_per_round": 0.3974609375,
+   "probe_pulses_per_round": 1.2947265625,
+   "probe_answer_no": 0.669972846583195,
+   "single_pulses_per_round": 5.056005859375
+  },
+  "designer": {
+   "solved_per_round": 0.44833984375,
+   "probe_pulses_per_round": 2.0,
+   "probe_answer_no": 0.679150390625,
+   "single_pulses_per_round": 4.308984375
+  }
+ },
+ "w=12, mu=0.05": {
+  "keep": {
+   "solved_per_round": 0.424853515625,
+   "probe_pulses_per_round": 1.62978515625,
+   "probe_answer_no": 0.6919228234166217,
+   "single_pulses_per_round": 4.711328125
+  },
+  "freeze": {
+   "solved_per_round": 0.4203125,
+   "probe_pulses_per_round": 1.6064453125,
+   "probe_answer_no": 0.6891185410334346,
+   "single_pulses_per_round": 4.73173828125
+  },
+  "designer": {
+   "solved_per_round": 0.453125,
+   "probe_pulses_per_round": 2.0,
+   "probe_answer_no": 0.68427734375,
+   "single_pulses_per_round": 4.32626953125
+  }
+ },
+ "note": "exploratory, after the run; late block, first 1,024 histories"
+}
