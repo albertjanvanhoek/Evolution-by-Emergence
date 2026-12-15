@@ -34,6 +34,10 @@ Three remarks by the author frame this note.
 | #182 (D77), a drifting world | A copy that stops learning beats one that keeps learning, because what is learned (where targets are) is not what the fixed search can use. | One controller, one world. |
 | #178 (D72, another session) | Equally priced shapes differ only through what it costs to rebuild them. | A geometric model, not a living network. |
 
+### The vortex, as the author defined it (D82)
+
+The author defined the vortex as a growing commons that makes building faster, more efficient, more possible and better. A pre-registered test of four faces ([vortex/RESULTS.md](vortex/RESULTS.md)) found one held and two failed: new packages did not stand on more while adding less; novel combinations stayed at about 70% but fell slightly; uptake did not clearly speed up; later cohorts lasted longer, which automated rebuilding may explain. At package level in this channel, the vortex is not visible.
+
 ## What this adds to EbE
 
 1. **Lasting sits near R = 1.** Measured per package or per network, R is below or close to 1 in every case we tested. A count that grows by R above 1 for long would grow exponentially, and nothing here does. This revises the reading of the needs loop in #177: the condition R > 1 belongs to the filling phase of a new layer, and to the coupled system, not to the steady state of one channel.

@@ -1520,3 +1520,12 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **What was done:** [research/package-vortex/SYNTHESIS.md](research/package-vortex/SYNTHESIS.md) brings together the four conda-forge studies (D74, D78, D79, D80) and the models in #178, #180, #181 and #182. Its claim: progress is a property of a coupled, open network; a lasting part of it sits near R = 1 and spends most of its work keeping alive what others rely on; R above 1 appears where a new layer fills up and where the commons is coupled to the outside.
 - **Where the assistant is unsure:** everything on real data is correlation in one channel; the coupled R was not measured; several patterns are also predicted by attachment models with ageing or fitness and by ordinary maintenance economics; no human expert or other model family has read it.
 - **Author:** view on the note not yet recorded.
+
+### D82. The vortex: faster, more efficient, more possible, better? (Open, 15 December 2026)
+
+- **How it came up.** After the synthesis (D81) the author wrote: "So now we need to study the vortex - as this is all non-vortex formulation (I believe). What do we mean with the vortex? I think that the vortex means that the growth of the commons allow for more, and more diverse opportunities for new packages to arrive. So within the full landscape of packages efficiency is increasing - more things can be done faster." and added "(faster, more efficient, better, etc)". The assistant proposed four measures, each with a non-vortex alternative that predicts the opposite.
+- **Author:** "Yes please"
+- **What was done** ([research/package-vortex/vortex/](research/package-vortex/vortex/RESULTS.md)): leverage (what a new package stands on against its own size), novel combinations of parents, uptake speed of new layers, and lasting into the third year, by birth cohort. The plan was pushed before any code and the code before the run.
+- **Results:** E against (no rise in what new packages stand on; own size grows); P against (novel combinations stay near 70% but fall slightly); F unresolved; B held (later cohorts last longer, which automated rebuilding may explain).
+- **Assistant:** at the level of packages in one channel, the vortex as defined is not visible. If it exists, it may lie in what packages can do rather than how much they stand on, or in the coupled system of D81, which the indexes do not show. The result runs against the author's expectation and is reported as such.
+- **Author:** view on the results not yet recorded.
