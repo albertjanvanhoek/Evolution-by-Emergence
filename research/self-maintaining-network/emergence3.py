@@ -1,6 +1,7 @@
 """Amendment 3 (see AMENDMENT_3.md): reality and same-history counterfactuals.
 
-Run:  python emergence3.py           (needs numpy; about a quarter of an hour)
+Run:  python emergence3.py           (frozen Amendment 3: memory in the growth term; about 5 minutes)
+      python emergence3.py --keep    (variant 3b: memory keeps without growing)
       python emergence3.py --check   (checks only)
 
 Reuses the world and physics of emergence.py (Amendment 2), unchanged. Adds:
@@ -26,6 +27,7 @@ from emergence import (DEFAULTS, EA, EB, INC, M, V, FOUR, manhattan, node,  # no
 
 DEFAULTS3 = {**DEFAULTS, "tau": 30.0, "defector": None}
 SEEDS = range(20)
+MEMORY_MODE = "keep" if "--keep" in sys.argv else "grow"  # "grow": frozen Amendment 3; "keep": variant 3b
 
 
 def seat_of(seed: int, K: int) -> int:
@@ -130,11 +132,14 @@ def run3(params: dict, seed: int, record_every: float = 1.0) -> dict:
         # memory: moving average of the saving each link brings
         if q["tau"] > 0:
             mem += (grad - mem) * (1.0 - np.exp(-dt / q["tau"]))  # exact moving average, stable for any tau
+        if q["tau"] > 0 and MEMORY_MODE == "grow":  # frozen Amendment 3: memory in the growth term
             g_eff = np.maximum(grad, mem)
         else:
             g_eff = grad
         r_req = C * np.maximum(0.0, q["delta"] + q["beta"] * (g_eff - q["u"] * q["delta"]))
         r_req = np.minimum(r_req, C * (q["delta"] + 1.0))
+        if q["tau"] > 0 and MEMORY_MODE == "keep":  # variant 3b: keep what paid, replace its wear, no growth
+            r_req = np.where(mem > q["u"] * q["delta"], np.maximum(r_req, q["delta"] * C), r_req)
 
         rev = np.zeros(K)
         for n, j in enumerate(jobs):
@@ -308,10 +313,11 @@ def main():
     if "--check" in sys.argv:
         return
     runs = experiments()
-    out = dict(amendment="AMENDMENT_3.md", checks=c, defaults=DEFAULTS3,
+    out = dict(amendment="AMENDMENT_3.md", memory_mode=MEMORY_MODE, checks=c, defaults=DEFAULTS3,
                runs=[dict(test=a, world=b, arm=n, **r) for a, b, n, r in runs],
                elapsed_seconds=round(time.time() - t0, 1))
-    (HERE / "emergence3_results.json").write_text(json.dumps(out))
+    name = "emergence3b_results.json" if MEMORY_MODE == "keep" else "emergence3_results.json"
+    (HERE / name).write_text(json.dumps(out))
     print(f"Done: {len(runs)} runs in {time.time() - t0:.1f} s")
 
 
