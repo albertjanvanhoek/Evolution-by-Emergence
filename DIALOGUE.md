@@ -1493,4 +1493,17 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - open routing doubled jobs served and nearly tripled total savings against solo, and in every surviving open run one network ended with 80 to 98% of the savings. Who won was largely set by the code's processing order, so the defector and policing results cannot be read.
 - **The assistant's reading.** The missing piece is a rule with memory: one that keeps, from savings, what paid before, through a time when it does not pay. That is the model's version of "Keep alive what keeps you alive". Without it, efficiency gives slack but not stability.
 - **Where the assistant is unsure (Amendment 2):** not independent; 5 seeds per arm, with survival a lottery; one rule change after the smoke test; the processing-order artefact; a world small enough to fill.
+- **The author, 15 December 2026:** "Simulate reality, and create a counterfactual."
+- **Amendment 3** ([plan](research/self-maintaining-network/AMENDMENT_3.md), [results](research/self-maintaining-network/RESULTS_AMENDMENT_3.md)). The assistant read this as follows: "reality" is the fullest model (memory, random processing order, four networks routing through each other, one free rider at a random seat, policing); each counterfactual changes one thing; and every arm with the same seed runs on the same world history (the same jobs and lean seasons, checked by fingerprint). Results:
+  - **memory in the growth rule kills:** links kept growing on remembered value, and every network died (0 of 40 single networks and 0 of 80 in four-network worlds, against 9 of 40 and 56 of 80 without memory, same histories). That was a mis-specification of "keep alive what keeps you alive", recorded before the corrected variant ran;
+  - **variant 3b, memory that keeps without growing:** survival unchanged (40 of 40 pairs), more structure kept through lean seasons (9 of 9 pairs), more savings more often than less. In a 30-unit season without exploration it slowed collapse but did not stop it;
+  - **concentration is real:** with random order the richest of four still held more than half of all savings in 58 of 84 runs;
+  - **policing:** turned the free rider's gain (median +1,738 against the same seat without a free rider) into a loss (−452), and kept more networks alive, at a cost in jobs served and total savings;
+  - **collaboration:** 60 of 80 networks alive against 21 of 80 alone, with similar totals.
+- **The assistant's reading.** How a network remembers matters more than whether it does: maintaining what paid helps, expanding on it kills. Concentration emerges from positive feedback even under fair pricing. Distributed regulation trades total output for fairness and the survival of more participants.
+- **Where the assistant is unsure (Amendment 3):**
+  - not independent, and the reading of "reality" is the assistant's;
+  - the corrected memory rule was designed after seeing the frozen result;
+  - the single-network comparisons rest on 4 or 5 surviving pairs, and the durability test on 3 seeds;
+  - one memory length, equal to the forced season.
 - **The author's view** on the results is not yet recorded.

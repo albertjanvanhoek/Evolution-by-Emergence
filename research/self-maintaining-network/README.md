@@ -1,14 +1,15 @@
 # A network that must remake itself
 
-**Status:** brief, first run, Amendment 1 and Amendment 2 done (13 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
+**Status:** brief, first run and Amendments 1 to 3 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
 
-**In short:** a self-maintaining network can grow from a seed to fill its world, and slack emerges when its rule does not waste. But a rule that keeps only what pays now abandons everything in a lean season, savings or not; slack then buys recovery, not endurance. Collaboration raised the total and wealth concentrated. See [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md).
+**In short:** a self-maintaining network can grow from a seed to fill its world, and slack emerges when its rule does not waste. Memory that keeps what paid, without growing it, holds more structure through lean seasons; memory that keeps growing what paid kills. Wealth concentrates by itself; policing makes free riding a loss and keeps more networks alive, at a cost in output. See [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md) and [RESULTS_AMENDMENT_3.md](RESULTS_AMENDMENT_3.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
 - [check_174_review.py](check_174_review.py): two checks from the review that led here.
 - First run, by an outside modeller: [LITERATURE.md](LITERATURE.md), [DESIGN.md](DESIGN.md), [simulate.py](simulate.py), [RESULTS.md](RESULTS.md).
 - [AMENDMENT_1.md](AMENDMENT_1.md), [amendment.py](amendment.py), [RESULTS_AMENDMENT_1.md](RESULTS_AMENDMENT_1.md): a follow-up after a review of the first run, by the assistant (not independent).
 - [AMENDMENT_2.md](AMENDMENT_2.md), [emergence.py](emergence.py), [emergence_report.py](emergence_report.py), [sanity_cap.py](sanity_cap.py), [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md): a new model with emergence, innovation and collaboration, by the assistant (not independent).
+- [AMENDMENT_3.md](AMENDMENT_3.md), [emergence3.py](emergence3.py), [emergence3_report.py](emergence3_report.py), [RESULTS_AMENDMENT_3.md](RESULTS_AMENDMENT_3.md): reality and same-history counterfactuals, by the assistant (not independent).
 
 ## Where this comes from
 
