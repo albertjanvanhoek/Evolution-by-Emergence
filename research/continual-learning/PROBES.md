@@ -1,6 +1,6 @@
 # Why compare with the robot in #182?
 
-D85 · Exploratory follow-up after the two parallel studies appeared
+D86 · Exploratory follow-up after the two parallel studies appeared
 
 [PR #182](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/182) and this study both start from the question about continual learning raised by FlySim. They use **freeze** for different interventions.
 
@@ -68,6 +68,8 @@ The same updating rule can harm or help under the same world distribution, budge
 The priority sequence is supplied for free. The robot has not learned to change its own search rule. The work ceiling alone cannot say what it would cost to generate, store or renew that rule. The comparison covers one drift setting and two arms. It leaves the designer comparison, other drift rates and survival under a tighter budget open. It preserves the negative result of #182 under its original controller.
 
 ### Reproduce this comparison
+
+The random streams keep their original `D85/priority` and `D85/fixed` prefixes so the same seeds reproduce the published trials. The dialogue entry for this study is now D86. The `D77` key refers to the original plate histories in #182.
 
 ```sh
 python3 -B probe_control.py > data/probes.csv

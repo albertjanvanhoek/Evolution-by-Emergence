@@ -44,3 +44,19 @@ jobs:
             diff -u "data/$name" "$out/$name"
           done
           diff -u results.svg "$out/results.svg"
+      - name: Check out the four inputs from the pinned package study
+        uses: actions/checkout@v4
+        with:
+          ref: e714cae4548dbc850cb74fc0058b1b020160576f
+          path: study-inputs
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/package-vortex/literature/data/counts.json
+            /research/package-vortex/return-flow/data/pmc.json
+            /research/package-vortex/coupled-r/results/k_by_package.csv
+            /research/package-vortex/coupled-r/word_names.txt
+      - name: Verify input hashes and reproduce the search-order analysis
+        run: |
+          python -B search_order.py "$GITHUB_WORKSPACE/study-inputs/research/package-vortex" > "$RUNNER_TEMP/search_order.txt"
+          diff -u data/search_order.txt "$RUNNER_TEMP/search_order.txt"

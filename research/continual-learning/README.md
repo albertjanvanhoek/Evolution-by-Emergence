@@ -2,7 +2,7 @@
 
 **In this model, forgetting one answer costs a finite amount. Losing the ability to check answers can cost something every round. Rebuilding that ability pays only under some conditions.**
 
-D85 · 15 December 2026 · A mathematical example motivated by [FlySim](FLYSIM.md) and [the robot in EbE #181](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/181)
+D86 · 15 December 2026 · A mathematical example motivated by [FlySim](FLYSIM.md) and [the robot in EbE #181](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/181)
 
 Imagine a hungry animal that remembers where sugar was. It walks back. The sugar may have moved. A visit might reveal the new location, reveal only an empty patch, or yield no evidence. Yesterday's answer affects where the animal looks today. That changes its chances of learning tomorrow's answer.
 
@@ -53,6 +53,12 @@ I reproduced #182's primary late-round result exactly. The updating robot solved
 
 Even rescoring the original probes on the original plates, averaged over all tie orders, reverses the sign. [The counterfactual and its checks](PROBES.md) isolate a dependence on how the robot uses what it has learned. We supplied the priority changes for free. Learning how to choose that order remains an open problem.
 
+## Can past observations improve the next search?
+
+[The replay of #179](SEARCH_ORDER.md) holds 18 Python packages fixed and uses the changing frequency of their mentions in PubMed Central to specify a search task. Across 215,729 paper–tool pairs in 2020–2025, ordering the tools by the previous year's counts saved **8.82%** of checks against a frozen 2019 order and **0.87%** against the best fixed order chosen in hindsight. The latter advantage was 9,432 checks before paying for updates. It reversed over 2023–2025.
+
+These are costs in a linear search model. They do not measure how scientists actually search. The [full results](data/search_order.txt) also include all 720 year orders and a check of the coupled R in #179. A paper that mentions several packages makes it important to define how any resulting tool is credited to its parents.
+
 ## What this tells us about FlySim and the robot
 
 - **FlySim.** The [source checks](FLYSIM.md) isolate a separate place memory and the rule that lets it guide action. A memory can lose the contest for movement while it is still stored. In one dim-light fixture the code uses the full scene to mark sugar missing even though the visible cues match. This motivates an observation control before attributing correction to the neural circuit. No whole-brain simulation was run.
@@ -74,7 +80,9 @@ python3 -B figure.py > results.svg
 python3 -B flysim_check.py > data/timing.txt
 ```
 
-An optional source check also needs NumPy (tested with 2.3.5) and the [pinned FlySim files](https://github.com/pskeough/flysim/tree/47b7efd5ff0ac8bd4e33ce858467e7e327112cd9/flysim). Supply the directory containing `flysim/memory.py`, `flysim/cognition.py` and `flysim/world.py`. The script verifies their hashes before executing selected definitions. It does not start the simulator. The offline workflow reproduces the mathematical tables, timing example and figure. The [source transcript](data/source-check.txt) is checked locally with the separate command below.
+For the [search-order analysis](SEARCH_ORDER.md), the workflow uses four hash-verified input files from the pinned revision of #179. Its reproduction commands are in the linked note.
+
+An optional FlySim source check also needs NumPy (tested with 2.3.5) and the [pinned FlySim files](https://github.com/pskeough/flysim/tree/47b7efd5ff0ac8bd4e33ce858467e7e327112cd9/flysim). Supply the directory containing `flysim/memory.py`, `flysim/cognition.py` and `flysim/world.py`. The script verifies their hashes before executing selected definitions. It does not start the simulator. The offline workflow reproduces the mathematical tables, timing example and figure. The [source transcript](data/source-check.txt) is checked locally with the separate command below.
 
 ```sh
 python3 -B flysim_check.py /path/to/flysim | diff -u data/source-check.txt -
