@@ -19,7 +19,7 @@ When asked to approve 2.5 hours, the author replied: "Do we need such long runs?
 - outcomes settle by time 100, and `v` = 4 is at the ceiling;
 - **the vortex test, as designed, could not enrol a single network**, because networks owned every reachable edge and money was abundant.
 
-The author chose "Growth now, then rework vortex (Recommended)". This file reports the growth run. The vortex rework is under way (Addendum 5).
+The author chose "Growth now, then rework vortex (Recommended)". This file reports the growth run. The reworked vortex test then ran (Addendum 5); see below.
 
 ## In short
 
@@ -34,6 +34,9 @@ The author chose "Growth now, then rework vortex (Recommended)". This file repor
 - **Aimed search changes almost nothing**, because finding the answer was never the bottleneck. At `v` = 1 it cannot lift the network over the threshold (0 of 17), consistent with #177's `R` ≤ `v`.
 - **One frozen prediction failed: G4.** The run-averaged `R̂` was the wrong measure; see below.
 - **The start-up lottery remains:** the same 3 of 20 seeds (7, 12 and 17) never served anything, at every setting.
+- **The vortex test, reworked so that money is the limit, supports self-financing where kept things create needs.**
+  - At `v` = 2, an investment in expansion paid itself back within 40 time units and funded at least as much further exploration in 10 of 17 pairs. At `v` = 0, in 5 of 26.
+  - The investment brought growth forward. It did not take the network further (V1 failed).
 
 ## Checks
 
@@ -94,7 +97,49 @@ Aimed search helps a little at most. Needs are met anyway (θ ≈ 1), so improvi
 
 In this world, the loop that keeps growth going is **needs creating needs**. It runs only if each kept thing creates clearly more than one need (here between 1 and 1.5). It stops when new needs mostly land where the network already is.
 
-Money was never the limit in these runs. Networks at `v` = 2 held tens of thousands in savings, which is why the planned vortex test could not be run. Whether investing money pays for itself is a separate question. It needs a world where money is the limit; that is Addendum 5.
+Money was never the limit in these runs. Networks at `v` = 2 held tens of thousands in savings, which is why the planned vortex test could not be run. Whether investing money pays for itself is a separate question, answered below in a world where money is the limit.
+
+## The vortex run (Addendum 5)
+
+After the growth run, the author approved the reworked vortex test ("Yes please").
+
+**Set-up:**
+- the home market's links are already built, and new links cost 30 times more (κ = 30), so money limits expansion;
+- one network, `v` ∈ {0, 2}, `L` = 50, seeds 0 to 39;
+- clone at time 30. "Spend" invests half the money above the reserve in new links at once; "keep" holds it;
+- enrolled if functioning, with a tranche of at least 10 links and at least 10 free edges.
+
+Code: `emergence5.py --vortex`. Table: `emergence5_vortex_report.py` → `emergence5_vortex_report.txt`. Raw: `emergence5_vortex_results.json`. The run took 5 minutes.
+
+| | `v` = 0 | `v` = 2 |
+|---|---|---|
+| functioning at clone time | 40 of 40 | 40 of 40 |
+| enrolled | 26 (14 had too small a tranche) | 17 (18 had too few free edges, 5 too small a tranche) |
+| kept sites at clone time, enrolled (median) | 14 | 71 |
+| links bought (median, range) | 15 (10–34) | 82 (18–169) |
+| **paid back by t_c + 40** (extra net income ≥ amount spent) | **5 of 26** | **14 of 17** |
+| extra net income / amount spent (median, range) | 0.08 (−3.97 to 4.27) | 4.62 (−7.20 to 31.63) |
+| second-window exploration, spend ≥ keep | 14 of 26 | 13 of 17 |
+| **self-financing criterion** (both) | **5 of 26 (19%)** | **10 of 17 (59%)** |
+| more kept sites at t_c + 40 (spend / equal / keep) | 5 / 18 / 3 | 7 / 8 / 2 |
+| bought links used by at least one contract by t_c + 40 (median share) | 0.56 | 1.00 |
+| contracts per bought link by t_c + 40 (median) | 12.5 | 618 |
+
+**The frozen predictions:**
+- **V2 held.** The self-financing criterion was met in more than half the pairs at `v` = 2 (10 of 17) and in fewer than half at `v` = 0 (5 of 26). By the plan's rule, this **counts for cumulative self-financing in this world**: where kept things create needs, money invested in expansion pays itself back within 40 time units and finances at least as much further exploration, in most pairs.
+- **V1 failed.** At t_c + 40 the spend branch had more kept sites in only 7 of 17 pairs at `v` = 2 (8 tied). By then both branches had reached about 309 kept sites. The investment got the network there **earlier**, not further. Before the run I had written that in this world money limits speed, not reach (Addendum 5).
+
+**What the investment buys.**
+- At `v` = 2 every bought link was used, each by a median of 618 contracts within 40 time units. This is #167's condition for a kept bridge (reuse × saving > upkeep) met many times over.
+- At `v` = 0 about half the bought links were used, and the median investment returned 8% of its cost.
+
+**Where this result is limited:**
+- **Selection.** At `v` = 2, the networks that could not enrol had mostly expanded already (median 302 kept sites at clone time, against 71 for the enrolled). The result applies to networks still early in their growth.
+- **Spread.** At `v` = 2 one pair lost 7.2 times its investment, and 2 more did not earn it back. The gains range from 0.2 to 31.6 times.
+- **The world was chosen to make the question askable:** an established home market, κ = 30, clone at 30 (two pilots, enrolment only, Addendum 5). Another κ or clone time could change the numbers.
+- **Not a test of reach.** Here investment speeds growth up; it does not open what would otherwise stay closed. Whether it could, needs a world where needs alone cannot carry the network everywhere.
+
+**Reproduction:** `emergence5_vortex_spotcheck.py` reruns 6 random pairs (4 enrolled, 2 not); all 6 are identical, field by field.
 
 ## Limits
 

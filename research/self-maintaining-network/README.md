@@ -1,13 +1,13 @@
 # A network that must remake itself
 
-**Status:** brief, first run and Amendments 1 to 4 done; Amendment 5's growth run done, its vortex run waiting for approval (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D72.
+**Status:** brief, first run and Amendments 1 to 5 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D72.
 
 **In short (after Amendment 4, which repaired the accounting the external review found faulty):**
 - A self-maintaining network can grow from a seed to fill its world, but a single network is a lottery: most never land a job before their start-up money runs out.
 - Honest open routing keeps more networks functioning than going it alone (more in 16 of 20 paired worlds, fewer in 0). Policing turns free riding from a gain into a loss.
 - Memory that maintains without growing keeps more structure through lean seasons, but changes no network's survival.
 - The direct test of a self-financing vortex could barely be run in this world. Where money was actually invested (5 pairs), it paid itself back in 3 and fully financed a further round in 1. The question stays open.
-- **Amendment 5** brings #177's needs loop into the network: each newly connected place creates `v` new needs. With `v` ≤ 1 no network grows past a small area; with `v` = 1.5 or 2 almost all do. Growth stops when new needs land where the network already is. Money was never the limit, so the vortex test is being reworked ([RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md)).
+- **Amendment 5** brings #177's needs loop into the network: each newly connected place creates `v` new needs. With `v` ≤ 1 no network grows past a small area; with `v` = 1.5 or 2 almost all do. Growth stops when new needs land where the network already is. In a world where money is the limit, investing in expansion paid itself back and funded further exploration in 10 of 17 pairs where kept things create needs, against 5 of 26 where they do not. It brought growth forward, not further ([RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md)).
 - The first run's broken parts are repaired ([RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md)). All results are the assistant's and provisional. See [the review and response](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.

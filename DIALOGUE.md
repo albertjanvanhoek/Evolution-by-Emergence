@@ -1615,12 +1615,20 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - with costly links every newborn network died;
   - with the home market's links already built and links costing 30 times more, money limits how fast a network expands, and both arms can enrol.
 
-  A bug of the assistant's (exploration overspending the balance with costly links) was found and fixed. The main vortex run waits for the author's approval of its cost.
+  A bug of the assistant's (exploration overspending the balance with costly links) was found and fixed, only in that world. When the run started, the regression test against Amendment 4 caught that the fix had first been applied everywhere, before any pair ran.
+- **Author:** "Yes please" (to running the reworked vortex test).
+- **Evidence (vortex, 80 pairs):**
+  - at `v` = 2, money invested in expansion paid itself back within 40 time units in 14 of 17 enrolled pairs (median 4.6 times the amount spent). The full self-financing criterion, which also requires at least as much further exploration, held in 10 of 17;
+  - at `v` = 0 the criterion held in 5 of 26;
+  - frozen prediction V2 held, which counts for cumulative self-financing in this world;
+  - V1 failed: the investment got networks to the same reach earlier, not further.
+  - At `v` = 2 every bought link was used, by a median of 618 contracts. The result applies to networks still early in their growth: those that had already expanded could not enrol.
 - **Where the assistant is unsure or disagrees:**
   - **`v` is put in by hand,** as in #177. The model shows what follows if kept things create needs, not that they do;
   - **the established-network start and κ were chosen with pilots** so that the question can be asked. That is design for informativeness, but it is still a choice;
-  - **in this world money limits speed, not reach:** even at κ = 30 the `v` = 2 networks reach about 310 kept sites by time 150. So the vortex test asks whether investing *earlier* pays, not whether it opens what would otherwise stay closed;
+  - **in this world money limits speed, not reach:** even at κ = 30 the `v` = 2 networks reach about 310 kept sites by time 150. So the vortex test asked whether investing *earlier* pays, not whether it opens what would otherwise stay closed. The failure of V1 confirms this;
+  - **the self-financing found here rests on `v`:** where kept things create no needs (`v` = 0), the same investment mostly did not pay. So the loop the author calls the vortex needs both halves: money that buys reach, and reach that creates needs;
   - **one assistant did all of this** (working agreement 7).
 - **The author's view of the results:** not yet recorded.
 - **Numbering:** D71 is used by #177. This entry takes D72 so that the two do not collide.
-- **Still open:** the vortex run (Addendum 5); an outside reader; whether the needs loop belongs in CORE.md's step 5 (also asked in D71).
+- **Still open:** a world where needs alone cannot carry the network everywhere, to test whether investment opens what would otherwise stay closed; whether the needs themselves can arise from what kept things do, rather than `v` being put in; an outside reader; whether the needs loop belongs in CORE.md's step 5 (also asked in D71).
