@@ -407,15 +407,21 @@ def params5(v, life, aim=False, T=400.0):
                 arrival=0.5, pi=3.0, T=T)
 
 
+T_GROWTH = 150.0  # Addendum 4
+MARKS = (50, 100, 150)
+
+
 def run_growth(job):
-    test, v, life, aim, seed = job
+    test, v, life, aim, seed = job[:5]
+    T = job[5] if len(job) > 5 else T_GROWTH
     if E.N != GRID:
         set_world(GRID)
-    sim = Sim5(params5(v, life, aim), seed)
+    sim = Sim5(params5(v, life, aim, T=T), seed)
     sim.run_until(sim.p["T"])
     r = sim.summary()
-    reach = {str(w): creach_at(r, w) for w in (100, 200, 300, 400)}
-    kept = {str(w): kept_at(r, w) for w in (100, 200, 300, 400)}
+    marks = MARKS if T == T_GROWTH else (100, 200, 300, 400)
+    reach = {str(w): creach_at(r, w) for w in marks}
+    kept = {str(w): kept_at(r, w) for w in marks}
     r["series"] = r["series"][::5]
     return dict(test=test, v=v, life=life, aim=aim, reach_at=reach, kept_at=kept,
                 goes_on=bool(r["need_stats"]["kept_sites"] >= E.V // 2), **r)
@@ -486,12 +492,13 @@ def vortex_pair5(args):
 
 
 def job_list():
+    """Addendum 4: the trimmed growth run."""
     jobs = []
-    for v in (0.0, 0.5, 1.0, 2.0, 4.0):
+    for v in (0.0, 0.5, 1.0, 1.5, 2.0):
         for life in (25.0, 50.0, 100.0):
             for s in range(20):
                 jobs.append(("G", v, life, False, s))
-    for v in (1.0, 2.0):
+    for v in (1.0, 1.5):
         for s in range(20):
             jobs.append(("A", v, 50.0, True, s))
     return jobs
@@ -542,7 +549,7 @@ def checks():
     assert E.manhattan(home, E.node(10, 11)) == 1
     out.append("aimed search picks the free edge nearest the target")
     # 6. energy books close in a growing run
-    r = run_growth(("check", 2.0, 50.0, True, 4))
+    r = run_growth(("check", 2.0, 50.0, True, 4, 400.0))
     assert r["shortfall"] < TOL and r["max_identity_gap"] < TOL and r["books_residual"] < TOL, (
         r["shortfall"], r["max_identity_gap"], r["books_residual"])
     assert r["need_stats"]["kept_sites"] <= E.V and r["need_stats"]["opened"] <= r["need_stats"]["met"]
@@ -580,10 +587,10 @@ def main():
             runs.append(r)
             if n % 20 == 0:
                 print(f"  {n} of {len(jobs)} runs, {time.time() - t0:.0f} s", flush=True)
-        vortex = pool.map(vortex_pair5, [(v, s) for v in (0.0, 2.0) for s in range(40)])
+        vortex = []  # Addendum 4: the vortex test is reworked before it runs
     env = dict(python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__,
                blas_threads=os.environ.get("OPENBLAS_NUM_THREADS"), platform=platform.platform())
-    out = dict(amendment="AMENDMENT_5.md", checks=c, environment=env, grid=GRID, home=HOME,
+    out = dict(amendment="AMENDMENT_5.md, Addendum 4", checks=c, environment=env, grid=GRID, home=HOME, T=T_GROWTH,
                defaults=DEFAULTS5, runs=runs, vortex=vortex, elapsed_seconds=round(time.time() - t0, 1))
     (HERE / "emergence5_results.json").write_text(json.dumps(strict(out), allow_nan=False))
     print(f"Done: {len(runs)} runs and {len(vortex)} vortex pairs in {time.time() - t0:.1f} s")

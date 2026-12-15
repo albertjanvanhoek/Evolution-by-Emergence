@@ -159,6 +159,28 @@ The other predictions, seeds and criteria are unchanged.
 
 **Decision:** pending the author.
 
+## Addendum 4 (15 December 2026, before the main run): the trimmed growth run
+
+**The author's decision:** "Growth now, then rework vortex (Recommended)". The options were written by the assistant, which also marked its recommendation.
+
+**Design** (replaces experiments G, A and V above for this run):
+- **G:** `v` ∈ {0, 0.5, 1, 1.5, 2} × `L` ∈ {25, 50, 100}, 20 seeds (0 to 19), to time **150**. `v` = 4 is dropped (at the ceiling in the pilot), and `v` = 1.5 is added.
+- **A:** aimed search at `v` ∈ {1, 1.5}, `L` = 50, the same 20 seeds, to time 150 (`v` = 2 is dropped there, because random search already went far beyond 200 in the pilot).
+- **"Goes on":** at least 200 kept sites by time 150. Kept sites are reported at 50, 100 and 150.
+- **V (vortex):** not run now. It will be reworked so that money is the limit, piloted, and brought to the author before its main run.
+
+**Predictions for this run:**
+
+| | Prediction | Status |
+|---|---|---|
+| G1 | `v` = 0: none goes on | true by construction (Addendum 2) |
+| G2 | `v` = 0.5 and 1: at most 5% of functioning networks go on, in every `L` | unchanged |
+| G3′ | The share at (2, 100) is at least the share at (1.5, 25), and at `v` = 1.5 the share does not fall as `L` rises | replaces G3. Set **after** the pilot, which showed `v` = 1.5 at `L` = 50 only (225–266 kept sites at time 200) |
+| G4 | "`R̂` > 1" agrees with "goes on" in at least 85% of functioning runs | unchanged |
+| A1′ | Aimed search makes at least as many networks go on as random search at `v` = 1.5, and at `v` = 1 at most 5% go on (search cannot lift `R` above `v`) | replaces A1. Set after the pilot |
+
+**Cost:** about 340 runs, an estimated 20 to 30 minutes on two cores.
+
 ## Limits known before running
 
 - `v` is put in by hand. Needs have no content beyond their pay and distance.
