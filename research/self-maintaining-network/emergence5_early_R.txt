@@ -1,0 +1,7 @@
+Early R (first sample with >= 20 resolved needs), functioning runs with v > 0, all L:
+  v = 0.5: median R_early 0.44 (range 0.38-0.48) at time 80, kept sites then 44; theta 1.000; met needs landing on a new site 0.89
+  v = 1.0: median R_early 0.83 (range 0.62-0.90) at time 25, kept sites then 51; theta 0.991; met needs landing on a new site 0.80
+  v = 1.5: median R_early 1.03 (range 0.89-1.32) at time 20, kept sites then 160; theta 0.995; met needs landing on a new site 0.62
+  v = 2.0: median R_early 1.07 (range 0.93-1.65) at time 20, kept sites then 185; theta 0.996; met needs landing on a new site 0.48
+Agreement of 'R_early > 1' with 'goes on': 0.841 over 195 runs (R_early > 1 and goes on 68; > 1 and stops 1; <= 1 and goes on 30; <= 1 and stops 96)
+Runs without 20 resolved needs (excluded): 9

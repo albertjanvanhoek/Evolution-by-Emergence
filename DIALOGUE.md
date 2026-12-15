@@ -1473,3 +1473,162 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the number D68.** Open pull requests also append to this file, and #172 and #174 add entries without a number. The number may need changing on merge.
 - **The author's view** on the review and on the brief is not yet recorded.
 - **What would reopen it:** a published model that already answers the four questions; or a result in which a self-maintaining network serving one fixed job keeps reach beyond what its material explains.
+- **First run (13 December 2026).** An outside modeller froze a design and ran it ([RESULTS.md](research/self-maintaining-network/RESULTS.md)): a survival threshold of 2d√(uδ); pruning under one fixed job; loops kept when demand switches faster than links wear; a saving on adapting to a new pair along the trained backbone.
+- **The assistant's review of the first run.** Three problems, each checked with the modeller's code ([AMENDMENT_1.md](research/self-maintaining-network/AMENDMENT_1.md), section "Why"): in the main runs the balance sat at its cap, and wear with free rebuilding gave identical results; the pruning followed from the chosen growth exponent; and the saving came from a viability test that charged upkeep on links that decay at no cost. The brief's own "free structure" arm switched off wear and cost together, so it could not show the first problem. The brief's README, which states the expected answer, sat in the same folder as the brief.
+- **The author, 13 December 2026:** "Ok the other model ran out of credits - can you do the rest?"
+- **Amendment 1** ([results](research/self-maintaining-network/RESULTS_AMENDMENT_1.md)), frozen before running: energy near the threshold, a paid against a free-rebuilding arm, three growth exponents, payoff as net energy over the whole window. Results:
+  - paying decides survival and, near the threshold, thins the network. Among networks that survive in both arms, it hardly changes the loops;
+  - reach under one fixed job depends on the growth exponent, not on who pays;
+  - a changing world needs more energy to survive (S3: twice the fixed job's threshold);
+  - kept structure paid for itself in 2 of 24 cells, on the large grid with growth in proportion to flow, by 1 to 3%. With the original exponent it never did.
+- **Where the assistant is unsure (amendment):** it designed, predicted, ran and reported the amendment itself (working agreement 7). The free arm cannot die, so part of the survival difference is built in. One wear rate and one cost; L2 left out; surplus energy above the cap is still discarded.
+- **The author, 13 December 2026:** "So what do we try to do? I don't understand - how is it possible that the model doesn't show that when the network manage to reduce its upkeep it can produce slack - and becomes more stable over time. Can you please reflect on this? What is the sanity check here?"
+- **The assistant's reflection.** The model could not show it. The balance was capped and the surplus thrown away; the growth rule turned money into thicker links; income never changed; and links could grow only where flow already ran. With the cap removed, the longest lean season the network survived grew from 3.7 to 21.6 time units as it aged. Amendment 1's conclusion ("paying decides life and death, not reach") mostly restated those design choices. Proposed sanity checks before any vortex question: efficiency makes slack; slack makes the network durable; slack can buy reach.
+- **The author:** "So - now you might want to introduce emergence. As there ought to be a path for innovation. Let it interact and allow for the possibility of collaboration. (we are trying to simulate reality - so make it real - and let slack "emerge" - I don't know - do your math wizzardy things to make this happen)"
+- **Amendment 2** ([plan](research/self-maintaining-network/AMENDMENT_2.md), [results](research/self-maintaining-network/RESULTS_AMENDMENT_2.md)): a world where jobs come and go, lean seasons, a rule that grows a link only if it saves more than it costs, stored savings, exploration paid from savings, and four networks living solo, open, with a defector, or policed. One rule was changed after a smoke test and before the run: a job is carried at the volume that pays best, so no job is carried at a loss. Results:
+  - networks can grow from four links to fill the world, with savings emerging; whether one survives its first stretch is a lottery, and a richer world raises the odds;
+  - only the rule that does not waste produced lasting slack; exploring too little was fatal;
+  - the sanity check "slack makes it durable" **failed**: in a lean season a network let all its links decay while holding large savings, because its rule keeps only what pays now. Exploring networks regrew from savings afterwards, so here slack buys recovery, not endurance;
+  - growth made slack, but slack did not speed up growth (within single runs);
+  - open routing doubled jobs served and nearly tripled total savings against solo, and in every surviving open run one network ended with 80 to 98% of the savings. Who won was largely set by the code's processing order, so the defector and policing results cannot be read.
+- **The assistant's reading.** The missing piece is a rule with memory: one that keeps, from savings, what paid before, through a time when it does not pay. That is the model's version of "Keep alive what keeps you alive". Without it, efficiency gives slack but not stability.
+- **Where the assistant is unsure (Amendment 2):** not independent; 5 seeds per arm, with survival a lottery; one rule change after the smoke test; the processing-order artefact; a world small enough to fill.
+- **The author, 15 December 2026:** "Simulate reality, and create a counterfactual."
+- **Amendment 3** ([plan](research/self-maintaining-network/AMENDMENT_3.md), [results](research/self-maintaining-network/RESULTS_AMENDMENT_3.md)). The assistant read this as follows: "reality" is the fullest model (memory, random processing order, four networks routing through each other, one free rider at a random seat, policing); each counterfactual changes one thing; and every arm with the same seed runs on the same world history (the same jobs and lean seasons, checked by fingerprint). Results:
+  - **memory in the growth rule kills:** links kept growing on remembered value, and every network died (0 of 40 single networks and 0 of 80 in four-network worlds, against 9 of 40 and 56 of 80 without memory, same histories). That was a mis-specification of "keep alive what keeps you alive", recorded before the corrected variant ran;
+  - **variant 3b, memory that keeps without growing:** survival unchanged (40 of 40 pairs), more structure kept through lean seasons (9 of 9 pairs), more savings more often than less. In a 30-unit season without exploration it slowed collapse but did not stop it;
+  - **concentration is real:** with random order the richest of four still held more than half of all savings in 58 of 84 runs;
+  - **policing:** turned the free rider's gain (median +1,738 against the same seat without a free rider) into a loss (−452), and kept more networks alive, at a cost in jobs served and total savings;
+  - **collaboration:** 60 of 80 networks alive against 21 of 80 alone, with similar totals.
+- **The assistant's reading.** How a network remembers matters more than whether it does: maintaining what paid helps, expanding on it kills. Concentration emerges from positive feedback even under fair pricing. Distributed regulation trades total output for fairness and the survival of more participants.
+- **Where the assistant is unsure (Amendment 3):**
+  - not independent, and the reading of "reality" is the assistant's;
+  - the corrected memory rule was designed after seeing the frozen result;
+  - the single-network comparisons rest on 4 or 5 surviving pairs, and the durability test on 3 seeds;
+  - one memory length, equal to the forced season.
+- **Corrections:** an external review found errors and defects in this work; see D70.
+- **The author's view** on the results is not yet recorded.
+
+### D69. The robot's counterfactual: what did we test? (Open, December 2026)
+
+- **The author, 15 December 2026,** shared a model of the self-rebuilding robot ([research/robot-counterfactual](research/robot-counterfactual/README.md)) with a post. Its headline: "The robot that saved its energy died. The robot that spent it rebuilding an idle partner survived." Its conclusion: "There are two ways to carry a surplus into the future. You can preserve energy, or you can preserve the structure that makes future energy available." and "Structure is a way of storing future possibilities."
+- **The assistant checked it** ([RESULTS.md](research/robot-counterfactual/RESULTS.md)):
+  - the numbers reproduce exactly;
+  - the headline holds for one history, not in general: at 11 cycles storing wins, 27 of 400 against 8;
+  - ~~moving only the freeze to cycle 2 kills both robots~~ (wrong: the assistant's example `FGGRG` also moved the rich day; the post's `FGRGG` is the clean intervention and its reversal stands; corrected after the review, D70);
+  - the ranking flips with the recycler's saving, the battery size and the rule after cycle 1.
+
+  The assistant then added a robot that weighs possible futures: it knows the rules and what is left in the season, not the order. Its best first move is always to rebuild the helper, and it does better than the two fixed rules tested (14.5% against 6.75% at 11 cycles; 41.5% against 25% with a battery of 3). It does not beat every fixed rule: "rebuild, then charge first" ties it at 6 cycles (corrected, D70).
+- **The author:** "Yes please. But what did we test? Did we simulate reality - and have a counterfactual that proofs that reality is the more viable option? (or can we proof that reality has a twin?)"
+- **The assistant's answer.**
+  - **We did not simulate reality.** In Amendments 2 and 3, and in the robot, we built small worlds with chosen rules. "Reality" in Amendment 3 was a label for the fullest of those worlds.
+  - **Paired runs give exact cause and effect only inside such a world:** same history, one change. Nothing here proves that reality is the more viable option.
+  - **"Reality" was also not the most viable.** In Amendment 3 it kept 60 of 80 networks alive, fewer than honest open routing (62; the first version of this entry wrongly said it kept the most). It also produced and saved less than the worlds without the free rider or without policing. In the robot, the winner depends on the horizon.
+  - **"More viable" needs a definition** before it can be tested: whose survival, for how long, and how many.
+- **On a twin.** Two readings, both useful:
+  1. **Inside a model, reality can have a twin.** Corrected after the review (D70): both first choices survive in 3 of 20 histories at 6 cycles and 2 of 400 at 11 (the earlier "60 of 400" repeated the 3 of 20). In 80 of 400 histories the two robots reach exactly the same state and share every future from then on. The two first moves do not have the same chance of surviving.
+  2. **Outside a model, reality's counterfactual can never be observed.** The way to test against reality is to build a calibrated twin: a model fitted to real data, run with one thing changed, as public health does for the impact of vaccination. The measles example in the self-maintenance working note fits: population immunity is maintained structure, and a twin without vaccination tests "keep alive what keeps you alive" on real data.
+- **Where the assistant is unsure:**
+  - not independent;
+  - the advantage of weighing futures depends on the season having a known make-up, and was not tested in a world without such patterns;
+  - the number D69 may change on merge.
+- **The author's view** on the answer is not yet recorded.
+
+### D70. External review of pull request #176 (Open, December 2026)
+
+- **The author, 15 December 2026,** shared an external review of #176 at revision `f9b8ab1` ([REVIEW.md](verification/audits/2026-12-15-pr176/REVIEW.md)). Its recommendation: request changes before merge. Its bottom line: "The robot study establishes that different choices can converge to one state, and that changing the decision rule can reverse the preferred first move. The network study gives credible evidence of coexistence under shared routing within the implemented rules. The evidence for a self-financing expansion cycle remains open."
+- **The assistant checked the main claims** and found every checked claim correct. Its response is in [RESPONSE.md](verification/audits/2026-12-15-pr176/RESPONSE.md). Errors by the assistant that the review caught:
+  - calling the post's freeze example confounded;
+  - "beats any fixed rule";
+  - the twin counts;
+  - "reality kept the most networks alive";
+  - marking F1 as not triggered;
+  - treating balanced money books as balanced energy;
+  - reading untested explanations into the results.
+
+  Defects in the first run: the L2 graphs are not planar, so their results are invalid; the S1 list of steady states is incomplete; the planner misses feasible states.
+- **What the review shows about working agreement 7:** the assistant's own adversarial reviews of #174 and #176 caught some problems. A reader from outside caught more, including errors in the assistant's corrections.
+- **Corrected in this revision:** the robot results, D69, Amendment 3's verdicts (with a corrections block), a notice on the first run's results, the README and the PR summary. Historical results are kept, with the corrections marked.
+- **Open, for the author to decide:**
+  - repair the energy accounting (may opposite flows cancel?), then rerun the affected arms;
+  - fix or withdraw the first run's L2, S1 enumeration and planner;
+  - define "alive";
+  - whether to run the reviewer's decisive test of a self-financing vortex.
+- **The author, 15 December 2026,** answered the four open questions by choosing these options:
+  - "Repair, then rerun (Recommended)";
+  - "Allow cancelling (Recommended)" (opposite flows may cancel);
+  - "Yes, after the repair (Recommended)" (run the reviewer's vortex test);
+  - "Fix and rerun them" (the first run's broken parts).
+
+  The options were written by the assistant, which also marked its recommendations. His view beyond these choices is not recorded.
+- **The assistant then froze [AMENDMENT_4.md](research/self-maintaining-network/AMENDMENT_4.md) before any code or run, and carried it out.**
+
+  Results: [RESULTS_AMENDMENT_4.md](research/self-maintaining-network/RESULTS_AMENDMENT_4.md) and [RESULTS_FIRSTRUN_V2.md](research/self-maintaining-network/RESULTS_FIRSTRUN_V2.md). All are provisional, being the same assistant's work.
+  - **Accounting repaired:**
+    - no unfunded loss in 420 runs;
+    - per-step identity to 2·10⁻¹¹;
+    - reproduction exact, and stable to rounding.
+  - **The R3 contrasts keep their direction:**
+    - honest open routing keeps more networks functioning than solo (more in 16 of 20 worlds, fewer in 0);
+    - policing turns the free rider's gain (+487) into a loss (−2,791);
+    - memory keeps more structure in lean seasons but changes no survival.
+  - **A single network is a lottery** (4 or 5 of 20): most never land a job.
+  - **The vortex test could barely be run.**
+    - At pay 4 every network that was still functioning already owned the whole grid at clone time.
+    - Where money was actually invested (5 pairs), it paid back in 3, and the full criterion held in 1.
+    - By the frozen rule it counts against self-financing (4 of 16), but mostly on pairs where nothing could be invested.
+  - **First run:**
+    - the L2 graphs are now planar, and their headline findings survive;
+    - S1 has 11 steady states, of which none with a loop is stable;
+    - the planner is exact at the tangency;
+    - the 12 loops in the literature benchmark were unconverged (the converged network is a tree);
+    - static and local thresholds coincide at the defaults, but differ at u = δ = 1 (6.10 against 6.63), confirming the reviewer's point.
+  - **The assistant's own slips:**
+    - a pre-run edit dropped the balance from the time series (found before any results; fixed; rerun);
+    - the "cost under the cap" was first computed only at the cap (corrected);
+    - a first reproduction check loaded libraries in the wrong order.
+- **Where the assistant qualifies its own earlier summary:** the README said "slack emerges when its rule does not waste". In the repaired runs that holds only for networks that survive: the survivors end with large savings, around 20,000. But 15 or 16 of 20 single networks never earn anything, so slack is the exception, not the rule.
+- **Still open, for the author:**
+  - whether to redesign the vortex test so it can answer the question: a larger world, enrolment on money above the reserve, and an unsaturated reach measure;
+  - whether to ask an outside reader to check Amendment 4 (working agreement 7);
+  - merging #175 and then #176 (his call).
+
+### D73. A vortex test that can answer, with needs that kept things create (Open, December 2026)
+
+- **How it came up.** After Amendment 4 (D70), the author asked: "There are new PRs on the repo. read them and tell me how they try to do the same." The assistant compared #177 (D71, the needs loop) with the vortex test. In #177's terms, Amendment 4's world had `v` = 0: building created no new demand. That explains why its vortex test found nothing to buy.
+- **Author:** "Yes update and improve the vortex towards (please reread all the latest PRs to make sure you include the latest insights)"
+- **What was done:** the assistant reread #167, #169 to #174 and #177 (including its newest commit, with the author's "an R of learning capacity"). It then froze [AMENDMENT_5.md](research/self-maintaining-network/AMENDMENT_5.md) before any code. The design:
+  - outside demand only in a small home market;
+  - each newly connected destination creates `v` new needs;
+  - enrolment on real surplus;
+  - a reach measure that cannot saturate.
+- **Four addenda before the main run, each forced by a test, all recorded:**
+  1. The frozen rule let needs inside the covered area multiply every step (2,359 to 3,876 open jobs in one step). Kept things became newly connected destinations.
+  2. Connected reach was inflated by thin exploration links, even at `v` = 0. Reach became kept sites; G1 then holds by construction.
+  3. Asked to approve 2.5 hours, the **author** replied: "Do we need such long runs? We need to make sure this will actual bring what we hope". The assistant answered that it can make the test able to answer, not make it answer yes. A pilot on separate seeds showed that outcomes settle by time 100, that `v` = 4 is at the ceiling, and that **no vortex pair could enrol**: networks owned every reachable edge, and money was abundant.
+  4. The **author** chose "Growth now, then rework vortex (Recommended)" (options written by the assistant, which marked its recommendation). The trimmed growth design was set; two of its predictions were set after seeing the pilot, as stated.
+- **Evidence (growth, 340 runs; [RESULTS_AMENDMENT_5.md](research/self-maintaining-network/RESULTS_AMENDMENT_5.md)):**
+  - with `v` ≤ 1 no network reaches 200 kept sites (0 of 102); with `v` = 1.5, 47 of 51 do; with `v` = 2, all;
+  - needs are almost always met (θ ≈ 1), so need life and aimed search barely matter. Growth stops because new needs land where the network already is: the share opening a new site falls from 0.89 to 0.48;
+  - prediction G4 failed, because the assistant's run-averaged `R̂` was the wrong measure (in a finite world it ends below 1). An early-`R` estimate made afterwards puts the threshold near 1, but the estimate is coarse.
+- **The vortex rework (Addendum 5).** Two enrolment-only pilots, in which the spend and keep branches were not run:
+  - with costly links every newborn network died;
+  - with the home market's links already built and links costing 30 times more, money limits how fast a network expands, and both arms can enrol.
+
+  A bug of the assistant's (exploration overspending the balance with costly links) was found and fixed, only in that world. When the run started, the regression test against Amendment 4 caught that the fix had first been applied everywhere, before any pair ran.
+- **Author:** "Yes please" (to running the reworked vortex test).
+- **Evidence (vortex, 80 pairs):**
+  - at `v` = 2, money invested in expansion paid itself back within 40 time units in 14 of 17 enrolled pairs (median 4.6 times the amount spent). The full self-financing criterion, which also requires at least as much further exploration, held in 10 of 17;
+  - at `v` = 0 the criterion held in 5 of 26;
+  - frozen prediction V2 held, which counts for cumulative self-financing in this world;
+  - V1 failed: the investment got networks to the same reach earlier, not further.
+  - At `v` = 2 every bought link was used, by a median of 618 contracts. The result applies to networks still early in their growth: those that had already expanded could not enrol.
+- **Where the assistant is unsure or disagrees:**
+  - **`v` is put in by hand,** as in #177. The model shows what follows if kept things create needs, not that they do;
+  - **the established-network start and κ were chosen with pilots** so that the question can be asked. That is design for informativeness, but it is still a choice;
+  - **in this world money limits speed, not reach:** even at κ = 30 the `v` = 2 networks reach about 310 kept sites by time 150. So the vortex test asked whether investing *earlier* pays, not whether it opens what would otherwise stay closed. The failure of V1 confirms this;
+  - **the self-financing found here rests on `v`:** where kept things create no needs (`v` = 0), the same investment mostly did not pay. So the loop the author calls the vortex needs both halves: money that buys reach, and reach that creates needs;
+  - **one assistant did all of this** (working agreement 7).
+- **The author's view of the results:** not yet recorded.
+- **Numbering:** D71 is used by #177 and D72 by #178. This entry was first written as D72 and renumbered to D73 on 15 December 2026 to clear the clash with #178 (at the author's request). Commit messages before that date still say D72.
+- **Still open:** a world where needs alone cannot carry the network everywhere, to test whether investment opens what would otherwise stay closed; whether the needs themselves can arise from what kept things do, rather than `v` being put in; an outside reader; whether the needs loop belongs in CORE.md's step 5 (also asked in D71).

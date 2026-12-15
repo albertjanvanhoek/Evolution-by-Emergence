@@ -1,0 +1,28 @@
+kappa 30.0, clone at 30.0, lags [20.0, 40.0], environment {'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1', 'blas_threads': '1', 'platform': 'Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39'}
+
+=== v = 0.0: functioning at clone 40 of 40; enrolled 26 ===
+  not enrolled: {'not_functioning': 0, 'small_tranche': 14, 'few_free_edges': 0}
+  at clone: kept sites median 14; free edges median 108; tranche median 190; links bought median 15 (range 10-34); spent median 180
+  t+20: kept sites spend more in 1, equal 23, fewer 2 (medians 19 vs 20, median difference +0); extra net income median -0 (range -199 to +369); extra needs met median +0; functioning 26 vs 26
+  t+40: kept sites spend more in 5, equal 18, fewer 3 (medians 23 vs 23, median difference +0); extra net income median +15 (range -476 to +769); extra needs met median +0; functioning 26 vs 26
+  reuse of bought links by t+40: median contracts per link 12.5; share of links used at least once (median over pairs) 0.56; distinct contracts over bought links, median 30
+  payback by t+40: extra net income / amount spent, median 0.08 (range -3.97 to 4.27)
+  paid back (>= spent) 5 of 26; against the tranche 4
+  second-window exploration, spend >= keep 14 of 26 (medians 2688 vs 2760)
+  self-financing criterion 5 of 26
+
+=== v = 2.0: functioning at clone 40 of 40; enrolled 17 ===
+  not enrolled: {'not_functioning': 0, 'small_tranche': 5, 'few_free_edges': 18}
+  at clone: kept sites median 71; free edges median 153; tranche median 1031; links bought median 82 (range 18-169); spent median 984
+  t+20: kept sites spend more in 8, equal 7, fewer 2 (medians 308 vs 308, median difference +0); extra net income median +4881 (range -6599 to +11166); extra needs met median +3; functioning 17 vs 17
+  t+40: kept sites spend more in 7, equal 8, fewer 2 (medians 309 vs 309, median difference +0); extra net income median +4303 (range -1556 to +12577); extra needs met median +3; functioning 17 vs 17
+  reuse of bought links by t+40: median contracts per link 618.0; share of links used at least once (median over pairs) 1.00; distinct contracts over bought links, median 618
+  payback by t+40: extra net income / amount spent, median 4.62 (range -7.20 to 31.63)
+  paid back (>= spent) 14 of 17; against the tranche 13
+  second-window exploration, spend >= keep 13 of 17 (medians 1164 vs 1116)
+  self-financing criterion 10 of 17
+
+=== Predictions (AMENDMENT_5.md, Addendum 5) ===
+V1 (more kept sites at t+40: v = 2 more than half: 0.41 of 17; v = 0 fewer than half: 0.19 of 26): FAILED
+V2 (self-financing criterion: v = 2 more than half: 0.59; v = 0 fewer than half: 0.19): HELD
+   for cumulative self-financing in this world: yes (criterion met in 0.59 of pairs at v = 2)
