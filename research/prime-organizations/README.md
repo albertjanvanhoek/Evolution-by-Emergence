@@ -79,6 +79,10 @@ The [counterfactual and proof](population/SURVIVAL.md) use the same size proposa
 
 The broader [planned comparison](population/DESIGN.md) found **no robust preference for composite sizes**. After 100 generations, averaging over 19 resource caps, exact alternatives raise the composite share by 0.19 percentage points relative to regular rings. Giving every size the same three construction rules lowers it by 0.72 points. With free delivery, changing the number of exact layouts alone leaves the entire process of sizes unchanged. [Results, proof and reproducible tables](population/RESULTS.md).
 
+### Under a shared ceiling
+
+With one shared resource flow instead of a fresh patch for every daughter, every population settles at one daughter per network on average. The extinction-versus-survival contrast above becomes a 0.08% difference in how many networks the flow carries. A price on holding a choice among layouts in common outweighs the small gain from having alternatives, unless few producers must know the choice. [Design, results and limits](ceiling/README.md) (D75).
+
 ## Reproduce
 
 From the repository root with Python 3.10 or later, standard library only, run

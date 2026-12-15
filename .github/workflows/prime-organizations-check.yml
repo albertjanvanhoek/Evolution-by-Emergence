@@ -17,7 +17,7 @@ permissions:
 jobs:
   geometry:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     defaults:
       run:
         working-directory: research/prime-organizations
@@ -44,3 +44,7 @@ jobs:
           diff -ru population/data "$RUNNER_TEMP/ebe-population"
           python -B -m population.figure > "$RUNNER_TEMP/survival.svg"
           diff -u population/survival.svg "$RUNNER_TEMP/survival.svg"
+      - name: Reproduce the shared-ceiling comparisons
+        run: |
+          python -B -m ceiling.run "$RUNNER_TEMP/ceiling" > /dev/null
+          python -B -m ceiling.compare ceiling/data "$RUNNER_TEMP/ceiling"
