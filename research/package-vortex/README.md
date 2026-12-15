@@ -8,6 +8,8 @@
 
 **The vortex (D82).** [vortex/](vortex/RESULTS.md) tests whether the growing commons makes building faster, more efficient, more possible and better. At package level it does not, except that later cohorts last longer.
 
+**The literature (D83).** [literature/](literature/RESULTS.md) looks at the coupled system: Python tools named in PubMed Central papers. Their share rose in every life-science field, and using papers combine more of them; new tools did not spread faster than old ones.
+
 **Synthesis (D81).** [SYNTHESIS.md](SYNTHESIS.md) brings the four studies together with the models in #178, #180, #181 and #182.
 
 **Follow-up (D78).** [rsi/](rsi/RESULTS.md) fits the idea-production form of a working paper on recursive self-improvement to the same data. The feedback ratio is about 0.47, the steady regime, and the share of builds spent on keeping existing packages rose from 74% to about 90%.

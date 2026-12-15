@@ -38,6 +38,10 @@ Three remarks by the author frame this note.
 
 The author defined the vortex as a growing commons that makes building faster, more efficient, more possible and better. A pre-registered test of four faces ([vortex/RESULTS.md](vortex/RESULTS.md)) found one held and two failed: new packages did not stand on more while adding less; novel combinations stayed at about 70% but fell slightly; uptake did not clearly speed up; later cohorts lasted longer, which automated rebuilding may explain. At package level in this channel, the vortex is not visible.
 
+### The coupled system, seen from the literature (D83)
+
+Outside the channel, a pre-registered count in PubMed Central ([literature/RESULTS.md](literature/RESULTS.md)) found two faces of the vortex. The share of papers naming one of 18 Python packages rose in all six life-science fields, by 27% to 51% a year from 2012 to 2025, and papers that use the tools name more of them together (1.41 to 1.81). Later packages did not spread faster or to more fields than older ones. A mention is not use, PMC covers only the life and health sciences, and the rise in tools per paper is partly built in, since more of the listed packages exist later.
+
 ## What this adds to EbE
 
 1. **Lasting sits near R = 1.** Measured per package or per network, R is below or close to 1 in every case we tested. A count that grows by R above 1 for long would grow exponentially, and nothing here does. This revises the reading of the needs loop in #177: the condition R > 1 belongs to the filling phase of a new layer, and to the coupled system, not to the steady state of one channel.
@@ -49,7 +53,7 @@ The author defined the vortex as a growing commons that makes building faster, m
 ## What is not shown
 
 - **Cause.** Every result on real data is correlation in one channel.
-- **The coupled R.** The R of progress the author describes lies in the coupling with people, problems and tools outside the channel. It was not measured; the data for it (contributors, release histories elsewhere, citations) was not reachable from here.
+- **The coupled R.** The R of progress the author describes lies in the coupling with people, problems and tools outside the channel. D83 shows that coupling deepening in the life-science literature, but it measures uptake, not an R: no count of what papers give back to the commons was made.
 - **Absorption.** That proven features move into the foundation fits the earliest Python backports, but the pre-registered test failed.
 - **EbE against its rivals.** Attachment models with ageing or fitness, and ordinary maintenance economics, predict several of the same patterns. A result that EbE predicts and they do not is still missing.
 - **An outside view.** Working agreement 7 asks for a human expert and another model family to read this before it is cited.
@@ -58,9 +62,9 @@ The author defined the vortex as a growing commons that makes building faster, m
 
 1. Ask an outside reader, ideally someone who studies software ecosystems, to check the four conda-forge studies and this note.
 2. Pre-register a model in which what is kept changes the search itself, against designed and frozen controls.
-3. Find data that crosses the channel's boundary, to estimate the coupled R.
+3. Find data that crosses the channel's boundary in both directions (papers that use a tool, and tools that come out of papers), to estimate the coupled R. D83 measured the first direction only.
 4. With the author, decide which of the open pull requests to merge, combine or close.
 
 ## Sources
 
-The four studies are in this folder: [RESULTS.md](RESULTS.md), [rsi/RESULTS.md](rsi/RESULTS.md), [upkeep/RESULTS.md](upkeep/RESULTS.md), [emergence/RESULTS.md](emergence/RESULTS.md). The models are in pull requests #178, #180, #181 and #182. The working paper is the Anthropic Institute's *Recursive self-improvement and the pace of AI progress* (Working Paper No. 2026-04), read through its abstract and a summary of its PDF; the assistant is built by its publisher.
+The studies are in this folder: [RESULTS.md](RESULTS.md), [rsi/RESULTS.md](rsi/RESULTS.md), [upkeep/RESULTS.md](upkeep/RESULTS.md), [emergence/RESULTS.md](emergence/RESULTS.md), [vortex/RESULTS.md](vortex/RESULTS.md) and [literature/RESULTS.md](literature/RESULTS.md). The models are in pull requests #178, #180, #181 and #182. The working paper is the Anthropic Institute's *Recursive self-improvement and the pace of AI progress* (Working Paper No. 2026-04), read through its abstract and a summary of its PDF; the assistant is built by its publisher.
