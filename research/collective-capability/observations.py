@@ -15,7 +15,7 @@ HASHES = {
     SNAPSHOTS.format("all"): "a624835b5c9093c01686c9dbee973edc600ee7e26c85a52aeb597f5cbfd05248",
     SNAPSHOTS.format("live"): "7641a53c74096b49305de1b6a222d8269877ba03f9f90b97643cca10c1382c40",
 }
-ROOTS = 8
+ROOTS = {'all': 8, 'live': 11}
 ORDERS = ("frozen", "lagged", "pooled_hindsight", "annual_hindsight")
 
 
@@ -62,36 +62,36 @@ def rankings(folder):
         yield dict(checks=b, distinct_tools=b, matches=sum(pooled.values()), **hits)
 
 
-def degree_sequence(snapshots):
+def degree_sequence(snapshots, roots):
     """Same synthetic outdegree sequence in all generated histories of a panel."""
-    degrees = [0] * ROOTS
+    degrees = [0] * roots
     links = 0
     for row in snapshots:
         added = row["nodes"] - len(degrees)
         q, r = divmod(row["links"] - links, added)
-        if not (1 <= q <= q + bool(r) <= ROOTS):
-            raise ValueError("Extreme constructions need one to eight arcs per arrival")
+        if not (1 <= q <= q + bool(r) <= roots):
+            raise ValueError("Extreme constructions need between one and as many arcs as roots per arrival")
         degrees.extend(q + (i < r) for i in range(added))
         links = row["links"]
     return degrees
 
 
-def generated(degrees, rule, seed=0):
+def generated(degrees, roots, rule, seed=0):
     """Reachable sets stored as bit vectors. Old arcs are never rewritten."""
     rng = Random(seed)
     reachable = []
     used_roots = 0
     for i, d in enumerate(degrees):
-        if i < ROOTS:
+        if i < roots:
             targets = []
         elif rule == "random":
             targets = rng.sample(range(i), d)
         elif rule == "roots":
             targets = list(range(d))
         elif rule == "chain":
-            targets = [i - 1] if i > ROOTS else []
+            targets = [i - 1] if i > roots else []
             extra = d - len(targets)
-            targets.extend((used_roots + j) % ROOTS for j in range(extra))
+            targets.extend((used_roots + j) % roots for j in range(extra))
             used_roots += extra
         else:
             raise ValueError(rule)
@@ -109,10 +109,11 @@ def network_series(folder):
         snapshots = [dict(date=r["date"], year=float(r["year"]), nodes=int(r["nodes"]),
                           links=int(r["links"]), observed=float(r["mean_reach"]))
                      for r in csv.DictReader(io.StringIO(raw))]
-        degrees = degree_sequence(snapshots)
+        roots = ROOTS[group]
+        degrees = degree_sequence(snapshots, roots)
         for rule in ("roots", "chain", "random"):
             for seed in range(12 if rule == "random" else 1):
-                reach = iter(generated(degrees, rule, seed))
+                reach = iter(generated(degrees, roots, rule, seed))
                 label = rule if rule != "random" else f"draw_{seed:02}"
                 total = sites = edges = 0
                 for row in snapshots:

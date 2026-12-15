@@ -40,8 +40,8 @@ def introduction(e):
                for i in range(N)]
     return dict(result, before=old.bit_count(), during=new.bit_count(),
                 retained=(old & new).bit_count(), opened=gains.bit_count(), lost=losses.bit_count(),
-                delta_per_origin=Fraction(delta, N),
-                relative_change=Fraction(delta, old.bit_count()) if old else None,
+                intro_delta_per_origin=Fraction(delta, N),
+                intro_relative_change=Fraction(delta, old.bit_count()) if old else None,
                 slack_change_per_origin=Fraction(area, N),
                 origins_better=sum(c > 0 for c in changes), origins_worse=sum(c < 0 for c in changes))
 
