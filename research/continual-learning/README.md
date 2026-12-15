@@ -2,7 +2,7 @@
 
 **In this model, forgetting one answer costs a finite amount. Losing the ability to check answers can cost something every round. Rebuilding that ability pays only under some conditions.**
 
-D77 · 15 December 2026 · A mathematical example motivated by [FlySim](FLYSIM.md) and [the robot in EbE #181](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/181)
+D85 · 15 December 2026 · A mathematical example motivated by [FlySim](FLYSIM.md) and [the robot in EbE #181](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/181)
 
 Imagine a hungry animal that remembers where sugar was. It walks back. The sugar may have moved. A visit might reveal the new location, reveal only an empty patch, or yield no evidence. Yesterday's answer affects where the animal looks today. That changes its chances of learning tomorrow's answer.
 

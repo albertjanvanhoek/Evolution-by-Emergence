@@ -1,6 +1,6 @@
 # The planned comparisons
 
-D77 · 15 December 2026 · [Protocol](PLAN.md) · [Cumulative returns](data/finite.csv) · [Stationary rates and prices](data/limits.csv)
+D85 · 15 December 2026 · [Protocol](PLAN.md) · [Cumulative returns](data/finite.csv) · [Stationary rates and prices](data/limits.csv)
 
 The [plan](https://github.com/albertjanvanhoek/Evolution-by-Emergence/commit/31318949f6ae68ca7e8a267a9ec25afc731c18aa) and [program](https://github.com/albertjanvanhoek/Evolution-by-Emergence/commit/ab17faec89a41da1b830dbde7d6d93239ca4ba46) preceded these tables. All expectations use fractions, with rounding for display. One investigator designed and ran the study. There are no independent data or estimates of uncertainty about the assumptions.
 

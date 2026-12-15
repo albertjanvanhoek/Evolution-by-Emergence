@@ -1,6 +1,6 @@
 # What has to be renewed for learning to continue?
 
-D77 · 15 December 2026 · design for an exact finite-state calculation
+D85 · 15 December 2026 · design for an exact finite-state calculation
 
 This plan comes **after** reading the FlySim source, testing its memory and action code in isolation and deriving an illustrative continuous-time renewal model. It precedes the discrete calculation below. The same investigator designed and will run it. This is a mathematical example, with no fitted parameters, sampling or claim of independent confirmation.
 
