@@ -37,7 +37,9 @@ jobs:
           python -B schedule.py > "$out/schedule.csv"
           python -B flysim_check.py > "$out/timing.txt"
           python -B figure.py > "$out/results.svg"
-          for name in finite.csv limits.csv schedule.csv timing.txt
+          python -B probe_control.py > "$out/probes.csv"
+          python -B probe_replay.py > "$out/priority.csv"
+          for name in finite.csv limits.csv schedule.csv timing.txt probes.csv priority.csv
           do
             diff -u "data/$name" "$out/$name"
           done

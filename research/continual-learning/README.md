@@ -28,7 +28,7 @@ These are separate expected differences. They do not add up to a total. A broken
 
 **Would rebuilding always pay?** With the primary settings the break-even price is about 0.439 per attempt. It falls to 0.300 when a check at a vacated site reveals only absence. In a fast-changing world with a twelve-round action window, even free repair loses under the specified policy. The learner spends more time acting on wrong records than on correct ones.
 
-[Plan](PLAN.md) · [All planned comparisons](RESULTS.md) · [Derivations and independent calculation by cycles](MATH.md)
+[Plan](PLAN.md) · [All planned comparisons](RESULTS.md) · [Derivations and calculation by cycles](MATH.md)
 
 ## A harder comparison at the same price
 
@@ -45,6 +45,14 @@ Uniform checking leaves fewer gaps, which helps when older records are still use
 
 **The crossing depends on having to act.** Suppose a learner can seek evidence on the same schedule while declining the costly action. Then it can use the age of the record to decide when to abstain. Uniform checking now does at least as well throughout. In the 75% world both earn 0.18824 per round. Equal average costs alone do not ensure equal value. What matters here is when evidence arrives and which actions it obliges the learner to take.
 
+## What changed when we tried this on the robot?
+
+[PR #182](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/182) asks whether to keep replacing the robot's probes. Its frozen robot can still ask questions using its old probes. Our frozen location record receives no new observations. The two comparisons isolate different losses.
+
+I reproduced #182's primary late-round result exactly. The updating robot solved **0.025 fewer plates per round** than its frozen partner. I then changed just the order in which the robot chooses between equally ranked tests. Draw a new terminal order every round and it solves **0.049 more** than its frozen partner. Draw one random order and reuse it throughout each history and updating still loses.
+
+Even rescoring the original probes on the original plates, averaged over all tie orders, reverses the sign. [The counterfactual and its checks](PROBES.md) isolate a dependence on how the robot uses what it has learned. We supplied the priority changes for free. Learning how to choose that order remains an open problem.
+
 ## What this tells us about FlySim and the robot
 
 - **FlySim.** The [source checks](FLYSIM.md) isolate a separate place memory and the rule that lets it guide action. A memory can lose the contest for movement while it is still stored. In one dim-light fixture the code uses the full scene to mark sugar missing even though the visible cues match. This motivates an observation control before attributing correction to the neural circuit. No whole-brain simulation was run.
@@ -54,12 +62,14 @@ A concrete next test is to separate the cost of visiting an old site from the co
 
 ## Reproduce
 
-From this directory with Python 3.12 or 3.13, the default checks need only the standard library. The programs use exact fractions for the discrete calculations. The continuous timing example and the diagram use floating point for presentation.
+From this directory with Python 3.12 or 3.13, the default checks need only the standard library. The location model uses exact fractions. The robot replay uses integer solve counts and exact averages over tie orders for its rescore. The timing example, paired interval endpoints and drawing use floating point.
 
 ```sh
 python3 -B -m unittest -v
 python3 -B report.py data
 python3 -B schedule.py > data/schedule.csv
+python3 -B probe_control.py > data/probes.csv
+python3 -B probe_replay.py > data/priority.csv
 python3 -B figure.py > results.svg
 python3 -B flysim_check.py > data/timing.txt
 ```
