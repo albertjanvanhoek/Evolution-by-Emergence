@@ -1,0 +1,7 @@
+R1: holds
+R2: holds
+credited/builds: b=-0.850 [-1.026,-0.674] lambda=0.750±0.236 beta=1.600 s=1.000 F=0.469 [0.237,0.609] undefined 0/2000 -> {'R1': 'holds', 'R2': 'holds'}
+credited/active: b=-0.850 [-1.026,-0.674] lambda=0.505±0.334 beta=1.197 s=0.687 F=0.290 [-0.526,0.484] undefined 0/2000 -> {'R1': 'holds', 'R2': 'holds'}
+all_new/builds: b=-0.869 [-1.061,-0.677] lambda=0.812±0.259 beta=1.681 s=1.000 F=0.483 [0.260,0.631] undefined 0/2000 -> {'R1': 'holds', 'R2': 'holds'}
+all_new/active: b=-0.869 [-1.061,-0.677] lambda=0.660±0.350 beta=1.322 s=0.687 F=0.343 [-0.410,0.533] undefined 0/2000 -> {'R1': 'holds', 'R2': 'holds'}
+accounting: {"credited/builds": {"output_ratio": 1.133432513902266, "input_ratio": 3.4749993264694954, "per_input_change": -0.6738323068816814}, "credited/active": {"output_ratio": 1.133432513902266, "input_ratio": 2.457217803571556, "per_input_change": -0.5387333950393707}}
