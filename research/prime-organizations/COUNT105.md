@@ -97,3 +97,26 @@ $$
 $$
 
 The review target is the shared reduction from optimal shapes to binary words and its symmetry action. Agreement between the computations cannot expose a mistake common to that reduction.
+
+## A check against eight published subcounts
+
+[Hare and Mossinghoff, *Sporadic Reinhardt polygons*, §1 and Table 2](https://arxiv.org/abs/1203.4107) use a different description. An odd number of positive parts summing to $n$ gives an optimal polygon precisely when its alternating polynomial, with exponents equal to the partial sums starting at zero, is divisible by $\Phi_{2n}$. Cyclic shifts and reversals of the parts give the same class. A repeated list is periodic.
+
+Here is a direct bridge for odd $n$. Take $z=e^{\pi i/n}$ and let $h_j$ record the choice of direction on the line at angle $\pi j/n$, with signs extended by $h_{j+n}=-h_j$. Then $u_j=(-1)^j h_j$ is periodic and $-z$ is a primitive $n$th root. The binary word $x_j=(1-u_j)/2$ has zero weighted sum at $-z$ exactly when the selected edges close. This indexing permutes the regular reference edges by $j\mapsto ((n+1)/2)j\bmod n$.
+
+The jumps $a_j=(h_j-h_{j-1})/2$ have alternating nonzero signs and an odd number of nonzero terms per half-turn. Since $z^n=-1$,
+
+$$
+\sum_{j=0}^{n-1}a_j z^j=
+\frac{1-z}{2}\sum_{j=0}^{n-1}h_j z^j.
+$$
+
+Starting at a jump and choosing its sign positive gives exactly the polynomial above. Conversely the jump positions determine the signs up to global reversal. The gaps between jumps are the parts. Shifts and reflection of the word shift or reflect the jump set, and complement leaves it unchanged. This recovers the dihedral equivalence used in the paper. An extra period of the jump set would shift $x$ to itself or its complement. Complement is impossible on odd length, so the period tests agree.
+
+[parts105.py](parts105.py) checks the large-part tail by direct construction, without Burnside averaging. A part of length at least 20 gives 20 alternating bits of $x$ starting at a jump. Rotate to that start and complement if needed to begin with zero. Then the preceding bit is also zero. Construct the seven layers using exact residues modulo $\Phi_{15}$, keeping only choices compatible with this prefix. The 107,885 anchored words include repeats and multiple possible anchors. Discard proper periods and canonicalize under reflection and all long-gap starts. This gives 45,713 sporadic shapes with largest part at least 20.
+
+| Largest part | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Direct count and published count | 20,234 | 16,580 | 5,609 | 2,144 | 788 | 242 | 80 | 36 |
+
+All eight entries agree with the exact column of Table 2. This tests the correspondence against an external benchmark for a restricted subset. It does not independently verify the full count. A follow-up search of the literature on sporadic Reinhardt polygons and the exact 105-gon count did not establish priority. See also the [extension to larger sizes](LARGER.md).

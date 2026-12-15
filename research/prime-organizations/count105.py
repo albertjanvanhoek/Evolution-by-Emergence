@@ -1,7 +1,7 @@
-"""Count optimal 105-gons using 7 layers of 3 x 5 bits. Standard library only."""
+"""Count optimal polygons with 15*r sites for a prime r > 5. Default r = 7."""
 from collections import Counter
 from itertools import product
-from math import gcd
+from math import gcd, isqrt
 
 
 def signature(a, p, q):
@@ -34,28 +34,43 @@ def bracelets(d):
     return exact_div(rotations + d * 2**((d+1)//2), 4*d)
 
 
-def burnside(raw, reflection, at_five=False):
-    """Nonidentity shifts fix strings of period dividing gcd(shift,105)."""
+def burnside(raw, reflection, r, layer_choices=None):
+    """For the five-flip component, period 15 requires a zero-sum layer."""
+    n = 15*r
     rotation_sum = 0
-    for shift in range(1, 105):
-        d = gcd(shift, 105)
-        rotation_sum += 38 if at_five and d == 15 else 2**d
-    return exact_div(raw + rotation_sum + 105*reflection, 420)
+    for shift in range(1, n):
+        d = gcd(shift, n)
+        rotation_sum += layer_choices if d == 15 and layer_choices is not None else 2**d
+    return exact_div(raw + rotation_sum + n*reflection, 4*n)
 
 
-def report():
-    counts, fixed = layer_counts()
-    raw = sum(v**7 for v in counts.values())
-    reflection = sum(fixed[k]*v**3 for k, v in counts.items())
-    total = burnside(raw, reflection)
-    periodic = (bracelets(35) + bracelets(21) + bracelets(15)
-                - bracelets(7) - bracelets(5) - bracelets(3) + bracelets(1))
+def report(r=7, layers=None):
+    if r <= 5 or any(r % d == 0 for d in range(2, isqrt(r)+1)):
+        raise ValueError("the third factor must be a prime greater than five")
+    counts, fixed = layer_counts() if layers is None else layers
+    pairs = (r-1)//2
+    raw = sum(v**r for v in counts.values())
+    reflection = sum(fixed[k]*v**pairs for k, v in counts.items())
+    total = burnside(raw, reflection, r)
+    periodic = (bracelets(5*r) + bracelets(3*r) + bracelets(15)
+                - bracelets(r) - bracelets(5) - bracelets(3) + bracelets(1))
     zero = (0,) * 8
     a, f = counts[zero], fixed[zero]
-    return dict(signatures=len(counts), aligned=raw, reflection=reflection,
-                shapes=total, periodic=periodic, sporadic=total-periodic,
-                at_3=bracelets(35), at_5=burnside(a**7, f*a**3, at_five=True),
-                at_7=total)
+    return {
+        "signatures": len(counts), "aligned": raw, "reflection": reflection,
+        "shapes": total, "periodic": periodic, "sporadic": total-periodic,
+        "at_3": bracelets(5*r), "at_5": burnside(a**r, f*a**pairs, r, a),
+        f"at_{r}": total,
+    }
+
+
+def family():
+    layers = layer_counts()
+    print("sites,r,shapes,at_3,at_5,unreachable_at_5")
+    for r in (7, 11, 13, 17, 19, 23, 29, 31):
+        a = report(r, layers)
+        print(15*r, r, a["shapes"], a["at_3"], a["at_5"], a["shapes"]-a["at_5"],
+              sep=",")
 
 
 if __name__ == "__main__":

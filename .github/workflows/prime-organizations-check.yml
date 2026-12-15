@@ -28,11 +28,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Check both counts, reconfiguration paths and repair examples
+      - name: Check counts, reconfiguration, transport and full rebuilding
         run: python -B -m unittest -v
-      - name: Reproduce the census and diagram
+      - name: Reproduce the census and both diagrams
         run: |
           python -B polygons.py > "$RUNNER_TEMP/census.csv"
           python -B figure.py > "$RUNNER_TEMP/fifteen.svg"
+          python -B repair_figure.py > "$RUNNER_TEMP/rebuild.svg"
           diff -u census.csv "$RUNNER_TEMP/census.csv"
           diff -u fifteen.svg "$RUNNER_TEMP/fifteen.svg"
+          diff -u rebuild.svg "$RUNNER_TEMP/rebuild.svg"

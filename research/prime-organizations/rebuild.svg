@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="588" viewBox="0 0 1040 588" role="img" aria-labelledby="title description">
+<title id="title">Same three lost roles, one deadline</title>
+<desc id="description">Of fifteen sites, roles zero through two are lost. The regular layout requires 5.827 units. Reversing three edge directions reduces this to 5.338 units and fits the 5.5 unit transport budget.</desc>
+<rect width="1040" height="588" fill="#f7fafb" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17344a">
+<text x="34" y="46" font-weight="bold" font-size="27">Rebuild all 15 roles in one slot</text>
+<text x="34" y="80" font-size="18">After paying for bodies and links, 5.5 units remain for delivery.</text>
+<path d="M520 109V505" stroke="#cfdee3"/>
+<text x="260" y="132" text-anchor="middle" font-size="21" font-weight="bold">Regular</text>
+<polygon points="310.86,190.76 260.00,179.95 209.14,190.76 167.07,221.32 141.07,266.36 135.63,318.07 151.70,367.53 186.50,406.17 234.00,427.32 286.00,427.32 333.50,406.17 368.30,367.53 384.37,318.07 378.93,266.36 352.93,221.32" fill="white" stroke="#9cb1bf" stroke-width="2.4"/>
+<path d="M352.93 221.32 L318.95 196.64" stroke="#00746d" stroke-width="3"/>
+<polygon points="318.95,196.64 329.98,198.47 324.11,206.56" fill="#00746d"/>
+<path d="M352.93 221.32 L269.14 184.01" stroke="#00746d" stroke-width="3"/>
+<polygon points="269.14,184.01 280.30,183.51 276.24,192.65" fill="#00746d"/>
+<path d="M167.07 221.32 L201.05 196.64" stroke="#00746d" stroke-width="3"/>
+<polygon points="201.05,196.64 195.89,206.56 190.02,198.47" fill="#00746d"/>
+<circle cx="310.86" cy="190.76" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/>
+<circle cx="260.00" cy="179.95" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/>
+<circle cx="209.14" cy="190.76" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/>
+<circle cx="167.07" cy="221.32" r="6" fill="#17344a"/>
+<circle cx="141.07" cy="266.36" r="6" fill="#17344a"/>
+<circle cx="135.63" cy="318.07" r="6" fill="#17344a"/>
+<circle cx="151.70" cy="367.53" r="6" fill="#17344a"/>
+<circle cx="186.50" cy="406.17" r="6" fill="#17344a"/>
+<circle cx="234.00" cy="427.32" r="6" fill="#17344a"/>
+<circle cx="286.00" cy="427.32" r="6" fill="#17344a"/>
+<circle cx="333.50" cy="406.17" r="6" fill="#17344a"/>
+<circle cx="368.30" cy="367.53" r="6" fill="#17344a"/>
+<circle cx="384.37" cy="318.07" r="6" fill="#17344a"/>
+<circle cx="378.93" cy="266.36" r="6" fill="#17344a"/>
+<circle cx="352.93" cy="221.32" r="6" fill="#17344a"/>
+<text x="260" y="295" fill="#476275" text-anchor="middle" font-size="16">Longest delivery</text>
+<text x="260" y="324" font-weight="bold" text-anchor="middle" font-size="18">1.956 sides</text>
+<text x="260" y="482" fill="#ad3e1a" font-weight="bold" text-anchor="middle" font-size="22">5.827 units required</text>
+<text x="260" y="511" text-anchor="middle" font-size="18">Budget falls short</text>
+<text x="780" y="132" text-anchor="middle" font-size="21" font-weight="bold">Three directions reversed</text>
+<polygon points="831.98,177.88 780.00,179.48 733.17,202.08 692.06,233.93 658.47,273.62 643.93,323.55 671.30,367.76 714.29,397.02 762.42,416.70 813.59,425.94 864.10,413.57 888.70,367.76 892.55,315.90 885.52,264.38 867.94,215.44" fill="white" stroke="#9cb1bf" stroke-width="2.4"/>
+<path d="M867.94 215.44 L838.89 185.11" stroke="#00746d" stroke-width="3"/>
+<polygon points="838.89,185.11 849.42,188.87 842.20,195.79" fill="#00746d"/>
+<path d="M867.94 215.44 L789.26 183.27" stroke="#00746d" stroke-width="3"/>
+<polygon points="789.26,183.27 800.40,182.42 796.62,191.68" fill="#00746d"/>
+<path d="M692.06 233.93 L725.26 208.21" stroke="#00746d" stroke-width="3"/>
+<polygon points="725.26,208.21 720.42,218.28 714.29,210.38" fill="#00746d"/>
+<circle cx="831.98" cy="177.88" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/>
+<circle cx="780.00" cy="179.48" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/>
+<circle cx="733.17" cy="202.08" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/>
+<circle cx="692.06" cy="233.93" r="6" fill="#17344a"/>
+<circle cx="658.47" cy="273.62" r="6" fill="#17344a"/>
+<circle cx="643.93" cy="323.55" r="6" fill="#17344a"/>
+<circle cx="671.30" cy="367.76" r="6" fill="#17344a"/>
+<circle cx="714.29" cy="397.02" r="6" fill="#17344a"/>
+<circle cx="762.42" cy="416.70" r="6" fill="#17344a"/>
+<circle cx="813.59" cy="425.94" r="6" fill="#17344a"/>
+<circle cx="864.10" cy="413.57" r="6" fill="#17344a"/>
+<circle cx="888.70" cy="367.76" r="6" fill="#17344a"/>
+<circle cx="892.55" cy="315.90" r="6" fill="#17344a"/>
+<circle cx="885.52" cy="264.38" r="6" fill="#17344a"/>
+<circle cx="867.94" cy="215.44" r="6" fill="#17344a"/>
+<text x="780" y="295" fill="#476275" text-anchor="middle" font-size="16">Longest delivery</text>
+<text x="780" y="324" font-weight="bold" text-anchor="middle" font-size="18">1.827 sides</text>
+<text x="780" y="482" fill="#00746d" font-weight="bold" text-anchor="middle" font-size="22">5.338 units required</text>
+<text x="780" y="511" text-anchor="middle" font-size="18">Budget fits</text>
+<circle cx="142" cy="556" r="6" fill="#17344a"/><circle cx="392" cy="556" r="7" stroke="#ba4b21" stroke-width="3.5" fill="#fff5ec"/><path d="M608 556H636" stroke="#00746d" stroke-width="3"/><path d="M638 556L628 551V561Z" fill="#00746d"/>
+<g font-size="17"><text x="160" y="562">Surviving producer</text><text x="411" y="562">Lost position</text><text x="650" y="562">Delivery of a replacement</text></g></g></svg>

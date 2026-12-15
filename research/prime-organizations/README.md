@@ -45,6 +45,12 @@ At $105=3\times5\times7$, a budget of five reaches 436,193,013 shapes. Seven rea
 
 [The 105-site calculation](COUNT105.md) gives a candidate exact value with two reproducible integer computations. One groups the sites into seven layers of fifteen, the other into five layers of twenty-one. Both use the same geometric correspondence. An independent reviewer should check that correspondence and the symmetry quotient, and audit the literature before any novelty claim.
 
+[A direct check](parts105.py) also recovers all eight published subcounts for largest parts 20 through 27, covering 45,713 sporadic shapes. This checks a subset of the full count.
+
+### How many alternatives can a small reversal budget reach?
+
+At 195 sites five reversals per step reach 99.40110% of the optima. Yet over three quadrillion remain inaccessible. For sizes $3\times5\times r$ with increasing prime $r$, the accessible fraction tends to zero with three reversals and to one with five. Reaching every shape still requires $r$. [Proof for any three distinct odd primes](LARGER.md).
+
 ## What this tells us about rebuilding
 
 Two nine-site shapes have the same price. In a model with divisible wire capacity, restoring the missing role at its original site costs exactly the same in both. If the task is to bypass the lost site, a tight budget can favour the triangle-based shape and a larger one can favour the regular shape.
@@ -52,6 +58,16 @@ Two nine-site shapes have the same price. In a model with divisible wire capacit
 At 21 sites two different shapes agree on **every** single-site bypass budget under uniform loss. Lose two neighbours together and a budget of 0.21 handles 3 of 21 pairs in one shape and none in the other. The difference lies in which turns sit next to each other. [Derivations, assumptions and proposed fixed-role test](REPAIR.md).
 
 This is a way to ask what a price fails to reveal about a structure. It leaves the energy and self-production questions in [PR 167](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/167) and [PR 176](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/176) open.
+
+### Full replacement under a deadline
+
+The [follow-up design](DESIGN.md) keeps every role mandatory. Survivors harvest once and build a whole new generation before they expire. Charge for all bodies, all boundary wiring and squared travel distance for each delivery. In this model, given one production slot, **every odd composite size from 15 upward has an equally priced shape that never costs more than the regular polygon to rebuild after up to three losses and sometimes costs less**. The first possible difference is three consecutive losses. With two slots the advantage disappears because replacements can help.
+
+![Same losses at 15 positions. The budget of 5.5 covers the three-reversal shape only.](rebuild.svg)
+
+At this budget the alternative survives six of fifteen possible contiguous shocks. If the same uniformly chosen block is lost every cycle, its chance of persisting indefinitely is 40%. If an independent block is chosen each cycle, that chance is zero. [Proof, exact thresholds and limiting assumptions](REBUILD.md).
+
+[Changing shape also costs work](MOTION.md). At 15 sites the five-reversal target is the cheapest to reach from the regular shape under squared travel. The three-reversal target costs almost three times as much to reach directly. The reversal count alone cannot price motion. These are consequences of explicit transport and capacity assumptions. They do not establish that physical robots can execute the schedule.
 
 ## Reproduce
 
@@ -63,11 +79,17 @@ python3 -m unittest -v
 python3 polygons.py
 python3 count105.py
 python3 check105.py
+python3 parts105.py
+python3 -c 'from count105 import family; family()'
+python3 rebuild.py
+python3 repair_figure.py > /tmp/ebe-rebuild.svg
 python3 figure.py > /tmp/ebe-fifteen.svg
 ```
 
-[polygons.py](polygons.py) prints the census. It uses cyclotomic divisibility for closure, groups words under all congruences, computes minimum distances between groups and searches the resulting graph. Each turn is an integer multiple of $\pi/n$, so even the count of distinct one-site histograms is exact. Only displayed prices and geometric checks use floating point. The search grows exponentially. Use the dedicated [first](count105.py) and [second](check105.py) counts for 105.
+[polygons.py](polygons.py) prints the census. It uses cyclotomic divisibility for closure, groups words under all congruences, computes minimum distances between groups and searches the resulting graph. Each turn is an integer multiple of $\pi/n$, so even the count of distinct one-site histograms is exact. The census uses floating point only for displayed prices. The separate distance checks and transport calculations also use floating point. The search grows exponentially. Use the dedicated [first](count105.py) and [second](check105.py) counts for 105.
 
 [test_polygons.py](test_polygons.py) checks the census, both large counts, the nine- and 21-site witnesses, and sample three-axis paths generated by [reconfigure.py](reconfigure.py). The sampled paths check the construction. Exhaustive traversal at 105 is unnecessary for the count. [figure.py](figure.py) draws the graph directly from the five computed classes.
+
+[test_rebuild.py](test_rebuild.py) checks full restoration across shocks, both timing assumptions, the large-part counts and the movement comparisons. [rebuild.py](rebuild.py) prints the [thresholds](rebuild.csv). [repair_figure.py](repair_figure.py) draws the matched shock. The family command prints the [larger counts](family.csv).
 
 These are mathematical arguments and reproducible computations. They have not been formalized in Lean, independently reviewed or tested against a physical system.

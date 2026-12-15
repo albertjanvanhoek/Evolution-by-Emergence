@@ -82,6 +82,8 @@ $$
 
 A pair of threes costs 0.209389. The next cheapest pair in these shapes costs 0.213723. Hence the separation holds throughout an interval around 0.21. All pairs here are adjacent along the boundary and chosen with equal probability. The example tests sensitivity to location with a changed set of recipients. Full restoration after losing any adjacent pair costs $3s/2$ in either shape.
 
-## What to test next in EbE
+## Proposed test in EbE
 
 Hold the original roles fixed. Specify which processors, stored instructions, links and matter are lost and what the survivors can actually build before a deadline. Use identical input histories and disturbances for the two layouts. Record whether all roles and the capacity to repeat the repair are restored before the next cycle, with all work charged. Include the equal-cost same-site model as a control. If adding those physical constraints leaves equal recovery probabilities, the geometric multiplicity alone has supplied no survival advantage. This is a proposed test, independent of the simulations in [PR 176](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/176).
+
+[The follow-up](REBUILD.md) adds an explicit full-generation transport rule and compares two deadlines. The equal-cost result here concerns wire procurement alone. The extra cost there is delivering the bodies.
