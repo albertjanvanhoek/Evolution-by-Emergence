@@ -1,0 +1,26 @@
+# Exploratory, not in the plan (D85). Written after seeing the counts, by the assistant.
+# Science-born tools whose PyPI name is an ordinary word, a common abbreviation or a term of the field,
+# so that a PMC body search for the name mostly finds papers that do not use the tool.
+# Judged from the name alone, for the science-born tools with 10 or more papers.
+particle
+derivative
+implicit
+lda
+crystals
+scholarly
+tonic
+ipi
+mesa
+sos
+intern
+RIFT
+album
+bumps
+awkward
+edt
+verde
+dvc
+sxs
+pesq
+qnm
+crepe

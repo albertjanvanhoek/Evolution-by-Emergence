@@ -12,7 +12,9 @@
 
 **The return direction (D84).** [return-flow/](return-flow/RESULTS.md) asks whether science gives tools back. It does, more each year, but less than it draws, and packages that cite a paper are depended on less than others.
 
-**Synthesis (D81).** [SYNTHESIS.md](SYNTHESIS.md) brings the four studies together with the models in #178, #180, #181 and #182.
+**The coupled R (D85).** [coupled-r/](coupled-r/RESULTS.md) puts the loop between the commons and science in one unit. The pre-registered estimate is above one, but it rests on tools named after ordinary words; without them it is about 0.26.
+
+**Synthesis (D81, rewritten for D85).** [SYNTHESIS.md](SYNTHESIS.md) is the overall account of all the studies, with the models in #178, #180, #181 and #182.
 
 **Follow-up (D78).** [rsi/](rsi/RESULTS.md) fits the idea-production form of a working paper on recursive self-improvement to the same data. The feedback ratio is about 0.47, the steady regime, and the share of builds spent on keeping existing packages rose from 74% to about 90%.
 
