@@ -12,6 +12,8 @@ For **odd** site counts $n\ge3$, the maximum is $n\sin(\pi/(2n))$, approaching $
 
 The reason is visible in the boundary. Begin with the edge vectors of a regular polygon. Reverse a subset and sort the vectors by direction. They close again precisely when the reversed vectors themselves sum to zero. At a prime size the only choices are none or all, which give congruent shapes. At 15, every fifth vector forms a closed triangle. Reversing those three changes the shape and keeps the price. In fact all optimal shapes at a fixed odd size have identical projection widths in **every** direction after alignment.
 
+**Exactness matters.** Give the price any positive tolerance and every odd size, including a prime, has infinitely many near-optimal shapes. Compress the regular polygon a little perpendicular to one of its diameters. That pair still spans one unit, and the price changes continuously. A physical prediction would need a way to tell nearby shapes apart.
+
 ## What we derive here
 
 Allow a step to change at most $k$ of those edge directions. Require an optimum at each endpoint. Count a shape as reachable if some finite sequence of allowed steps leads to it from the regular shape.

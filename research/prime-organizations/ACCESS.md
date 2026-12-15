@@ -112,6 +112,16 @@ Only one positive height decreases. The displayed representation stays valid, in
 
 In a $3\times5\times7$ block, set the eight cells with $i,j\ne0$ in layer zero and the six cells with $i=j=0$ in the other layers. Each layer has the same weighted sum, one. No line consists entirely of ones. To clear this example by line moves, first **add** the two seven-cell lines at $i\ne0,j=0$. Now remove the two full five-cell rows in layer zero, then the six three-cell columns in the other layers. This gives a path from 14 to 28 to 18 to 0 set bits, with each individual step changing at most seven bits. The increase concerns this representation and line moves only. It gives no physical energy barrier.
 
-## 5. Scope
+## 5. A control for finite precision
 
-For even $n$ with an odd divisor, the same perimeter bound is attained but the regular shape is suboptimal. In particular $n=6$ and $10$ are composite with a unique maximizer. Powers of two require a different analysis. See [Bingane and Audet, introduction and Theorem 2](https://optimization-online.org/wp-content/uploads/2021/05/8408-1.pdf) and [Hare and Mossinghoff, §1](https://arxiv.org/abs/1203.4107). The sign convention using the regular $n$-gon above depends on oddness. Higher dimensions, several overlapping labels, approximate optima and changes in physical location present separate questions.
+Fix a diameter of an optimal polygon as the horizontal axis. Multiply all vertical coordinates by $t$ with $0<t<1$. The diameter stays one, because distances can only contract and the selected diameter is unchanged. Every side retains at least a fraction $t$ of its length. At least one side has a nonzero vertical component, so the resulting price is strictly increasing with $t$ and satisfies
+
+$$
+t H_{\max}\le H_t < H_{\max}.
+$$
+
+Thus any positive tolerance admits a continuum of incongruent near-optimal shapes, even at prime sizes. A meaningful count with finite precision needs another criterion, such as a minimum separation between shapes. The discrete reversal graph has only exact optima as vertices.
+
+## 6. Scope
+
+For even $n$ with an odd divisor, the same perimeter bound is attained but the regular shape is suboptimal. In particular $n=6$ and $10$ are composite with a unique maximizer. Powers of two require a different analysis. See [Bingane and Audet, introduction and Theorem 2](https://optimization-online.org/wp-content/uploads/2021/05/8408-1.pdf) and [Hare and Mossinghoff, §1](https://arxiv.org/abs/1203.4107). The sign convention using the regular $n$-gon above depends on oddness. Higher dimensions, several overlapping labels and changes in physical location present separate questions.

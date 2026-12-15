@@ -1,0 +1,38 @@
+name: Prime organization geometry
+
+on:
+  pull_request:
+    paths:
+      - "research/prime-organizations/**"
+      - ".github/workflows/prime-organizations-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/prime-organizations/**"
+      - ".github/workflows/prime-organizations-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/prime-organizations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check both counts, reconfiguration paths and repair examples
+        run: python -B -m unittest -v
+      - name: Reproduce the census and diagram
+        run: |
+          python -B polygons.py > "$RUNNER_TEMP/census.csv"
+          python -B figure.py > "$RUNNER_TEMP/fifteen.svg"
+          diff -u census.csv "$RUNNER_TEMP/census.csv"
+          diff -u fifteen.svg "$RUNNER_TEMP/fifteen.svg"

@@ -45,6 +45,21 @@ class Geometry(unittest.TestCase):
                 if x:
                     self.assertLess(sum(costs)/n, s*cos(pi/n))
 
+    def test_near_optimal_prime_shapes(self):
+        for n in (3, 5, 13, 17):
+            v = vertices(0, n)
+            diameter = v[n//2] - v[0]
+            self.assertAlmostEqual(abs(diameter), 1)
+            aligned = [(z-v[0]) / diameter for z in v]
+            previous = 0
+            for scale in (.9, .99, .99999):
+                w = [complex(z.real, z.imag * scale) for z in aligned]
+                self.assertAlmostEqual(max(abs(a-b) for a, b in combinations(w, 2)), 1)
+                self.assertLess(previous, price(w))
+                self.assertLess(price(w), price(v))
+                self.assertGreaterEqual(price(w), scale * price(v))
+                previous = price(w)
+
     def test_all_nine_site_deletions(self):
         for x in classes(9):
             v = vertices(x, 9)
