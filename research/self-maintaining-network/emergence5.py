@@ -79,7 +79,10 @@ def need_draws(seed, site, v, life, pi):
     return out
 
 
-DEFAULTS5 = {**e4.DEFAULTS4, "home_radius": None, "v": 0.0, "need_life": 50.0, "aim": False, "aim_half": 50.0}
+DEFAULTS5 = {**e4.DEFAULTS4, "home_radius": None, "v": 0.0, "need_life": 50.0, "aim": False, "aim_half": 50.0,
+             "kappa": 1.0, "start_market": False}
+# kappa: price factor of building a new link; start_market: the home market's links are already built
+# (both for the reworked vortex test, Addendum 5). Defaults reproduce the earlier runs.
 
 
 class Sim5(e4.Sim):
@@ -91,6 +94,11 @@ class Sim5(e4.Sim):
             self.market = np.array([x for x in range(E.V) if E.manhattan(x, h) <= p["home_radius"]])
         else:
             self.market = None
+        if p["start_market"] and self.market is not None:  # an established network (Addendum 5)
+            inside = np.zeros(E.V, dtype=bool)
+            inside[self.market] = True
+            built = np.where(inside[E.EA] & inside[E.EB] & (self.owner == -1))[0]
+            self.C[built], self.owner[built] = 0.5, 0
         self.kept_sites = set()  # destinations this network has delivered to (Addendum 1)
         self.needs = {}  # job id -> dict(created, met, opened)
         self.need_stats = dict(created=0, met=0, faded=0, opened=0, kept_sites=0)
@@ -263,7 +271,7 @@ class Sim5(e4.Sim):
             self.B -= over
             self.books["discard"] += over
 
-        seed_cost = q["u"] * q["seed_c"]
+        seed_cost = q["u"] * q["seed_c"] * q["kappa"]
         ex = np.zeros(K)
         targets = None
         for k in order:
@@ -272,6 +280,7 @@ class Sim5(e4.Sim):
             g = np.random.default_rng([self.seed, 3, self.step_i, int(k)])
             budget = q["eta"] * (self.B[k] - reserve[k]) * dt
             n_new = int(budget // seed_cost) + (1 if g.random() < (budget % seed_cost) / seed_cost else 0)
+            n_new = min(n_new, int((self.B[k] - reserve[k]) // seed_cost))  # never beyond the money above the reserve
             prio = g.random(E.M)
             if n_new == 0:
                 continue
@@ -402,9 +411,9 @@ def kept_at(r, when):
 
 
 # ---------------------------------------------------------------- experiments
-def params5(v, life, aim=False, T=400.0):
+def params5(v, life, aim=False, T=400.0, kappa=1.0, start_market=False):
     return dict(home_radius=4, v=v, need_life=life, aim=aim, homes=(HOME,), season_rate=0.0,
-                arrival=0.5, pi=3.0, T=T)
+                arrival=0.5, pi=3.0, T=T, kappa=kappa, start_market=start_market)
 
 
 T_GROWTH = 150.0  # Addendum 4
@@ -427,12 +436,16 @@ def run_growth(job):
                 goes_on=bool(r["need_stats"]["kept_sites"] >= E.V // 2), **r)
 
 
+LAGS = (20.0, 40.0)  # Addendum 5: t_c + 100 dropped
+
+
 def vortex_pair5(args):
-    v, seed = args
+    v, seed = args[:2]
+    kappa = args[2] if len(args) > 2 else 1.0
+    t_c = args[3] if len(args) > 3 else 50.0
     if E.N != GRID:
         set_world(GRID)
-    t_c = 50.0
-    sim = Sim5(params5(v, 50.0), seed)
+    sim = Sim5(params5(v, 50.0, kappa=kappa, start_market=kappa != 1.0), seed)
     sim.run_until(t_c)
     owns = bool(((sim.owner == 0) & (sim.C > sim.p["c_dead"])).any())
     functioning = owns and sim.last_served_t[0] >= t_c - 10.0
@@ -443,10 +456,12 @@ def vortex_pair5(args):
     touched[E.EA[mine]] = True
     touched[E.EB[mine]] = True
     n_free = int(((sim.owner == -1) & (touched[E.EA] | touched[E.EB])).sum())
-    base = dict(v=v, seed=seed, functioning=bool(functioning), tranche=tranche, free_edges=n_free)
-    if not (functioning and tranche >= 4.0 and n_free >= 10):
+    seed_cost = sim.p["u"] * sim.p["seed_c"] * sim.p["kappa"]
+    base = dict(v=v, seed=seed, kappa=kappa, t_c=t_c, functioning=bool(functioning), tranche=tranche,
+                free_edges=n_free, balance=float(sim.B[0]), reserve=float(reserve),
+                kept_at_tc=sim.need_stats["kept_sites"])
+    if not (functioning and tranche >= 10 * seed_cost and n_free >= 10):
         return dict(**base, enrolled=False)
-    seed_cost = sim.p["u"] * sim.p["seed_c"]
     branches = {}
     for name in ("spend", "keep"):
         b = copy.deepcopy(sim)
@@ -461,7 +476,7 @@ def vortex_pair5(args):
         start = {k: val.copy() for k, val in b.cum.items()}
         out = dict(spent=spent, n_links=int(len(picked)))
         ex20 = None
-        for lag in (20.0, 40.0, 100.0):
+        for lag in LAGS:
             b.run_until(t_c + lag)
             if lag == 20.0:
                 ex20 = float(b.cum["explore"][0])
@@ -587,7 +602,7 @@ def main():
             runs.append(r)
             if n % 20 == 0:
                 print(f"  {n} of {len(jobs)} runs, {time.time() - t0:.0f} s", flush=True)
-        vortex = []  # Addendum 4: the vortex test is reworked before it runs
+        vortex = []  # Addendum 4: the vortex test is reworked before it runs (see vortex_main)
     env = dict(python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__,
                blas_threads=os.environ.get("OPENBLAS_NUM_THREADS"), platform=platform.platform())
     out = dict(amendment="AMENDMENT_5.md, Addendum 4", checks=c, environment=env, grid=GRID, home=HOME, T=T_GROWTH,
@@ -596,5 +611,23 @@ def main():
     print(f"Done: {len(runs)} runs and {len(vortex)} vortex pairs in {time.time() - t0:.1f} s")
 
 
+def vortex_main():
+    """Addendum 5: the vortex run (kappa 30, home market built, clone at 30)."""
+    t0 = time.time()
+    set_world(GRID)
+    with Pool(2) as pool:
+        vortex = pool.map(vortex_pair5, [(v, s, 30.0, 30.0) for v in (0.0, 2.0) for s in range(40)], chunksize=1)
+    env = dict(python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__,
+               blas_threads=os.environ.get("OPENBLAS_NUM_THREADS"), platform=platform.platform())
+    out = dict(amendment="AMENDMENT_5.md, Addendum 5", environment=env, grid=GRID, home=HOME, kappa=30.0, t_c=30.0,
+               lags=LAGS, vortex=vortex, elapsed_seconds=round(time.time() - t0, 1))
+    (HERE / "emergence5_vortex_results.json").write_text(json.dumps(strict(out), allow_nan=False))
+    print(f"Done: {len(vortex)} vortex pairs in {time.time() - t0:.1f} s")
+
+
 if __name__ == "__main__":
-    main()
+    if "--vortex" in sys.argv:
+        print("Checks:", "; ".join(checks()), flush=True)
+        vortex_main()
+    else:
+        main()

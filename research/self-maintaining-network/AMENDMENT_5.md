@@ -181,6 +181,47 @@ The other predictions, seeds and criteria are unchanged.
 
 **Cost:** about 340 runs, an estimated 20 to 30 minutes on two cores.
 
+## Addendum 5 (15 December 2026, before the vortex run): a vortex test where money is the limit
+
+**Growth run done** (Addendum 4; results in [RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md)). It showed that money was never the limit. Networks at `v` = 2 held tens of thousands in savings.
+
+**Two pilots, on seeds 910 to 915, enrolment only.** The spend and keep branches were **not** run, so the pilots could not show the answer.
+1. **New links cost κ = 10, 30 or 100 times more** (`pilot5b.py`, `pilot5b_results.json`). Every network died at every κ: with costly links a newborn network cannot reach a single job. The pilot also exposed a bug of mine. Exploration rounds its number of links up at random, and with costly links that overspent the balance, down to −15.
+2. **The same, with the home market's links already built** (`pilot5b.py --established`, `pilot5c_results.json`). Every network functioned. Networks that could enrol (tranche ≥ 10 links, ≥ 10 free edges, functioning), out of 6:
+
+| κ | `v` = 2, clone at 30 | `v` = 0, clone at 30 | `v` = 2, clone at 50 | `v` = 0, clone at 50 |
+|---|---|---|---|---|
+| 10 | 2 | 5 | 0 | 5 |
+| 30 | **5** | **2** | 1 | 4 |
+| 100 | 2 | 0 | 4 | 0 |
+
+At κ = 10 money still overflows (most own the whole grid). At κ = 100 the `v` = 0 networks are too poor. **κ = 30 with the clone at 30** is where both arms can enrol and money limits how fast a network can expand.
+
+**Changes to the code** (defaults reproduce the earlier runs):
+- `kappa`: the price factor of building a new link, for exploration and for the vortex spend;
+- `start_market`: the home market's links start built (an established network);
+- exploration never buys beyond the money above the reserve (the bug fix).
+
+**Reproduction check** (`emergence5_spotcheck.py`, 10 random growth runs rerun with the current code):
+- the 7 runs whose network served at least once are identical field by field;
+- the 3 start-up casualties (seeds 7, 12, 17, which never served anything) differ only in their leftovers: with the cap they buy one link fewer (17.6 against 18.0 spent) and end with 0.33 to 0.38 instead of 0.22 to 0.27;
+- no outcome changes.
+
+The growth results in `emergence5_results.json` were made at commit `550fc20`, before the cap.
+
+**The vortex run:**
+- κ = 30, home market built, `L` = 50, `v` ∈ {0, 2}, seeds 0 to 39, clone at t_c = 30;
+- enrol if functioning, tranche ≥ 10 links (≥ 120), and ≥ 10 free edges;
+- "spend" buys links with the whole tranche at once; "keep" holds it;
+- measured at t_c + 20 and t_c + 40 (the exploratory t_c + 100 is dropped to save time).
+
+**Predictions** (V1 and V2 as frozen above, with kept sites as the reach measure, per Addendum 2):
+- **V1:** at `v` = 2 the spend branch has more kept sites at t_c + 40 in more than half the enrolled pairs; at `v` = 0, in fewer than half.
+- **V2:** the self-financing criterion (extra net income by t_c + 40 ≥ the amount spent, **and** second-window exploration ≥ the keep branch's) is met in more than half the pairs at `v` = 2, and in fewer than half at `v` = 0.
+- **Too small:** if fewer than 10 pairs enrol at `v` = 2, no verdict.
+
+**Cost:** an estimated 40 to 50 minutes on two cores. To be approved by the author before the run.
+
 ## Limits known before running
 
 - `v` is put in by hand. Needs have no content beyond their pay and distance.

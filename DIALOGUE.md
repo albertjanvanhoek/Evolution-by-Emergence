@@ -1592,3 +1592,35 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - whether to redesign the vortex test so it can answer the question: a larger world, enrolment on money above the reserve, and an unsaturated reach measure;
   - whether to ask an outside reader to check Amendment 4 (working agreement 7);
   - merging #175 and then #176 (his call).
+
+### D72. A vortex test that can answer, with needs that kept things create (Open, December 2026)
+
+- **How it came up.** After Amendment 4 (D70), the author asked: "There are new PRs on the repo. read them and tell me how they try to do the same." The assistant compared #177 (D71, the needs loop) with the vortex test. In #177's terms, Amendment 4's world had `v` = 0: building created no new demand. That explains why its vortex test found nothing to buy.
+- **Author:** "Yes update and improve the vortex towards (please reread all the latest PRs to make sure you include the latest insights)"
+- **What was done:** the assistant reread #167, #169 to #174 and #177 (including its newest commit, with the author's "an R of learning capacity"). It then froze [AMENDMENT_5.md](research/self-maintaining-network/AMENDMENT_5.md) before any code. The design:
+  - outside demand only in a small home market;
+  - each newly connected destination creates `v` new needs;
+  - enrolment on real surplus;
+  - a reach measure that cannot saturate.
+- **Four addenda before the main run, each forced by a test, all recorded:**
+  1. The frozen rule let needs inside the covered area multiply every step (2,359 to 3,876 open jobs in one step). Kept things became newly connected destinations.
+  2. Connected reach was inflated by thin exploration links, even at `v` = 0. Reach became kept sites; G1 then holds by construction.
+  3. Asked to approve 2.5 hours, the **author** replied: "Do we need such long runs? We need to make sure this will actual bring what we hope". The assistant answered that it can make the test able to answer, not make it answer yes. A pilot on separate seeds showed that outcomes settle by time 100, that `v` = 4 is at the ceiling, and that **no vortex pair could enrol**: networks owned every reachable edge, and money was abundant.
+  4. The **author** chose "Growth now, then rework vortex (Recommended)" (options written by the assistant, which marked its recommendation). The trimmed growth design was set; two of its predictions were set after seeing the pilot, as stated.
+- **Evidence (growth, 340 runs; [RESULTS_AMENDMENT_5.md](research/self-maintaining-network/RESULTS_AMENDMENT_5.md)):**
+  - with `v` ≤ 1 no network reaches 200 kept sites (0 of 102); with `v` = 1.5, 47 of 51 do; with `v` = 2, all;
+  - needs are almost always met (θ ≈ 1), so need life and aimed search barely matter. Growth stops because new needs land where the network already is: the share opening a new site falls from 0.89 to 0.48;
+  - prediction G4 failed, because the assistant's run-averaged `R̂` was the wrong measure (in a finite world it ends below 1). An early-`R` estimate made afterwards puts the threshold near 1, but the estimate is coarse.
+- **The vortex rework (Addendum 5).** Two enrolment-only pilots, in which the spend and keep branches were not run:
+  - with costly links every newborn network died;
+  - with the home market's links already built and links costing 30 times more, money limits how fast a network expands, and both arms can enrol.
+
+  A bug of the assistant's (exploration overspending the balance with costly links) was found and fixed. The main vortex run waits for the author's approval of its cost.
+- **Where the assistant is unsure or disagrees:**
+  - **`v` is put in by hand,** as in #177. The model shows what follows if kept things create needs, not that they do;
+  - **the established-network start and κ were chosen with pilots** so that the question can be asked. That is design for informativeness, but it is still a choice;
+  - **in this world money limits speed, not reach:** even at κ = 30 the `v` = 2 networks reach about 310 kept sites by time 150. So the vortex test asks whether investing *earlier* pays, not whether it opens what would otherwise stay closed;
+  - **one assistant did all of this** (working agreement 7).
+- **The author's view of the results:** not yet recorded.
+- **Numbering:** D71 is used by #177. This entry takes D72 so that the two do not collide.
+- **Still open:** the vortex run (Addendum 5); an outside reader; whether the needs loop belongs in CORE.md's step 5 (also asked in D71).

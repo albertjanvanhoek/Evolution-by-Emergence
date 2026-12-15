@@ -1,0 +1,39 @@
+Checks: v = 0 and no home market on 12 x 12: identical to emergence4.py, field by field (seeds 0 and 1); needs: mean 2.019 per kept thing at v = 2, destinations 2 to 8 steps away, keyed; outside jobs stay in the home market; two clones create identical needs (578 by time 60 in seed 2); aimed search picks the free edge nearest the target; energy books close with needs and aimed search (gap 7.9e-11); kept sites 327 <= 400
+Environment: {'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1', 'blas_threads': '1', 'platform': 'Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39'} | grid 20 | T 150.0
+Largest over all 340 runs: unfunded loss 0.00e+00, identity gap 1.25e-10, books residual 7.39e-09
+
+=== G: growth to time 150 (20 seeds per cell) ===
+  v     L      functioning  goes on (share of functioning)  kept sites 50/100/150 (median, functioning)  range at 150   theta   R_hat
+  0.0   25.0    17 of 20      0 (0.00)                        18    28    33                         28-39      nan   nan
+  0.0   50.0    17 of 20      0 (0.00)                        18    28    33                         28-39      nan   nan
+  0.0   100.0   17 of 20      0 (0.00)                        18    28    33                         28-39      nan   nan
+  0.5   25.0    17 of 20      0 (0.00)                        32    46    54                         45-65      0.973   0.426
+  0.5   50.0    17 of 20      0 (0.00)                        32    46    54                         45-65      0.973   0.432
+  0.5   100.0   17 of 20      0 (0.00)                        32    46    54                         45-65      1.000   0.433
+  1.0   25.0    17 of 20      0 (0.00)                        75   103   114                         91-168     0.973   0.782
+  1.0   50.0    17 of 20      0 (0.00)                        78   103   115                         97-170     0.989   0.788
+  1.0   100.0   17 of 20      0 (0.00)                        82   111   120                         97-170     1.000   0.797
+  1.5   25.0    17 of 20     15 (0.88)                       240   243   245                        195-280     0.989   0.920
+  1.5   50.0    17 of 20     16 (0.94)                       246   252   252                        196-280     0.995   0.924
+  1.5   100.0   17 of 20     16 (0.94)                       246   252   252                        199-282     0.998   0.924
+  2.0   25.0    17 of 20     17 (1.00)                       309   310   311                        290-338     0.989   0.970
+  2.0   50.0    17 of 20     17 (1.00)                       310   311   311                        292-338     0.996   0.970
+  2.0   100.0   17 of 20     17 (1.00)                       310   311   312                        292-340     0.998   0.970
+  not functioning at 150: 45 of 300 runs; seeds: [7, 12, 17]
+
+=== Predictions (AMENDMENT_5.md, Addendum 4) ===
+G1 (v = 0: none goes on): HELD -- true by construction (Addendum 2)
+   (connected reach at 150, v = 0, median 400: inflated by thin exploration links, Addendum 2)
+G2 (v = 0.5 and 1: at most 5% go on, every L): HELD; shares v=0.5 L=25: 0.00, v=0.5 L=50: 0.00, v=0.5 L=100: 0.00, v=1.0 L=25: 0.00, v=1.0 L=50: 0.00, v=1.0 L=100: 0.00
+G3' (share at (2,100) >= (1.5,25): True; at v = 1.5 non-decreasing in L: True): HELD
+G4 (R_hat > 1 agrees with goes on in >= 85% of functioning runs): FAILED; agreement 0.578 over 204 runs
+   R_hat > 1 and goes on 12; R_hat > 1 and stops 0; R_hat <= 1 and goes on 86; R_hat <= 1 and stops 106
+   functioning runs without a resolved need (excluded): 51
+   R_hat (median) by v, all L: v=0.5: 0.432, v=1.0: 0.787, v=1.5: 0.924, v=2.0: 0.970
+
+=== A: aimed search (L = 50), paired with random search on the same seeds ===
+  v = 1.0: goes on, aimed 0 of 17, random 0 of 17; median kept sites at 150, aimed 120, random 115
+     paired kept sites at 150 (aimed - random, both functioning): higher 3, lower 3, tied 11; median +0
+  v = 1.5: goes on, aimed 16 of 17, random 16 of 17; median kept sites at 150, aimed 252, random 252
+     paired kept sites at 150 (aimed - random, both functioning): higher 6, lower 0, tied 11; median +0
+A1' (aimed >= random at v = 1.5: 0.94 vs 0.94; at v = 1 at most 5% go on: 0.00): HELD

@@ -1,12 +1,13 @@
 # A network that must remake itself
 
-**Status:** brief, first run and Amendments 1 to 4 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68 and D70.
+**Status:** brief, first run and Amendments 1 to 4 done; Amendment 5's growth run done, its vortex run waiting for approval (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D72.
 
 **In short (after Amendment 4, which repaired the accounting the external review found faulty):**
 - A self-maintaining network can grow from a seed to fill its world, but a single network is a lottery: most never land a job before their start-up money runs out.
 - Honest open routing keeps more networks functioning than going it alone (more in 16 of 20 paired worlds, fewer in 0). Policing turns free riding from a gain into a loss.
 - Memory that maintains without growing keeps more structure through lean seasons, but changes no network's survival.
 - The direct test of a self-financing vortex could barely be run in this world. Where money was actually invested (5 pairs), it paid itself back in 3 and fully financed a further round in 1. The question stays open.
+- **Amendment 5** brings #177's needs loop into the network: each newly connected place creates `v` new needs. With `v` ≤ 1 no network grows past a small area; with `v` = 1.5 or 2 almost all do. Growth stops when new needs land where the network already is. Money was never the limit, so the vortex test is being reworked ([RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md)).
 - The first run's broken parts are repaired ([RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md)). All results are the assistant's and provisional. See [the review and response](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
@@ -16,6 +17,7 @@
 - [AMENDMENT_2.md](AMENDMENT_2.md), [emergence.py](emergence.py), [emergence_report.py](emergence_report.py), [sanity_cap.py](sanity_cap.py), [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md): a new model with emergence, innovation and collaboration, by the assistant (not independent).
 - [AMENDMENT_3.md](AMENDMENT_3.md), [emergence3.py](emergence3.py), [emergence3_report.py](emergence3_report.py), [RESULTS_AMENDMENT_3.md](RESULTS_AMENDMENT_3.md): reality and same-history counterfactuals, by the assistant (not independent).
 - [AMENDMENT_4.md](AMENDMENT_4.md), [emergence4.py](emergence4.py), [emergence4_report.py](emergence4_report.py), [RESULTS_AMENDMENT_4.md](RESULTS_AMENDMENT_4.md): repaired accounting, reruns and a direct test of the vortex, by the assistant (not independent).
+- [AMENDMENT_5.md](AMENDMENT_5.md), [emergence5.py](emergence5.py), [emergence5_report.py](emergence5_report.py), [RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md): needs that kept things create, after #177, and a vortex test where money is the limit, by the assistant (not independent).
 - [firstrun_v2.py](firstrun_v2.py), [firstrun_v2_compare.py](firstrun_v2_compare.py), [RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md): the first run's broken parts repaired and rerun (Amendment 4, Part 4).
 
 ## Where this comes from
