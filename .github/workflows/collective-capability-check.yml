@@ -1,0 +1,51 @@
+name: Collective capability
+
+on:
+  pull_request:
+    paths:
+      - "research/collective-capability/**"
+      - ".github/workflows/collective-capability-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/collective-capability/**"
+      - ".github/workflows/collective-capability-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/collective-capability
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check the finite graph, counterfactual, policy and graph bounds
+        run: python -B -m unittest -v
+      - name: Fetch three pinned tables from the package study
+        uses: actions/checkout@v4
+        with:
+          ref: 5016bda7bfd1475222f0f64ad37a9a09383f2c9e
+          path: study-inputs
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/package-vortex/literature/data/counts.json
+            /research/package-vortex/reach/results/snapshots_all_nodes.csv
+            /research/package-vortex/reach/results/snapshots_live_nodes.csv
+      - name: Verify hashes and reproduce every table and the diagram
+        run: |
+          out="$RUNNER_TEMP/collective-capability"
+          python -B run.py "$GITHUB_WORKSPACE/study-inputs/research/package-vortex" "$out"
+          python -B choice.py "$out/choice.csv"
+          python -B figure.py "$out" > "$RUNNER_TEMP/results.svg"
+          diff -ru data "$out"
+          diff -u results.svg "$RUNNER_TEMP/results.svg"
