@@ -1,0 +1,44 @@
+name: Continual learning
+
+on:
+  pull_request:
+    paths:
+      - "research/continual-learning/**"
+      - ".github/workflows/continual-learning-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/continual-learning/**"
+      - ".github/workflows/continual-learning-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  learning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/continual-learning
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check observation timing, state balance, renewal and scheduling
+        run: python -B -m unittest -v
+      - name: Reproduce tables, analytic timings and diagram without FlySim
+        run: |
+          out="$RUNNER_TEMP/continual-learning"
+          python -B report.py "$out"
+          python -B schedule.py > "$out/schedule.csv"
+          python -B flysim_check.py > "$out/timing.txt"
+          python -B figure.py > "$out/results.svg"
+          for name in finite.csv limits.csv schedule.csv timing.txt
+          do
+            diff -u "data/$name" "$out/$name"
+          done
+          diff -u results.svg "$out/results.svg"
