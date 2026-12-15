@@ -6,6 +6,8 @@
 
 **Result, with its limits.** Under the main measure, every 2019–2023 cohort gained 0.20 to 0.39 reuse offspring per package within three years, all well below 1 (V1 failed). The per-capita rate fell as the stock grew (V2 held, ρ = −0.95). Being reused went with being maintained (V4 held, correlation only). The depth test was inconclusive (V3). This measures reuse attribution in one packaging channel, not what causes a package to exist, and V1 was close to decided by the design (see RESULTS.md). The channel persists and grows on steady input from outside it, not by self-amplification.
 
+**Synthesis (D81).** [SYNTHESIS.md](SYNTHESIS.md) brings the four studies together with the models in #178, #180, #181 and #182.
+
 **Follow-up (D78).** [rsi/](rsi/RESULTS.md) fits the idea-production form of a working paper on recursive self-improvement to the same data. The feedback ratio is about 0.47, the steady regime, and the share of builds spent on keeping existing packages rose from 74% to about 90%.
 
 **Follow-up (D79).** [upkeep/](upkeep/RESULTS.md) tests whether upkeep and new versions go to what others depend on. They do, beyond age and past activity: about 10% more builds and 8% more new versions per doubling of dependents.
