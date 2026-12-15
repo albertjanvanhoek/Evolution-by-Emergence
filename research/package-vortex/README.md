@@ -8,6 +8,8 @@
 
 **Follow-up (D78).** [rsi/](rsi/RESULTS.md) fits the idea-production form of a working paper on recursive self-improvement to the same data. The feedback ratio is about 0.47, the steady regime, and the share of builds spent on keeping existing packages rose from 74% to about 90%.
 
+**Follow-up (D79).** [upkeep/](upkeep/RESULTS.md) tests whether upkeep and new versions go to what others depend on. They do, beyond age and past activity: about 10% more builds and 8% more new versions per doubling of dependents.
+
 **Read.**
 1. [PLAN.md](PLAN.md): the frozen plan, definitions, predictions and limits.
 2. [RESULTS.md](RESULTS.md): results, sensitivities, exploratory follow-ups, and where the assistant is unsure.
