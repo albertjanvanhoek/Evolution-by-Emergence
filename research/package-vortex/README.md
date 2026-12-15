@@ -10,6 +10,8 @@
 
 **Follow-up (D79).** [upkeep/](upkeep/RESULTS.md) tests whether upkeep and new versions go to what others depend on. They do, beyond age and past activity: about 10% more builds and 8% more new versions per doubling of dependents.
 
+**Follow-up (D80).** [emergence/](emergence/RESULTS.md) asks whether new layers emerge, fade into ordinary attachment and lock in. New hubs first attract about twice what their size predicts, then settle; fading packages with many dependents are more often kept alive; absorption into Python did not show as a pre-registered result.
+
 **Read.**
 1. [PLAN.md](PLAN.md): the frozen plan, definitions, predictions and limits.
 2. [RESULTS.md](RESULTS.md): results, sensitivities, exploratory follow-ups, and where the assistant is unsure.
