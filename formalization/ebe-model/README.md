@@ -1,85 +1,71 @@
 # One model of Evolution by Emergence
 
-*D89 · 16 December 2026 · version 1: the ledger and accessibility · core Lean, no Mathlib · not yet reviewed*
+*D89 · 16 December 2026 · version 1: a network that changes with use · core Lean, no Mathlib · not yet reviewed*
 
 ## Why
 
-The core ([CORE.md](../../CORE.md), [EbECore.lean](../ebe-core/EbECore.lean)) lists about eighty results, proved in many separate settings: different types, different notions of cost, different files. Each result is checked, but there is no single object they are all about. Since D62, fifteen pull requests have stayed open, and none of them touches a Lean file. Most built a new quantity in a simulation or on data (R per package, a feedback ratio, a coupled R, reach, collective capability) without naming which formal object of the core it estimates. The author: "We circle around the same things on this repository." and "Work toward one model - one formalization for EbE".
+The core ([CORE.md](../../CORE.md), [EbECore.lean](../ebe-core/EbECore.lean)) lists about eighty results, proved in many separate settings: different types, different notions of cost, different files. Each result is checked, but no single object holds them all. Since D62, fifteen pull requests have stayed open, and none touches a Lean file. Most built a new quantity in a simulation or on data (R per package, a feedback ratio, a coupled R, reach, collective capability) without naming which formal object it estimates. The author: "We circle around the same things on this repository." and "Work toward one model - one formalization for EbE".
 
-This folder starts that one model. Each later version adds a part to the same structure, rather than a new setting.
+A first draft started from CORE.md's ledger (uptake, upkeep, slack). The author corrected it: "the model is a network model with evolution and hysteresis - there is no ledger" and "there is no ledger in reality outside us", and confirmed the rebuild as "a complex system which includes "emergence"". This version follows that. Nothing in it is a budget. Where something like a ledger appears, it is derived from what the connections do.
 
 ## The model
 
-A model has three ingredients ([EbEModel.lean](EbEModel.lean)):
+[EbEModel.lean](EbEModel.lean) has one network:
 
-| Ingredient | Meaning |
+| Part | Meaning |
 |---|---|
-| `uptake R` | what a kept repertoire `R` takes up from outside each step |
-| `upkeep x` | what one kept capacity `x` costs to keep each step |
-| `edge R x z = some k` | with `R` kept, capacity `z` can be made from capacity `x` at cost `k` |
+| nodes | anything that can be active: neurons, people, packages, capacities |
+| connections | a whole-number strength from one node to another; strength 0 means absent |
+| threshold | a node becomes active at the next step when what reaches it reaches its threshold |
+| what reaches a node | input from outside, plus the strength of connections from active nodes |
+| change with use | a connection between two nodes active together strengthens by `gain`; any other connection fades by `fade`, down to zero |
 
-Everything else is defined from these:
+A history (`run`) applies this step after step, with outside input that may change over time.
 
-- **Slack** = uptake − upkeep. The repertoire is **viable** while slack is not negative. This is the ledger of step 1 in CORE.md.
-- A **route** starts at a kept capacity and follows derivations; its cost is the sum. A capacity is **accessible within budget b** when some route costs at most b. It is **reachable now** when some route costs at most the current slack. This is where the ledger and accessibility meet.
-- Keeping a capacity changes both halves at once. It adds upkeep and perhaps uptake, it adds a starting point, and, because `edge` may depend on what is kept, it can make new or cheaper derivations. A kept tool changes what can be tried, which is the "second-order click" of step 5.
-- An **opening** at budget b: not accessible within b before, accessible after. A **lower cost**: already possible before, now cheaper than every old route. This is the efficiency the author described with the smartphone: finding someone was possible before, it became cheaper.
-- A **turn of the vortex**: a kept capacity that keeps the repertoire viable, does not lower slack, loses no access, and opens something at some budget.
+## What follows
 
-## What is proved
+All results are close to their definitions. They fix how the parts fit together; what they mean for a real system depends on how its parts are mapped onto nodes and connections.
 
-All results are close to their definitions. They fix the shape of the accounting; the substance lies in how a real system is mapped onto `uptake`, `upkeep` and `edge`.
-
-| Result | In words | Limits |
+| Theme | Result | In words |
 |---|---|---|
-| `viable_iff`, `slack_after_keeping` | slack changes by the uptake an item adds minus its upkeep | one step, whole numbers |
-| `self_financing_keeps_slack`, `unfinanced_lowers_slack` | an item that brings in at least its upkeep does not lower slack; one that brings in less does | no time, no loss |
-| `route_transfer`, `retention_preserves_access` | if keeping something removes no starting point and raises no cost, nothing accessible is lost at any budget | the "no cost raised" premise is assumed, not derived |
-| `lower_cost_opens_at_some_budget` | a lower cost is an opening at some budget | — |
-| `no_opening_at_generous_budget` | at a budget at which something was already accessible, a lower cost is invisible to a count of what is accessible | — |
-| `paid_opening_needs_saving` | keeping an item that adds no uptake makes something reachable now only if the route it saves exceeds its own upkeep | items that also add uptake are covered by `saving_over_upkeep_opens` only through the slack |
-| `saving_over_upkeep_opens` | conversely, if the new route plus the item's upkeep fits in the old slack, the target becomes reachable now | — |
-| `turn_keeps_reach_now` | after a turn, everything reachable now stays reachable now | — |
-| `witness_*` | five capacities: keeping an intermediate lowers a cost from 6 to 2 and raises slack from 8 to 10 (a turn); keeping a tool opens a capacity that was not accessible at any budget | one small example |
+| Variation | `together_forms_connection` | two nodes active together form a connection, even where there was none |
+| Selection | `unused_fades`, `unused_for_long_vanishes`, `run_unused_fades` | a connection whose ends are not active together fades, and is gone after a known number of steps |
+| The ledger, derived | `periodic_use_keeps_strength`, `rare_use_fades` | a connection used once and then left for `k` steps keeps its strength exactly when one use adds at least what fades in the `k` steps; used more rarely, it fades away |
+| Efficiency | `drive_mono`, `stronger_activates_at_least_as_much`, `stronger_needs_less_input` | stronger connections and more active nodes never lower what reaches a node, so they activate at least as much, and the outside input needed to activate a node never rises |
+| Hysteresis | `quiet_network_needs_input`, `held_node_stays_active` | from a quiet network a node becomes active only if outside input alone reaches its threshold; a node held by strong enough connections from active nodes stays active with no input at all |
+| Emergence | `Emergent` | a node that two others activate together and neither activates alone |
 
-`Audit.lean` prints the axioms of every result; none depends on `sorryAx`.
+Three computed examples show that every premise can hold:
 
-## The existing core results this model restates
+- **A loop that remembers** (`loop_*`). Two nodes driven from outside for three steps form connections of strength 4 each way. Three steps after the input stops, both are still active. The same two nodes without that history are quiet under the same present input. The state depends on history.
+- **Emergence, then less needed** (`fan_*`). Node `z` is emergent from `x` and `y`: each sends 3, together 6, against a threshold of 5. Used together, the connection from `x` grows to 5. Then `x` alone activates `z`. The outside input needed to activate `z` from `x` falls from 2 to 0, and a route that did not exist opens.
+- **What is not used fades** (`fading_gone`). A connection of strength 3 that is never used is gone after three steps.
 
-These rows of [CORE.md](../../CORE.md) have a counterpart here, in one setting. The counterparts are restatements, not proofs that the originals follow. Several originals are more general (real-valued costs, finite horizons, weighted kernels).
+`Audit.lean` prints the axioms of all 26 results; none depends on `sorryAx`.
 
-| CORE.md step | Original | Here |
-|---|---|---|
-| 1 | `internallyViableAt_iff_internalSlack_nonneg` | `viable_iff` |
-| 1 | `self_financing_never_binds` (count level) | `self_financing_keeps_slack` (one item) |
-| 5 | `kernelDominance_preserves_accessibility` | `retention_preserves_access` |
-| 5 | `route_saving_exceeds_marginal_upkeep_opens_paid_window` | `saving_over_upkeep_opens` |
-| 5 | `positivePaidOpening_requires_kernel_advantage`, `no_paidOpening_without_kernel_change` | `paid_opening_needs_saving` |
-| 5 | `retained_intermediate_creates_second_round_access` | `witness_lower_cost` |
-| 5 | `new_parent_set_implies_secondOrderClick` | `witness_tool_opens` |
-| 5 | `dynamicVortexTurn_opens_budget_and_futureSearch` | `Turn`, `turn_keeps_reach_now` |
-| — | `strictlyLessViscousOn_opens_budget_window` (`QuantitativeAccessibility`) | `lower_cost_opens_at_some_budget` |
+## How it reads the core
 
-## What this says about the empirical work
-
-`no_opening_at_generous_budget` explains part of the circling. A study that counts what can be reached without a budget cannot see a lower cost, and a count of births cannot see it either. The conda-forge reach study (#179, D86) counted packages reachable at any cost. So it could see openings, but not the efficiency the author was asking about. #183's search-order replay measured a lower cost at a fixed set of targets. #184's "goals reachable within a fixed budget after upkeep" is the closest to this model's *reachable now*.
-
-| Study | Model object it estimates |
+| CORE.md | In this model |
 |---|---|
-| #179 D74, births per package | none in version 1: a count of carriers, not of capacities |
-| #179 D79, upkeep aimed at dependents | upkeep, as paid for what others derive from |
-| #179 D86, what a package can use | accessibility at an unlimited budget, with every derivation costing one |
-| #183, search-order saving | a lower cost at fixed targets |
-| #184, goals reachable within a budget after upkeep | reachable now |
+| Step 1, existence is paid for | a structure lasts while it is used often enough to outpace fading (`periodic_use_keeps_strength`); "paying" is being used |
+| Step 1, forgetting is forced | what is not used fades (`run_unused_fades`) |
+| Step 4, a changing world requires reconfiguration | connections follow what is active together; nothing fixes them in advance |
+| Step 5, kept changes widen what can be tried | a strengthened connection makes a node reachable from fewer parents (`fan_one_parent_suffices`) |
+| Step 7, emergence | `Emergent` |
+| (new) hysteresis, lock-in | forming needs more than staying (`quiet_network_needs_input`, `held_node_stays_active`, `loop_*`) |
+
+These are readings, not proofs that the original theorems follow.
+
+## What it says about the empirical work
+
+The efficiency the author described, something possible becoming easier, is here a fall in the input needed to activate a node (`stronger_needs_less_input`). A count of what can be reached at all does not see it. The conda-forge reach study in #179 counted packages reachable at any cost, so it could see new routes but not easier ones. #183's search-order replay and #184's goals within a fixed budget come closer to measuring input needed.
 
 ## Not in version 1
 
-In the order I propose to add them, each to the same structure:
-
-1. **R over capacities.** In the core, R_E counts the distinct capacities that use a newly kept capacity as a parent and are themselves kept (`EmergenceReproduction.lean`). Here that is a count of the new derivations a kept capacity starts that end in kept capacities.
-2. **Input from outside, and averages.** Real systems have many dead ends: the median number of successors is zero, and new material arrives from outside. The core's condition, R_E ≥ 1 for every event, does not describe them.
-3. **Time and loss.** Forgetting as a process, and validation from outside.
-4. **Many nodes and a commons.** Transfers that cancel, the window, capture.
+1. **R over capacities.** A count of the nodes that a newly formed structure goes on to make activatable. The core's R_E (`EmergenceReproduction.lean`) is the target.
+2. **Growth.** New nodes arriving from outside, and nodes lost.
+3. **Validation from outside.** What the world answers, separate from what the network does.
+4. **Many networks and a commons.** Networks that share nodes or input.
 
 Whether `EbECore.lean` should later be built on this model is the author's decision.
 
