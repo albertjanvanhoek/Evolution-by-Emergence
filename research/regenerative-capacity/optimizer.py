@@ -22,16 +22,22 @@ class Solution:
         raise AssertionError("A zero store cannot continue")
 
 
-def living_graph(design):
+def living_graph(design, permitted=None):
     """Delete doomed states until every remaining vertex has a successor."""
     edges = {}
     for state in design.states():
+        if permitted is not None and state not in permitted:
+            continue
         outgoing = []
         for act in design.actions(state):
             target, work = design.step(state, act)
             if min(target) > 0:
                 outgoing.append((target, act, work))
         edges[state] = outgoing
+    return prune(edges)
+
+
+def prune(edges):
     while True:
         doomed = {s for s, moves in edges.items() if not moves}
         if not doomed:
@@ -70,8 +76,8 @@ def shortest_cycle(tight):
     return best
 
 
-def solve(design):
-    edges = living_graph(design)
+def solve(design, permitted=None):
+    edges = living_graph(design, permitted)
     n = len(edges)
     if not n:
         return Solution(set(), None, [], {})
