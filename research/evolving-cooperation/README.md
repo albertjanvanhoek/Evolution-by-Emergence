@@ -14,7 +14,7 @@ future loss fixed across comparisons. This was an exploratory finding.
 
 ![Giving A one unit lowers 48-round survival from 42.80% to 38.24% under 0211 and raises it from 49.45% to 52.48% under 0202.](transfer.svg)
 
-[Original plan](PLAN.md) · [State and copying follow-up](FOLLOWUP.md) ·
+[What made the first exchange possible?](ORIGIN.md) · [Original plan](PLAN.md) · [State and copying follow-up](FOLLOWUP.md) ·
 [Redistribution plan](ALLOCATION.md) · [Derivations and checks](METHODS.md)
 
 ## Why the outcome changes
