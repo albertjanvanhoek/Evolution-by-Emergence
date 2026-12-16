@@ -1,0 +1,4 @@
+n,map_cycles,groups,multiple_maps,ambiguous_groups,visible_routes,essential_on_cycle,ambiguous_routes,disagreements
+2,1,1,0,0,2,2,0,0
+3,96,57,18,12,231,219,24,0
+4,9841,5935,1961,983,35644,25372,1416,0

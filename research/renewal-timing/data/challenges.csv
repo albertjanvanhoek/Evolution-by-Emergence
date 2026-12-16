@@ -1,0 +1,33 @@
+model,losses,AB,ABC,first_from_ABC
+visible,-,1,1,ABC
+visible,B>A,0,1,ABC
+visible,C>A,0,1,ABC
+visible,B>A C>A,0,0,BC
+visible,AC>B,0,0,AC
+visible,B>A AC>B,0,0,AC
+visible,C>A AC>B,0,0,AC
+visible,B>A C>A AC>B,0,0,C
+visible,AB>C,0,0,AB
+visible,B>A AB>C,0,0,AB
+visible,C>A AB>C,0,0,AB
+visible,B>A C>A AB>C,0,0,B
+visible,AC>B AB>C,0,0,A
+visible,B>A AC>B AB>C,0,0,A
+visible,C>A AC>B AB>C,0,0,A
+visible,B>A C>A AC>B AB>C,0,0,-
+extra_BC_to_B,-,1,1,ABC
+extra_BC_to_B,B>A,0,1,ABC
+extra_BC_to_B,C>A,0,1,ABC
+extra_BC_to_B,B>A C>A,0,0,BC
+extra_BC_to_B,AC>B,0,1,ABC
+extra_BC_to_B,B>A AC>B,0,1,ABC
+extra_BC_to_B,C>A AC>B,0,1,ABC
+extra_BC_to_B,B>A C>A AC>B,0,0,BC
+extra_BC_to_B,AB>C,0,0,AB
+extra_BC_to_B,B>A AB>C,0,0,AB
+extra_BC_to_B,C>A AB>C,0,0,AB
+extra_BC_to_B,B>A C>A AB>C,0,0,B
+extra_BC_to_B,AC>B AB>C,0,0,AB
+extra_BC_to_B,B>A AC>B AB>C,0,0,AB
+extra_BC_to_B,C>A AC>B AB>C,0,0,AB
+extra_BC_to_B,B>A C>A AC>B AB>C,0,0,B
