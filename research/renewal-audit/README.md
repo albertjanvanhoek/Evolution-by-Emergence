@@ -2,9 +2,13 @@
 
 D91 · 16 December 2026 · Open research note
 
+**Can a network make a relation that later keeps it going?** In [the four-node example](SUPPORT.md), two nodes first meet after all outside input has ended. Two rounds later they can do without both original supporters. Erasing just one direction of their new link then ends the pair. With faster fading the same four roles keep returning forever without that meeting. [Lean checks both histories](Support.lean) against the original model of #188.
+
+The result also puts a limit on the model. Once a group can keep all its members active together, continued uncapped strengthening at positive gain eventually makes any two of them sufficient to keep each other active. A larger group can lose its original interdependence through the very rule that helped it form.
+
 **A connection can do the work that keeps the network going and still fade under the network's learning rule.** In [the network revision of #188](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/b43ecbf49ed855dfb8f369bd4977b8039a1d68d6/formalization/ebe-model/EbEModel.lean#L91-L104), sending activity on to the next node and being active at the same time are different events. The rule strengthens links on the second event. The difference matters for the alternating pair in #186.
 
-[Two-node calculation](LOOP.md) · [What access misses](REACH.md) · [Earlier work](CONTEXT.md) · [Lean inventory](INVENTORY.md) · [96 core results](CORE.csv)
+[Origin of a new pair](SUPPORT.md) · [Two-node calculation](LOOP.md) · [What access misses](REACH.md) · [Earlier work](CONTEXT.md) · [Lean inventory](INVENTORY.md) · [96 core results](CORE.csv)
 
 ## How a pair starts
 
@@ -57,6 +61,8 @@ The timing intervention explains how a previously unused possibility can become 
 ## What would settle the origin question?
 
 **Can the work of a network bring into existence a way of doing a necessary job that was previously unavailable, and then keep that way working after the original support disappears?**
+
+[The new example](SUPPORT.md) settles the question for activation under a fixed rule with changing weights. It also shows a limit on creation from a blank start. Every node needs an outside signal for its own first activation, while the first interaction of two previously active nodes can arise from inside the network. The stronger question about paying for and rebuilding the mechanisms remains open.
 
 There is a direct check on that claim in the three-role example. Give both histories the **same BC input without A**, once before the overlap and once after, using separate copies. Keep the outside conditions fixed. In the second network both probes already give AB. In the first both give A. There is no acquired ability in either history. The overlap changes which inputs meet. This follows directly from the [fixed maps](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/30ae3bd86d681248eb8c182850721d5ad41043ed/research/renewal-timing/hidden.py#L1-L11) and [transition rule](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/30ae3bd86d681248eb8c182850721d5ad41043ed/research/renewal-timing/renewal.py#L46-L72).
 
