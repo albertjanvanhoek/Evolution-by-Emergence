@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="776" viewBox="0 0 1120 776" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="832" viewBox="0 0 1120 832" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title description">
 <title id="title">When expansion uses up the margin for recovery</title>
-<desc id="description">Maximum surplus rises with storage but the bill for keeping the extra cells grows faster. The minimum viable cycle rises from two to eight rounds. At level eight a loss from A leaves at most fifteen funded rounds. Retiring the last layer makes the damaged system viable.</desc>
-<rect x="0.00" y="0.00" width="1120.00" height="776.00" fill="#fbfcfa"/>
+<desc id="description">Maximum surplus rises with storage but the bill for keeping the extra cells grows faster. The minimum viable cycle rises from two to eight rounds. At level eight a loss from A leaves at most fifteen funded rounds. One transfer of two units or retiring the last layer restores viability.</desc>
+<rect x="0.00" y="0.00" width="1120.00" height="832.00" fill="#fbfcfa"/>
 <text x="38" y="48" text-anchor="start" font-weight="700" font-size="32" fill="#132c41">When expansion uses up the margin for recovery</text>
 <text x="38" y="82" text-anchor="start" font-weight="400" font-size="19" fill="#486071">Two partners buy storage whenever they can. Each extra cell costs 1/24 of a unit per round.</text>
 <text x="38" y="133" text-anchor="start" font-weight="700" font-size="20" fill="#132c41">Maximum output per round</text>
@@ -67,9 +67,13 @@
 <text x="37" y="560" text-anchor="start" font-weight="400" font-size="16" fill="#486071">Each cycle length is the fewest rounds a repeating routine needs to cover that level’s bill.</text>
 <rect x="37.00" y="582.00" width="1040.00" height="1.00" fill="#c5d2d8"/>
 <text x="37" y="619" text-anchor="start" font-weight="700" font-size="23" fill="#132c41">One unit is lost from A just after the upgrade at round 94</text>
-<text x="38" y="658" text-anchor="start" font-weight="400" font-size="18" fill="#486071">Keep all cells</text>
-<text x="38" y="692" text-anchor="start" font-weight="700" font-size="22" fill="#aa3b26">At most 15 more funded rounds</text>
-<text x="562" y="658" text-anchor="start" font-weight="400" font-size="18" fill="#486071">Retire the three empty cells</text>
-<text x="562" y="692" text-anchor="start" font-weight="700" font-size="22" fill="#158471">A 7-round cycle can repeat indefinitely</text>
-<text x="38" y="737" text-anchor="start" font-weight="400" font-size="16" fill="#486071">Same damaged reserves in both cases. Retirement is free and gives no refund. All results are for this model.</text>
+<text x="38" y="661" text-anchor="start" font-weight="400" font-size="18" fill="#486071">Keep all cells, no direct transfer</text>
+<text x="38" y="689" text-anchor="start" font-weight="700" font-size="22" fill="#aa3b26">At most 15 more funded rounds</text>
+<text x="562" y="661" text-anchor="start" font-weight="400" font-size="18" fill="#486071">One direct transfer of up to 1 unit</text>
+<text x="562" y="689" text-anchor="start" font-weight="700" font-size="22" fill="#aa3b26">At most 44 more funded rounds</text>
+<text x="38" y="736" text-anchor="start" font-weight="400" font-size="18" fill="#486071">Retire three empty cells</text>
+<text x="38" y="764" text-anchor="start" font-weight="700" font-size="22" fill="#158471">A 7-round cycle can repeat indefinitely</text>
+<text x="562" y="736" text-anchor="start" font-weight="400" font-size="18" fill="#486071">One timely transfer of 2 units</text>
+<text x="562" y="764" text-anchor="start" font-weight="700" font-size="22" fill="#158471">All cells can be maintained indefinitely</text>
+<text x="38" y="808" text-anchor="start" font-weight="400" font-size="16" fill="#486071">The same loss in each case. Transfers and retirement are free, with no refund. All results are for this model.</text>
 </svg>

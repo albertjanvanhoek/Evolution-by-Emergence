@@ -93,3 +93,42 @@ $1+d$, less than the initial loss of $2+d$. Two units clear that
 necessary bound on paper. This is a test of whether timing prevents
 the apparent rescue. The standing reserve inequality continues to apply
 between transfers. It cannot be applied across a change in routing.
+
+
+### Correction and result
+
+The initial enumeration found that a transfer of **two** suffices. The
+first attempted hand witness for three then failed on its fifth payment.
+It spent seven at A in the first round and counted five units of overflow.
+B receives 20, holds 16 and releases **four**. After the first bill only
+25/8 remain. There is too little to wait four further rounds. This was
+an error in that proposed witness. The enumeration used the actual
+balances. No model parameters changed.
+
+The corrected [nine-round witness](data/rescue.csv) came from the
+search. Start at $(8,2,0)$. A spends six and B spends one. The state
+becomes $(3,16,1/8)$. Move two units from B to A, leaving $(5,14,1/8)$.
+Each partner remains alive. A spends four and B spends one. They enter
+$(2,16,50/8)$. Seven rounds of B serving alone bring them to
+$(9,2,1/8)$. The ordinary eight-round cycle can now repeat with a small
+spare balance. Neither the gross resources at transfer nor the fixed
+bill changed.
+
+A single unit can delay failure for at most 44 rounds, compared with
+15 without assistance. The [search](transfer.py) enumerates a transfer
+before any one round, including immediately before an empty store would
+fail. Its states contain the two reserves, savings in eighths and whether
+the intervention remains available. It stops upon reaching reserves
+dominating the known surviving cycle, exact repetition of a nonempty
+set of reachable states, or exhaustion of all funded moves. P bounds
+the unbounded account because it is nonincreasing except for one transfer
+of bounded size. An additional forward check without transfers takes
+the largest balance at each reserve pair per round and recovers the
+same maximum horizons as the recursive search for all 16 losses.
+
+**What the counterexample changes.** The impossibility proof assumes
+that the usual activation channels are the only way to help. One direct
+transfer makes some previously unreachable states available. A free,
+timely, lossless transfer and enough knowledge to coordinate the schedule
+are extra capabilities. The calculation does not explain how they arise
+or establish their price.

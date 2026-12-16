@@ -28,17 +28,19 @@ def draw():
     levels = table("commitments")
     damage = table("damage")[0]
     recovery = table("retirement")[-1]
+    transfer = table("transfer")
+    assert transfer[2]["viable"] == "1"
     assert (damage["phase"], damage["lost"]) == ("0", "A")
     assert [r["q"] for r in levels] == list("2345678")
-    print('<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="776" '
-          'viewBox="0 0 1120 776" font-family="Arial, Helvetica, sans-serif" '
+    print('<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="832" '
+          'viewBox="0 0 1120 832" font-family="Arial, Helvetica, sans-serif" '
           'role="img" aria-labelledby="title description">')
     print('<title id="title">When expansion uses up the margin for recovery</title>')
     print('<desc id="description">Maximum surplus rises with storage but the bill for keeping '
           'the extra cells grows faster. The minimum viable cycle rises from two to eight '
           'rounds. At level eight a loss from A leaves at most fifteen funded rounds. '
-          'Retiring the last layer makes the damaged system viable.</desc>')
-    box(0, 0, 1120, 776, "#fbfcfa")
+          'One transfer of two units or retiring the last layer restores viability.</desc>')
+    box(0, 0, 1120, 832, "#fbfcfa")
     label(38, 48, "When expansion uses up the margin for recovery", 32, INK, True)
     label(38, 82, "Two partners buy storage whenever they can. Each extra cell costs 1/24 of a unit per round.", 19, SECOND)
     label(38, 133, "Maximum output per round", 20, INK, True)
@@ -65,12 +67,14 @@ def draw():
     label(37, 560, "Each cycle length is the fewest rounds a repeating routine needs to cover that level’s bill.", 16, SECOND)
     box(37, 582, 1040, 1, LINE)
     label(37, 619, "One unit is lost from A just after the upgrade at round 94", 23, INK, True)
-    for x, title, outcome, color in [
-        (38, "Keep all cells", "At most "+damage["max_paid_rounds"]+" more funded rounds", LOSS),
-        (562, "Retire the three empty cells", "A "+recovery["round_after_loss"]+"-round cycle can repeat indefinitely", FREE)]:
-        label(x, 658, title, 18, SECOND)
-        label(x, 692, outcome, 22, color, True)
-    label(38, 737, "Same damaged reserves in both cases. Retirement is free and gives no refund. All results are for this model.", 16, SECOND)
+    for x, y, title, outcome, color in [
+        (38, 661, "Keep all cells, no direct transfer", "At most "+damage["max_paid_rounds"]+" more funded rounds", LOSS),
+        (562, 661, "One direct transfer of up to 1 unit", "At most "+transfer[1]["max_paid_rounds"]+" more funded rounds", LOSS),
+        (38, 736, "Retire three empty cells", "A "+recovery["round_after_loss"]+"-round cycle can repeat indefinitely", FREE),
+        (562, 736, "One timely transfer of 2 units", "All cells can be maintained indefinitely", FREE)]:
+        label(x, y, title, 18, SECOND)
+        label(x, y+28, outcome, 22, color, True)
+    label(38, 808, "The same loss in each case. Transfers and retirement are free, with no refund. All results are for this model.", 16, SECOND)
     print("</svg>")
 
 

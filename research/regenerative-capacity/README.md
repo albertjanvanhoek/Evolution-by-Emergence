@@ -25,15 +25,17 @@ cell costs 1/24 of a unit each round. The environment and prices stay fixed.
 
 By round 94 the pair can produce 7/8 of a unit per round. Keeping the
 extra storage now costs exactly 7/8. Savings are zero at this point.
-Remove **one unit** from A. Both continuations start with the same
+Remove **one unit** from A. All four continuations start with the same
 reserves of eight and two and no cash.
 
 | Decision after the loss | What the pair can still do |
 |---|---|
-| Keep the full installation | Even the best rearrangement pays for at most **15 more rounds**. |
+| Keep all cells with only the usual exchange | Even the best rearrangement pays for at most **15 more rounds**. |
+| Allow a single direct transfer of one unit | Failure can be postponed to **44 fully paid rounds**. |
+| Let B give A two units once, before the second payment | A nine-round recovery restores the original eight-round cycle. **All infrastructure can be maintained indefinitely.** |
 | Retire the last three empty cells without cost or refund | A seven-round routine returns both reserves to their starting levels and adds **3/4 of a unit** to savings every cycle. It can repeat forever. |
 
-![Surplus, maintenance and minimum period as the partners buy storage, followed by the two continuations from the same damaged state.](regeneration.svg)
+![Surplus, maintenance and minimum period as the partners buy storage, followed by four continuations from the same damaged state.](regeneration.svg)
 
 This price and event were selected **after** examining the planned
 expansion paths. The [reserve argument](BOUNDARY.md) applies more
@@ -43,7 +45,18 @@ levels. It also tried every continuation after each of 16 one-unit
 losses on the eight-round cycle. Depending on timing and which partner
 lost the unit, the network could look healthy for another 5 to 54
 fully paid rounds. In every case it eventually failed if it had to
-retain the installation. Failure means missing a replacement or a bill.
+retain the installation using only the ordinary exchange. Failure means
+missing a replacement or a bill.
+
+**What did the transfer change?** On the longest unaided path one
+partner finishes with nothing, the other with 16. In the successful
+alternative, after the first round A has 3 and B has 16. Move two from
+B to A. The pair still holds 19 but can now pay for a larger activation
+at A. Its return to B leaves enough for the intervening bills.
+The [transfer check](BOUNDARY.md) came after seeing the stranded reserves.
+It allows one timely, costless transfer in either direction and assumes
+the ability to coordinate it. One initial hand calculation failed. The
+record preserves that error and the [verified rescue](data/rescue.csv).
 
 ## How tomorrow's harvest is produced
 
@@ -149,6 +162,7 @@ work=$(mktemp -d)
 python3 -B run.py "$work/data"
 python3 -B service.py "$work/data"
 python3 -B boundary.py "$work/data"
+python3 -B transfer.py "$work/data"
 python3 -B figure.py "$work/data" > "$work/regeneration.svg"
 diff -ru data "$work/data"
 diff -u regeneration.svg "$work/regeneration.svg"
@@ -161,6 +175,7 @@ python3 -B run.py "$work/ledgers" --full-trace
 | [Paid expansion](expansion.py) and [main run](run.py) | [36 paths and upgrade dates](data/expansion.csv), [recurring commitments](data/commitments.csv) |
 | [Shared service and shock tests](service.py) | [56 service settings](data/service.csv), [shock protection during production](data/protection.csv) |
 | [Critical bill check](boundary.py) | [Weighted reserve audit](data/bound.csv), [last funded schedules](data/damage.csv), [retirement replay](data/retirement.csv) |
+| [One direct transfer](transfer.py) | [Minimum transfer](data/transfer.csv), [nine-round recovery](data/rescue.csv) |
 | [Tests](test_renewal.py) and [figure source](figure.py) | Exact arithmetic in the ledgers. Display only uses decimal plotting coordinates. |
 
 A pair witness reads `x/y:a/b` for the initial reserves and efforts on

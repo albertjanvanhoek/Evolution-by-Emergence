@@ -7,6 +7,7 @@ from expansion import FEES, RULES, history, summaries, sustainable
 from optimizer import living_graph, shortest_cycle, solve
 from renewal import Design, MODES, MAX_BATCH, bound, cycle, minimal
 from run import designs
+from transfer import START, funded_horizon, one_transfer, rescue
 from service import COSTS, protected_rows, with_service
 
 
@@ -214,6 +215,32 @@ class CriticalBill(unittest.TestCase):
             self.assertTrue(possible)
             self.assertEqual(len(shortest_cycle(possible)), k)
             self.assertFalse(with_service(living_graph(d), r["bill"], k-2))
+
+
+class Transfer(unittest.TestCase):
+    def test_second_enumeration(self):
+        for row in damage():
+            start = row["x"], row["y"], int(row["savings"]*8)
+            self.assertEqual(funded_horizon(start)[0], row["max_paid_rounds"])
+        self.assertEqual(funded_horizon(START)[1], {(0, 16): 7})
+
+    def test_transfer_threshold(self):
+        self.assertEqual(one_transfer(0), (False, 15))
+        self.assertEqual(one_transfer(1), (False, 44))
+        self.assertEqual(one_transfer(2), (True, None))
+        self.assertEqual(one_transfer(3), (True, None))
+
+    def test_replay_rescue_in_original_ledger(self):
+        x, y, balance = START
+        moved = 0
+        for row in rescue():
+            r = row["from_b_to_a"]
+            moved += r
+            (x, y), w = minimal(8).step((x+r, y-r), (row["a"], row["b"]))
+            balance += w-F(7, 8)
+            self.assertGreaterEqual(balance, 0)
+            self.assertEqual((x, y, balance), (row["x"], row["y"], row["balance"]))
+        self.assertEqual((x, y, balance, moved), (9, 2, F(1, 8), 2))
 
 
 if __name__ == "__main__":

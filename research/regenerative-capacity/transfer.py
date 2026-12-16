@@ -85,14 +85,14 @@ def one_transfer(limit):
 
 def rescue():
     state = START
-    for step, a in enumerate([7, 0, 0, 0, 0], 1):
-        transfer = 3 if step == 2 else 0
+    for step, a in enumerate([6, 4]+[0]*7, 1):
+        transfer = 2 if step == 2 else 0
         x, y, cash = state
         revised = x+transfer, y-transfer, cash
         state = next(s for s, move in transitions(revised) if move == (a, 1))
         yield dict(round_after_loss=step, from_b_to_a=transfer, a=a, b=1,
                    x=state[0], y=state[1], balance=F(state[2], 8))
-    assert state == (9, 5, 5)
+    assert state == (9, 2, 1)
     assert all(value >= need for value, need in zip(state, RETURN))
 
 

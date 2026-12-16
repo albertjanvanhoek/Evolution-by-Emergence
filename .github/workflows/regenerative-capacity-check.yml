@@ -36,6 +36,7 @@ jobs:
           python -B run.py "$out"
           python -B service.py "$out"
           python -B boundary.py "$out"
+          python -B transfer.py "$out"
           python -B figure.py "$out" > "$RUNNER_TEMP/regeneration.svg"
           diff -ru data "$out"
           diff -u regeneration.svg "$RUNNER_TEMP/regeneration.svg"
