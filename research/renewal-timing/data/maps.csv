@@ -1,0 +1,4 @@
+n,own_input,maps,minimal,with_cycles,cycles,with_substitution,with_mixed,with_mixed_active,max_coverage,max_twice_surviving,max_twice_all
+2,1,16,4,1,1,0,1,0,2,1,1
+3,1,5832,536,94,96,89,94,0,3,3,3
+4,0,104976,18317,8588,9841,8395,8588,2850,4,5,7

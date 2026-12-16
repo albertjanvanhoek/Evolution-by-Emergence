@@ -1,0 +1,6 @@
+n,alternative,cycle_routes,used,permanent_fatal,fatal_phases,phases,active_phases,mixed,mixed_active,pulse_everywhere,pulse_nowhere
+2,0,2,2,2,2,4,2,2,0,0,0
+3,0,159,159,159,171,348,183,153,0,0,6
+3,1,273,228,216,216,594,228,216,0,0,57
+4,0,20704,20704,20704,22528,45488,25000,19360,720,468,876
+4,1,40404,34908,21648,22032,87408,40956,20880,3168,408,19116
