@@ -1,0 +1,41 @@
+name: Regenerative capacity
+
+on:
+  pull_request:
+    paths:
+      - "research/regenerative-capacity/**"
+      - ".github/workflows/regenerative-capacity-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/regenerative-capacity/**"
+      - ".github/workflows/regenerative-capacity-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/regenerative-capacity
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check viability, cycle bounds, shocks and the retirement counterfactual
+        run: python -B -m unittest -v
+      - name: Recompute all ledgers and the figure
+        run: |
+          out="$RUNNER_TEMP/regenerative-capacity"
+          python -B run.py "$out"
+          python -B service.py "$out"
+          python -B boundary.py "$out"
+          python -B figure.py "$out" > "$RUNNER_TEMP/regeneration.svg"
+          diff -ru data "$out"
+          diff -u regeneration.svg "$RUNNER_TEMP/regeneration.svg"
