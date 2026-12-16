@@ -33,4 +33,4 @@ jobs:
           lake build
           lake env lean Audit.lean | tee audit.txt
           if grep -q sorryAx audit.txt; then echo "a result depends on sorryAx"; exit 1; fi
-          test "$(grep -c "axioms" audit.txt)" -eq 19
+          test "$(grep -c "axioms" audit.txt)" -eq 26
