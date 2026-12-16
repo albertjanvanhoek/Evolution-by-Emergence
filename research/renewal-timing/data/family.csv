@@ -1,0 +1,9 @@
+roles,variant,input_for_A,additions
+6,short,BF,1
+6,long,BCDF,2
+8,short,BH,1
+8,long,BCDEFH,4
+10,short,BJ,1
+10,long,BCDEFGHJ,6
+12,short,BL,1
+12,long,BCDEFGHIJL,8
