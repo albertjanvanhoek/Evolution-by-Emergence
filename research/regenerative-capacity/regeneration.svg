@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="832" viewBox="0 0 1120 832" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">When expansion uses up the margin for recovery</title>
+<desc id="description">Maximum surplus rises with storage but the bill for keeping the extra cells grows faster. The minimum viable cycle rises from two to eight rounds. At level eight a loss from A leaves at most fifteen funded rounds. One transfer of two units or retiring the last layer restores viability.</desc>
+<rect x="0.00" y="0.00" width="1120.00" height="832.00" fill="#fbfcfa"/>
+<text x="38" y="48" text-anchor="start" font-weight="700" font-size="32" fill="#132c41">When expansion uses up the margin for recovery</text>
+<text x="38" y="82" text-anchor="start" font-weight="400" font-size="19" fill="#486071">Two partners buy storage whenever they can. Each extra cell costs 1/24 of a unit per round.</text>
+<text x="38" y="133" text-anchor="start" font-weight="700" font-size="20" fill="#132c41">Maximum output per round</text>
+<rect x="465.00" y="118.00" width="17.00" height="17.00" fill="#4269a5"/>
+<text x="491" y="132" text-anchor="start" font-weight="400" font-size="17" fill="#132c41">Storage upkeep</text>
+<rect x="695.00" y="118.00" width="17.00" height="17.00" fill="#158471"/>
+<text x="721" y="132" text-anchor="start" font-weight="400" font-size="17" fill="#132c41">Available after upkeep</text>
+<rect x="196.00" y="425.00" width="869.00" height="1.00" fill="#c5d2d8"/>
+<text x="177" y="430" text-anchor="end" font-weight="400" font-size="16" fill="#486071">0</text>
+<rect x="196.00" y="361.00" width="869.00" height="1.00" fill="#c5d2d8"/>
+<text x="177" y="366" text-anchor="end" font-weight="400" font-size="16" fill="#486071">0.25</text>
+<rect x="196.00" y="297.00" width="869.00" height="1.00" fill="#c5d2d8"/>
+<text x="177" y="302" text-anchor="end" font-weight="400" font-size="16" fill="#486071">0.5</text>
+<rect x="196.00" y="233.00" width="869.00" height="1.00" fill="#c5d2d8"/>
+<text x="177" y="238" text-anchor="end" font-weight="400" font-size="16" fill="#486071">0.75</text>
+<rect x="196.00" y="169.00" width="869.00" height="1.00" fill="#c5d2d8"/>
+<text x="177" y="174" text-anchor="end" font-weight="400" font-size="16" fill="#486071">1</text>
+<text x="37" y="460" text-anchor="start" font-weight="400" font-size="17" fill="#486071">Storage level</text>
+<text x="37" y="491" text-anchor="start" font-weight="400" font-size="17" fill="#486071">Round reached</text>
+<text x="37" y="528" text-anchor="start" font-weight="700" font-size="17" fill="#132c41">Shortest cycle</text>
+<rect x="217.00" y="393.00" width="72.00" height="32.00" fill="#4269a5"/>
+<rect x="217.00" y="297.00" width="72.00" height="96.00" fill="#158471"/>
+<text x="253" y="287" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">1/2</text>
+<text x="253" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">2</text>
+<text x="253" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">0</text>
+<text x="253" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">2</text>
+<rect x="342.00" y="361.00" width="72.00" height="64.00" fill="#4269a5"/>
+<rect x="342.00" y="254.33" width="72.00" height="106.67" fill="#158471"/>
+<text x="378" y="244" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">2/3</text>
+<text x="378" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">3</text>
+<text x="378" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">12</text>
+<text x="378" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">2</text>
+<rect x="467.00" y="329.00" width="72.00" height="96.00" fill="#4269a5"/>
+<rect x="467.00" y="233.00" width="72.00" height="96.00" fill="#158471"/>
+<text x="503" y="223" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">3/4</text>
+<text x="503" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">4</text>
+<text x="503" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">21</text>
+<text x="503" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">2</text>
+<rect x="592.00" y="297.00" width="72.00" height="128.00" fill="#4269a5"/>
+<rect x="592.00" y="220.20" width="72.00" height="76.80" fill="#158471"/>
+<text x="628" y="210" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">4/5</text>
+<text x="628" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">5</text>
+<text x="628" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">33</text>
+<text x="628" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">2</text>
+<rect x="717.00" y="265.00" width="72.00" height="160.00" fill="#4269a5"/>
+<rect x="717.00" y="211.67" width="72.00" height="53.33" fill="#158471"/>
+<text x="753" y="202" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">5/6</text>
+<text x="753" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">6</text>
+<text x="753" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">48</text>
+<text x="753" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">3</text>
+<rect x="842.00" y="233.00" width="72.00" height="192.00" fill="#4269a5"/>
+<rect x="842.00" y="205.57" width="72.00" height="27.43" fill="#158471"/>
+<text x="878" y="196" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">6/7</text>
+<text x="878" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">7</text>
+<text x="878" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">66</text>
+<text x="878" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">4</text>
+<rect x="967.00" y="201.00" width="72.00" height="224.00" fill="#4269a5"/>
+<rect x="967.00" y="201.00" width="72.00" height="0.00" fill="#158471"/>
+<text x="1003" y="191" text-anchor="middle" font-weight="700" font-size="18" fill="#132c41">7/8</text>
+<text x="1003" y="460" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">8</text>
+<text x="1003" y="491" text-anchor="middle" font-weight="400" font-size="18" fill="#486071">94</text>
+<text x="1003" y="528" text-anchor="middle" font-weight="700" font-size="20" fill="#132c41">8</text>
+<text x="37" y="560" text-anchor="start" font-weight="400" font-size="16" fill="#486071">Each cycle length is the fewest rounds a repeating routine needs to cover that level’s bill.</text>
+<rect x="37.00" y="582.00" width="1040.00" height="1.00" fill="#c5d2d8"/>
+<text x="37" y="619" text-anchor="start" font-weight="700" font-size="23" fill="#132c41">One unit is lost from A just after the upgrade at round 94</text>
+<text x="38" y="661" text-anchor="start" font-weight="400" font-size="18" fill="#486071">Keep all cells, no direct transfer</text>
+<text x="38" y="689" text-anchor="start" font-weight="700" font-size="22" fill="#aa3b26">At most 15 more funded rounds</text>
+<text x="562" y="661" text-anchor="start" font-weight="400" font-size="18" fill="#486071">One direct transfer of up to 1 unit</text>
+<text x="562" y="689" text-anchor="start" font-weight="700" font-size="22" fill="#aa3b26">At most 44 more funded rounds</text>
+<text x="38" y="736" text-anchor="start" font-weight="400" font-size="18" fill="#486071">Retire three empty cells</text>
+<text x="38" y="764" text-anchor="start" font-weight="700" font-size="22" fill="#158471">A 7-round cycle can repeat indefinitely</text>
+<text x="562" y="736" text-anchor="start" font-weight="400" font-size="18" fill="#486071">One timely transfer of 2 units</text>
+<text x="562" y="764" text-anchor="start" font-weight="700" font-size="22" fill="#158471">All cells can be maintained indefinitely</text>
+<text x="38" y="808" text-anchor="start" font-weight="400" font-size="16" fill="#486071">The same loss in each case. Transfers and retirement are free, with no refund. All results are for this model.</text>
+</svg>
