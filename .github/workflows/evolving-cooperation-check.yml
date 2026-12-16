@@ -1,0 +1,53 @@
+name: Evolving cooperation
+
+on:
+  pull_request:
+    paths:
+      - "research/evolving-cooperation/**"
+      - ".github/workflows/evolving-cooperation-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/evolving-cooperation/**"
+      - ".github/workflows/evolving-cooperation-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/evolving-cooperation
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check weather histories, proposals, reachability and paired transfers
+        run: python -B -m unittest -v
+      - name: Fetch the pinned ledger from the earlier storage study
+        uses: actions/checkout@v4
+        with:
+          ref: 4f38065eecded06b8780303362a49491d64d5370
+          path: study-inputs
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/regenerative-capacity/renewal.py
+      - name: Verify the ledger and regenerate every table and the diagram
+        run: |
+          python -B check_ledger.py "$GITHUB_WORKSPACE/study-inputs/research/regenerative-capacity/renewal.py"
+          out="$RUNNER_TEMP/evolving-cooperation"
+          python -B run.py "$out"
+          python -B follow.py "$out"
+          python -B proposals.py "$out"
+          python -B allocation.py "$out"
+          python -B matched.py "$out"
+          python -B figure.py "$out" > "$RUNNER_TEMP/transfer.svg"
+          diff -ru data "$out"
+          diff -u transfer.svg "$RUNNER_TEMP/transfer.svg"
