@@ -11,7 +11,7 @@ class Case:
     denominator: int = 8  # two faces of this die cause losses. 1 means no loss.
 
     def __post_init__(self):
-        if self.q not in (2, 3, 4) or self.mode not in ("mutual", "linear", "own"):
+        if self.q not in range(2, 8) or self.mode not in ("mutual", "linear", "own"):
             raise ValueError("Unsupported design")
         if self.denominator < 1:
             raise ValueError("Denominator must be positive")
@@ -38,13 +38,17 @@ def amounts(x, y, a, b, u, v, mode):
 
 class World:
     """State 0 is death. Positive states are in row-major order, full is last."""
-    def __init__(self, q, mode="mutual"):
+    def __init__(self, q, mode="mutual", fixed_b=False):
         Case(q, mode)
+        if q > 4 and not fixed_b:
+            raise ValueError("The larger surveys only vary A")
+        self.fixed_b = fixed_b
         self.q, self.mode = q, mode
         u, v = self.u, self.v = q+1, 2*q
-        self.bases = tuple(range(2, u+1)) + (2,)*(v-1)
-        self.rules = list(product(*(range(k) for k in self.bases)))
-        self.ancestor = self.rules.index((1,)*len(self.bases))
+        self.bases = tuple(range(2, u+1)) + (() if fixed_b else (2,)*(v-1))
+        tail = (1,)*(v-1) if fixed_b else ()
+        self.rules = [r+tail for r in product(*(range(k) for k in self.bases))]
+        self.ancestor = self.rules.index((1,)*(q+v-1))
         self.old = self.rules.index((0,)*(q-1)+(q,)+(1,)*(v-1))
         self.coords = [(0, 0)] + list(product(range(1, u+1), range(1, v+1)))
         self.full = len(self.coords)-1
@@ -76,10 +80,10 @@ class World:
             out.append(a*min(y, 2)+b)
         return out
 
-    def calm(self, positions):
-        """Begin full and remove shocks. Period zero denotes extinction."""
+    def calm(self, positions, start=None):
+        """Remove shocks, starting full unless specified. Period zero denotes extinction."""
         visited, actions, exports = {}, [], []
-        s = self.full
+        s = self.full if start is None else start
         while s and s not in visited:
             visited[s] = len(actions)
             x, y = self.coords[s]
