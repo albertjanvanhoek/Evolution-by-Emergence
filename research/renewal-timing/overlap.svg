@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="692" viewBox="0 0 1180 692" role="img" aria-labelledby="title description">
+<title id="title">One extra round lets a hidden backup work</title>
+<desc id="description">All histories start with A and B. When A and C can no longer make B, only the history with both an extra round of B and a second route from B and C persists.</desc>
+<rect width="1180" height="692" fill="#fcfcfa"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="35" y="48" text-anchor="start" font-size="34" font-weight="700" fill="#182f41">One extra round lets a hidden backup work</text>
+<text x="35" y="85" text-anchor="start" font-size="21" font-weight="400" fill="#455d6d">A and C normally make B. In the second network, B and C together can also make B.</text>
+<text x="35" y="136" text-anchor="start" font-size="20" font-weight="700" fill="#182f41">History</text>
+<text x="385" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#182f41">Start</text>
+<text x="552" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#182f41">Round 1</text>
+<text x="733" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#182f41">Round 2</text>
+<text x="899" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#182f41">Round 3</text>
+<text x="1065" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#182f41">Round 4</text>
+<line x1="35" x2="1145" y1="155" y2="155" stroke="#dce5e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="642" x2="642" y1="164" y2="443" stroke="#ad451e" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="35" y="201" text-anchor="start" font-size="21" font-weight="700" fill="#182f41">Both networks</text>
+<text x="35" y="228" text-anchor="start" font-size="19" font-weight="400" fill="#455d6d">No extra time</text>
+<circle cx="346" cy="206" r="16" fill="#235583"/>
+<text x="346" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="385" cy="206" r="16" fill="#007367"/>
+<text x="385" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="424" cy="206" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="513" cy="206" r="16" fill="#235583"/>
+<text x="513" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="552" cy="206" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="591" cy="206" r="16" fill="#764580"/>
+<text x="591" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<circle cx="694" cy="206" r="16" fill="#235583"/>
+<text x="694" y="212" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="733" cy="206" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="772" cy="206" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<text x="899" y="212" text-anchor="middle" font-size="20" font-weight="400" fill="#455d6d">Empty</text>
+<text x="1065" y="212" text-anchor="middle" font-size="20" font-weight="400" fill="#455d6d">Empty</text>
+<line x1="35" x2="610" y1="254" y2="254" stroke="#dce5e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="670" x2="1145" y1="254" y2="254" stroke="#dce5e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="296" text-anchor="start" font-size="21" font-weight="700" fill="#182f41">First network</text>
+<text x="35" y="323" text-anchor="start" font-size="19" font-weight="400" fill="#455d6d">B lasts one extra round</text>
+<circle cx="346" cy="301" r="16" fill="#235583"/>
+<text x="346" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="385" cy="301" r="16" fill="#007367"/>
+<text x="385" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="424" cy="301" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="513" cy="301" r="16" fill="#235583"/>
+<text x="513" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="552" cy="301" r="20" fill="none" stroke="#007367" stroke-width="2"/>
+<circle cx="552" cy="301" r="16" fill="#007367"/>
+<text x="552" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="591" cy="301" r="16" fill="#764580"/>
+<text x="591" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<circle cx="694" cy="301" r="16" fill="#235583"/>
+<text x="694" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="733" cy="301" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="772" cy="301" r="16" fill="#764580"/>
+<text x="772" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<circle cx="860" cy="301" r="16" fill="#235583"/>
+<text x="860" y="307" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="899" cy="301" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="938" cy="301" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<text x="1065" y="307" text-anchor="middle" font-size="20" font-weight="400" fill="#455d6d">Empty</text>
+<line x1="35" x2="610" y1="349" y2="349" stroke="#dce5e7" stroke-width="1" stroke-dasharray="none"/>
+<line x1="670" x2="1145" y1="349" y2="349" stroke="#dce5e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="391" text-anchor="start" font-size="21" font-weight="700" fill="#182f41">Second network</text>
+<text x="35" y="418" text-anchor="start" font-size="19" font-weight="400" fill="#455d6d">B lasts one extra round</text>
+<circle cx="346" cy="396" r="16" fill="#235583"/>
+<text x="346" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="385" cy="396" r="16" fill="#007367"/>
+<text x="385" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="424" cy="396" r="14" fill="none" stroke="#bdcbce" stroke-width="1.5"/>
+<circle cx="513" cy="396" r="16" fill="#235583"/>
+<text x="513" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="552" cy="396" r="20" fill="none" stroke="#007367" stroke-width="2"/>
+<circle cx="552" cy="396" r="16" fill="#007367"/>
+<text x="552" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="591" cy="396" r="16" fill="#764580"/>
+<text x="591" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<circle cx="694" cy="396" r="16" fill="#235583"/>
+<text x="694" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="733" cy="396" r="16" fill="#007367"/>
+<text x="733" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="772" cy="396" r="16" fill="#764580"/>
+<text x="772" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<circle cx="860" cy="396" r="16" fill="#235583"/>
+<text x="860" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="899" cy="396" r="16" fill="#007367"/>
+<text x="899" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="938" cy="396" r="16" fill="#764580"/>
+<text x="938" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<circle cx="1026" cy="396" r="16" fill="#235583"/>
+<text x="1026" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">A</text>
+<circle cx="1065" cy="396" r="16" fill="#007367"/>
+<text x="1065" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">B</text>
+<circle cx="1104" cy="396" r="16" fill="#764580"/>
+<text x="1104" y="402" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">C</text>
+<text x="642" y="469" text-anchor="middle" font-size="19" font-weight="700" fill="#ad451e">After round 1, withdraw all extra time and permanently block the route from A and C to B.</text>
+<rect x="30" y="500" width="1120" height="160" rx="8" fill="#ecf2f3"/>
+<text x="51" y="536" text-anchor="start" font-size="22" font-weight="700" fill="#182f41">How many of the 16 combinations of permanent losses can the network survive?</text>
+<text x="51" y="577" text-anchor="start" font-size="19" font-weight="400" fill="#455d6d">Either network, taking turns</text>
+<rect x="51" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="64" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="77" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="90" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="103" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="116" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="129" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="142" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="155" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="168" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="181" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="194" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="207" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="220" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="233" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="246" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<text x="276" y="623" text-anchor="start" font-size="29" font-weight="700" fill="#00685f">1</text>
+<text x="466" y="577" text-anchor="start" font-size="19" font-weight="400" fill="#455d6d">First, all present</text>
+<rect x="466" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="479" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="492" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="505" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="518" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="531" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="544" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="557" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="570" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="583" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="596" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="609" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="622" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="635" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="648" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="661" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<text x="691" y="623" text-anchor="start" font-size="29" font-weight="700" fill="#00685f">3</text>
+<text x="797" y="577" text-anchor="start" font-size="19" font-weight="400" fill="#455d6d">Second, all present</text>
+<rect x="797" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="810" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="823" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="836" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="849" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="862" y="596" width="10" height="31" rx="2" fill="#007367"/>
+<rect x="875" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="888" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="901" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="914" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="927" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="940" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="953" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="966" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="979" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<rect x="992" y="596" width="10" height="31" rx="2" fill="#cddadc"/>
+<text x="1022" y="623" text-anchor="start" font-size="29" font-weight="700" fill="#00685f">6</text>
+<text x="35" y="683" text-anchor="start" font-size="16" font-weight="400" fill="#455d6d">Each count includes the case with no loss. The four routes tested are the same in both networks.</text>
+</g></svg>
