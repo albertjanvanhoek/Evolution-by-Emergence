@@ -76,3 +76,20 @@ states with alternative scheduling after each loss. Use the resulting
 longest funded horizon to distinguish eventual failure from immediate
 failure. Replay retirement without credit. If a funded cycle remains
 after any of the specified losses, the argument needs correction.
+
+## Additional control after observing the terminal reserves
+
+An independent forward calculation of the longest path left A at zero
+and B at 16 after round 15. This exposed the importance of the ban on
+direct transfers. Test one costless integer transfer, in either direction
+at any pre-payment boundary, with limits 0, 1, 2 and 3. The infrastructure,
+the recurring bill, the starting damage and the two store capacities
+stay fixed. An empty store may receive assistance before its replacement
+comes due. No work is imported or credited for the transfer.
+
+A three-unit rescue was worked out by hand before this check. Try all
+smaller interventions as well. A transfer of one can raise P by at most
+$1+d$, less than the initial loss of $2+d$. Two units clear that
+necessary bound on paper. This is a test of whether timing prevents
+the apparent rescue. The standing reserve inequality continues to apply
+between transfers. It cannot be applied across a change in routing.
