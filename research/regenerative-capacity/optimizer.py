@@ -31,7 +31,7 @@ def living_graph(design, permitted=None):
         outgoing = []
         for act in design.actions(state):
             target, work = design.step(state, act)
-            if min(target) > 0:
+            if min(target) > 0 and (permitted is None or target in permitted):
                 outgoing.append((target, act, work))
         edges[state] = outgoing
     return prune(edges)

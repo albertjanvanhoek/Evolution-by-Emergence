@@ -52,3 +52,12 @@ restricted graph. Compare with the worst phase of the original witness.
 The shock is allowed once at an unknown phase, before a decision. A
 recovery may change policy and need only preserve the pair. A recurrent
 shock or a requirement to restore the previous output would be stronger.
+
+## Run record
+
+The first follow-up run at `6760a97` completed the service calculation,
+then stopped with a missing target on the first protection case. The
+restriction filtered source states only. The correction removes edges
+whose targets are outside the allowed set before pruning. This leaves
+both the unrestricted and service graphs unchanged. No parameters or
+hypotheses changed.
