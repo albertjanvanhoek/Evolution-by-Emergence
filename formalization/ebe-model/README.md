@@ -41,7 +41,15 @@ Three computed examples show that every premise can hold:
 - **Emergence, then less needed** (`fan_*`). Node `z` is emergent from `x` and `y`: each sends 3, together 6, against a threshold of 5. Used together, the connection from `x` grows to 5. Then `x` alone activates `z`. The outside input needed to activate `z` from `x` falls from 2 to 0, and a route that did not exist opens.
 - **What is not used fades** (`fading_gone`). A connection of strength 3 that is never used is gone after three steps.
 
-`Audit.lean` prints the axioms of all 26 results; none depends on `sorryAx`.
+## Three-node rotation and the limit on continued change (D93)
+
+[Illustrated example, proof guide and checks](../../research/three-node-vortex/README.md). Two short pulses from a blank start can select one of two nine-step cycles. Every link vanishes at some phase and is recreated. In a second setting the activity repeats while the links strengthen, until the active nodes can do something different.
+
+- [ThreeNodeVortex.lean](EbEModel/ThreeNodeVortex.lean) checks both directions, deletion at every phase, the counterfactual singleton test and two interventions.
+- [ReturnMap.lean](EbEModel/ReturnMap.lean) derives all four regimes for the stated pulse history and proves that the first visible disagreement can be delayed arbitrarily.
+- [FiniteActivity.lean](EbEModel/FiniteActivity.lean) proves eventual periodicity of activity under the finite blank-start assumptions once input stops. It classifies the true weights even when some grow without bound.
+
+The 26 results above and 37 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 
