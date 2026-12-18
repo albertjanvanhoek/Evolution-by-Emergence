@@ -49,7 +49,9 @@ Three computed examples show that every premise can hold:
 - [ReturnMap.lean](EbEModel/ReturnMap.lean) derives all four regimes for the stated pulse history and proves that the first visible disagreement can be delayed arbitrarily.
 - [FiniteActivity.lean](EbEModel/FiniteActivity.lean) proves eventual periodicity of activity under the finite blank-start assumptions once input stops. It classifies the true weights even when some grow without bound.
 
-The 26 results above and 37 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
+- [SplitTrigger.lean](EbEModel/SplitTrigger.lean) (D94) shows that a link above the cap joins two nodes that stay active from then on, so a splitting rule acts only on locked pairs. See [the exploration](../../research/link-splitting/README.md).
+
+The 26 results above and 39 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 
