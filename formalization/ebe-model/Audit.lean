@@ -1,6 +1,7 @@
 import EbEModel
 import EbEModel.ReturnMap
 import EbEModel.FiniteActivity
+import EbEModel.SplitTrigger
 
 /-! Axiom audit: CI fails if any result below depends on `sorryAx`. -/
 
@@ -75,3 +76,5 @@ open EbEModel
 #print axioms FiniteActivity.split_weights
 #print axioms FiniteActivity.growing_witness
 #print axioms FiniteActivity.pair_loss
+#print axioms EbEModel.FiniteActivity.above_cap_persists
+#print axioms EbEModel.FiniteActivity.split_only_locked

@@ -35,6 +35,6 @@ jobs:
           lake build
           lake env lean Audit.lean | tee audit.txt
           if grep -q sorryAx audit.txt; then echo "a result depends on sorryAx"; exit 1; fi
-          test "$(grep -c "axioms" audit.txt)" -eq 63
+          test "$(grep -c "axioms" audit.txt)" -eq 65
       - name: Replay both turns, removals and parameter checks
         run: python3 ../../research/three-node-vortex/ebe_vortex.py
