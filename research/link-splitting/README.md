@@ -99,6 +99,17 @@ So neither test produced new kinds of parts. Heritable rules ran away, and local
 
 One reading for EbE: selection on what activates a part next is not selection on what keeps the whole going, and here it pulls the parts towards a habit that does not help the whole. This reading is the assistant's and rests on 14 seeds at one parameter point.
 
+## Relation to existing results
+
+This exploration should have started from these modules (agreement 7, D42). They were found afterwards.
+
+- [FiniteGenerativeSaturation](../../formalization/cumulative-accessibility/CumulativeAccessibility/FiniteGenerativeSaturation.lean) proves that a retained process inside a fixed finite set of distinguishable states can expand its repertoire only finitely often (`no_infinite_strict_expansion_in_finite_universe`). The fourth-step finding that new one-link kinds almost stop is a concrete instance: with node labels fixed, the set of one-link kinds that can occur at a given degree is finite. The D93 eventual-periodicity result is a related finite-state statement for one network rule.
+- [DynamicVortex](../../formalization/cumulative-accessibility/CumulativeAccessibility/DynamicVortex.lean) records that repeated retained novelty needs an unbounded envelope of distinguishable states. None of the rules tried here widens what a node or a link can be, so none supplies such an envelope.
+- [EmergentCapacity](../../formalization/cumulative-accessibility/CumulativeAccessibility/EmergentCapacity.lean), [GenerativeClosure](../../formalization/cumulative-accessibility/CumulativeAccessibility/GenerativeClosure.lean) and [ConstructiveRecursiveEmergence](../../formalization/cumulative-accessibility/CumulativeAccessibility/ConstructiveRecursiveEmergence.lean) already formalise a new capacity, retained organisation becoming parent material, and a capacity that helps generate further capacities.
+- [CommonsTakers](../../formalization/cumulative-accessibility/CumulativeAccessibility/CommonsTakers.lean) and [CommonsVortex](../../formalization/cumulative-accessibility/CumulativeAccessibility/CommonsVortex.lean) treat parts whose own gain and the whole's balance diverge. The fourth-step finding, that selection on what activates a part does not help the network last, is an observation of that kind in simulation. No mapping between the two has been made.
+
+What this exploration adds is not the abstraction but concrete negative evidence in one network rule: splitting, competition, heritable rules, space and heritable use of links did not produce an unbounded envelope.
+
 ## Formal
 
 [SplitTrigger.lean](../../formalization/ebe-model/EbEModel/SplitTrigger.lean) proves, under the bounds of `FiniteActivity`, that a link above the cap joins two nodes that are active then and at every later step, whatever the later input (`above_cap_persists`, `split_only_locked`). So the first split responds only to saturation and cannot interrupt a rotation. The splitting rule itself grows the node set and is not formalised. The lemma was written without a local Lean toolchain; CI checks it.
