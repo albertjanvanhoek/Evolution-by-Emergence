@@ -34,7 +34,25 @@ All runs use gain 9, fade 1, threshold 5 and the AB, -, -, AC start of #191, whi
 | Plus at most 60 active (snap) | Bounded endless turnover, one or two threshold types survive, no new forms after the first 1,000 steps |
 | Bridge, inhibition and at most 60 active | Bounded (60 active, about 300 to 440 alive), about 6,000 new whole forms per 1,000 steps through 4,000 steps. Local kinds saturate: one-link neighbourhoods stop after the first 1,000 steps, two-link neighbourhoods fall from about 860 to about 20 per 1,000 steps. |
 
-**Reading, with its limits.** Splitting turns surplus strength into new nodes, but in every setting tried here it gives copying, freezing or dying, not lasting novelty. Only the combination of connected pieces, inhibition and shared scarcity keeps changing, and what keeps changing is the combination of a fixed set of local kinds, not new kinds. Part of the whole-form novelty may be noise from mutation and random tie-breaking; it has not been compared with a run without selection. All results are for one parameter point and split rules chosen in this exploration. The form comparison uses colour refinement, which can merge different forms.
+**Reading, with its limits.** Splitting turns surplus strength into new nodes, but in every setting tried here it gives copying, freezing or dying, not lasting novelty. Only the combination of connected pieces, inhibition and shared scarcity keeps changing, and what keeps changing is the combination of a fixed set of local kinds, not new kinds. The null-model test below shows that this novelty is no greater than noise produces. All results are for one parameter point and split rules chosen in this exploration. The form comparison uses colour refinement, which can merge different forms.
+
+## Tested against null models (D94, second step)
+
+[null_and_exact.py](null_and_exact.py) repeats the bounded regime (bridge, inhibition, at most 60 active) for 3,000 steps and three seeds per condition. Forms and local kinds are now counted exactly up to isomorphism.
+
+| Condition | New whole forms per 500 steps, last block | Local kinds within one link, total | Within two links, total |
+|---|---|---|---|
+| Real: slots go to the highest drive | 649 to 694 | 43 to 45 | 353 to 372 |
+| Random: slots go to eligible nodes at random | 869 to 879 | 48 to 51 | 494 to 526 |
+| Noise: slots go to any live node, ignoring the network | 565 to 596 | 58 | 862 to 875 |
+| Frozen: no randomness from step 500 | extinct in all three runs (steps 538, 731 and 1,102) | | |
+
+- **The exact counts equal the colour-refinement counts** in every run, so the earlier counts did not merge different forms at this sampling (forms every 5 steps, kinds every 25).
+- **The stream of new forms is not a product of selection.** Without ranking by drive there are more new forms, and with activity that ignores the network there are about as many. The earlier reading, that only the combination keeps changing, does not survive this test.
+- **Without randomness the network dies.** From step 500, stopping mutation alone ended 2 of the 4 runs that reached step 500 (by step 3,000); making ties deterministic alone ended none of those 4; stopping both ended all 4. Persistence here depends on a steady supply of variation.
+- One-link kinds stop appearing in every condition after the first 1,000 steps, so the vocabulary of local kinds is fixed in all of them.
+
+So, in this model, splitting with competition gives bounded, varied turnover that lasts only while it is fed variation, and its novelty is no greater than noise produces. These are simulations at one parameter point with split rules chosen in this exploration.
 
 ## Formal
 
@@ -45,11 +63,11 @@ All runs use gain 9, fade 1, threshold 5 and the AB, -, -, AC start of #191, whi
 ```sh
 python3 research/link-splitting/link_splitting_explore.py   # regimes and turnover, about 20 s
 python3 research/link-splitting/competition_explore.py      # competition rules, about 30 s
+python3 research/link-splitting/null_and_exact.py real 1      # one condition and seed; also random, noise, frozen
 ```
 
 ## Open
 
-- Compare the bounded regime with a run that has the same mutation and turnover but no selection.
 - Give fragments a place (neighbours, space) so competition is local.
 - Find a deterministic witness for the turnover regime and formalise it.
 - Ask what a new local kind would need: a new verb, in the words of D93's conversation.
