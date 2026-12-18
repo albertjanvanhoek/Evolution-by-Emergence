@@ -74,4 +74,6 @@ Unchanged in its results and its table. No Lean module was added in this release
 
 ## Since this release
 
+- **When a reply changes what can be learned (D96).** [Research note and finite checks](research/reciprocal-learning/README.md) with a core Lean module. Under a specified route rule, shortcuts change arrival times. A coincidence can then leave a local association that supports another write after the networks disconnect. The 96 core results are unchanged.
+
 - **The ethics is derived, not added (D55).** Working agreement 6, `CORE.md`, the creed, the live research notes and four Lean comments said that values are stated separately, citing D7, while D7 was still open. The author's view is now recorded: the conduct the theory describes is derived from the conditions of continued existence of a learning process. Two limits stay: the derivation is about persistence without end, so lasting for a while proves nothing; and what is owed to parts the network does not depend on is open (D7). No Lean result changed. The archive is kept as written. Section 7 above describes v23.3 as released.

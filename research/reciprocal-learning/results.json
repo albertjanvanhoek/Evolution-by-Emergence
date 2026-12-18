@@ -1,0 +1,112 @@
+{
+  "convention": {
+    "always_opposite": {
+      "distinct_pairs": 2,
+      "matches_of_four": 0
+    },
+    "initial": {
+      "distinct_pairs": 4,
+      "matches_of_four": 2
+    },
+    "only_A_repairs": {
+      "distinct_pairs": 2,
+      "matches_of_four": 4
+    }
+  },
+  "fork": {
+    "arms": {
+      "freeze_A": {
+        "after_retiring_5": false,
+        "arrivals_5": [
+          3,
+          5
+        ],
+        "arrivals_6": [
+          1
+        ],
+        "stored_5_6": false
+      },
+      "full": {
+        "after_retiring_5": true,
+        "arrivals_5": [
+          1,
+          3,
+          5
+        ],
+        "arrivals_6": [
+          1
+        ],
+        "stored_5_6": true
+      },
+      "only_new_route_returned": {
+        "after_retiring_5": true,
+        "arrivals_5": [
+          1,
+          3,
+          5
+        ],
+        "arrivals_6": [
+          1
+        ],
+        "stored_5_6": true
+      },
+      "original": {
+        "after_retiring_5": false,
+        "arrivals_5": [
+          5
+        ],
+        "arrivals_6": [
+          1
+        ],
+        "stored_5_6": false
+      },
+      "reply_from_old_B": {
+        "after_retiring_5": false,
+        "arrivals_5": [
+          3,
+          5
+        ],
+        "arrivals_6": [
+          1
+        ],
+        "stored_5_6": false
+      }
+    },
+    "message_masks": {
+      "blocked": 96,
+      "passed": 32
+    }
+  },
+  "ordered_graphs": {
+    "by_window": {
+      "0": {
+        "already_coincident": 7207,
+        "graph_pair_tests": 24576,
+        "graphs_missing_in_both_controls": 15,
+        "graphs_with_new_pairs": 1184,
+        "missing_in_both_controls": 18,
+        "new_after_one_round": 2256,
+        "reachable_endpoint_pairs": 9463
+      },
+      "2": {
+        "already_coincident": 9445,
+        "graph_pair_tests": 24576,
+        "graphs_missing_in_both_controls": 0,
+        "graphs_with_new_pairs": 15,
+        "missing_in_both_controls": 0,
+        "new_after_one_round": 18,
+        "reachable_endpoint_pairs": 9463
+      },
+      "4": {
+        "already_coincident": 9463,
+        "graph_pair_tests": 24576,
+        "graphs_missing_in_both_controls": 0,
+        "graphs_with_new_pairs": 0,
+        "missing_in_both_controls": 0,
+        "new_after_one_round": 0,
+        "reachable_endpoint_pairs": 9463
+      }
+    },
+    "graphs": 4096
+  }
+}
