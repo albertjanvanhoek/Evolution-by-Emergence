@@ -50,7 +50,7 @@ All runs use gain 9, fade 1, threshold 5 and the AB, -, -, AC start of #191, whi
 - **The exact counts equal the colour-refinement counts** in every run, so the earlier counts did not merge different forms at this sampling (forms every 5 steps, kinds every 25).
 - **The stream of new forms is not a product of selection.** Without ranking by drive there are more new forms, and with activity that ignores the network there are about as many. The earlier reading, that only the combination keeps changing, does not survive this test.
 - **Without randomness the network dies.** From step 500, stopping mutation alone ended 2 of the 4 runs that reached step 500 (by step 3,000); making ties deterministic alone ended none of those 4; stopping both ended all 4. Persistence here depends on a steady supply of variation.
-- One-link kinds stop appearing in every condition after the first 1,000 steps, so the vocabulary of local kinds is fixed in all of them.
+- After the first 1,000 steps, new one-link kinds almost stop in every condition (0 to 2 per 500 steps), so the vocabulary of local kinds is nearly fixed in all of them.
 
 So, in this model, splitting with competition gives bounded, varied turnover that lasts only while it is fed variation, and its novelty is no greater than noise produces. These are simulations at one parameter point with split rules chosen in this exploration.
 
