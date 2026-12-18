@@ -80,6 +80,25 @@ Local competition kills activity that comes from the network; the smaller the bl
 
 So neither test produced new kinds of parts. Heritable rules ran away, and local competition starved the network. These results hold for one parameter point, the rule and placement choices made here, and four seeds.
 
+## Fixed laws, heritable use of links (D94, fourth step)
+
+[use_rules.py](use_rules.py). Gain, fade, threshold and split cost are now fixed laws. Only how an active node spreads its strength over its links is inherited: it sends `S * w^a / sum(w^a)` along a link of strength `w`, where `S` is its total strength. Its total output stays as in #188; `a = 1` is exactly #188, larger `a` favours the strongest links, smaller `a` spreads evenly. Same warm-up and conditions as before, plus **fixed**: `a` stays 1. Fourteen seeds survived the warm-up (of 19 tried); noise was run for four.
+
+| Condition | Survived 2,500 steps | Final mean `a` in runs that lasted 1,000 steps or more |
+|---|---|---|
+| Fixed (`a` = 1) | 7 of 14 | 1 in all 11 |
+| Real (slots go to the highest drive) | 3 of 14 | below 0.6 in 9 of 10 (0.004 to 0.52); 1.03 in one |
+| Random (slots at random) | 4 of 14 | below 0.6 in 1 of 7; 0.82 to 1.63 in the others |
+| Noise | 4 of 4 | 0.60 to 1.28 |
+
+- **The laws hold.** No run exploded. Fixing forgetting removed the runaway of the previous step.
+- **Selection has a direction here.** Ranking by drive pushes nodes to spread their strength evenly (`a` below 0.6 in 9 of 10 long runs, against 1 of 7 with random slots; Fisher exact p = 0.004). This is the first test in this exploration where selection does something the null conditions do not.
+- **The direction does not help the whole.** Survival is 3 of 14 with it against 7 of 14 without (p = 0.24, so not a clear difference either way). What makes a node likelier to be switched on next step does not make the network last longer.
+- **No new kinds.** New one-link kinds almost stop after the first 500 steps, as before.
+- **The bounded regime is fragile on its own.** With `a` fixed at 1 it died out in 7 of 14 seeds within 2,500 steps. The earlier null-model runs, which all survived, were three seeds.
+
+One reading for EbE: selection on what activates a part next is not selection on what keeps the whole going, and here it pulls the parts towards a habit that does not help the whole. This reading is the assistant's and rests on 14 seeds at one parameter point.
+
 ## Formal
 
 [SplitTrigger.lean](../../formalization/ebe-model/EbEModel/SplitTrigger.lean) proves, under the bounds of `FiniteActivity`, that a link above the cap joins two nodes that are active then and at every later step, whatever the later input (`above_cap_persists`, `split_only_locked`). So the first split responds only to saturation and cannot interrupt a rotation. The splitting rule itself grows the node set and is not formalised. The lemma was written without a local Lean toolchain; CI checks it.
@@ -91,6 +110,7 @@ python3 research/link-splitting/link_splitting_explore.py   # regimes and turnov
 python3 research/link-splitting/competition_explore.py      # competition rules, about 30 s
 python3 research/link-splitting/null_and_exact.py real 1      # one condition and seed; also random, noise, frozen
 python3 research/link-splitting/rules_and_space.py warm rules real 1   # or: warm space real 1 (block size set in the file)
+python3 research/link-splitting/use_rules.py real 6           # fixed, real, random or noise; any seed
 ```
 
 ## Open
