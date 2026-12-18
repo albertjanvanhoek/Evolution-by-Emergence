@@ -62,11 +62,11 @@ So, in this model, splitting with competition gives bounded, varied turnover tha
 
 | Condition | Steps until explosion | Mean of active nodes at the end |
 |---|---|---|
-| Real | 67 to 244 | threshold about 1.0, fade 0.02 to 1.65, cost 0.03 to 1.3, gain 9.9 to 17.5 |
+| Real | 67 to 244 | threshold about 1.0, fade 0.02 to 1.65, cost 0.03 to 1.3, gain 10.0 to 17.5 |
 | Random | 130 to 351 | threshold 1.0 to 1.95, fade 0.02 to 0.67, cost 0.08 to 2.8, gain about 9.4 to 10.4 |
 | Noise | 1,261 to 1,369 | threshold about 1.1, fade 0.0, cost about 3, gain about 9 |
 
-Thresholds fall to the minimum and fade falls towards zero in every condition. Nodes whose links do not fade are never removed, so they accumulate even without selection. Ranking by drive makes the runaway faster and pushes cost down. New one-link kinds stop within the first 500 steps where a run lasts that long. In this model, when the rules themselves can change, forgetting is lost and the bounded regime destroys itself.
+Thresholds fall to the minimum and fade falls towards zero in every condition. Nodes whose links do not fade are never removed, so they accumulate even without selection. Ranking by drive makes the runaway faster and pushes cost down. In the runs that last past 500 steps, new one-link kinds almost stop after the first 500 (0 or 1 per 500 steps). In this model, when the rules themselves can change, forgetting is lost and the bounded regime destroys itself.
 
 **Space.** Nodes sit on a ring of 400 sites, children within 3 sites of a parent, and at most a fixed number of nodes may be active per block of the ring (60 in all). At the start, nodes are laid out along the ring in breadth-first order over their links.
 
