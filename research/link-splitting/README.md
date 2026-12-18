@@ -54,6 +54,32 @@ All runs use gain 9, fade 1, threshold 5 and the AB, -, -, AC start of #191, whi
 
 So, in this model, splitting with competition gives bounded, varied turnover that lasts only while it is fed variation, and its novelty is no greater than noise produces. These are simulations at one parameter point with split rules chosen in this exploration.
 
+## Heritable rules and space (D94, third step)
+
+[rules_and_space.py](rules_and_space.py). Every run first repeats the first 500 steps of the bounded regime with the same seed, so all conditions of a seed start from the same population. Seeds 1, 2, 3 and 5 (seed 4 dies before step 500). A run is stopped as exploded above 20,000 links or 3,000 live nodes.
+
+**Heritable rules.** Each node carries its own gain, fade and split cost, inherited with small changes. After the warm-up every run exploded:
+
+| Condition | Steps until explosion | Mean of active nodes at the end |
+|---|---|---|
+| Real | 67 to 244 | threshold about 1.0, fade 0.02 to 1.65, cost 0.03 to 1.3, gain 9.9 to 17.5 |
+| Random | 130 to 351 | threshold 1.0 to 1.95, fade 0.02 to 0.67, cost 0.08 to 2.8, gain about 9.4 to 10.4 |
+| Noise | 1,261 to 1,369 | threshold about 1.1, fade 0.0, cost about 3, gain about 9 |
+
+Thresholds fall to the minimum and fade falls towards zero in every condition. Nodes whose links do not fade are never removed, so they accumulate even without selection. Ranking by drive makes the runaway faster and pushes cost down. New one-link kinds stop within the first 500 steps where a run lasts that long. In this model, when the rules themselves can change, forgetting is lost and the bounded regime destroys itself.
+
+**Space.** Nodes sit on a ring of 400 sites, children within 3 sites of a parent, and at most a fixed number of nodes may be active per block of the ring (60 in all). At the start, nodes are laid out along the ring in breadth-first order over their links.
+
+| Blocks | Real | Random | Noise |
+|---|---|---|---|
+| 20 sites, 3 active | extinct after 10 to 13 steps | extinct after 12 to 29 | all ran 1,000 steps |
+| 80 sites, 12 active | extinct after 136 to 952 | extinct after 80 to 935 | all ran 1,000 steps |
+| 400 sites, 60 active (one block, as before) | all ran 1,000 steps | | |
+
+Local competition kills activity that comes from the network; the smaller the blocks, the faster. Only activity forced onto random nodes survives it. In this model the persistent structure needs a large, coherent active set, and local limits break it up.
+
+So neither test produced new kinds of parts. Heritable rules ran away, and local competition starved the network. These results hold for one parameter point, the rule and placement choices made here, and four seeds.
+
 ## Formal
 
 [SplitTrigger.lean](../../formalization/ebe-model/EbEModel/SplitTrigger.lean) proves, under the bounds of `FiniteActivity`, that a link above the cap joins two nodes that are active then and at every later step, whatever the later input (`above_cap_persists`, `split_only_locked`). So the first split responds only to saturation and cannot interrupt a rotation. The splitting rule itself grows the node set and is not formalised. The lemma was written without a local Lean toolchain; CI checks it.
@@ -64,10 +90,10 @@ So, in this model, splitting with competition gives bounded, varied turnover tha
 python3 research/link-splitting/link_splitting_explore.py   # regimes and turnover, about 20 s
 python3 research/link-splitting/competition_explore.py      # competition rules, about 30 s
 python3 research/link-splitting/null_and_exact.py real 1      # one condition and seed; also random, noise, frozen
+python3 research/link-splitting/rules_and_space.py warm rules real 1   # or: warm space real 1 (block size set in the file)
 ```
 
 ## Open
 
-- Give fragments a place (neighbours, space) so competition is local.
 - Find a deterministic witness for the turnover regime and formalise it.
 - Ask what a new local kind would need: a new verb, in the words of D93's conversation.
