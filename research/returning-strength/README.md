@@ -108,6 +108,16 @@ A next test would give one network a decision that depends on the other's handov
 
 For background, [Taylor (2019), pp. 209–211](https://www.tim-taylor.com/papers/taylor2019evolutionary.pdf) distinguishes novelty within an existing space from changes to the space itself. Here the available response rules and labels are fixed. No empirical claim about brains, organisms or language models follows.
 
+## Dialogue
+
+**D95. When can accumulated strength matter again?** Open, 18 December 2026. A continuation of D93 in [the dialogue](../../DIALOGUE.md).
+
+- **Assistant, after D93.** "What must a network be capable of changing about itself to escape the limitations of its own dynamics?"
+- **Author.** "PLease explore this further - as it seems a very interesting question."
+- **Assistant.** I tried keeping the nodes and the link update while changing the response to active neighbours. The old rule makes a sufficiently strong connection irreversible. Under the alternative, two active senders can interrupt each other and a quiet receiver accepts only a weak signal. That lets an old link fade until it helps a new pair form. A difference of one in an old link can delay every later handover even though the link itself keeps disappearing.
+- **What was checked.** [The criterion, proofs and controls](#the-exact-criterion) distinguish unbounded strength from the return of unbounded strength to a readable range. Under the finite readout and separate update assumptions, the latter behaviour of a single connection is necessary and sufficient for activity to have no eventual period. One triangle keeps the same pair order. The order of events in two independent triangles together can escape repetition even after all waiting ticks are erased.
+- **Where I am unsure.** The observer combines independent sequences. Neither triangle has learned the rule or gained a new role. Can one use the other's timing to improve a decision on a new case? The author's reading is open. D95 is provisional across open branches.
+
 ## Reproduce
 
 From the repository root with Python 3.10+ and the pinned Lean toolchain, run
@@ -119,6 +129,9 @@ cd formalization/ebe-model
 lake build
 lake env lean Audit.lean
 lake env lean HandoverAudit.lean
+lake env lean --run ReplayHandover.lean | python3 ../../research/returning-strength/check.py --compare-lean
 ```
 
 [HandoverAudit.lean](../../formalization/ebe-model/HandoverAudit.lean) covers the 30 additional public theorems and two existing finite-coordinate lemmas now exposed for reuse. The base audit is unchanged. The simulations and the interpretation remain separate from the formal claims.
+
+The last command checks the two implementations against one another. It compares all 32,768 five-step histories at the end of preparation and twelve steps later, plus both network states from step 0 through step 60,000. Each of the 185,538 comparisons checks the labelled active set and all three independent weights.

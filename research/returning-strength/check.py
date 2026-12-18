@@ -4,6 +4,8 @@
 The direct simulation uses (active mask, AB, AC, BC). Time and phase in
 the tests are observer variables. The tick receives neither one.
 """
+import sys
+from argparse import ArgumentParser
 from collections import Counter
 from itertools import product
 
@@ -162,10 +164,37 @@ def events():
     print('Ties through step', horizon, sorted(set(a) & set(b)))
 
 
+def compare_lean(lines):
+    """Compare every emitted active set and all three labelled weights."""
+    count = 0
+    for i, seq in enumerate(product(range(8), repeat=5)):
+        r = initial = prepare(seq)
+        for _ in range(12):
+            r = tick(r)
+        actual = tuple(map(int, next(lines).split(',')))
+        assert actual == (i, *initial, *r), (seq, actual, initial, r)
+        count += 2
+    for gain, pulses in [(1, INPUT1), (2, INPUT2)]:
+        r = prepare(pulses, gain)
+        for t in range(60001):
+            actual = tuple(map(int, next(lines).split(',')))
+            assert actual == (gain, t, *r), (gain, t, actual, r)
+            r = tick(r, gain=gain)
+            count += 1
+    assert next(lines, None) is None
+    print(count, 'Lean and Python state comparisons passed')
+
+
 if __name__ == '__main__':
     if not __debug__:
         raise SystemExit('Run without -O. These checks require assertions.')
-    handovers()
-    controls()
-    events()
-    ensemble()
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-lean', action='store_true',
+                        help='compare rows from ReplayHandover.lean read on stdin')
+    if parser.parse_args().compare_lean:
+        compare_lean(iter(sys.stdin))
+    else:
+        handovers()
+        controls()
+        events()
+        ensemble()

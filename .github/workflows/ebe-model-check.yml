@@ -48,3 +48,4 @@ jobs:
           if grep -q sorryAx handover-audit.txt; then echo "an incomplete proof was found"; exit 1; fi
           test "$(grep -c 'axioms' handover-audit.txt)" -eq 32
           python3 ../../research/returning-strength/check.py
+          lake env lean --run ReplayHandover.lean | python3 ../../research/returning-strength/check.py --compare-lean
