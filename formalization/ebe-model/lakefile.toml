@@ -4,3 +4,4 @@ defaultTargets = ["EbEModel"]
 
 [[lean_lib]]
 name = "EbEModel"
+globs = ["EbEModel", "EbEModel.+"]

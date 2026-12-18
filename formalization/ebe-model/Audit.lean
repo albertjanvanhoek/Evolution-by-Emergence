@@ -1,4 +1,6 @@
 import EbEModel
+import EbEModel.ReturnMap
+import EbEModel.FiniteActivity
 
 /-! Axiom audit: CI fails if any result below depends on `sorryAx`. -/
 
@@ -30,3 +32,46 @@ open EbEModel
 #print axioms fan_one_parent_suffices
 #print axioms fan_less_input
 #print axioms fading_gone
+
+/- ThreeNodeVortex -/
+#print axioms Vortex.realise
+#print axioms Vortex.observe_state
+#print axioms Vortex.coast_add
+#print axioms Vortex.follow
+#print axioms Vortex.state_ext
+#print axioms Vortex.cycle_rows
+#print axioms Vortex.cycle_period
+#print axioms Vortex.cycle_phase
+#print axioms Vortex.first_return
+#print axioms Vortex.distinct_histories
+#print axioms Vortex.renewal
+#print axioms Vortex.opposite_turns
+#print axioms Vortex.advance_coast
+#print axioms Vortex.removal_ends_rotation
+#print axioms Vortex.drift_rows
+#print axioms Vortex.drift_return
+#print axioms Vortex.recruits_iff
+#print axioms Vortex.all_lit_forever
+#print axioms Vortex.drift_tail
+#print axioms Vortex.response_times
+#print axioms Vortex.intervention
+
+/- ReturnMap -/
+#print axioms Vortex.full_lap
+#print axioms Vortex.at_return
+#print axioms Vortex.closed_regime
+#print axioms Vortex.direct_regime
+#print axioms Vortex.drift_regime
+#print axioms Vortex.silent_regime
+#print axioms Vortex.long_imitation
+
+/- FiniteActivity -/
+#print axioms FiniteActivity.safe_step
+#print axioms FiniteActivity.safe_run
+#print axioms FiniteActivity.clip_step
+#print axioms FiniteActivity.clipping_exact
+#print axioms FiniteActivity.periodic_clip
+#print axioms FiniteActivity.periodic_activity
+#print axioms FiniteActivity.split_weights
+#print axioms FiniteActivity.growing_witness
+#print axioms FiniteActivity.pair_loss
