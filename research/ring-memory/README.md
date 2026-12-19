@@ -6,6 +6,8 @@ A seven-site ring can leave a trace inside an eight-site ring. The interesting q
 
 [Proof guide](MATHEMATICS.md) · [Lean model](../../formalization/cumulative-accessibility/CumulativeAccessibility/RingMemory.lean) · [Reproduction script](check.py) · [Exact results](results.json)
 
+**[What if every weight expires after every pulse?](RENEWAL.md)** Holding ten sites fixed, one writable position loses the record, two can pass it back and forth, and three can regenerate the entire set from one trace. This minimum applies when an empty state stays empty and no lone weight can renew itself. [Prior work](PRIOR-WORK.md) places the result alongside work on Boolean networks, repair and memory.
+
 ## Follow site 1
 
 A pulse starts at 0. It follows every outgoing arrow, one arrow per tick, without waiting. Every site also has a local signal on even ticks, starting at zero. If both signals arrive together, the site can switch on a designated connection. It remains on until erased. A pulse episode reads the connections present at its start. All writes take effect together at its end.
@@ -37,6 +39,8 @@ The orange arrow is the surviving shortcut. Dark arrows show the rest of a route
 - **Erase both.** Neither site can write at any future tick. Repeated fresh episodes starting at 0 also fail.
 
 Here a second capacity emerges. The pair withstands the loss of either active weight, given **at least eight ticks** for a fresh pulse after each loss. No single weight withstands loss of its only active member. Seven ticks fail in one direction. Lean checks the exact deadline and any finite sequence of single losses followed by repair. The slots, clock, ordinary arrows and supply of fresh pulses remain available throughout.
+
+**Order matters.** Give the ring six ticks between losses and eight after the second. Erase B first and A restores it in time. Erase A first and B cannot restore it before B too disappears. [The erasure test](RENEWAL.md#does-the-order-of-losses-matter) gives the exact interval and shows how to calculate it on other networks.
 
 ## How much information did the second connection add?
 
@@ -76,7 +80,8 @@ From the repository root with Python 3.10+ and no external packages, run
 
 ```sh
 python3 research/ring-memory/check.py --check
+python3 research/ring-memory/renewal.py --check
 python3 research/ring-memory/figures.py --check
 ```
 
-Omit the first `--check` to print the results. Omit the second to regenerate the diagrams. The [proof guide](MATHEMATICS.md#verification) lists the separate Lean checks. These are small, conditional results outside the 96-result core. The choice of available shortcuts and the supply of pulses are open modelling questions.
+Omit `--check` from the simulations to print their results or from `figures.py` to regenerate the diagrams. The [proof guide](MATHEMATICS.md#verification) lists the separate Lean checks. These are small, conditional results outside the 96-result core. The choice of available shortcuts and the supply of pulses are open modelling questions.

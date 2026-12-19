@@ -56,6 +56,8 @@ import CumulativeAccessibility.PowerDistribution
 import CumulativeAccessibility.PrimeRing
 import CumulativeAccessibility.PulseAccess
 import CumulativeAccessibility.RingMemory
+import CumulativeAccessibility.RepairWindow
+import CumulativeAccessibility.PulseRenewal
 import CumulativeAccessibility.RingEmergence
 import CumulativeAccessibility.HealthProfile
 import CumulativeAccessibility.CuriosityValue

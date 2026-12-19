@@ -1,0 +1,68 @@
+{
+  "directed_graphs": {
+    "backbones": 487,
+    "first_arrivals": 8766,
+    "order_sensitive_window_widths": {
+      "0": 3201,
+      "2": 3222,
+      "4": 786,
+      "6": 96
+    },
+    "slot_pairs": 7305
+  },
+  "renewal": {
+    "fixed_ten_sites": {
+      "1": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "2": [
+        "10",
+        "01",
+        "10",
+        "01",
+        "10"
+      ],
+      "3": [
+        "100",
+        "011",
+        "111",
+        "111",
+        "111"
+      ]
+    },
+    "layouts_passing_both_requirements": 1,
+    "state_deadline_tests": 992,
+    "target_layouts": 125
+  },
+  "ring": {
+    "final_AB_by_gap__A_first_then_B_first": {
+      "5": [
+        "00",
+        "00"
+      ],
+      "6": [
+        "00",
+        "11"
+      ],
+      "7": [
+        "00",
+        "11"
+      ],
+      "8": [
+        "11",
+        "11"
+      ]
+    },
+    "no_retention_at_8": {
+      "00": "00",
+      "01": "10",
+      "10": "11",
+      "11": "11"
+    },
+    "no_retention_one_pulse_minimum": 14
+  }
+}

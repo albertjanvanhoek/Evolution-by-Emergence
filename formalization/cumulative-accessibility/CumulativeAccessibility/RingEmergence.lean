@@ -1,8 +1,8 @@
 import CumulativeAccessibility.EmergentCapacity
-import CumulativeAccessibility.RingMemory
+import CumulativeAccessibility.PulseRenewal
 
 /-!
-# Two capacities under two explicit decompositions (D98)
+# Three capacities under explicit decompositions (D98)
 
 A smaller closed ring is a rewiring, not a deletion of transport edges.
 An erased weight can be reacquired because the substrate for it remains.
@@ -64,3 +64,34 @@ theorem successive_emergence :
     simp [blank, both]
 
 end CumulativeAccessibility.RingMemory
+
+namespace CumulativeAccessibility.PulseRenewal
+open RecursiveAccessibility
+
+/-- Ordinary sites and relays stay put. A proper part disables some writable
+positions. Only the remaining positions participate in the test. -/
+def Restricts (small big : Fin 3 → Prop) : Prop :=
+  (∀ i, small i → big i) ∧ ∃ i, big i ∧ ¬ small i
+
+/-- A nonempty set of positions. From all but any one of them, regenerate
+all of them within one pulse. Empty sets are excluded to avoid vacuity. -/
+def Rebuilds (P : Fin 3 → Prop) : Prop :=
+  (∃ i, P i) ∧ ∀ i, P i → ∀ j, P j → renew (fun k => P k ∧ k ≠ i) j
+
+theorem renewal_emergence :
+    EmergentUnder Restricts (fun P (_ : Unit) (_ : Unit) => Rebuilds P)
+      (fun _ => True) () () := by
+  constructor
+  · refine ⟨⟨0,trivial⟩, ?_⟩
+    intro i _ j _
+    obtain ⟨k,ki,kj⟩ := third triple i j
+    exact renew_iff.mpr ⟨k,⟨trivial,ki⟩,kj⟩
+  · rintro P ⟨_,x,_,hx⟩ ⟨⟨i,hi⟩,rep⟩
+    obtain ⟨j,⟨hj,ji⟩,_⟩ := renew_iff.mp (rep i hi i hi)
+    obtain ⟨k,⟨hk,ki⟩,kj⟩ := renew_iff.mp (rep i hi j hj)
+    have xi : x ≠ i := fun e => hx (e.symm ▸ hi)
+    have xj : x ≠ j := fun e => hx (e.symm ▸ hj)
+    have xk : x ≠ k := fun e => hx (e.symm ▸ hk)
+    omega
+
+end CumulativeAccessibility.PulseRenewal

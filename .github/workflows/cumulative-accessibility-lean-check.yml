@@ -116,6 +116,8 @@ jobs:
             CumulativeAccessibility.PrimeRing \
             CumulativeAccessibility.PulseAccess \
             CumulativeAccessibility.RingMemory \
+            CumulativeAccessibility.RepairWindow \
+            CumulativeAccessibility.PulseRenewal \
             CumulativeAccessibility.RingEmergence
 
       - name: Reject unproven formal-core axioms
@@ -191,6 +193,8 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PrimeRing.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseAccess.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingMemory.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RepairWindow.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseRenewal.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingEmergence.lean
           } 2>&1)"
           printf '%s\n' "$output"
@@ -210,4 +214,5 @@ jobs:
       - name: Check pulse timing, repair, grid and graded weights
         run: |
           python3 research/ring-memory/check.py --check
+          python3 research/ring-memory/renewal.py --check
           python3 research/ring-memory/figures.py --check

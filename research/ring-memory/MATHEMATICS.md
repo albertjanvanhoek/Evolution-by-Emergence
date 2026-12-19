@@ -80,13 +80,18 @@ This example assumes nonnegative linear transmission and a local peak rule. It s
 
 ## Verification
 
+[Renewal without automatic retention](RENEWAL.md) also derives the directed repair deadline, the order-of-loss interval, the lower bound on writable positions and the example that attains it. [Prior work](PRIOR-WORK.md) distinguishes this construction from the earlier literature.
+
 | Claim | Checked by |
 |---|---|
 | All periods and sizes, unbounded time, masked transport, matched preparations, propagation, deletion and exact repair deadline | [RingMemory.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/RingMemory.lean) |
 | Odd return and colour criterion for directed graphs | [PulseAccess.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PulseAccess.lean) |
-| Both decompositions using the repository definition | [RingEmergence.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/RingEmergence.lean) |
+| All three decompositions using the repository definition | [RingEmergence.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/RingEmergence.lean) |
+| Exact order test, deadline from directed distances, original ring with expiry | [RepairWindow.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/RepairWindow.lean) |
+| Three positions necessary under two premises, and a clocked network attaining the bound | [PulseRenewal.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PulseRenewal.lean) |
+| Checks on 487 directed backbones, slot masks, deadlines and 125 placements | [renewal.py](renewal.py) with [renewal.json](renewal.json) |
 | 1,225 size/period pairs, all 30 target pairs, 260 grid additions, buffering, dense slots and 12 writes at each of four gains | [check.py](check.py) with [results.json](results.json) |
-| The two graphics and their pulse labels | [figures.py](figures.py) |
+| The three graphics and their pulse labels | [figures.py](figures.py) |
 
 The equal-prior information calculation, counting formulas and general graded recurrence are derivations in this note. Lean checks the binary readout identity. The Python experiments check finite cases. No simulation estimates prevalence in a population.
 
@@ -97,4 +102,4 @@ lake build CumulativeAccessibility.RingEmergence CumulativeAccessibility.Verific
 lake env lean CumulativeAccessibility/VerificationSurface.lean
 ```
 
-The workflow imports the three modules through the package audit, checks their advertised declarations for `sorryAx` and reproduces the Python results and figures. The module names and proofs are independent of the open triangle and reciprocal learning branches.
+The workflow imports the five modules through the package audit, checks their advertised declarations for `sorryAx` and reproduces the Python results and figures. The module names and proofs are independent of the open triangle and reciprocal learning branches.

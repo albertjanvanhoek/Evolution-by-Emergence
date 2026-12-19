@@ -1,4 +1,4 @@
-"""Generate the two diagrams in this note using the pulse simulator."""
+"""Generate the diagrams in this note using the pulse simulator."""
 import argparse
 from math import cos, sin, tau, hypot
 from pathlib import Path
@@ -19,16 +19,17 @@ def segment(x, y, u, v, colour, width=3, arrow=False):
             f'stroke-width="{width}"{end}/>')
 
 
-def canvas(title, content):
-    lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="880" height="452" '
-             'viewBox="0 0 880 452" font-family="Arial, sans-serif" text-anchor="middle">',
+def canvas(title, content, height=452, divider=True):
+    lines = [f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" '
+             f'viewBox="0 0 880 {height}" font-family="Arial, sans-serif" text-anchor="middle">',
              f'<title>{title}</title>', '<defs>']
     for c in [NAVY, GOLD, DIM]:
         lines.append(f'<marker id="c{c[1:]}" markerUnits="userSpaceOnUse" markerWidth="12" '
                      'markerHeight="12" refX="10" refY="6" orient="auto">'
                      f'<path d="M0,1 L11,6 L0,11 Z" fill="{c}"/></marker>')
-    lines.extend(['</defs>', '<rect width="880" height="452" rx="14" fill="#f7fafc"/>',
-                  segment(440, 26, 440, 426, "#dce6ee", 2)])
+    lines.extend(['</defs>', f'<rect width="880" height="{height}" rx="14" fill="#f7fafc"/>'])
+    if divider:
+        lines.append(segment(440, 26, 440, 426, "#dce6ee", 2))
     return "\n".join(lines + content + ['</svg>', ''])
 
 
@@ -90,11 +91,56 @@ def grids():
     return canvas("Earliest even arrival at each site. A dash means no such arrival.", out)
 
 
+def renewal():
+    """Trace the effective four-step route, then replay all three masks."""
+    from renewal import scaffold, renewal_tests
+
+    base, links = scaffold(3)
+    histories = renewal_tests()["fixed_ten_sites"]
+    out = [label(440, 26, "One active weight can write to the other two", 24)]
+    for i, x in enumerate([77, 246, 417, 588, 788]):
+        out.append(label(x, 65, f"Tick {i}", 17))
+    for j in (1, 2):
+        path = [0, links[0][0], links[0][1], 7, links[j][0]]
+        assert set(zip(path, path[1:])) <= base | {links[0]}
+        assert episode(base | {links[0]}, 0, 4)[0][path[-1]] == 4
+    for start, end, c in [(77, 246, NAVY), (246, 417, GOLD), (417, 588, NAVY)]:
+        out.append(segment(start+27, 149, end-30, 149, c, 4, True))
+    for end in (115, 183):
+        out.append(segment(615, 149, 758, end, NAVY, 3, True))
+    for x, y, name in [(77, 149, "S"), (246, 149, "X0"), (417, 149, "Y0"),
+                       (588, 149, "R0"), (788, 115, "X1"), (788, 183, "X2")]:
+        fill = BLUE if x == 788 else NAVY
+        out.append(f'<circle cx="{x}" cy="{y}" r="26" fill="{fill}"/>')
+        out.append(label(x, y, name, 19, "white"))
+    out.extend([label(332, 126, "A", 18, GOLD),
+                label(834, 115, "B", 20, BLUE), label(834, 183, "C", 20, BLUE),
+                segment(24, 228, 856, 228, DIM, 2),
+                label(440, 258, "After the temporary arrow is removed", 23)])
+    for col, title in enumerate(["Initial", "Pulse 1", "Pulse 2", "Pulse 3", "Pulse 4"]):
+        out.append(label(187+149*col, 303, title, 18))
+    for n in range(1, 4):
+        y = 349+61*(n-1)
+        out.append(label(60, y, "1 slot" if n == 1 else f"{n} slots", 18))
+        for col, state in enumerate(histories[str(n)]):
+            for j, value in enumerate(state):
+                x = 187+149*col+40*(j-(n-1)/2)
+                fill = BLUE if value == "1" else "white"
+                border = BLUE if value == "1" else DIM
+                out.append(f'<circle cx="{x}" cy="{y}" r="17" fill="{fill}" '
+                           f'stroke="{border}" stroke-width="2"/>')
+                out.append(label(x, y, "ABC"[j], 17, "white" if value == "1" else NAVY))
+    out.append(label(440, 523, "Filled weights are active. Hollow weights are writable but off.", 17))
+    return canvas("A seed dies with one slot, alternates with two and fills three.", out,
+                  height=550, divider=False)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    for name, result in [("repair.svg", rings()), ("grid.svg", grids())]:
+    for name, result in [("repair.svg", rings()), ("grid.svg", grids()),
+                         ("renewal.svg", renewal())]:
         file = Path(__file__).with_name(name)
         if args.check:
             if file.read_text() != result:
