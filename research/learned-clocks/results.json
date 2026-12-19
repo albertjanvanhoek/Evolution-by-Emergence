@@ -1,0 +1,467 @@
+{
+ "1. rules for the links between two triangles": {
+  "links act at once (64 rules x 18 starts)": {
+   "locked": 1152
+  },
+  "silent until mature (200 rules): rules where some start wires": 22,
+  "silent until mature: rules where all 18 starts wire": [
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 2,
+    "m": 8,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 2,
+    "m": 16,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 3,
+    "m": 8,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 3,
+    "m": 16,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 5,
+    "m": 8,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 5,
+    "m": 16,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 8,
+    "m": 8,
+    "cap": "threshold+2"
+   },
+   {
+    "gc": 1,
+    "dc": 1,
+    "Tc": 8,
+    "m": 16,
+    "cap": "threshold+2"
+   }
+  ]
+ },
+ "2. the learned pair (gain 1, reverse 1, threshold 3, forget every 8, cap 5)": {
+  "starts that wire into two rotating triangles": 18,
+  "wiring (mature links each way, one-to-one?)": {
+   "[(3, True), (3, True)]": 18
+  },
+  "damage at every phase of all 18 learned cycles": {
+   "erase one link inside": {
+    "back on the same cycle": 1440,
+    "both silent": 2880
+   },
+   "total death with its links between": {
+    "dead one stays dead": 2592
+   },
+   "total death, links kept": {
+    "both rotate again": 2592
+   },
+   "weaken one link inside": {
+    "back on the same cycle": 1440,
+    "both silent": 2880
+   }
+  },
+  "relation after revival from total death": {
+   "new relation": 1728,
+   "same relation": 864
+  },
+  "distinct relations each pair returns to, per lost triangle": {
+   "1 relation(s)": 36
+  },
+  "dead triangle held silent D steps, every 8th phase": {
+   "0": {
+    "both rotate again": 324
+   },
+   "8": {
+    "both rotate again": 324
+   },
+   "16": {
+    "one left": 324
+   },
+   "24": {
+    "one left": 324
+   }
+  },
+  "erase one link, then silence the damaged triangle after k steps (every 4th phase)": {
+   "0": {
+    "both rotate again": 1080
+   },
+   "5": {
+    "both rotate again": 1080
+   },
+   "12": {
+    "both rotate again": 1080
+   },
+   "16": {
+    "lost": 432,
+    "both rotate again": 648
+   },
+   "20": {
+    "lost": 720,
+    "both rotate again": 360
+   },
+   "30": {
+    "lost": 720,
+    "both rotate again": 360
+   }
+  },
+  "steps until both silent after one erased link (min, median, max, n)": [
+   84,
+   150,
+   154,
+   2880
+  ]
+ },
+ "2b. cap and forgetting speed": {
+  "forget every 4, cap threshold+0": [
+   18,
+   0,
+   1296
+  ],
+  "forget every 4, cap threshold+1": [
+   18,
+   288,
+   1296
+  ],
+  "forget every 4, cap threshold+2": [
+   18,
+   432,
+   1296
+  ],
+  "forget every 4, cap threshold+2: by wiring": {
+   "links into the dead one 0 (one-to-one False), back 0: not revived": 432,
+   "links into the dead one 0 (one-to-one False), back 3: not revived": 432,
+   "links into the dead one 3 (one-to-one True), back 0: revived": 432
+  },
+  "forget every 4, cap threshold+3": [
+   18,
+   432,
+   1296
+  ],
+  "forget every 4, cap threshold+5": [
+   18,
+   432,
+   1296
+  ],
+  "forget every 8, cap threshold+0": [
+   18,
+   252,
+   2592
+  ],
+  "forget every 8, cap threshold+1": [
+   18,
+   2268,
+   2592
+  ],
+  "forget every 8, cap threshold+2": [
+   18,
+   2592,
+   2592
+  ],
+  "forget every 8, cap threshold+2: by wiring": {
+   "links into the dead one 3 (one-to-one True), back 3: revived": 2592
+  },
+  "forget every 8, cap threshold+3": [
+   18,
+   2592,
+   2592
+  ],
+  "forget every 8, cap threshold+5": [
+   18,
+   2592,
+   2592
+  ],
+  "forget every 16, cap threshold+0": [
+   18,
+   432,
+   5184
+  ],
+  "forget every 16, cap threshold+1": [
+   18,
+   1620,
+   5184
+  ],
+  "forget every 16, cap threshold+2": [
+   18,
+   1728,
+   5184
+  ],
+  "forget every 16, cap threshold+2: by wiring": {
+   "links into the dead one 3 (one-to-one True), back 3: revived": 1728,
+   "links into the dead one 3 (one-to-one True), back 6: not revived": 1728,
+   "links into the dead one 6 (one-to-one False), back 3: not revived": 1728
+  },
+  "forget every 16, cap threshold+3": [
+   18,
+   1728,
+   5184
+  ],
+  "forget every 16, cap threshold+5": [
+   18,
+   1728,
+   5184
+  ]
+ },
+ "3. rings": {
+  "ring of 3": {
+   "starts (of 21) that wire one-to-one along every edge": 21,
+   "single death at each position: outcomes per ring": {
+    "[('all rotate again', 3)]": 4,
+    "[('all dead', 2), ('all rotate again', 1)]": 17
+   },
+   "consistent rings (recover from a single death anywhere)": [
+    "same direction, step 0",
+    "same direction, step 3",
+    "same direction, step 6",
+    "random 11"
+   ]
+  },
+  "ring of 4": {
+   "starts (of 21) that wire one-to-one along every edge": 21,
+   "single death at each position: outcomes per ring": {
+    "[('all rotate again', 4)]": 4,
+    "[('all dead', 2), ('all rotate again', 2)]": 16,
+    "[('all dead', 4)]": 1
+   },
+   "consistent rings (recover from a single death anywhere)": [
+    "same direction, step 0",
+    "same direction, step 3",
+    "same direction, step 6",
+    "random 2"
+   ]
+  },
+  "ring of 6": {
+   "starts (of 21) that wire one-to-one along every edge": 21,
+   "single death at each position: outcomes per ring": {
+    "[('all rotate again', 6)]": 3,
+    "[('all dead', 4), ('all rotate again', 2)]": 10,
+    "[('all dead', 2), ('all rotate again', 4)]": 8
+   },
+   "consistent rings (recover from a single death anywhere)": [
+    "same direction, step 0",
+    "same direction, step 3",
+    "same direction, step 6"
+   ],
+   "consistent rings: block of k dead, every 9th phase": {
+    "1": {
+     "all rotate again": 24
+    },
+    "2": {
+     "all rotate again": 24
+    },
+    "3": {
+     "all rotate again": 24
+    },
+    "4": {
+     "all rotate again": 24
+    },
+    "5": {
+     "all rotate again": 24
+    },
+    "6": {
+     "all dead": 24
+    }
+   }
+  },
+  "ring of 8": {
+   "starts (of 21) that wire one-to-one along every edge": 21,
+   "single death at each position: outcomes per ring": {
+    "[('all rotate again', 8)]": 3,
+    "[('all dead', 4), ('all rotate again', 4)]": 9,
+    "[('all dead', 2), ('all rotate again', 6)]": 7,
+    "[('all dead', 6), ('all rotate again', 2)]": 2
+   },
+   "consistent rings (recover from a single death anywhere)": [
+    "same direction, step 0",
+    "same direction, step 3",
+    "same direction, step 6"
+   ],
+   "consistent rings: block of k dead, every 9th phase": {
+    "1": {
+     "all rotate again": 24
+    },
+    "2": {
+     "all rotate again": 24
+    },
+    "3": {
+     "all rotate again": 24
+    },
+    "4": {
+     "all rotate again": 24
+    },
+    "5": {
+     "all rotate again": 24
+    },
+    "6": {
+     "all rotate again": 24
+    },
+    "7": {
+     "all rotate again": 24
+    },
+    "8": {
+     "all dead": 24
+    }
+   }
+  },
+  "ring of 12": {
+   "starts (of 21) that wire one-to-one along every edge": 21,
+   "single death at each position: outcomes per ring": {
+    "[('all rotate again', 12)]": 3,
+    "[('all dead', 8), ('all rotate again', 4)]": 6,
+    "[('all dead', 6), ('all rotate again', 6)]": 6,
+    "[('all dead', 4), ('all rotate again', 8)]": 4,
+    "[('all dead', 2), ('all rotate again', 10)]": 2
+   },
+   "consistent rings (recover from a single death anywhere)": [
+    "same direction, step 0",
+    "same direction, step 3",
+    "same direction, step 6"
+   ],
+   "consistent rings: block of k dead, every 9th phase": {
+    "1": {
+     "all rotate again": 24
+    },
+    "2": {
+     "all rotate again": 24
+    },
+    "3": {
+     "all rotate again": 24
+    },
+    "4": {
+     "all rotate again": 24
+    },
+    "5": {
+     "all rotate again": 24
+    },
+    "6": {
+     "all rotate again": 24
+    },
+    "7": {
+     "all rotate again": 24
+    },
+    "8": {
+     "all rotate again": 24
+    },
+    "9": {
+     "all rotate again": 24
+    },
+    "10": {
+     "all rotate again": 24
+    },
+    "11": {
+     "all rotate again": 24
+    },
+    "12": {
+     "all dead": 24
+    }
+   },
+   "scattered deaths, 4 random sets per ring": {
+    "consistent, 10 dead": {
+     "all rotate again": 12
+    },
+    "consistent, 11 dead": {
+     "all rotate again": 12
+    },
+    "consistent, 2 dead": {
+     "all rotate again": 12
+    },
+    "consistent, 4 dead": {
+     "all rotate again": 12
+    },
+    "consistent, 6 dead": {
+     "all rotate again": 12
+    },
+    "consistent, 8 dead": {
+     "all rotate again": 12
+    },
+    "inconsistent, 10 dead": {
+     "all rotate again": 19,
+     "all dead": 39,
+     "locked": 12,
+     "other": 2
+    },
+    "inconsistent, 11 dead": {
+     "all dead": 35,
+     "locked": 17,
+     "all rotate again": 20
+    },
+    "inconsistent, 2 dead": {
+     "all dead": 45,
+     "other": 2,
+     "all rotate again": 25
+    },
+    "inconsistent, 4 dead": {
+     "all dead": 43,
+     "other": 9,
+     "locked": 3,
+     "all rotate again": 17
+    },
+    "inconsistent, 6 dead": {
+     "locked": 14,
+     "all dead": 46,
+     "other": 4,
+     "all rotate again": 8
+    },
+    "inconsistent, 8 dead": {
+     "locked": 16,
+     "all dead": 37,
+     "other": 4,
+     "all rotate again": 15
+    }
+   },
+   "consistent rings re-form: neighbour offsets after a block dies": {
+    "same direction, step 0: offsets before 0 0 0 0 0 0 0 0 0 0 0 0": {
+     "block 1: offsets 2 7 0 0 0 0 0 0 0 0 0 0": 8,
+     "block 6: offsets 2 2 2 0 7 7 7 0 0 0 0 0": 8,
+     "block 11: offsets 2 2 2 2 2 2 7 7 7 7 7 7": 8
+    },
+    "same direction, step 3: offsets before 3 3 3 3 3 3 3 3 3 3 3 3": {
+     "block 1: offsets 5 1 3 3 3 3 3 3 3 3 3 3": 8,
+     "block 6: offsets 5 5 5 3 1 1 1 3 3 3 3 3": 8,
+     "block 11: offsets 5 5 5 5 5 5 1 1 1 1 1 1": 8
+    },
+    "same direction, step 6: offsets before 6 6 6 6 6 6 6 6 6 6 6 6": {
+     "block 1: offsets 8 4 6 6 6 6 6 6 6 6 6 6": 8,
+     "block 6: offsets 8 8 8 6 4 4 4 6 6 6 6 6": 8,
+     "block 11: offsets 8 8 8 8 8 8 4 4 4 4 4 4": 8
+    }
+   }
+  },
+  "rings of 3, 4, 6: does the dead triangle get the same timing from each neighbour alone?": {
+   "neighbours agree: all rotate again": 21,
+   "neighbours disagree: all dead": 30,
+   "neighbours disagree: all rotate again": 12
+  }
+ },
+ "4. Lean witness": {
+  "learning steps from zero links": 145,
+  "period": 72,
+  "restoration steps after triangle two dies (min, max)": [
+   6,
+   65
+  ]
+ }
+}
