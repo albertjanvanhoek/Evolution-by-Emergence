@@ -71,6 +71,32 @@ There is a concrete ambiguity. Use **one** six-triangle start with triangle 4 mi
 
 Each choice lasts **one tick**, with normal learning, then ordinary D100 resumes. No single deterministic choice based only on these two pairs of input masks and the counter can save both histories. They give it the same observation and their successful choices are disjoint. Site identity, raw weights, longer history or a different action space could distinguish them or change the problem. This does not exclude other local rules.
 
+## What information did the on/off view discard?
+
+Looking again at the same two cases, a difference remains in the weights. The right neighbour proposes lighting A. The left proposes A and B. Through the right neighbour's **currently mature weights**, compare its current drive to A with the drive its previous activity would give B. B is the extra node in dispute.
+
+| Earlier loss | Drive to A | Comparison drive to B | Choice | Outcome |
+|---|---:|---:|---|---|
+| Triangle 0 | 5 | 4 | Right only | All rotate |
+| All except 3 | 4 | 4 | Both | All rotate |
+
+One extra yes/no answer separates these two histories. Both have the same on/off inputs. The comparison can be calculated from state the model already holds. We supplied the decision rule after seeing the examples.
+
+The [strength test](strength.py) keeps the blank-receiver condition. In a conflict of the kind above, use the single proposal only if the drive comparison is strictly positive. The disputed node must also have appeared in the earlier signal of the neighbour making the single proposal. Otherwise keep D100. The rule is enabled from the second erasure onwards, without a sender label or a damage history.
+
+**Test the same comparison on more histories.** We designed it from the six-triangle examples. For six we then chose one first erasure from each of the 11 classes of nonempty proper subsets up to rotation and reflection. Each class gets equal weight. For additional sizes 5, 7 and 9 we fixed the rule before the sweep and used initial blocks of lengths 1, 2, 3 and $n-1$, starting at 0. For these comparisons all triangles start in phase and the first loss is at tick 73. For each resulting cycle, try the next erasure at every site and phase.
+
+| Size | Probes | Both recover | Only the comparison recovers | Only D100 recovers | Both go silent |
+|---|---:|---:|---:|---:|---:|
+| 6, design size | 4,752 | 3,648 | 624 | 0 | 480 |
+| 5 | 1,440 | 1,008 | 240 | 0 | 192 |
+| 7 | 2,016 | 1,488 | 240 | 0 | 288 |
+| 9 | 2,592 | 1,968 | 240 | 0 | 384 |
+
+The three additional sizes give **720 extra recoveries in 6,048 paired probes**. No earlier success was lost in this sweep, and 864 probes still failed under both rules. For six after five erasures, the comparison preserves all 240 original successes but fixes none of the 192 failures. The on/off rule above had reduced those 240 successes to 144.
+
+This is an exploratory test with repeated local configurations. No independence, general dominance or optimality follows. The comparison uses one Boolean output computed from richer signals. It does not measure how many bits the network stores or learns. See [the paired counts for each first block](strength.json).
+
 ## What was proved and what was simulated?
 
 - [SecondLoss.lean](../../formalization/ebe-model/EbEModel/SecondLoss.lean) proves the first table for the six-triangle start, including arbitrary delays by complete periods. See `recovery_can_lose_repair`, `one_bit` and `matched`. The control and both recoveries advance through the exact D93 frames indefinitely. The ordinary second loss causes permanent silence.
@@ -87,9 +113,10 @@ From the repository root with Python 3.10+ and Lean 4.33.0, run
 ```sh
 python3 research/second-loss/certificate.py --check
 python3 research/second-loss/check.py --check
+python3 research/second-loss/strength.py --check
 cd formalization/ebe-model
 lake build
 lake env lean Audit.lean
 ```
 
-CI runs the table comparison and `check.py --quick` for the six-triangle experiments. The full command repeats all five sizes. Use `--emit` on either script to print its generated data without changing any files.
+CI runs the table comparison, `check.py --quick` for the six-triangle experiments and `strength.py --quick` for the two ambiguous histories. The full commands repeat the size sweeps. Use `--emit` on any script to print its generated data without changing any files.

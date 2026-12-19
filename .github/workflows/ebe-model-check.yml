@@ -52,3 +52,4 @@ jobs:
         run: |
           python3 ../../research/second-loss/certificate.py --check
           python3 ../../research/second-loss/check.py --quick
+          python3 ../../research/second-loss/strength.py --quick
