@@ -6,7 +6,7 @@ A seven-site ring can leave a trace inside an eight-site ring. The interesting q
 
 [Proof guide](MATHEMATICS.md) · [Lean model](../../formalization/cumulative-accessibility/CumulativeAccessibility/RingMemory.lean) · [Reproduction script](check.py) · [Exact results](results.json)
 
-**[What if every weight expires after every pulse?](RENEWAL.md)** Holding ten sites fixed, one writable position loses the record, two can pass it back and forth, and three can regenerate the entire set from one trace. This minimum applies when an empty state stays empty and no lone weight can renew itself. [Prior work](PRIOR-WORK.md) places the result alongside work on Boolean networks, repair and memory.
+**[What if every weight expires after every pulse?](RENEWAL.md)** Holding ten sites fixed, one writable position loses the record, two can pass it back and forth, and three can regenerate the entire set from one trace. This minimum applies when an empty state stays empty and no lone weight can renew itself. A pulse supplies each full-strength rewrite. Of 125 tested layouts, 86 repair any single loss and just one does so with no solitary renewal. We selected that layout. The network did not learn it. [Prior work](PRIOR-WORK.md) places the result alongside work on Boolean networks, repair and memory.
 
 ## Follow site 1
 

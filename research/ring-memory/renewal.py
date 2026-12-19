@@ -159,17 +159,27 @@ def renewal_tests():
     # Target-placement control. Each X may point to a different X or any Y.
     # Require both failure of solitary self-renewal and full single-loss repair.
     candidates = [[(x, v) for v in range(1, 7) if v != x] for x, _ in links]
-    passes = 0
+    counts = Counter()
     for targets in product(*candidates):
         slots = set(targets)
         no_self = all(e not in fresh(base, slots, {e}, 4) for e in slots)
         repairs = all(fresh(base, slots, slots - {e}, 4) == slots for e in slots)
+        counts[repairs, no_self] += 1
         if no_self and repairs:
             assert slots == full
-            passes += 1
-    assert passes == 1
+    total = sum(counts.values())
+    repair = counts[True, True] + counts[True, False]
+    independent = counts[True, False] + counts[False, False]
+    assert (total, repair, independent, counts[True, True]) == (125, 86, 124, 1)
     return {"state_deadline_tests": trials, "fixed_ten_sites": histories,
-            "target_layouts": 125, "layouts_passing_both_requirements": passes}
+            "target_layouts": total, "layouts_repairing_any_single_loss": repair,
+            "layouts_with_some_self_renewal": independent,
+            "layouts_passing_both_requirements": counts[True, True],
+            "layouts_by_repair_and_self_renewal": {
+                "repairs": {"at_least_one_self": counts[True, False],
+                            "no_self": counts[True, True]},
+                "does_not_repair": {"at_least_one_self": counts[False, False],
+                                    "no_self": counts[False, True]}}}
 
 
 def main():

@@ -12,7 +12,9 @@
 
 So the quality "whatever rhythm I join, my giving reaches everyone" belongs to the whole ring. No node has it on its own, no node can see it, and it appears and disappears as one node is added.
 
-**Checked.** [PrimeRing.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PrimeRing.lean) proves the three cases above by computation (`prime_ring_witness`). [check.py](check.py) checks sizes 2 to 50: the sizes where every rhythm reaches every node are exactly the primes. That is a standard fact about remainders; the general theorem is not proved in Lean here.
+**Checked.** [PrimeRing.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PrimeRing.lean) checks the three examples by computation (`prime_ring_witness`). [check.py](check.py) enumerates sizes 2 through 50.
+
+**General proof in D98.** [RingMemory.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/RingMemory.lean) proves `every_rhythm_iff`. For every size $n \ge 2$, all nonzero rhythms modulo $n$ reach every site exactly when $n$ has no positive proper divisor except 1. This is the divisor definition of primality. The earlier theorem `reaches_iff_gcd` gives the reachable sites for any one rhythm. See [the proof guide](../ring-memory/MATHEMATICS.md).
 
 **Limits.**
 - The quality is structural. It shows up in a dynamics only if the rule passes things on in a fixed rhythm. In the all-to-all network of #188 there is no ring, and no prime pattern has been found there.

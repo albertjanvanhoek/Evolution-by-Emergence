@@ -28,7 +28,8 @@ Results, each a finite computation checked by `decide`:
 
 How much this says. These are three checked sizes, not the general theorem that
 a ring of prime size has this property for every rhythm and a ring of composite
-size does not (a standard fact about remainders, not proved here). The quality
+size does not. D98 proves this for all sizes at least two in
+`RingMemory.every_rhythm_iff`, using these definitions. The quality
 is structural: it shows up in a dynamics only if the rule passes things on in a
 fixed rhythm. The module illustrates the definition in `EmergentCapacity`
 informally; it does not instantiate that module's definitions.

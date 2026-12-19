@@ -8,6 +8,8 @@ In the first [eight-site ring](README.md#let-the-record-change-what-happens-next
 
 Here a position, or slot, is a place where a particular directed connection may be switched on. The physical ability to write there survives. The active state expires. The clock, ordinary wiring, update rule and fresh pulses are supplied in every episode.
 
+**What persistence costs in this example.** Each new pulse supplies the opportunity to write at full strength. Withhold a whole episode and every active weight expires. In the [separate graded example](MATHEMATICS.md#graded-weights), copying only 80% of the previous signal puts the fourth copy below a read threshold of one half. Indefinite renewal at a fixed useful strength would require compensating for those losses over time. The binary model supplies a full rewrite whenever the gate fires. It has no energy budget.
+
 ## One, two and three on the same ten sites
 
 A pulse starts at S on tick 0 and spreads along every available arrow, one step per tick. The local gate opens at even ticks. All three weights follow the same rule. A pulse reaching a weight's **source** when the gate is open writes that weight for the next episode. No write changes the current pulse.
@@ -50,7 +52,15 @@ With at least three writable positions, a single survivor therefore restores the
 
 **Clock.** At tick 6, a lone A can finally rewrite itself via S → X0 → Y0 → R0 → X1 → S → X0. This violates a premise of the lower bound. In the symmetric family with two through six groups, [the replay](renewal.py) checks every active set at deadlines 0 through 7. Before tick 4 there are no writes in an unassisted episode. At 4 and 5 the rule above holds. At 6 and 7 one survivor suffices for full renewal in one episode.
 
-**Placement.** Keep all ten sites and the three X sources. Each source can instead target either other X or any of the three Y sites. Of $5^3=125$ assignments, only the one drawn meets both conditions at tick 4. No lone weight can renew itself, and the full set recovers after any single loss. An arrow to another X can return via S. An arrow to a differently indexed Y can return via its relay. Both alternatives allow self-renewal. This restricted enumeration tests the choice of targets, and gives no frequency estimate for other graphs.
+**Placement.** Keep all ten sites and the three X sources. Each source can target either other X or any of the three Y sites. At four ticks, **86 of 125** arrangements restore the full set after any single erasure. Only **one of those 86** rules out every weight renewing itself in isolation.
+
+| In the $5^3$ assignments | At least one weight can renew itself | No weight can renew itself | Total |
+|---|---:|---:|---:|
+| Repairs every single loss | 85 | 1 | 86 |
+| Fails at least one such repair | 39 | 0 | 39 |
+| Total | 124 | 1 | 125 |
+
+An arrow to another X can return via S. An arrow to a differently indexed Y can return via its relay. Both alternatives allow solitary renewal. We chose the arrangement in the figure and then enumerated these alternatives. The network never searched for it. The [saved counts](renewal.json) describe this restricted set of placements only.
 
 **What persists.** In the full state the active pattern looks constant. The distinction between permanent retention and renewed activity can be tested by withholding one entire pulse episode. With automatic retention, the old weights stay on. Under the expiry rule every weight goes off. In both cases the ordinary network remains. This model does not reconstruct the clock, the slots, the pulse supply or the rule that makes a weight writable.
 

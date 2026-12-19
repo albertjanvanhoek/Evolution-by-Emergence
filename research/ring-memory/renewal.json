@@ -34,7 +34,19 @@
         "111"
       ]
     },
+    "layouts_by_repair_and_self_renewal": {
+      "does_not_repair": {
+        "at_least_one_self": 39,
+        "no_self": 0
+      },
+      "repairs": {
+        "at_least_one_self": 85,
+        "no_self": 1
+      }
+    },
     "layouts_passing_both_requirements": 1,
+    "layouts_repairing_any_single_loss": 86,
+    "layouts_with_some_self_renewal": 124,
     "state_deadline_tests": 992,
     "target_layouts": 125
   },
