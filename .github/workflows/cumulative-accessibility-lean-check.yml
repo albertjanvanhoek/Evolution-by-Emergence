@@ -110,7 +110,8 @@ jobs:
             CumulativeAccessibility.FunctionalRatePolicy \
             CumulativeAccessibility.PolicyImprovement \
             CumulativeAccessibility.PolicyLearning \
-            CumulativeAccessibility.RateRegret
+            CumulativeAccessibility.RateRegret \
+            CumulativeAccessibility.PrimeRing
 
       - name: Reject unproven formal-core axioms
         shell: bash
@@ -182,6 +183,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyImprovement.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RateRegret.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PrimeRing.lean
           } 2>&1)"
           printf '%s\n' "$output"
           if grep -q 'sorryAx' <<<"$output"; then

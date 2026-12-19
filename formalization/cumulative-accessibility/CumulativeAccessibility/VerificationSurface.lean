@@ -912,3 +912,10 @@ open CumulativeAccessibility.RecursiveAccessibility
 #print axioms CumulativeAccessibility.PowerDistribution.deters_all_iff_deters_least_detected
 #print axioms CumulativeAccessibility.PowerDistribution.exempt_taker_not_deterred
 #print axioms CumulativeAccessibility.PowerDistribution.power_distribution_witness
+#print axioms CumulativeAccessibility.PrimeRing.ring7_every_rhythm_reaches_all
+#print axioms CumulativeAccessibility.PrimeRing.ring6_rhythm2_misses_node1
+#print axioms CumulativeAccessibility.PrimeRing.ring8_rhythm2_misses_node1
+#print axioms CumulativeAccessibility.PrimeRing.ring6_not_every_rhythm
+#print axioms CumulativeAccessibility.PrimeRing.ring8_not_every_rhythm
+#print axioms CumulativeAccessibility.PrimeRing.same_local_view
+#print axioms CumulativeAccessibility.PrimeRing.prime_ring_witness
