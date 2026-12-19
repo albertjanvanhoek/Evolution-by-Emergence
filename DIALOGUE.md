@@ -1460,3 +1460,23 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **this is an argument in prose.** No Lean result states it. A formal version would have to say what "able to ask what it ought to do" means;
   - **what lasts.** The assistant first read "eternal persistence" as a thing lasting forever, and added that nothing physical does. The author corrected this: what lasts is the dynamics, the verbs, not the things that carry them. Every thing is temporary; the pattern of maintaining, learning and passing on can outlast all of its carriers. So "persistence without end" in this repository means the persistence of the dynamics. This also fits the creed's "What does not follow: that I should persist": the learner need not last, the verbs must. The two theorems above are for one commons in a simple model; that the long-horizon result holds in larger networks is not shown.
 - **What would reopen it:** an agent that can ask what it ought to do but is not an existing learning process in the repository's sense; or a case where conduct the theory derives undermines the persistence of the learner and its network.
+
+### D102. Is there a mathematical form of autonomous mutual dependence, and does it bring peace? (Open, December 2026)
+- **How it came up.** The author wrote, in Dutch, about lasting peace: "De grootste kans op langdurige vrede is als we als mensheid anders overelkaar nadenken en elkaar anders zien en benaderen." He described a person as a network of cells and a process, society as a network across borders, and all of us as mutually dependent. The assistant agreed with the core and added a counterpoint from memory, unchecked (D6): economic interdependence has not always prevented war, and uneven dependence can breed resentment.
+- **Author:** "Je hebt gelijk - het is geformaliseerd idee van autonome wederzijdse afhankelijkheid en het van daaruit inrichten - omdat netwerken zo werken - we werken met nodes die anders van elkaar kunnen/moeten zijn. Ze zijn autonomoom maar wederzijds afhankelijk en verbonden"
+- **Author:** "Precies - maar ik ben op zoek naar de wiskundige vertaling. Dus als je daar ideeen voor hebt: graag!"
+- **Author:** "Werk het eerst zelf uit - en voeg het daarna toe aan de repo"
+- **What was done:** definitions and a toy simulation in [research/autonomous-interdependence/](research/autonomous-interdependence/README.md). The assistant proposed three conditions: (a) flows close into loops, (b) no node has high leverage, (c) dependence is seen.
+- **What the model showed** (toy model, parameters chosen by the assistant, 20 seeds):
+  - specialisation alone raised dependence *and* breaks. Breaks per node per 100 steps went from 0.00 to 5.08;
+  - attacks landed on ties that carried little dependence: 0.27 against 2.80 on the average tie at *h* = 0.8. Ties between nodes making the same good took more than their share of the attacks;
+  - unseen dependence was the strongest lever. It tipped the network into collapse: 0.12 to 0.97 of nodes collapsed as μ went from 0 to 0.75. The single-tie threshold is built in; the network-wide collapse is not;
+  - concentration lowered breaks but raised leverage and collapse;
+  - condition (a), as defined, did not predict peace. Net transfer towards need behaved as solidarity, not capture.
+- **Assistant:** the model supports the author's emphasis on *seeing* each other over interdependence as such. Its proposal is to revise the hypothesis: no extraction and net transfer only towards need, in place of (a); (b) and (c) as they are; and a new (d), dependence along every tie.
+- **Where the assistant is unsure:**
+  - the results depend on how loot, need and grievance were written, and on calibration choices made while building. All are listed in the note. Only one robustness check was done (a higher attack cost);
+  - the threshold behind (c) is put in by hand, so (c) is partly true by construction;
+  - in the model "seeing" is a fixed dial. In the author's frame it is learned, so the next step is to let nodes learn *P*;
+  - nothing is called new. The literature on trade and conflict was not read for this note; an audit should come first (D47).
+- **Author:** view on the results not yet recorded.
