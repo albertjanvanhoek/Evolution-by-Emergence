@@ -8,6 +8,7 @@ on:
       - 'research/three-node-vortex/ebe_vortex.py'
       - 'research/two-clocks/two_clocks.py'
       - 'research/learned-clocks/**'
+      - 'research/second-loss/**'
       - '.github/workflows/ebe-model-check.yml'
   pull_request:
     paths:
@@ -15,6 +16,7 @@ on:
       - 'research/three-node-vortex/ebe_vortex.py'
       - 'research/two-clocks/two_clocks.py'
       - 'research/learned-clocks/**'
+      - 'research/second-loss/**'
       - '.github/workflows/ebe-model-check.yml'
 
 permissions:
@@ -39,10 +41,14 @@ jobs:
           lake build
           lake env lean Audit.lean | tee audit.txt
           if grep -q sorryAx audit.txt; then echo "a result depends on sorryAx"; exit 1; fi
-          test "$(grep -c "axioms" audit.txt)" -eq 96
+          test "$(grep -c "axioms" audit.txt)" -eq 120
       - name: Replay both turns, removals and parameter checks
         run: python3 ../../research/three-node-vortex/ebe_vortex.py
       - name: Check the two-clock claims against the Python model
         run: python3 ../../research/two-clocks/two_clocks.py --rows
       - name: Check the learned-clock tables against the Python model
         run: python3 ../../research/learned-clocks/learned_clocks.py --rows
+      - name: Verify the second-loss traces and the six-triangle experiments
+        run: |
+          python3 ../../research/second-loss/certificate.py --check
+          python3 ../../research/second-loss/check.py --quick

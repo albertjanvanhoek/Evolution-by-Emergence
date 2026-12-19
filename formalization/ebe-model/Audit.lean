@@ -3,6 +3,7 @@ import EbEModel.ReturnMap
 import EbEModel.FiniteActivity
 import EbEModel.TwoClocks
 import EbEModel.LearnedClocks
+import EbEModel.SecondLoss
 
 /-! Axiom audit: CI fails if any result below depends on `sorryAx`. -/
 
@@ -114,3 +115,29 @@ open EbEModel
 #print axioms LearnedClocks.blank_dark
 #print axioms LearnedClocks.blank_periodic
 #print axioms LearnedClocks.blank_stays_dark
+
+/- SecondLoss -/
+#print axioms SecondLoss.starts
+#print axioms SecondLoss.base_steps
+#print axioms SecondLoss.first_steps
+#print axioms SecondLoss.control_steps
+#print axioms SecondLoss.failure_steps
+#print axioms SecondLoss.rescue_steps
+#print axioms SecondLoss.closes
+#print axioms SecondLoss.spin_rows
+#print axioms SecondLoss.silence_rows
+#print axioms SecondLoss.learned_rows
+#print axioms SecondLoss.matched
+#print axioms SecondLoss.one_bit
+#print axioms SecondLoss.walk_add
+#print axioms SecondLoss.follow
+#print axioms SecondLoss.loop_rows
+#print axioms SecondLoss.before_loss
+#print axioms SecondLoss.after_loss
+#print axioms SecondLoss.one_to_one
+#print axioms SecondLoss.preparation
+#print axioms SecondLoss.probes
+#print axioms SecondLoss.control_turns
+#print axioms SecondLoss.second_silences
+#print axioms SecondLoss.muted_turns
+#print axioms SecondLoss.recovery_can_lose_repair
