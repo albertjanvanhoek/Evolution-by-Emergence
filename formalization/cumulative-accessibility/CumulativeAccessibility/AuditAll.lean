@@ -39,6 +39,8 @@ import CumulativeAccessibility.ListeningCost
 import CumulativeAccessibility.GradedBelief
 import CumulativeAccessibility.WorldModel
 import CumulativeAccessibility.CooperativeCorrection
+import CumulativeAccessibility.ReflectiveDoubt
+import CumulativeAccessibility.ReflectiveDoubtBridge
 import CumulativeAccessibility.ActingUnderTime
 import CumulativeAccessibility.ModelsForActing
 import CumulativeAccessibility.ConnectionIndependence
