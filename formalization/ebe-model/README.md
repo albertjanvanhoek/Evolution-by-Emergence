@@ -49,7 +49,14 @@ Three computed examples show that every premise can hold:
 - [ReturnMap.lean](EbEModel/ReturnMap.lean) derives all four regimes for the stated pulse history and proves that the first visible disagreement can be delayed arbitrarily.
 - [FiniteActivity.lean](EbEModel/FiniteActivity.lean) proves eventual periodicity of activity under the finite blank-start assumptions once input stops. It classifies the true weights even when some grow without bound.
 
-The 26 results above and 37 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
+## Two clocks: a dead triangle restarted by its partner (D99)
+
+[Study, counts and limits](../../research/two-clocks/README.md). Two D93 triangles, joined by fixed one-way links between single nodes, with a rest rule (a node active now is not active next). Each triangle still changes with use by `step`; the other triangle enters as outside input.
+
+- [TwoClocks.lean](EbEModel/TwoClocks.lean) checks two joint cycles of period nine, in which both triangles renew. Erase either triangle completely, at any of the nine phases of either cycle: six steps later the pair is back on a joint cycle, and stays there. The survivor runs on unchanged. The restored triangle takes the timing that the wiring sets, which is not always the old one. With both triangles dead, nothing starts again.
+- This is one coupling with one parameter setting. The links between the triangles are given, not learned, and the rest rule is an added rule.
+
+The 26 results above and 55 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 
