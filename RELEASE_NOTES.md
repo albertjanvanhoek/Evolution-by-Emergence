@@ -74,4 +74,5 @@ Unchanged in its results and its table. No Lean module was added in this release
 
 ## Since this release
 
+- **A quality of the whole that no node can see (D97).** [An example of emergence](research/prime-ring/README.md): in a ring where every node passes a fixed number of places onward, a ring of 7 lets every rhythm reach every node and rings of 6 and 8 do not, while all three look the same from every node. `PrimeRing.lean` checks the three cases. The 96 core results are unchanged.
 - **The ethics is derived, not added (D55).** Working agreement 6, `CORE.md`, the creed, the live research notes and four Lean comments said that values are stated separately, citing D7, while D7 was still open. The author's view is now recorded: the conduct the theory describes is derived from the conditions of continued existence of a learning process. Two limits stay: the derivation is about persistence without end, so lasting for a while proves nothing; and what is owed to parts the network does not depend on is open (D7). No Lean result changed. The archive is kept as written. Section 7 above describes v23.3 as released.
