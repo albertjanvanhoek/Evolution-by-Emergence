@@ -67,7 +67,9 @@ Three computed examples show that every premise can hold:
 
 [Study, counts and limits](../../research/second-loss/README.md) · [Lean witness](EbEModel/SecondLoss.lean). One learned ring of six returns to rotation after losing triangle 0. Erase 1 at the matched time and all activity ends 123 ticks later, even after waiting any number of extra complete periods. Without the first loss the ring recovers. Withholding the first drive from 0 to 1 also restores rotation. The witness preserves the sites, learning mechanism and inter-triangle weights at erasure.
 
-The 26 results above and 94 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
+[The D101 review](../../research/second-loss/SCAR.md) relates this vulnerability to D100's neighbour disagreement. [Healing.lean](EbEModel/SecondLoss/Healing.lean) checks a marker of the phase difference and one designed correction with extra messages. From the vulnerable phase the corrected trajectory rejoins the full undamaged state in seven ticks and remains identical. The rule fails to restore other phase arrangements.
+
+The 26 results above and 102 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 

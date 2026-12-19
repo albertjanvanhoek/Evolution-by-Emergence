@@ -41,7 +41,7 @@ jobs:
           lake build
           lake env lean Audit.lean | tee audit.txt
           if grep -q sorryAx audit.txt; then echo "a result depends on sorryAx"; exit 1; fi
-          test "$(grep -c "axioms" audit.txt)" -eq 120
+          test "$(grep -c "axioms" audit.txt)" -eq 128
       - name: Replay both turns, removals and parameter checks
         run: python3 ../../research/three-node-vortex/ebe_vortex.py
       - name: Check the two-clock claims against the Python model
@@ -53,3 +53,4 @@ jobs:
           python3 ../../research/second-loss/certificate.py --check
           python3 ../../research/second-loss/check.py --quick
           python3 ../../research/second-loss/strength.py --quick
+          python3 ../../research/second-loss/scar.py --quick

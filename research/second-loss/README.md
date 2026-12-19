@@ -4,7 +4,7 @@
 
 **Yes, in a learned ring of six triangles.** Erase one triangle. All six resume their original nine-step rotations. Wait until the entire ring is on a repeating cycle. Erase a neighbour. At some phases the whole ring now goes silent. At exactly the same time in a copy spared the first loss, that neighbour recovers.
 
-This asks a different question from whether all the parts are running. **Has the ring recovered its ability to cope with the next loss?**
+**[Review and follow-up. What changed when the triangle came back?](SCAR.md)** The first repair changes the phase relations. D100's neighbour disagreement locates the vulnerable positions, although many losses there still heal. The follow-up tests a ring with direction-dependent recovery and a designed local pause that restores the original cycle in the synchronised example. This is a question about the current state and its response to a second loss. It does not establish a separate layer of emergence.
 
 ## One history, three outcomes
 
@@ -101,7 +101,7 @@ This is an exploratory test with repeated local configurations. No independence,
 
 - [SecondLoss.lean](../../formalization/ebe-model/EbEModel/SecondLoss.lean) proves the first table for the six-triangle start, including arbitrary delays by complete periods. See `recovery_can_lose_repair`, `one_bit` and `matched`. The control and both recoveries advance through the exact D93 frames indefinitely. The ordinary second loss causes permanent silence.
 - [Trace.lean](../../formalization/ebe-model/EbEModel/SecondLoss/Trace.lean) uses D100's `learn` and `feed`, D99's `rest` and D93's `next`. Lean checks the initial state, each intervention, every transition and each cycle closure in [the generated table](../../formalization/ebe-model/EbEModel/SecondLoss/Data.lean). [certificate.py](certificate.py) separately compares all five paths with the Python implementation.
-- [check.py](check.py) computes the sweeps, replacements, local rule comparison and two ambiguous histories. Those results are finite calculations. Only the first table has a Lean witness.
+- [check.py](check.py) computes the sweeps, replacements, local rule comparison and two ambiguous histories. Those results are finite calculations. Within this note only the first table has a Lean witness. The [follow-up](SCAR.md) adds a separate proof for one timing correction.
 - No triangle, clock, edge location, learning rule or resource supply is created by the model. The first restart depends on surviving inter-triangle weights. The intervention presumes the sender is known. There is no physical death, independent controller, energy budget or evidence about actual tissue. No claim of priority.
 
 For comparison, [Morino, Tanaka and Aihara (2013)](https://doi.org/10.1103/PhysRevE.88.032909) study recovery of oscillations by adding intact oscillators to a damaged network (abstract). Here all sites are retained and a second matched loss tests whether the capacity to recover also returned.
@@ -114,9 +114,10 @@ From the repository root with Python 3.10+ and Lean 4.33.0, run
 python3 research/second-loss/certificate.py --check
 python3 research/second-loss/check.py --check
 python3 research/second-loss/strength.py --check
+python3 research/second-loss/scar.py --check
 cd formalization/ebe-model
 lake build
 lake env lean Audit.lean
 ```
 
-CI runs the table comparison, `check.py --quick` for the six-triangle experiments and `strength.py --quick` for the two ambiguous histories. The full commands repeat the size sweeps. Use `--emit` on any script to print its generated data without changing any files.
+CI runs the table comparison, `check.py --quick` for the six-triangle experiments, `strength.py --quick` for the two ambiguous histories and `scar.py --quick` for the directional and local correction tests. The full commands repeat the size sweeps. Use `--emit` on any script to print its generated data without changing any files.

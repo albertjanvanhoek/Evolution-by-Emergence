@@ -4,6 +4,7 @@ import EbEModel.FiniteActivity
 import EbEModel.TwoClocks
 import EbEModel.LearnedClocks
 import EbEModel.SecondLoss
+import EbEModel.SecondLoss.Healing
 
 /-! Axiom audit: CI fails if any result below depends on `sorryAx`. -/
 
@@ -141,3 +142,13 @@ open EbEModel
 #print axioms SecondLoss.second_silences
 #print axioms SecondLoss.muted_turns
 #print axioms SecondLoss.recovery_can_lose_repair
+
+/- D101 review. Timing and local correction. -/
+#print axioms SecondLoss.Healing.marker_rows
+#print axioms SecondLoss.Healing.persistent_marker
+#print axioms SecondLoss.Healing.quiet_on_cycle
+#print axioms SecondLoss.Healing.repair_steps
+#print axioms SecondLoss.Healing.repair_bounds
+#print axioms SecondLoss.Healing.exact_rejoin
+#print axioms SecondLoss.Healing.sustained_rejoin
+#print axioms SecondLoss.Healing.matched_future
