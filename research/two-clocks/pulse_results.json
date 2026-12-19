@@ -1,0 +1,152 @@
+{
+ "rest off, repair floor 0": {
+  "undamaged": [
+   "rotation",
+   "full"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (link already zero): triangle rotation, renewal full": 12,
+   "erase a link (real damage): triangle dead, renewal empty": 15,
+   "erase all renewal slots (real damage): triangle rotation, renewal empty": 18,
+   "erase all renewal slots (real damage): triangle rotation, renewal full": 9,
+   "erase one renewal slot (real damage): triangle rotation, renewal full": 27,
+   "erase two renewal slots (real damage): triangle rotation, renewal full": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (link already zero): triangle rotation, renewal full": 12,
+   "weaken a link by 1 (real damage): triangle dead, renewal empty": 15
+  }
+ },
+ "rest off, repair floor 1": {
+  "undamaged": [
+   "locked on",
+   "full"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (real damage): triangle locked on, renewal full": 27,
+   "erase all renewal slots (real damage): triangle locked on, renewal empty": 6,
+   "erase all renewal slots (real damage): triangle locked on, renewal full": 21,
+   "erase one renewal slot (real damage): triangle locked on, renewal full": 27,
+   "erase two renewal slots (real damage): triangle locked on, renewal full": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (real damage): triangle locked on, renewal full": 27
+  }
+ },
+ "rest off, repair floor 2": {
+  "undamaged": [
+   "locked on",
+   "full"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (real damage): triangle locked on, renewal full": 27,
+   "erase all renewal slots (real damage): triangle locked on, renewal empty": 6,
+   "erase all renewal slots (real damage): triangle locked on, renewal full": 21,
+   "erase one renewal slot (real damage): triangle locked on, renewal full": 27,
+   "erase two renewal slots (real damage): triangle locked on, renewal full": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (real damage): triangle locked on, renewal full": 27
+  }
+ },
+ "rest off, repair floor 3": {
+  "undamaged": [
+   "locked on",
+   "full"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (real damage): triangle locked on, renewal full": 27,
+   "erase all renewal slots (real damage): triangle locked on, renewal empty": 6,
+   "erase all renewal slots (real damage): triangle locked on, renewal full": 21,
+   "erase one renewal slot (real damage): triangle locked on, renewal full": 27,
+   "erase two renewal slots (real damage): triangle locked on, renewal full": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (real damage): triangle locked on, renewal full": 27
+  }
+ },
+ "rest off, repair floor 5": {
+  "undamaged": [
+   "locked on",
+   "full"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (real damage): triangle locked on, renewal full": 27,
+   "erase all renewal slots (real damage): triangle locked on, renewal empty": 6,
+   "erase all renewal slots (real damage): triangle locked on, renewal full": 21,
+   "erase one renewal slot (real damage): triangle locked on, renewal full": 27,
+   "erase two renewal slots (real damage): triangle locked on, renewal full": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (real damage): triangle locked on, renewal full": 27
+  }
+ },
+ "rest on, repair floor 0": {
+  "undamaged": [
+   "rotation",
+   "full"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (link already zero): triangle rotation, renewal full": 12,
+   "erase a link (real damage): triangle dead, renewal empty": 15,
+   "erase all renewal slots (real damage): triangle rotation, renewal empty": 18,
+   "erase all renewal slots (real damage): triangle rotation, renewal full": 9,
+   "erase one renewal slot (real damage): triangle rotation, renewal full": 27,
+   "erase two renewal slots (real damage): triangle rotation, renewal full": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (link already zero): triangle rotation, renewal full": 12,
+   "weaken a link by 1 (real damage): triangle dead, renewal empty": 15
+  }
+ },
+ "rest on, repair floor 1": {
+  "undamaged": [
+   "dead",
+   "empty"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (link already zero): triangle dead, renewal empty": 27,
+   "erase all renewal slots (real damage): triangle dead, renewal empty": 27,
+   "erase one renewal slot (real damage): triangle dead, renewal empty": 27,
+   "erase two renewal slots (real damage): triangle dead, renewal empty": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (link already zero): triangle dead, renewal empty": 27
+  }
+ },
+ "rest on, repair floor 2": {
+  "undamaged": [
+   "dead",
+   "empty"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (link already zero): triangle dead, renewal empty": 27,
+   "erase all renewal slots (real damage): triangle dead, renewal empty": 27,
+   "erase one renewal slot (real damage): triangle dead, renewal empty": 27,
+   "erase two renewal slots (real damage): triangle dead, renewal empty": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (link already zero): triangle dead, renewal empty": 27
+  }
+ },
+ "rest on, repair floor 3": {
+  "undamaged": [
+   "dead",
+   "empty"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (link already zero): triangle dead, renewal empty": 27,
+   "erase all renewal slots (real damage): triangle dead, renewal empty": 27,
+   "erase one renewal slot (real damage): triangle dead, renewal empty": 27,
+   "erase two renewal slots (real damage): triangle dead, renewal empty": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (link already zero): triangle dead, renewal empty": 27
+  }
+ },
+ "rest on, repair floor 5": {
+  "undamaged": [
+   "dead",
+   "empty"
+  ],
+  "damage, 9 phases x 3 targets": {
+   "erase a link (link already zero): triangle dead, renewal empty": 27,
+   "erase all renewal slots (real damage): triangle dead, renewal empty": 27,
+   "erase one renewal slot (real damage): triangle dead, renewal empty": 27,
+   "erase two renewal slots (real damage): triangle dead, renewal empty": 27,
+   "silence the triangle (real damage): triangle dead, renewal empty": 27,
+   "weaken a link by 1 (link already zero): triangle dead, renewal empty": 27
+  }
+ }
+}
