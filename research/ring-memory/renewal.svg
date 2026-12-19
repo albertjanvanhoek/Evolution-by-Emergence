@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="550" viewBox="0 0 880 550" font-family="Arial, sans-serif" text-anchor="middle">
+<title>A seed dies with one slot, alternates with two and fills three.</title>
+<defs>
+<marker id="c102a43" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,1 L11,6 L0,11 Z" fill="#102a43"/></marker>
+<marker id="cb64916" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,1 L11,6 L0,11 Z" fill="#b64916"/></marker>
+<marker id="cc5d3df" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,1 L11,6 L0,11 Z" fill="#c5d3df"/></marker>
+</defs>
+<rect width="880" height="550" rx="14" fill="#f7fafc"/>
+<text x="440.0" y="34.2" font-size="24" fill="#102a43" font-weight="600">One active weight can write to the other two</text>
+<text x="77.0" y="70.8" font-size="17" fill="#102a43" font-weight="600">Tick 0</text>
+<text x="246.0" y="70.8" font-size="17" fill="#102a43" font-weight="600">Tick 1</text>
+<text x="417.0" y="70.8" font-size="17" fill="#102a43" font-weight="600">Tick 2</text>
+<text x="588.0" y="70.8" font-size="17" fill="#102a43" font-weight="600">Tick 3</text>
+<text x="788.0" y="70.8" font-size="17" fill="#102a43" font-weight="600">Tick 4</text>
+<path d="M104.0,149.0 L216.0,149.0" stroke="#102a43" stroke-width="4" marker-end="url(#c102a43)"/>
+<path d="M273.0,149.0 L387.0,149.0" stroke="#b64916" stroke-width="4" marker-end="url(#cb64916)"/>
+<path d="M444.0,149.0 L558.0,149.0" stroke="#102a43" stroke-width="4" marker-end="url(#c102a43)"/>
+<path d="M615.0,149.0 L758.0,115.0" stroke="#102a43" stroke-width="3" marker-end="url(#c102a43)"/>
+<path d="M615.0,149.0 L758.0,183.0" stroke="#102a43" stroke-width="3" marker-end="url(#c102a43)"/>
+<circle cx="77" cy="149" r="26" fill="#102a43"/>
+<text x="77.0" y="155.5" font-size="19" fill="white" font-weight="600">S</text>
+<circle cx="246" cy="149" r="26" fill="#102a43"/>
+<text x="246.0" y="155.5" font-size="19" fill="white" font-weight="600">X0</text>
+<circle cx="417" cy="149" r="26" fill="#102a43"/>
+<text x="417.0" y="155.5" font-size="19" fill="white" font-weight="600">Y0</text>
+<circle cx="588" cy="149" r="26" fill="#102a43"/>
+<text x="588.0" y="155.5" font-size="19" fill="white" font-weight="600">R0</text>
+<circle cx="788" cy="115" r="26" fill="#00665e"/>
+<text x="788.0" y="121.5" font-size="19" fill="white" font-weight="600">X1</text>
+<circle cx="788" cy="183" r="26" fill="#00665e"/>
+<text x="788.0" y="189.5" font-size="19" fill="white" font-weight="600">X2</text>
+<text x="332.0" y="132.1" font-size="18" fill="#b64916" font-weight="600">A</text>
+<text x="834.0" y="121.8" font-size="20" fill="#00665e" font-weight="600">B</text>
+<text x="834.0" y="189.8" font-size="20" fill="#00665e" font-weight="600">C</text>
+<path d="M24.0,228.0 L856.0,228.0" stroke="#c5d3df" stroke-width="2"/>
+<text x="440.0" y="265.8" font-size="23" fill="#102a43" font-weight="600">After the temporary arrow is removed</text>
+<text x="187.0" y="309.1" font-size="18" fill="#102a43" font-weight="600">Initial</text>
+<text x="336.0" y="309.1" font-size="18" fill="#102a43" font-weight="600">Pulse 1</text>
+<text x="485.0" y="309.1" font-size="18" fill="#102a43" font-weight="600">Pulse 2</text>
+<text x="634.0" y="309.1" font-size="18" fill="#102a43" font-weight="600">Pulse 3</text>
+<text x="783.0" y="309.1" font-size="18" fill="#102a43" font-weight="600">Pulse 4</text>
+<text x="60.0" y="355.1" font-size="18" fill="#102a43" font-weight="600">1 slot</text>
+<circle cx="187.0" cy="349" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="187.0" y="354.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="336.0" cy="349" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="336.0" y="354.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<circle cx="485.0" cy="349" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="485.0" y="354.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<circle cx="634.0" cy="349" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="634.0" y="354.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<circle cx="783.0" cy="349" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="783.0" y="354.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<text x="60.0" y="416.1" font-size="18" fill="#102a43" font-weight="600">2 slots</text>
+<circle cx="167.0" cy="410" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="167.0" y="415.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="207.0" cy="410" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="207.0" y="415.8" font-size="17" fill="#102a43" font-weight="600">B</text>
+<circle cx="316.0" cy="410" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="316.0" y="415.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<circle cx="356.0" cy="410" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="356.0" y="415.8" font-size="17" fill="white" font-weight="600">B</text>
+<circle cx="465.0" cy="410" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="465.0" y="415.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="505.0" cy="410" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="505.0" y="415.8" font-size="17" fill="#102a43" font-weight="600">B</text>
+<circle cx="614.0" cy="410" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="614.0" y="415.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<circle cx="654.0" cy="410" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="654.0" y="415.8" font-size="17" fill="white" font-weight="600">B</text>
+<circle cx="763.0" cy="410" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="763.0" y="415.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="803.0" cy="410" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="803.0" y="415.8" font-size="17" fill="#102a43" font-weight="600">B</text>
+<text x="60.0" y="477.1" font-size="18" fill="#102a43" font-weight="600">3 slots</text>
+<circle cx="147.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="147.0" y="476.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="187.0" cy="471" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="187.0" y="476.8" font-size="17" fill="#102a43" font-weight="600">B</text>
+<circle cx="227.0" cy="471" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="227.0" y="476.8" font-size="17" fill="#102a43" font-weight="600">C</text>
+<circle cx="296.0" cy="471" r="17" fill="white" stroke="#c5d3df" stroke-width="2"/>
+<text x="296.0" y="476.8" font-size="17" fill="#102a43" font-weight="600">A</text>
+<circle cx="336.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="336.0" y="476.8" font-size="17" fill="white" font-weight="600">B</text>
+<circle cx="376.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="376.0" y="476.8" font-size="17" fill="white" font-weight="600">C</text>
+<circle cx="445.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="445.0" y="476.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="485.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="485.0" y="476.8" font-size="17" fill="white" font-weight="600">B</text>
+<circle cx="525.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="525.0" y="476.8" font-size="17" fill="white" font-weight="600">C</text>
+<circle cx="594.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="594.0" y="476.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="634.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="634.0" y="476.8" font-size="17" fill="white" font-weight="600">B</text>
+<circle cx="674.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="674.0" y="476.8" font-size="17" fill="white" font-weight="600">C</text>
+<circle cx="743.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="743.0" y="476.8" font-size="17" fill="white" font-weight="600">A</text>
+<circle cx="783.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="783.0" y="476.8" font-size="17" fill="white" font-weight="600">B</text>
+<circle cx="823.0" cy="471" r="17" fill="#00665e" stroke="#00665e" stroke-width="2"/>
+<text x="823.0" y="476.8" font-size="17" fill="white" font-weight="600">C</text>
+<text x="440.0" y="528.8" font-size="17" fill="#102a43" font-weight="600">Filled weights are active. Hollow weights are writable but off.</text>
+</svg>

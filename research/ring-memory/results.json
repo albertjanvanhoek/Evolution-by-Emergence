@@ -1,0 +1,88 @@
+{
+  "grid": {
+    "single_edge_additions_by_eligible_sites": {
+      "13": 116,
+      "25": 144
+    },
+    "time_to_X_via_B": 8,
+    "time_to_Y_via_A": 2,
+    "times_with_diagonal": [
+      10,
+      12
+    ]
+  },
+  "rhythms": {
+    "size_period_pairs": 1225,
+    "sizes_open_for_every_rhythm": 15
+  },
+  "ring": {
+    "first_at_1_on_seven": 8,
+    "fresh_eight_all_skip_slots_after_two_episodes": 8,
+    "histories_A_then_AB_then_B_then_A": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "pairs_by_earliest_guaranteed_repair_deadline": {
+      "12": 2,
+      "14": 2,
+      "8": 2,
+      "never": 24
+    },
+    "time_to_both": {
+      "A": 6,
+      "AB": 0,
+      "B": 8,
+      "empty": null
+    }
+  },
+  "weights": {
+    "0": {
+      "first_below_half_within_12": 1,
+      "first_four_writes": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "1": {
+      "first_below_half_within_12": null,
+      "first_four_writes": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "1/2": {
+      "first_below_half_within_12": 2,
+      "first_four_writes": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16"
+      ]
+    },
+    "4/5": {
+      "first_below_half_within_12": 4,
+      "first_four_writes": [
+        "4/5",
+        "16/25",
+        "64/125",
+        "256/625"
+      ]
+    }
+  }
+}

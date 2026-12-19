@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "formalization/cumulative-accessibility/**"
+      - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
@@ -13,6 +14,7 @@ on:
   pull_request:
     paths:
       - "formalization/cumulative-accessibility/**"
+      - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
@@ -111,7 +113,12 @@ jobs:
             CumulativeAccessibility.PolicyImprovement \
             CumulativeAccessibility.PolicyLearning \
             CumulativeAccessibility.RateRegret \
-            CumulativeAccessibility.PrimeRing
+            CumulativeAccessibility.PrimeRing \
+            CumulativeAccessibility.PulseAccess \
+            CumulativeAccessibility.RingMemory \
+            CumulativeAccessibility.RepairWindow \
+            CumulativeAccessibility.PulseRenewal \
+            CumulativeAccessibility.RingEmergence
 
       - name: Reject unproven formal-core axioms
         shell: bash
@@ -184,6 +191,11 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RateRegret.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PrimeRing.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseAccess.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingMemory.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RepairWindow.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseRenewal.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingEmergence.lean
           } 2>&1)"
           printf '%s\n' "$output"
           if grep -q 'sorryAx' <<<"$output"; then
@@ -199,3 +211,8 @@ jobs:
         run: |
           python papers/when-does-change-become-cumulative/verify_budget_ratchet.py
           python papers/when-does-change-become-cumulative/verify_log_slack.py
+      - name: Check pulse timing, repair, grid and graded weights
+        run: |
+          python3 research/ring-memory/check.py --check
+          python3 research/ring-memory/renewal.py --check
+          python3 research/ring-memory/figures.py --check
