@@ -39,3 +39,6 @@ jobs:
           test "$(grep -c '^#print axioms ' AnchoredEvolution/GlobalLayerAudit.lean)" -eq 4
           test "$(grep -c '^#print axioms ' AnchoredEvolution/SharedLayerDynamicsAudit.lean)" -eq 11
           test "$(grep -c '^#print axioms ' AnchoredEvolution/CorrectionTransitionAudit.lean)" -eq 16
+          test "$(grep -c '^#print axioms ' AnchoredEvolution/SCAPTransmissionAudit.lean)" -eq 82
+      - name: Reproduce the SCAP succession examples
+        run: python3 research/anchored-correctability/sim/succession.py --check

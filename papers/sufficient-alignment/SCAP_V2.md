@@ -198,6 +198,8 @@ The protocol is super-unit in expectation when
 R_{\rm protocol}>1.
 \]
 
+**Formal development (D111).** [What must the next generation inherit?](../../research/anchored-correctability/SCAP_TRANSMISSION.md) proves a criterion for passing on every timely binary decision. A separate model prices copying answers, teaching successors how to reopen a route, and testing new questions. The transferred instruction can change each generation.
+
 **Boundary:** exact copying is not the goal. A correction protocol that cannot itself be corrected has become dogma.
 
 ---
