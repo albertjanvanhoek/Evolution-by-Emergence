@@ -1,0 +1,337 @@
+{
+  "doubling spacing": {
+    "bridged": 5,
+    "final_combinations": 186,
+    "gaps": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "leaps": [
+      {
+        "cost": 3.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      },
+      {
+        "cost": 5.0,
+        "gap": 1,
+        "slack_before": 5.58,
+        "t": 13
+      },
+      {
+        "cost": 9.0,
+        "gap": 2,
+        "slack_before": 16.74,
+        "t": 19
+      },
+      {
+        "cost": 17.0,
+        "gap": 3,
+        "slack_before": 38.13,
+        "t": 23
+      },
+      {
+        "cost": 33.0,
+        "gap": 4,
+        "slack_before": 83.7,
+        "t": 28
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": [
+      13,
+      6,
+      4,
+      5
+    ]
+  },
+  "doubling spacing, payback horizon 20": {
+    "bridged": 4,
+    "final_combinations": 90,
+    "gaps": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "leaps": [
+      {
+        "cost": 3.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      },
+      {
+        "cost": 5.0,
+        "gap": 1,
+        "slack_before": 5.58,
+        "t": 13
+      },
+      {
+        "cost": 9.0,
+        "gap": 2,
+        "slack_before": 16.74,
+        "t": 19
+      },
+      {
+        "cost": 17.0,
+        "gap": 3,
+        "slack_before": 38.13,
+        "t": 23
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": [
+      13,
+      6,
+      4
+    ]
+  },
+  "doubling spacing, value capped at 3 per gap": {
+    "bridged": 5,
+    "final_combinations": 15,
+    "gaps": [
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "leaps": [
+      {
+        "cost": 3.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      },
+      {
+        "cost": 5.0,
+        "gap": 1,
+        "slack_before": 2.79,
+        "t": 11
+      },
+      {
+        "cost": 9.0,
+        "gap": 2,
+        "slack_before": 5.58,
+        "t": 16
+      },
+      {
+        "cost": 17.0,
+        "gap": 3,
+        "slack_before": 8.37,
+        "t": 22
+      },
+      {
+        "cost": 33.0,
+        "gap": 4,
+        "slack_before": 11.16,
+        "t": 29
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": [
+      11,
+      5,
+      6,
+      7
+    ]
+  },
+  "equal spacing": {
+    "bridged": 5,
+    "final_combinations": 90,
+    "gaps": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "leaps": [
+      {
+        "cost": 7.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      },
+      {
+        "cost": 7.0,
+        "gap": 1,
+        "slack_before": 16.74,
+        "t": 18
+      },
+      {
+        "cost": 7.0,
+        "gap": 2,
+        "slack_before": 32.55,
+        "t": 21
+      },
+      {
+        "cost": 7.0,
+        "gap": 3,
+        "slack_before": 45.57,
+        "t": 23
+      },
+      {
+        "cost": 7.0,
+        "gap": 4,
+        "slack_before": 66.96,
+        "t": 25
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": [
+      18,
+      3,
+      2,
+      2
+    ]
+  },
+  "equal spacing, value capped at 6 per gap": {
+    "bridged": 5,
+    "final_combinations": 30,
+    "gaps": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "leaps": [
+      {
+        "cost": 7.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      },
+      {
+        "cost": 7.0,
+        "gap": 1,
+        "slack_before": 5.58,
+        "t": 14
+      },
+      {
+        "cost": 7.0,
+        "gap": 2,
+        "slack_before": 11.16,
+        "t": 18
+      },
+      {
+        "cost": 7.0,
+        "gap": 3,
+        "slack_before": 16.74,
+        "t": 20
+      },
+      {
+        "cost": 7.0,
+        "gap": 4,
+        "slack_before": 22.32,
+        "t": 22
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": [
+      14,
+      4,
+      2,
+      2
+    ]
+  },
+  "faster than geometric spacing": {
+    "bridged": 5,
+    "final_combinations": 303,
+    "gaps": [
+      2,
+      3,
+      6,
+      18,
+      72
+    ],
+    "leaps": [
+      {
+        "cost": 3.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      },
+      {
+        "cost": 4.0,
+        "gap": 1,
+        "slack_before": 5.58,
+        "t": 13
+      },
+      {
+        "cost": 7.0,
+        "gap": 2,
+        "slack_before": 13.95,
+        "t": 17
+      },
+      {
+        "cost": 19.0,
+        "gap": 3,
+        "slack_before": 30.69,
+        "t": 22
+      },
+      {
+        "cost": 73.0,
+        "gap": 4,
+        "slack_before": 80.91,
+        "t": 29
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": [
+      13,
+      4,
+      5,
+      7
+    ]
+  },
+  "high upkeep": {
+    "bridged": 1,
+    "final_combinations": 1,
+    "gaps": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "leaps": [
+      {
+        "cost": 7.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": []
+  },
+  "no stored slack (beta 0)": {
+    "bridged": 1,
+    "final_combinations": 1,
+    "gaps": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "leaps": [
+      {
+        "cost": 7.0,
+        "gap": 0,
+        "slack_before": 0.0,
+        "t": 0
+      }
+    ],
+    "of": 5,
+    "waits_between_leaps": []
+  }
+}

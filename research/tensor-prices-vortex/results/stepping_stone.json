@@ -1,0 +1,122 @@
+{
+  "no storage, beta 1, field income 6.5": {
+    "direct": {
+      "first_A_plus_B_at": null,
+      "first_A_plus_B_cost": null,
+      "first_leaps": [],
+      "largest_single_step": null,
+      "products_made": 0,
+      "total_spent_up_to_first_A_plus_B": null,
+      "value_from_combinations_by_period_20": 0.0,
+      "value_from_combinations_by_period_40": 0.0
+    },
+    "stepping stone": {
+      "first_A_plus_B_at": 5,
+      "first_A_plus_B_cost": 5.0,
+      "first_leaps": [
+        {
+          "cost": 5.0,
+          "product": "A+C",
+          "t": 0
+        },
+        {
+          "cost": 6.0,
+          "product": "C+B",
+          "t": 3
+        },
+        {
+          "cost": 5.0,
+          "product": "A+B",
+          "t": 5
+        }
+      ],
+      "largest_single_step": 6.0,
+      "products_made": 39,
+      "total_spent_up_to_first_A_plus_B": 66.0,
+      "value_from_combinations_by_period_20": 593.0,
+      "value_from_combinations_by_period_40": 1373.0
+    }
+  },
+  "stored slack": {
+    "direct": {
+      "first_A_plus_B_at": 6,
+      "first_A_plus_B_cost": 14.0,
+      "first_leaps": [
+        {
+          "cost": 14.0,
+          "product": "A+B",
+          "t": 6
+        }
+      ],
+      "largest_single_step": 14.0,
+      "products_made": 39,
+      "total_spent_up_to_first_A_plus_B": 14.0,
+      "value_from_combinations_by_period_20": 241.0,
+      "value_from_combinations_by_period_40": 1021.0
+    },
+    "stepping stone": {
+      "first_A_plus_B_at": 11,
+      "first_A_plus_B_cost": 5.0,
+      "first_leaps": [
+        {
+          "cost": 5.0,
+          "product": "A+C",
+          "t": 2
+        },
+        {
+          "cost": 6.0,
+          "product": "C+B",
+          "t": 8
+        },
+        {
+          "cost": 5.0,
+          "product": "A+B",
+          "t": 11
+        }
+      ],
+      "largest_single_step": 6.0,
+      "products_made": 39,
+      "total_spent_up_to_first_A_plus_B": 66.0,
+      "value_from_combinations_by_period_20": 388.0,
+      "value_from_combinations_by_period_40": 1168.0
+    }
+  },
+  "stored slack, horizon 10": {
+    "direct": {
+      "first_A_plus_B_at": null,
+      "first_A_plus_B_cost": null,
+      "first_leaps": [],
+      "largest_single_step": null,
+      "products_made": 0,
+      "total_spent_up_to_first_A_plus_B": null,
+      "value_from_combinations_by_period_20": 0.0,
+      "value_from_combinations_by_period_40": 0.0
+    },
+    "stepping stone": {
+      "first_A_plus_B_at": 11,
+      "first_A_plus_B_cost": 5.0,
+      "first_leaps": [
+        {
+          "cost": 5.0,
+          "product": "A+C",
+          "t": 2
+        },
+        {
+          "cost": 6.0,
+          "product": "C+B",
+          "t": 8
+        },
+        {
+          "cost": 5.0,
+          "product": "A+B",
+          "t": 11
+        }
+      ],
+      "largest_single_step": 6.0,
+      "products_made": 39,
+      "total_spent_up_to_first_A_plus_B": 66.0,
+      "value_from_combinations_by_period_20": 388.0,
+      "value_from_combinations_by_period_40": 1168.0
+    }
+  }
+}

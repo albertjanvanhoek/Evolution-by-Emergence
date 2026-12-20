@@ -1,0 +1,322 @@
+{
+  "by_fact_time": [
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 0
+    },
+    {
+      "all_crossed_at": 1,
+      "combination_value": 2013.0,
+      "combinations": 18,
+      "crossed": 12,
+      "first_cross_at": 0,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 0
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 10
+    },
+    {
+      "all_crossed_at": 11,
+      "combination_value": 1945.0,
+      "combinations": 18,
+      "crossed": 12,
+      "first_cross_at": 10,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 10
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 20
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1782.0,
+      "combinations": 18,
+      "crossed": 11,
+      "first_cross_at": 20,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 20
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 30
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1602.0,
+      "combinations": 18,
+      "crossed": 11,
+      "first_cross_at": 30,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 30
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 40
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1422.0,
+      "combinations": 18,
+      "crossed": 11,
+      "first_cross_at": 40,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 40
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 50
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1242.0,
+      "combinations": 18,
+      "crossed": 10,
+      "first_cross_at": 50,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 50
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 60
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1062.0,
+      "combinations": 18,
+      "crossed": 10,
+      "first_cross_at": 60,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 60
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12,
+      "t_fact": 80
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 702.0,
+      "combinations": 18,
+      "crossed": 9,
+      "first_cross_at": 80,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12,
+      "t_fact": 80
+    }
+  ],
+  "by_method_share": [
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.0,
+      "of": 12
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.5,
+      "of": 12
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "m": 0.8,
+      "of": 12
+    },
+    {
+      "all_crossed_at": 1,
+      "combination_value": 2013.0,
+      "combinations": 18,
+      "crossed": 12,
+      "first_cross_at": 0,
+      "gap_sites": 18,
+      "m": 0.95,
+      "of": 12
+    }
+  ],
+  "externalized": [
+    {
+      "all_crossed_at": 1,
+      "combination_value": 2013.0,
+      "combinations": 18,
+      "crossed": 12,
+      "e": 0.0,
+      "first_cross_at": 0,
+      "gap_sites": 18,
+      "of": 12
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "e": 0.5,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "of": 12
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 0.0,
+      "combinations": 0,
+      "crossed": 0,
+      "e": 0.9,
+      "first_cross_at": null,
+      "gap_sites": 18,
+      "of": 12
+    }
+  ],
+  "social_feedback": [
+    {
+      "all_crossed_at": 1,
+      "combination_value": 2013.0,
+      "combinations": 18,
+      "crossed": 12,
+      "first_cross_at": 0,
+      "gap_sites": 18,
+      "of": 12,
+      "social_update": true,
+      "t_fact": 0
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 2013.0,
+      "combinations": 18,
+      "crossed": 9,
+      "first_cross_at": 0,
+      "gap_sites": 18,
+      "of": 12,
+      "social_update": false,
+      "t_fact": 0
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1782.0,
+      "combinations": 18,
+      "crossed": 11,
+      "first_cross_at": 20,
+      "gap_sites": 18,
+      "of": 12,
+      "social_update": true,
+      "t_fact": 20
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1782.0,
+      "combinations": 18,
+      "crossed": 8,
+      "first_cross_at": 20,
+      "gap_sites": 18,
+      "of": 12,
+      "social_update": false,
+      "t_fact": 20
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1422.0,
+      "combinations": 18,
+      "crossed": 11,
+      "first_cross_at": 40,
+      "gap_sites": 18,
+      "of": 12,
+      "social_update": true,
+      "t_fact": 40
+    },
+    {
+      "all_crossed_at": null,
+      "combination_value": 1422.0,
+      "combinations": 18,
+      "crossed": 7,
+      "first_cross_at": 40,
+      "gap_sites": 18,
+      "of": 12,
+      "social_update": false,
+      "t_fact": 40
+    }
+  ]
+}
