@@ -7,6 +7,8 @@ on:
     paths:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
+      - "research/ownership-and-shared-progress/**"
+      - "research/capacity-clock/**"
       - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
       - "research/reflective-doubt/**"
@@ -17,6 +19,8 @@ on:
     paths:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
+      - "research/ownership-and-shared-progress/**"
+      - "research/capacity-clock/**"
       - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
       - "research/reflective-doubt/**"
@@ -33,8 +37,14 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      - name: Replay capacity clocks, degree controls and transfer costs
+        run: python3 ../../research/capacity-clock/check.py --check
+
       - name: Check the finite reciprocal learning examples
         run: python3 ../../research/reciprocal-learning/check.py --check
+
+      - name: Check investment routing, service deadlines and policy histories
+        run: python3 ../../research/ownership-and-shared-progress/check.py --check
 
       - name: Install elan
         run: |
@@ -99,6 +109,10 @@ jobs:
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
             CumulativeAccessibility.MakingTime \
+            CumulativeAccessibility.InterestCapture \
+            CumulativeAccessibility.LinkedPools \
+            CumulativeAccessibility.InstitutionalMemory \
+            CumulativeAccessibility.SharedProgress \
             CumulativeAccessibility.QuantitativeAccessibility \
             CumulativeAccessibility.RetainedOrganizationCore \
             CumulativeAccessibility.TransitionAccessibility \
@@ -125,6 +139,10 @@ jobs:
             CumulativeAccessibility.PolicyImprovement \
             CumulativeAccessibility.PolicyLearning \
             CumulativeAccessibility.RateRegret \
+            CumulativeAccessibility.CapacityClock \
+            CumulativeAccessibility.CapacityGeometry \
+            CumulativeAccessibility.CapacityTransfer \
+            CumulativeAccessibility.CapacityGrowth \
             CumulativeAccessibility.PrimeRing \
             CumulativeAccessibility.PulseAccess \
             CumulativeAccessibility.RingMemory \
@@ -181,6 +199,10 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/MakingTime.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/InterestCapture.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/LinkedPools.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/InstitutionalMemory.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/SharedProgress.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/QuantitativeAccessibility.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetainedOrganizationCore.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TransitionAccessibility.lean
@@ -207,6 +229,10 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyImprovement.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RateRegret.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/CapacityClock.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/CapacityGeometry.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/CapacityTransfer.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/CapacityGrowth.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PrimeRing.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseAccess.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingMemory.lean

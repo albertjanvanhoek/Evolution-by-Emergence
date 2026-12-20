@@ -99,3 +99,7 @@ Unchanged in its results and its table.
 
 ## Since this release
 
+- **Capacity in geometry (D108).** A concept note: second-order learning read as shorter paths through accessibility space, predictability as the learned shape of that space, and learned prediction as a shortcut that leaves emergence intact. No simulation, no Lean, core unchanged. See [research/capacity-in-geometry/](research/capacity-in-geometry/README.md).
+- [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). Four Lean modules, a simulator and reproducible tables. A shared bill can concentrate ownership under specified payment rules. A markup can delay or accelerate a shared upgrade depending on which input is scarce. The results are conditional research examples outside the core.
+- [The speed of access to new functions](research/capacity-clock/README.md) (D110). Four Lean modules and a simulation show how overlap and spare resources affect first arrivals, and when a network can use past delivery to improve its next project. Includes two networks with identical histories and opposite responses to the same change.
+- [SCAP across generations](research/anchored-correctability/SCAP_TRANSMISSION.md) (D111). Timely correction, transferring knowledge and organization, and the cost of maintaining or increasing capacity after turnover. Includes eight Lean modules in Anchored Correctability and a reproducible simulation. The core is unchanged.

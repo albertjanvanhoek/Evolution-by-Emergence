@@ -38,6 +38,7 @@ Dynamic evidence adds the complementary legitimate outcome: a challenge need not
 | `lean/AnchoredEvolution/Persistence.lean` | Changing-world learning law, evidence-defined shared reality, temporal repair, reflexivity |
 | `lean/AnchoredEvolution/RoomInOneHead.lean` | The anchor across one agent's lifetime: incompatible records at two times are not both correct, and any certainty that depends only on the record held of a record that is not correct |
 | `lean/AnchoredEvolution/SCAP.lean` | Formal top-level invariant: Connected, Faithful, Evidence-open, Repairable, Affordable |
+| [SCAP across generations](SCAP_CHECKS.md) | D111. Eight modules from `SCAPClock.lean` through `SCAPTeaching.lean` plus `SCAPTransmissionAudit.lean`. Timed reviews, transmission, recovery and growth. |
 | `lean/AnchoredEvolution/NetworkEconomics.lean` | Four-person maintenance/latency benchmark and link-count CRM ledger results |
 | `lean/AnchoredEvolution/Composition.lean` | Structural composition, ring witness, non-absorption, recursive scale invariance |
 | `lean/AnchoredEvolution/Dynamics.lean` | Structural correctability through restrictions/restorations over time |
@@ -70,6 +71,10 @@ The legacy `Network.Honest` condition is retained for compatibility but is mathe
 
 `scap_persistent_correctability` combines current Layer-1b correctability, exactly faithful baseline relay, bounded temporal restoration `m*(R+1)`, and affordability of the maintained correction structure. It deliberately does not collapse temporal waiting into a single globally-clocked concurrent `Operational.Process.Run`.
 
+### SCAP across generations
+
+[What must the next generation inherit?](SCAP_TRANSMISSION.md) (D111) gives one globally timed implementation. A reserved review begins with a challenge, pools the evidence carried by active baseline links in simultaneous rounds, and ends with a local revision. The time bound now has a decision attached to it. The model also separates a file of answers from an inherited procedure for reaching a source and producing another answer. See the [proof guide and simulation](SCAP_CHECKS.md).
+
 ## Reproduce
 
 ```bash
@@ -84,7 +89,7 @@ The branch CI builds the complete package with Lean 4.33 core only and rejects `
 The main remaining gaps are:
 
 1. prove the relationship between the two operational content encodings (`Tracking`/`ModelProcess` versus addressed content in `Realization`);
-2. put repair/waiting and executable relay into one globally-clocked concurrent process;
+2. extend the synchronous single-review result in D111 to overlapping reviews, queues and asynchronous messages;
 3. add capacity/attention constraints and heterogeneous costs;
 4. derive stronger stochastic failure/repair results where justified;
 5. connect topology degradation/restoration to CRM critical-mass/hysteresis, rather than only to the shared affordability ledger;
