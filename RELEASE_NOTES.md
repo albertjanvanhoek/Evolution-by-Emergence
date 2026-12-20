@@ -99,4 +99,4 @@ Unchanged in its results and its table.
 
 ## Since this release
 
-- **Capacity in geometry (D108).** A concept note: second-order learning read as shorter paths through accessibility space, predictability as the learned shape of that space, and weak emergence as the limit of prediction. No simulation, no Lean, core unchanged. See [research/capacity-in-geometry/](research/capacity-in-geometry/README.md).
+- **Capacity in geometry (D108).** A concept note: second-order learning read as shorter paths through accessibility space, predictability as the learned shape of that space, and learned prediction as a shortcut that leaves emergence intact. No simulation, no Lean, core unchanged. See [research/capacity-in-geometry/](research/capacity-in-geometry/README.md).

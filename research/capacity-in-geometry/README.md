@@ -71,18 +71,27 @@ The claim of this note:
 
 A better map lets the searcher pick moves that head toward functions, so fewer steps are wasted. The author's earlier question of whether one can predict which configuration of a network yields a function, without testing it (D59b, [outside reconfiguration](../outside-reconfiguration/README.md)), is the same idea seen from outside. Levin's lab works on it in biology: automated exploration tools map which goal states gene regulatory networks can reach ([Etcheverry et al. 2025](https://doi.org/10.7554/eLife.92683), not read in full).
 
-### 6. Emergence stays emergence
+### 6. Emergence stays emergence, and prediction is a shortcut
 
-A function is emergent when it lives in the relations between parts, not in any one part. Learning does not change that. What it changes is the cost of seeing the function coming.
+The author's view (D108):
 
-The precise limit comes from Bedau's *weak emergence*. A state of a system is weakly emergent when it can be derived from the parts and their rules, but only by running the system step by step. Bedau treats this as a fact about the system, not about who is looking. Even an ideal calculator would have to simulate. Some states have shortcuts and so are not weakly emergent in his sense ([Bedau 1997](https://doi.org/10.1111/0029-4624.31.s11.17); the paraphrase here comes from an automatic account of the full text, not the text itself).
+> For me emergence is something like - the verb hoovering emerged with putting together the hoover - but the function of the hoover - by combinding its parts can be predicted. Say now with alphafold and other AI models learning more about nature - is in a way understanding emergence - they make predictions of a fold that will emerge - and perhaps can also make inferences about functions of unseen molecules - I am not sure what he means with "no shortcut" but I think AI brings important short-cuts - but it remains a prediction.
 
-That gives the author's sentence "if the predictability increases it reveals something about emergence" an exact reading. **A learner cannot remove weak emergence from a single configuration.** It can do two other things:
+Two meanings of "emergence" need to be kept apart.
 
-- find the parts of the space that have shortcuts (regularities, modules, symmetries), and predict exactly there;
-- learn which *regions* are rich in function, and predict in a statistical sense, without deriving any single case.
+- **The author's meaning.** A function that no part has appears when the parts are combined. "Hoovering" appears when the hoover is put together. Predicting it does not take the emergence away: the function still lives in the combination, even when it can be foreseen. On this meaning, "emergence remains emergence" and "emergence can be predicted" are both true. This is the meaning the note uses.
+- **A narrower technical meaning.** Bedau calls a state *weakly emergent* when it can be derived from the parts and their rules, but only by running the system step by step. He treats this as a fact about the system, not about who is looking. He also says that a state with a shortcut is not weakly emergent in this sense ([Bedau 1997](https://doi.org/10.1111/0029-4624.31.s11.17); paraphrased from an automatic account of a full-text copy).
 
-A rising predictability curve therefore **maps the compressible part of accessibility space.** Where predictability stays flat, the space is unstructured or truly weakly emergent there. This demystifies emergence in the author's sense while emergence remains: what we learn is where the structure is, not a way around it.
+The author's example shows why the two meanings matter. Protein folding was long treated as something to simulate step by step. A learned model now predicts many structures from sequence without running the folding ([Jumper et al. 2021](https://doi.org/10.1038/s41586-021-03819-2), not read in full). The prediction is learned from data rather than derived, and it stays a prediction that has to be tested. So in Bedau's terms, much of folding turned out to have shortcuts. In the author's terms, the fold is still emergent, and now it can also be foreseen.
+
+This is also step 4 seen at the scale of science. A good predictor is a kept move that shortens paths: in protein design, fewer molecules have to be made and tested to find one that works. Tools for learning and inference are learning to learn.
+
+A rising predictability curve therefore **maps where shortcuts exist in accessibility space.** It can show:
+
+- exact or near-exact prediction where the space has regularities, modules or symmetries;
+- prediction in a statistical sense, where a learner knows which regions are rich in function without deriving any single case.
+
+**Is there a floor?** For computer programs in general there is one. No general method can predict the long-run behaviour of every program without running it (the halting problem). Whether natural functions ever reach such a floor, and where, is an empirical question. The second-order view predicts that the border moves as learners improve, but that it may not disappear.
 
 ### 7. It costs
 
@@ -120,7 +129,7 @@ Possible test beds, if wanted later: the repository's own small machines ([learn
 
 - **"Independent of space and time."** The speed-up does not depend on space and time *as a description*. It still runs on a substrate and has to be paid for, and counting steps is itself a clock. I would say "measured in steps, not seconds" rather than "independent".
 - **The core inequality is nearly trivial.** Adding moves cannot lengthen shortest paths. The substance is in which moves arrive and what they cost. I present step 4 as a reading of the existing second-order click, not as a new result.
-- **Bedau's limit cuts both ways.** It supports "emergence remains emergence". It also means predictability can rise only where the space has shortcuts or in a statistical sense. If the author means that a learner can eventually predict every emergent function exactly, the literature on weak emergence says no. His view on this is not yet recorded.
+- **The meaning of emergence.** My first draft of step 6 put Bedau's limit first. The author disagreed (D108), and step 6 now uses his meaning. We agree that prediction does not remove emergence, and that learned models bring real shortcuts. What stays open is the floor: for programs in general there is provably no shortcut, and it is not known whether, or where, natural functions reach that point.
 - **Is step 5 new?** The links between evolvability, robustness and the shape of genotype space are well studied, and so is meta-learning in machine learning. The new part, if any, is joining predictability and distance contraction into one measurable claim, with the shuffle control of H3. I have not checked that this is new. Working agreement 7 asks for a literature audit before calling it so.
 - **Hoffman.** The author rejects Hoffman's view that consciousness is basic. This note keeps the network as basic. It shares Hoffman's mathematics (chains over states, nested communities) but none of his metaphysics.
 - **The word "geometry".** I use it for step counts on a network of allowed changes. No other geometric property is assumed.
@@ -138,6 +147,7 @@ Read through an automatic account of the full text (methods and results seen; ch
 
 Not read in full (record and abstract only, or less):
 
+- Jumper, J., Evans, R., et al. (2021). Highly accurate protein structure prediction with AlphaFold. *Nature* 596, 583–589. [doi:10.1038/s41586-021-03819-2](https://doi.org/10.1038/s41586-021-03819-2).
 - Brockmann, D. & Helbing, D. (2013). The hidden geometry of complex, network-driven contagion phenomena. *Science* 342, 1337–1342. [doi:10.1126/science.1245200](https://doi.org/10.1126/science.1245200).
 - Etcheverry, M., Moulin-Frier, C., Oudeyer, P.-Y. & Levin, M. (2025). AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks. *eLife* 13, RP92683. [doi:10.7554/eLife.92683](https://doi.org/10.7554/eLife.92683).
 - Harlow, H.F. (1949). The formation of learning sets. *Psychological Review* 56, 51–65. [doi:10.1037/h0062474](https://doi.org/10.1037/h0062474).
