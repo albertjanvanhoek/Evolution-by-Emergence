@@ -160,6 +160,24 @@ H3 and H5 together make a two-by-two design: scramble the space or keep it, scra
 
 Possible test beds, if wanted later: the repository's own small machines ([learning capacity](../learning-capacity/README.md), [cumulative compression](../cumulative-compression/README.md)), circuit evolution under changing goals as in Kashtan et al., or a lab robot that learns which stimuli produce which xenobots, scored by hit rate over rounds.
 
+## An open thought: two clocks on Earth
+
+The author: "I am wondering - because in a way or time on earth is starting to tick faster - as new capacities arrive faster", and later: "the clock doesn't have a constant speed - but fastens and slowers - just like in recorded fossil records - with blooms and slower periods".
+
+Step 1 makes this precise. If time is counted change, the choice of what to count is the choice of clock. Earth has at least two:
+
+- **The sun clock.** One orbit is one year. It runs at a steady rate.
+- **The capacity clock.** One tick is one new capacity. Its rate against the sun clock is what second-order learning changes.
+
+Physical time does not speed up. What changes is how many ticks of the capacity clock fit into one tick of the sun clock. The author's point is that this ratio does not only rise. It speeds up in blooms and slows in quiet periods.
+
+The note's steps give a reading of both:
+
+- **Blooms** come after a shortcut that opens a whole region of accessibility space at once: a new module, body plan or tool, the "bridge between two fields" of D62. Many functions become near together.
+- **Slow periods** come when no such shortcut has been found, or when the network loses what it maintained (links, slack, shared knowledge), so that paths lengthen again.
+
+This is a reading, not a result. Two cautions apply to any test. Recent changes are better recorded than old ones, so a naive count always seems to speed up toward the present. A fair test needs one measure of "new capacity" used the same way for every period, such as functional information. Diversification rates in the fossil record would be one data source. Nothing here has been checked against them.
+
 ## Where I'm unsure or disagree
 
 - **"Independent of space and time."** The speed-up does not depend on space and time *as a description*. It still runs on a substrate and has to be paid for, and counting steps is itself a clock. I would say "measured in steps, not seconds" rather than "independent".
