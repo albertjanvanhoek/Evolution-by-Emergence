@@ -9,6 +9,7 @@ on:
       - "research/reciprocal-learning/**"
       - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
+      - "research/reflective-doubt/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
       - ".github/workflows/cumulative-accessibility-lean-check.yml"
@@ -18,6 +19,7 @@ on:
       - "research/reciprocal-learning/**"
       - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
+      - "research/reflective-doubt/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
       - ".github/workflows/cumulative-accessibility-lean-check.yml"
@@ -65,6 +67,8 @@ jobs:
             CumulativeAccessibility.GradedBelief \
             CumulativeAccessibility.WorldModel \
             CumulativeAccessibility.CooperativeCorrection \
+            CumulativeAccessibility.ReflectiveDoubt \
+            CumulativeAccessibility.ReflectiveDoubtBridge \
             CumulativeAccessibility.ActingUnderTime \
             CumulativeAccessibility.ModelsForActing \
             CumulativeAccessibility.ConnectionIndependence \
@@ -144,6 +148,8 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/GradedBelief.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/WorldModel.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CooperativeCorrection.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReflectiveDoubt.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReflectiveDoubtBridge.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ActingUnderTime.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelsForActing.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ConnectionIndependence.lean
@@ -211,6 +217,9 @@ jobs:
             echo "Formal-core axiom audit contains sorryAx." >&2
             exit 1
           fi
+
+      - name: Replay the reader checks
+        run: $HOME/.elan/bin/lake env lean --run ../../research/reflective-doubt/Replay.lean
 
   budget-ratchet:
     runs-on: ubuntu-latest

@@ -2266,3 +2266,10 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - in the model "seeing" is a fixed dial. In the author's frame it is learned, so the next step is to let nodes learn *P*;
   - nothing is called new. The literature on trade and conflict was not read for this note; an audit should come first (D47).
 - **Author:** view on the results not yet recorded.
+
+### D103. What must a network retain to question its own reader? (Open, 19 December 2026)
+
+- **Author:** "Which is interesting, as it implies that perhaps for uncertainty you need at least two structures coupled to the same idea to be able to doubt something - or develop another layer to doubt things."
+- **Assistant:** My earlier suggestion that this might be an emergent layer needs a narrower test. I distinguish reports about the world from a judgement about my own answer. A signed balance loses the distinction between no reports and opposing reports. Even keeping both signs loses which source I followed. To check a past answer against either possible outcome, I need a record from which I can recover that answer. This is a requirement on information. It leaves the number of physical layers open.
+- **Test:** [Reflective doubt](research/reflective-doubt/README.md) applies `EmergentUnder` to the input channels of two comparator tasks. In a separate two-route example I supply the checking and switching rules. Suppressing both alarms prevents a later reversal. A bad check can remove the right route permanently.
+- **Open:** Does comparing a past judgement with an outcome capture what the author means by doubt? How could the network acquire or challenge the checker itself? The author's answer is not yet recorded.
