@@ -1,0 +1,44 @@
+name: Reproduction of learning capacity
+
+on:
+  pull_request:
+    paths:
+      - "research/learning-capacity/**"
+      - ".github/workflows/learning-capacity-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/learning-capacity/**"
+      - ".github/workflows/learning-capacity-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  learning-capacity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/learning-capacity
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check renewal, information, interventions and the reverse recurrence
+        run: python3 -B -m unittest -v
+      - name: Recompute both studies and the graph bound
+        run: |
+          out="$RUNNER_TEMP/learning-capacity"
+          python3 -B run.py "$out"
+          python3 -B exact.py "$out"
+          python3 -B figure.py "$out" > "$out.svg"
+          diff -ru data "$out"
+          diff -u results.svg "$out.svg"
+      - name: Recompute the drifting-world study (D77)
+        run: |
+          python3 -B -m drift.run "$RUNNER_TEMP/drift"
+          diff -ru --exclude=explore.json drift/data "$RUNNER_TEMP/drift"

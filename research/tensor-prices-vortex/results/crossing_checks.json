@@ -1,0 +1,150 @@
+{
+  "P1_no_method_lost_gained_equal_group_sizes": true,
+  "P2_shared_method_no_ties_lost_or_gained": true,
+  "P3_denial_at_every_horizon_cases_checked": 26400,
+  "P4_hysteresis": {
+    "T": 10,
+    "r": "1",
+    "rows": [
+      {
+        "net_value_of_crossing": "18",
+        "time_held": 0
+      },
+      {
+        "net_value_of_crossing": "15",
+        "time_held": 3
+      },
+      {
+        "net_value_of_crossing": "12",
+        "time_held": 6
+      },
+      {
+        "net_value_of_crossing": "9",
+        "time_held": 9
+      },
+      {
+        "net_value_of_crossing": "6",
+        "time_held": 12
+      },
+      {
+        "net_value_of_crossing": "3",
+        "time_held": 15
+      },
+      {
+        "net_value_of_crossing": "0",
+        "time_held": 18
+      },
+      {
+        "net_value_of_crossing": "-3",
+        "time_held": 21
+      },
+      {
+        "net_value_of_crossing": "-6",
+        "time_held": 24
+      }
+    ],
+    "tenure_limit": "18"
+  },
+  "P5_externalization_flip": [
+    {
+      "net_value_of_crossing": "35",
+      "share_on_others": "0"
+    },
+    {
+      "net_value_of_crossing": "25",
+      "share_on_others": "1/4"
+    },
+    {
+      "net_value_of_crossing": "15",
+      "share_on_others": "1/2"
+    },
+    {
+      "net_value_of_crossing": "5",
+      "share_on_others": "3/4"
+    }
+  ],
+  "partial_method_counts": [
+    {
+      "gained": 3,
+      "lost": 10,
+      "method_ties_in_A": 0
+    },
+    {
+      "gained": 3,
+      "lost": 9,
+      "method_ties_in_A": 1
+    },
+    {
+      "gained": 3,
+      "lost": 8,
+      "method_ties_in_A": 2
+    },
+    {
+      "gained": 3,
+      "lost": 7,
+      "method_ties_in_A": 3
+    },
+    {
+      "gained": 3,
+      "lost": 6,
+      "method_ties_in_A": 4
+    },
+    {
+      "gained": 3,
+      "lost": 5,
+      "method_ties_in_A": 5
+    },
+    {
+      "gained": 3,
+      "lost": 4,
+      "method_ties_in_A": 6
+    },
+    {
+      "gained": 3,
+      "lost": 3,
+      "method_ties_in_A": 7
+    },
+    {
+      "gained": 3,
+      "lost": 2,
+      "method_ties_in_A": 8
+    },
+    {
+      "gained": 3,
+      "lost": 1,
+      "method_ties_in_A": 9
+    },
+    {
+      "gained": 3,
+      "lost": 0,
+      "method_ties_in_A": 10
+    }
+  ],
+  "worked_example": {
+    "R": "3",
+    "cases": {
+      "method shared by 8 of A": {
+        "gained": 3,
+        "lost": 2,
+        "net_per_period": "3",
+        "verdict": "crossing pays for horizons longer than 5/3"
+      },
+      "method shared by everyone": {
+        "gained": 0,
+        "lost": 0,
+        "net_per_period": "2",
+        "verdict": "crossing pays for horizons longer than 5/2"
+      },
+      "no shared method": {
+        "gained": 3,
+        "lost": 10,
+        "net_per_period": "-5",
+        "verdict": "crossing never pays, at any horizon"
+      }
+    },
+    "d": "2",
+    "e": "1/2",
+    "v": "1",
+    "w": "4"
+  }
+}

@@ -1,0 +1,67 @@
+name: EbE Model Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'formalization/ebe-model/**'
+      - 'research/three-node-vortex/ebe_vortex.py'
+      - 'research/returning-strength/check.py'
+      - 'research/two-clocks/two_clocks.py'
+      - 'research/learned-clocks/**'
+      - 'research/second-loss/**'
+      - '.github/workflows/ebe-model-check.yml'
+  pull_request:
+    paths:
+      - 'formalization/ebe-model/**'
+      - 'research/three-node-vortex/ebe_vortex.py'
+      - 'research/returning-strength/check.py'
+      - 'research/two-clocks/two_clocks.py'
+      - 'research/learned-clocks/**'
+      - 'research/second-loss/**'
+      - '.github/workflows/ebe-model-check.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: formalization/ebe-model
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build the model and audit its axioms
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake build
+          lake env lean Audit.lean | tee audit.txt
+          if grep -q sorryAx audit.txt; then echo "a result depends on sorryAx"; exit 1; fi
+          test "$(grep -c "axioms" audit.txt)" -eq 130
+      - name: Replay both turns, removals and parameter checks
+        run: python3 ../../research/three-node-vortex/ebe_vortex.py
+      - name: Audit the return criterion, handovers and event order
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean HandoverAudit.lean | tee handover-audit.txt
+          if grep -q sorryAx handover-audit.txt; then echo "an incomplete proof was found"; exit 1; fi
+          test "$(grep -c 'axioms' handover-audit.txt)" -eq 32
+          python3 ../../research/returning-strength/check.py
+          lake env lean --run ReplayHandover.lean | python3 ../../research/returning-strength/check.py --compare-lean
+      - name: Check the two-clock claims against the Python model
+        run: python3 ../../research/two-clocks/two_clocks.py --rows
+      - name: Check the learned-clock tables against the Python model
+        run: python3 ../../research/learned-clocks/learned_clocks.py --rows
+      - name: Verify the second-loss traces and the six-triangle experiments
+        run: |
+          python3 ../../research/second-loss/certificate.py --check
+          python3 ../../research/second-loss/check.py --quick
+          python3 ../../research/second-loss/strength.py --quick
+          python3 ../../research/second-loss/scar.py --quick

@@ -1,0 +1,41 @@
+name: Renewal timing
+
+on:
+  pull_request:
+    paths:
+      - "research/renewal-timing/**"
+      - ".github/workflows/renewal-timing-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/renewal-timing/**"
+      - ".github/workflows/renewal-timing-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/renewal-timing
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check renewal, timing, removal and alternative production
+        run: python -B -m unittest -v
+      - name: Recompute every committed table and the figure
+        run: |
+          out="$RUNNER_TEMP/renewal-timing"
+          python -B run.py "$out"
+          python -B hidden.py "$out"
+          python -B probes.py "$out"
+          python -B figure.py "$out" > "$RUNNER_TEMP/overlap.svg"
+          diff -ru data "$out"
+          diff -u overlap.svg "$RUNNER_TEMP/overlap.svg"

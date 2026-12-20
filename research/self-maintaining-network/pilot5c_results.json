@@ -1,0 +1,942 @@
+{
+ "note": "Pilot for the reworked vortex test, seeds 910-915; branches not run; established home market: True",
+ "runs": [
+  {
+   "kappa": 10.0,
+   "v": 2.0,
+   "seed": 910,
+   "t30": {
+    "functioning": true,
+    "balance": 69187.46090269616,
+    "reserve": 2211.1980867371913,
+    "tranche_links": 8372.03285199487,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 297,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 170361.42752643483,
+    "reserve": 2065.975725626919,
+    "tranche_links": 21036.931475100988,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 297,
+    "enrollable": false
+   },
+   "kept_150": 313
+  },
+  {
+   "kappa": 10.0,
+   "v": 2.0,
+   "seed": 911,
+   "t30": {
+    "functioning": true,
+    "balance": 6080.385818824009,
+    "reserve": 1256.6688180539468,
+    "tranche_links": 602.9646250962578,
+    "free_edges": 99,
+    "owned_links": 573,
+    "kept": 187,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 135629.73221698674,
+    "reserve": 2131.054235462474,
+    "tranche_links": 16687.334747690533,
+    "free_edges": 1,
+    "owned_links": 759,
+    "kept": 317,
+    "enrollable": false
+   },
+   "kept_150": 318
+  },
+  {
+   "kappa": 10.0,
+   "v": 2.0,
+   "seed": 912,
+   "t30": {
+    "functioning": true,
+    "balance": 121001.13123175332,
+    "reserve": 2212.6869279051275,
+    "tranche_links": 14848.555537981023,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 313,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 206143.7293189471,
+    "reserve": 2056.971934275928,
+    "tranche_links": 25510.844673083895,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 316,
+    "enrollable": false
+   },
+   "kept_150": 321
+  },
+  {
+   "kappa": 10.0,
+   "v": 2.0,
+   "seed": 913,
+   "t30": {
+    "functioning": true,
+    "balance": 44284.84717267913,
+    "reserve": 2563.260726839744,
+    "tranche_links": 5215.198305729924,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 316,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 161174.87439809297,
+    "reserve": 2102.6651355346085,
+    "tranche_links": 19884.026157819797,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 317,
+    "enrollable": false
+   },
+   "kept_150": 318
+  },
+  {
+   "kappa": 10.0,
+   "v": 2.0,
+   "seed": 914,
+   "t30": {
+    "functioning": true,
+    "balance": 1943.8133168169668,
+    "reserve": 426.25866631819486,
+    "tranche_links": 189.6943313123465,
+    "free_edges": 145,
+    "owned_links": 283,
+    "kept": 67,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 126497.20632954546,
+    "reserve": 2585.658853972678,
+    "tranche_links": 15488.943434446597,
+    "free_edges": 1,
+    "owned_links": 759,
+    "kept": 307,
+    "enrollable": false
+   },
+   "kept_150": 311
+  },
+  {
+   "kappa": 10.0,
+   "v": 2.0,
+   "seed": 915,
+   "t30": {
+    "functioning": true,
+    "balance": 93753.0505782017,
+    "reserve": 2216.260601467581,
+    "tranche_links": 11442.098747091764,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 297,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 174612.2324488527,
+    "reserve": 1819.4096907851867,
+    "tranche_links": 21599.10284475844,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 299,
+    "enrollable": false
+   },
+   "kept_150": 302
+  },
+  {
+   "kappa": 10.0,
+   "v": 0.0,
+   "seed": 910,
+   "t30": {
+    "functioning": true,
+    "balance": 513.0011532076288,
+    "reserve": 73.51967982352126,
+    "tranche_links": 54.93518417301345,
+    "free_edges": 215,
+    "owned_links": 289,
+    "kept": 14,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 628.1445153858384,
+    "reserve": 173.21488771065475,
+    "tranche_links": 56.86620345939796,
+    "free_edges": 381,
+    "owned_links": 266,
+    "kept": 20,
+    "enrollable": true
+   },
+   "kept_150": 37
+  },
+  {
+   "kappa": 10.0,
+   "v": 0.0,
+   "seed": 911,
+   "t30": {
+    "functioning": true,
+    "balance": 340.45456167667345,
+    "reserve": 121.30948115134655,
+    "tranche_links": 27.393135065665863,
+    "free_edges": 104,
+    "owned_links": 117,
+    "kept": 14,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 1168.5222577030438,
+    "reserve": 203.80314830618266,
+    "tranche_links": 120.58988867460764,
+    "free_edges": 150,
+    "owned_links": 601,
+    "kept": 22,
+    "enrollable": true
+   },
+   "kept_150": 35
+  },
+  {
+   "kappa": 10.0,
+   "v": 0.0,
+   "seed": 912,
+   "t30": {
+    "functioning": true,
+    "balance": 474.09488618511045,
+    "reserve": 122.54249814602179,
+    "tranche_links": 43.944048504886084,
+    "free_edges": 234,
+    "owned_links": 229,
+    "kept": 10,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 1100.346947806328,
+    "reserve": 208.44329652648236,
+    "tranche_links": 111.48795640998071,
+    "free_edges": 245,
+    "owned_links": 495,
+    "kept": 20,
+    "enrollable": true
+   },
+   "kept_150": 36
+  },
+  {
+   "kappa": 10.0,
+   "v": 0.0,
+   "seed": 913,
+   "t30": {
+    "functioning": true,
+    "balance": 104.90648466774076,
+    "reserve": 23.207940930009773,
+    "tranche_links": 10.212317967216373,
+    "free_edges": 86,
+    "owned_links": 70,
+    "kept": 8,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 409.1767797822003,
+    "reserve": 143.3897454863939,
+    "tranche_links": 33.2233792869758,
+    "free_edges": 110,
+    "owned_links": 110,
+    "kept": 17,
+    "enrollable": true
+   },
+   "kept_150": 34
+  },
+  {
+   "kappa": 10.0,
+   "v": 0.0,
+   "seed": 914,
+   "t30": {
+    "functioning": true,
+    "balance": 27.86500315243578,
+    "reserve": 11.04118261832854,
+    "tranche_links": 2.102977566763405,
+    "free_edges": 29,
+    "owned_links": 30,
+    "kept": 2,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 19.97157658680508,
+    "reserve": 11.000000015547649,
+    "tranche_links": 1.1214470714071791,
+    "free_edges": 17,
+    "owned_links": 5,
+    "kept": 2,
+    "enrollable": false
+   },
+   "kept_150": 27
+  },
+  {
+   "kappa": 10.0,
+   "v": 0.0,
+   "seed": 915,
+   "t30": {
+    "functioning": true,
+    "balance": 408.2404538481774,
+    "reserve": 82.5312158030455,
+    "tranche_links": 40.71365475564149,
+    "free_edges": 119,
+    "owned_links": 171,
+    "kept": 12,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 766.5920047781735,
+    "reserve": 120.02375581385023,
+    "tranche_links": 80.82103112054041,
+    "free_edges": 293,
+    "owned_links": 381,
+    "kept": 17,
+    "enrollable": true
+   },
+   "kept_150": 33
+  },
+  {
+   "kappa": 30.0,
+   "v": 2.0,
+   "seed": 910,
+   "t30": {
+    "functioning": true,
+    "balance": 2097.005772107136,
+    "reserve": 422.47170581886024,
+    "tranche_links": 69.77225276201149,
+    "free_edges": 159,
+    "owned_links": 261,
+    "kept": 66,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 111058.80522943365,
+    "reserve": 1903.6123043273808,
+    "tranche_links": 4548.133038546094,
+    "free_edges": 5,
+    "owned_links": 755,
+    "kept": 294,
+    "enrollable": false
+   },
+   "kept_150": 310
+  },
+  {
+   "kappa": 30.0,
+   "v": 2.0,
+   "seed": 911,
+   "t30": {
+    "functioning": true,
+    "balance": 689.9387260863292,
+    "reserve": 163.22748919513168,
+    "tranche_links": 21.946301537133234,
+    "free_edges": 89,
+    "owned_links": 89,
+    "kept": 29,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 71311.8940378123,
+    "reserve": 2433.4304890324584,
+    "tranche_links": 2869.93598119916,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 313,
+    "enrollable": false
+   },
+   "kept_150": 314
+  },
+  {
+   "kappa": 30.0,
+   "v": 2.0,
+   "seed": 912,
+   "t30": {
+    "functioning": true,
+    "balance": 72425.49134147976,
+    "reserve": 2436.3873814209182,
+    "tranche_links": 2916.2126650024516,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 310,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 177888.51009120562,
+    "reserve": 2188.041476602259,
+    "tranche_links": 7320.8528589418065,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 313,
+    "enrollable": false
+   },
+   "kept_150": 319
+  },
+  {
+   "kappa": 30.0,
+   "v": 2.0,
+   "seed": 913,
+   "t30": {
+    "functioning": true,
+    "balance": 377.06971158134553,
+    "reserve": 120.62282901921903,
+    "tranche_links": 10.685286773421938,
+    "free_edges": 67,
+    "owned_links": 80,
+    "kept": 17,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 54258.84402203465,
+    "reserve": 2591.2386774034585,
+    "tranche_links": 2152.816889359633,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 312,
+    "enrollable": false
+   },
+   "kept_150": 313
+  },
+  {
+   "kappa": 30.0,
+   "v": 2.0,
+   "seed": 914,
+   "t30": {
+    "functioning": true,
+    "balance": 519.1668317689349,
+    "reserve": 167.57836694081857,
+    "tranche_links": 14.649519367838181,
+    "free_edges": 68,
+    "owned_links": 84,
+    "kept": 14,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 11524.043133956573,
+    "reserve": 1978.175672489129,
+    "tranche_links": 397.74447756114347,
+    "free_edges": 104,
+    "owned_links": 629,
+    "kept": 245,
+    "enrollable": true
+   },
+   "kept_150": 311
+  },
+  {
+   "kappa": 30.0,
+   "v": 2.0,
+   "seed": 915,
+   "t30": {
+    "functioning": true,
+    "balance": 4503.6262699205445,
+    "reserve": 1231.6639910553467,
+    "tranche_links": 136.33176161938323,
+    "free_edges": 157,
+    "owned_links": 413,
+    "kept": 111,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 112597.74795167978,
+    "reserve": 2171.1573181362746,
+    "tranche_links": 4601.107943064312,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 293,
+    "enrollable": false
+   },
+   "kept_150": 296
+  },
+  {
+   "kappa": 30.0,
+   "v": 0.0,
+   "seed": 910,
+   "t30": {
+    "functioning": true,
+    "balance": 448.81356911311855,
+    "reserve": 52.94415018817462,
+    "tranche_links": 16.494559121872665,
+    "free_edges": 132,
+    "owned_links": 114,
+    "kept": 11,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 399.091469348495,
+    "reserve": 156.69316996267517,
+    "tranche_links": 10.099929141075828,
+    "free_edges": 107,
+    "owned_links": 83,
+    "kept": 17,
+    "enrollable": true
+   },
+   "kept_150": 37
+  },
+  {
+   "kappa": 30.0,
+   "v": 0.0,
+   "seed": 911,
+   "t30": {
+    "functioning": true,
+    "balance": 298.0256419937841,
+    "reserve": 90.40078333560564,
+    "tranche_links": 8.651035777424104,
+    "free_edges": 62,
+    "owned_links": 52,
+    "kept": 13,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 1013.7826338247719,
+    "reserve": 178.93803141062628,
+    "tranche_links": 34.785191767256066,
+    "free_edges": 160,
+    "owned_links": 208,
+    "kept": 21,
+    "enrollable": true
+   },
+   "kept_150": 35
+  },
+  {
+   "kappa": 30.0,
+   "v": 0.0,
+   "seed": 912,
+   "t30": {
+    "functioning": true,
+    "balance": 333.1184873670138,
+    "reserve": 128.6303108094446,
+    "tranche_links": 8.520340689898717,
+    "free_edges": 117,
+    "owned_links": 97,
+    "kept": 10,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 1016.5065274094563,
+    "reserve": 211.0938093819351,
+    "tranche_links": 33.55886325114672,
+    "free_edges": 206,
+    "owned_links": 187,
+    "kept": 19,
+    "enrollable": true
+   },
+   "kept_150": 35
+  },
+  {
+   "kappa": 30.0,
+   "v": 0.0,
+   "seed": 913,
+   "t30": {
+    "functioning": true,
+    "balance": 69.64149838957422,
+    "reserve": 25.91951320204378,
+    "tranche_links": 1.8217493828137685,
+    "free_edges": 44,
+    "owned_links": 37,
+    "kept": 6,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 147.20098160213416,
+    "reserve": 41.7711715008644,
+    "tranche_links": 4.392908754219573,
+    "free_edges": 38,
+    "owned_links": 27,
+    "kept": 8,
+    "enrollable": false
+   },
+   "kept_150": 30
+  },
+  {
+   "kappa": 30.0,
+   "v": 0.0,
+   "seed": 914,
+   "t30": {
+    "functioning": true,
+    "balance": 22.62653784628375,
+    "reserve": 11.041182618328541,
+    "tranche_links": 0.4827231344981337,
+    "free_edges": 23,
+    "owned_links": 26,
+    "kept": 2,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 22.333553485782204,
+    "reserve": 11.000000005956188,
+    "tranche_links": 0.47223139499275063,
+    "free_edges": 10,
+    "owned_links": 3,
+    "kept": 2,
+    "enrollable": false
+   },
+   "kept_150": 22
+  },
+  {
+   "kappa": 30.0,
+   "v": 0.0,
+   "seed": 915,
+   "t30": {
+    "functioning": true,
+    "balance": 351.78693910242447,
+    "reserve": 72.37897797434667,
+    "tranche_links": 11.641998380336574,
+    "free_edges": 59,
+    "owned_links": 88,
+    "kept": 11,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 672.9914009385602,
+    "reserve": 133.72697423100013,
+    "tranche_links": 22.469351112815005,
+    "free_edges": 150,
+    "owned_links": 149,
+    "kept": 17,
+    "enrollable": true
+   },
+   "kept_150": 33
+  },
+  {
+   "kappa": 100.0,
+   "v": 2.0,
+   "seed": 910,
+   "t30": {
+    "functioning": true,
+    "balance": 668.0034778697598,
+    "reserve": 82.40566879677326,
+    "tranche_links": 7.319972613412331,
+    "free_edges": 81,
+    "owned_links": 77,
+    "kept": 15,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 1103.9482016581817,
+    "reserve": 214.0152273191161,
+    "tranche_links": 11.12416217923832,
+    "free_edges": 109,
+    "owned_links": 96,
+    "kept": 33,
+    "enrollable": true
+   },
+   "kept_150": 292
+  },
+  {
+   "kappa": 100.0,
+   "v": 2.0,
+   "seed": 911,
+   "t30": {
+    "functioning": true,
+    "balance": 600.269364051254,
+    "reserve": 111.96613979991491,
+    "tranche_links": 6.103790303141738,
+    "free_edges": 58,
+    "owned_links": 47,
+    "kept": 18,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 2974.0394559147085,
+    "reserve": 376.84115475538044,
+    "tranche_links": 32.4649787644916,
+    "free_edges": 120,
+    "owned_links": 157,
+    "kept": 51,
+    "enrollable": true
+   },
+   "kept_150": 309
+  },
+  {
+   "kappa": 100.0,
+   "v": 2.0,
+   "seed": 912,
+   "t30": {
+    "functioning": true,
+    "balance": 6745.2790921144,
+    "reserve": 820.677847229892,
+    "tranche_links": 74.05751556105635,
+    "free_edges": 125,
+    "owned_links": 306,
+    "kept": 122,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 103977.61534376966,
+    "reserve": 2465.721711334939,
+    "tranche_links": 1268.8986704054341,
+    "free_edges": 0,
+    "owned_links": 760,
+    "kept": 309,
+    "enrollable": false
+   },
+   "kept_150": 315
+  },
+  {
+   "kappa": 100.0,
+   "v": 2.0,
+   "seed": 913,
+   "t30": {
+    "functioning": true,
+    "balance": 528.3678488060331,
+    "reserve": 92.67502957898249,
+    "tranche_links": 5.446160240338132,
+    "free_edges": 49,
+    "owned_links": 58,
+    "kept": 17,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 2830.6579350870766,
+    "reserve": 419.2145861048765,
+    "tranche_links": 30.1430418622775,
+    "free_edges": 107,
+    "owned_links": 150,
+    "kept": 47,
+    "enrollable": true
+   },
+   "kept_150": 310
+  },
+  {
+   "kappa": 100.0,
+   "v": 2.0,
+   "seed": 914,
+   "t30": {
+    "functioning": true,
+    "balance": 140.12988627558525,
+    "reserve": 101.94147766508624,
+    "tranche_links": 0.4773551076312376,
+    "free_edges": 35,
+    "owned_links": 48,
+    "kept": 8,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 532.4829587273123,
+    "reserve": 195.75279342055626,
+    "tranche_links": 4.20912706633445,
+    "free_edges": 47,
+    "owned_links": 52,
+    "kept": 13,
+    "enrollable": false
+   },
+   "kept_150": 309
+  },
+  {
+   "kappa": 100.0,
+   "v": 2.0,
+   "seed": 915,
+   "t30": {
+    "functioning": true,
+    "balance": 1558.8681971855792,
+    "reserve": 242.10171266736154,
+    "tranche_links": 16.45958105647772,
+    "free_edges": 83,
+    "owned_links": 113,
+    "kept": 36,
+    "enrollable": true
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 7473.090120151112,
+    "reserve": 972.6125757755638,
+    "tranche_links": 81.25596930469436,
+    "free_edges": 182,
+    "owned_links": 416,
+    "kept": 146,
+    "enrollable": true
+   },
+   "kept_150": 295
+  },
+  {
+   "kappa": 100.0,
+   "v": 0.0,
+   "seed": 910,
+   "t30": {
+    "functioning": true,
+    "balance": 482.5150044871911,
+    "reserve": 52.91291875938166,
+    "tranche_links": 5.370026071597618,
+    "free_edges": 76,
+    "owned_links": 62,
+    "kept": 11,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 275.71903019261356,
+    "reserve": 103.40749990619143,
+    "tranche_links": 2.1538941285802764,
+    "free_edges": 46,
+    "owned_links": 43,
+    "kept": 14,
+    "enrollable": false
+   },
+   "kept_150": 35
+  },
+  {
+   "kappa": 100.0,
+   "v": 0.0,
+   "seed": 911,
+   "t30": {
+    "functioning": true,
+    "balance": 225.24041000467756,
+    "reserve": 61.25240549173893,
+    "tranche_links": 2.049850056411733,
+    "free_edges": 49,
+    "owned_links": 34,
+    "kept": 9,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 744.3336721205345,
+    "reserve": 168.80935549179392,
+    "tranche_links": 7.194053957859258,
+    "free_edges": 68,
+    "owned_links": 62,
+    "kept": 18,
+    "enrollable": false
+   },
+   "kept_150": 35
+  },
+  {
+   "kappa": 100.0,
+   "v": 0.0,
+   "seed": 912,
+   "t30": {
+    "functioning": true,
+    "balance": 255.74490968726823,
+    "reserve": 88.77795830944271,
+    "tranche_links": 2.087086892222819,
+    "free_edges": 61,
+    "owned_links": 62,
+    "kept": 9,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 778.4002625449757,
+    "reserve": 205.40792192510196,
+    "tranche_links": 7.162404257748422,
+    "free_edges": 82,
+    "owned_links": 79,
+    "kept": 17,
+    "enrollable": false
+   },
+   "kept_150": 34
+  },
+  {
+   "kappa": 100.0,
+   "v": 0.0,
+   "seed": 913,
+   "t30": {
+    "functioning": true,
+    "balance": 53.58223947320055,
+    "reserve": 22.083982607555836,
+    "tranche_links": 0.393728210820559,
+    "free_edges": 32,
+    "owned_links": 23,
+    "kept": 5,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 117.17538456210063,
+    "reserve": 27.663320980410184,
+    "tranche_links": 1.1189007947711307,
+    "free_edges": 19,
+    "owned_links": 16,
+    "kept": 7,
+    "enrollable": false
+   },
+   "kept_150": 13
+  },
+  {
+   "kappa": 100.0,
+   "v": 0.0,
+   "seed": 914,
+   "t30": {
+    "functioning": true,
+    "balance": 28.14439360061369,
+    "reserve": 11.041182618328543,
+    "tranche_links": 0.21379013727856436,
+    "free_edges": 20,
+    "owned_links": 24,
+    "kept": 2,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 20.266788387793635,
+    "reserve": 11.000000005956192,
+    "tranche_links": 0.11583485477296804,
+    "free_edges": 10,
+    "owned_links": 3,
+    "kept": 2,
+    "enrollable": false
+   },
+   "kept_150": 2
+  },
+  {
+   "kappa": 100.0,
+   "v": 0.0,
+   "seed": 915,
+   "t30": {
+    "functioning": true,
+    "balance": 291.75184926147904,
+    "reserve": 67.76026714276621,
+    "tranche_links": 2.79989477648391,
+    "free_edges": 50,
+    "owned_links": 62,
+    "kept": 10,
+    "enrollable": false
+   },
+   "t50": {
+    "functioning": true,
+    "balance": 759.867461939098,
+    "reserve": 134.66617380762946,
+    "tranche_links": 7.815016101643357,
+    "free_edges": 83,
+    "owned_links": 79,
+    "kept": 16,
+    "enrollable": false
+   },
+   "kept_150": 32
+  }
+ ],
+ "seconds": 1649.1
+}

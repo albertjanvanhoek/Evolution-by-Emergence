@@ -1,0 +1,62 @@
+name: Continual learning
+
+on:
+  pull_request:
+    paths:
+      - "research/continual-learning/**"
+      - ".github/workflows/continual-learning-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/continual-learning/**"
+      - ".github/workflows/continual-learning-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  learning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/continual-learning
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check observation timing, state balance, renewal and scheduling
+        run: python -B -m unittest -v
+      - name: Reproduce tables, analytic timings and diagram without FlySim
+        run: |
+          out="$RUNNER_TEMP/continual-learning"
+          python -B report.py "$out"
+          python -B schedule.py > "$out/schedule.csv"
+          python -B flysim_check.py > "$out/timing.txt"
+          python -B figure.py > "$out/results.svg"
+          python -B probe_control.py > "$out/probes.csv"
+          python -B probe_replay.py > "$out/priority.csv"
+          for name in finite.csv limits.csv schedule.csv timing.txt probes.csv priority.csv
+          do
+            diff -u "data/$name" "$out/$name"
+          done
+          diff -u results.svg "$out/results.svg"
+      - name: Check out the four inputs from the pinned package study
+        uses: actions/checkout@v4
+        with:
+          ref: e714cae4548dbc850cb74fc0058b1b020160576f
+          path: study-inputs
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/package-vortex/literature/data/counts.json
+            /research/package-vortex/return-flow/data/pmc.json
+            /research/package-vortex/coupled-r/results/k_by_package.csv
+            /research/package-vortex/coupled-r/word_names.txt
+      - name: Verify input hashes and reproduce the search-order analysis
+        run: |
+          python -B search_order.py "$GITHUB_WORKSPACE/study-inputs/research/package-vortex" > "$RUNNER_TEMP/search_order.txt"
+          diff -u data/search_order.txt "$RUNNER_TEMP/search_order.txt"

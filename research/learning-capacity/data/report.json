@@ -1,0 +1,56 @@
+{
+  "P1": {
+    "P1": 1,
+    "both_B": 405,
+    "chains": 175,
+    "first": 1365,
+    "founder": 21,
+    "lose_B": 15,
+    "lose_C": 10,
+    "neither_B": 840,
+    "q0": 7,
+    "q1": 7,
+    "q2": 7,
+    "second": 6720,
+    "solo_lose_C": 105,
+    "solo_win_C": 525,
+    "starts": 274560,
+    "vs_sub_loss": 57,
+    "vs_sub_win": 63,
+    "win_B": 105,
+    "win_C": 645
+  },
+  "P1_price_sensitive": true,
+  "P2": "against",
+  "P3": false,
+  "additional": {
+    "delta": 0.29658385,
+    "hi": 0.33659262,
+    "lo": 0.25657508,
+    "n": 1288
+  },
+  "controls": {
+    "designed": {
+      "delta": -0.65234375,
+      "hi": -0.61458508,
+      "lo": -0.69010242,
+      "n": 4096
+    },
+    "singles": {
+      "delta": 0.96875,
+      "hi": 1.00220229,
+      "lo": 0.93529771,
+      "n": 4096
+    }
+  },
+  "founders": {
+    "copies": 0,
+    "core": 49152,
+    "intake": 176128,
+    "issue": 1288,
+    "n": 4096,
+    "success": 1288,
+    "trials": 105948,
+    "unused": 19740
+  }
+}

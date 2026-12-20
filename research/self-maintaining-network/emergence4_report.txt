@@ -1,0 +1,122 @@
+Checks: one job: volume = min(1, p/2R); three identical jobs: joint volume 0.3, every job's payment covers its loss share; counterflow: both at volume 1, net flow and loss zero; insolvent carrier: route still used, carrier pays no loss, nothing unfunded; excluded routes: a shut-out network cannot route over its partner's links; energy residual: zero (within 1e-6) in all six four-network arms; physical loss = funded loss; world history identical across arms
+Environment: {'python': '3.13.18', 'numpy': '2.5.3', 'scipy': '1.18.1', 'blas_threads': '1', 'platform': 'Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39'}
+World history identical across arms within every test, world and seed: True
+Largest over all 420 runs: unfunded loss 0.00e+00, identity gap 1.79e-11, books residual 1.80e-09
+
+=== R3: one network, memory against none ===
+
+R3_one, pi=3.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings  season_ratio
+  memory                 4 of  20          0.00          0.07          0.54
+  no_memory              4 of  20          0.00          0.07          0.43
+    paired functioning: median +0.000; memory higher in 0, lower in 0, tied in 20 of 20
+    paired volume: median +0.000; memory higher in 4, lower in 0, tied in 16 of 20
+    paired savings: median +0.000; memory higher in 1, lower in 4, tied in 15 of 20
+    paired season_ratio: median +0.098; memory higher in 4, lower in 0, tied in 0 of 4
+
+R3_one, pi=4.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings  season_ratio
+  memory                 5 of  20          0.00          0.07          0.66
+  no_memory              5 of  20          0.00          0.07          0.58
+    paired functioning: median +0.000; memory higher in 0, lower in 0, tied in 20 of 20
+    paired volume: median +0.000; memory higher in 5, lower in 0, tied in 15 of 20
+    paired savings: median +0.000; memory higher in 0, lower in 5, tied in 15 of 20
+    paired season_ratio: median +0.084; memory higher in 5, lower in 0, tied in 0 of 5
+
+=== R3: durability (grow to 200, stop exploring, lean season 210-240) ===
+
+R3_durability, pi=3.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning      cond_240 final_savings
+  memory                 0 of  20          0.00          0.02
+  no_memory              0 of  20          0.00          0.02
+    paired conductance at 240: median +0.000; memory higher in 4, lower in 1, tied in 15 of 20
+    (sample time used for 240: [240.1])
+
+=== R3: four networks, six arms ===
+
+R3_four, pi=3.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings     top_share   unpaid_debt
+  main                  46 of  80         20.35      15553.91          0.65         10.40
+  no_memory             48 of  80         18.61      15115.52          0.57         10.92
+  no_policing           49 of  80         21.10      17065.82          0.48       3143.98
+  honest_open           53 of  80         21.02      17043.53          0.45          0.00
+  honest_policed        53 of  80         21.02      17043.53          0.45          0.00
+  solo                  17 of  80         19.55      15273.82          1.00          0.00
+  Primary contrast 1, honest open against solo:
+    functioning: median +2.000; honest_open higher in 16, lower in 0, tied in 4 of 20
+    volume: median +0.029; honest_open higher in 11, lower in 6, tied in 3 of 20
+    savings: median +237.787; honest_open higher in 17, lower in 2, tied in 1 of 20
+  Primary contrast 2, memory against none (four networks, main against no_memory):
+    functioning: median +0.000; main higher in 2, lower in 4, tied in 14 of 20
+    volume: median +0.527; main higher in 15, lower in 2, tied in 3 of 20
+    savings: median -71.652; main higher in 8, lower in 11, tied in 1 of 20
+  Primary contrast 3, free rider (its seat's savings at 400 against the same seat in honest open):
+    with policing (main): median -2791.158; main higher in 5, lower in 13, tied in 2 of 20
+    without policing:     median +487.024; no_policing higher in 17, lower in 1, tied in 2 of 20
+    the other three networks' combined savings at 400 against honest open:
+    with policing (main): median +310.368; main higher in 12, lower in 6, tied in 2 of 20
+    without policing:     median -507.348; no_policing higher in 1, lower in 17, tied in 2 of 20
+  Primary contrast 4, honest policed against honest open (should be nearly identical):
+    functioning: median +0.000; honest_policed higher in 0, lower in 0, tied in 20 of 20
+    volume: median +0.000; honest_policed higher in 0, lower in 0, tied in 20 of 20
+    savings: median +0.000; honest_policed higher in 0, lower in 0, tied in 20 of 20
+  Concentration: richest network holds more than half the savings in 61 of 99 runs with savings left
+
+=== R2: sanity checks on one network ===
+
+R2_rule, pi=3.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings    peak_reach
+  efficient              4 of  20          0.00          0.07         38.00
+  first_run              1 of  20          0.00          0.07         37.50
+    paired functioning: median +0.000; efficient higher in 3, lower in 0, tied in 17 of 20
+    paired volume: median +0.000; efficient higher in 4, lower in 0, tied in 16 of 20
+    paired savings: median +0.000; efficient higher in 5, lower in 0, tied in 15 of 20
+    paired peak_reach: median +0.000; efficient higher in 4, lower in 0, tied in 16 of 20
+
+R2_eta, pi=3.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings    peak_reach
+  eta=0.0                0 of  20          0.00          1.20          5.00
+  eta=0.05               4 of  20          0.00          0.15         23.00
+  eta=0.2                4 of  20          0.00          0.07         38.00
+  eta=0.5                3 of  20          0.00          0.07         43.50
+    eta=0.05 against eta=0.0, functioning: median +0.000; eta=0.05 higher in 4, lower in 0, tied in 16 of 20
+    eta=0.05 against eta=0.0, peak reach:  median +18.000; eta=0.05 higher in 20, lower in 0, tied in 0 of 20
+    eta=0.2 against eta=0.0, functioning: median +0.000; eta=0.2 higher in 4, lower in 0, tied in 16 of 20
+    eta=0.2 against eta=0.0, peak reach:  median +33.000; eta=0.2 higher in 20, lower in 0, tied in 0 of 20
+    eta=0.5 against eta=0.0, functioning: median +0.000; eta=0.5 higher in 3, lower in 0, tied in 17 of 20
+    eta=0.5 against eta=0.0, peak reach:  median +38.500; eta=0.5 higher in 20, lower in 0, tied in 0 of 20
+
+R2_pi, pi=2.2 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings    peak_reach
+  memory                 2 of  20          0.00          0.07         37.00
+
+R2_pi, pi=3.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings    peak_reach
+  memory                 4 of  20          0.00          0.07         38.00
+
+R2_pi, pi=4.0 (medians over seeds; functioning = total over seeds)
+  arm                functioning        volume       savings    peak_reach
+  memory                 5 of  20          0.00          0.07         38.00
+
+=== Vortex test (clone at 30; spend half the balance above reserve on links, or keep it) ===
+
+  pi = 3.0: enrolled 8 of 40 seeds
+    tranche median 12.28; actually spent median 12.00; pairs with nothing spent: 3
+    t+20: held pairs reached, spend more in 0, equal in 8, fewer in 0; median reach 0.933 vs 0.933; median held conductance 0.0616 vs 0.0562; functioning 7 vs 7; median balance 507.7 vs 599.8
+    t+40: held pairs reached, spend more in 0, equal in 8, fewer in 0; median reach 1.000 vs 1.000; median held conductance 0.0494 vs 0.0477; functioning 7 vs 7; median balance 3107.8 vs 3158.2
+    extra net income by t+40 (spend minus keep): median +3.03, range -130.84 to +286.07
+    (b) paid back (extra >= amount spent): 6 of 8; against the full tranche: 5 of 8
+    second-window exploration, spend >= keep: 5 of 8 (medians 37.20 vs 37.60; strictly more in 2)
+    full criterion: 4 of 8 (with the tranche as the bar: 3 of 8)
+
+  pi = 4.0: enrolled 8 of 40 seeds
+    tranche median 243.16; actually spent median 0.00; pairs with nothing spent: 7
+    t+20: held pairs reached, spend more in 0, equal in 8, fewer in 0; median reach 1.000 vs 1.000; median held conductance 0.0744 vs 0.0744; functioning 8 vs 8; median balance 3723.6 vs 3723.6
+    t+40: held pairs reached, spend more in 0, equal in 8, fewer in 0; median reach 1.000 vs 1.000; median held conductance 0.0813 vs 0.0813; functioning 8 vs 8; median balance 7009.1 vs 7009.1
+    extra net income by t+40 (spend minus keep): median +0.00, range -0.00 to +0.00
+    (b) paid back (extra >= amount spent): 7 of 8; against the full tranche: 1 of 8
+    second-window exploration, spend >= keep: 8 of 8 (medians 38.40 vs 38.40; strictly more in 0)
+    full criterion: 7 of 8 (with the tranche as the bar: 1 of 8)
+
+  Both pay levels: criterion met in 11 of 16 enrolled pairs; paid back in 13 of 16
+  (a) spend reaches more held pairs at t+20 in 0 of 16

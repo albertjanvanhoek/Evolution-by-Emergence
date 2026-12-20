@@ -1,0 +1,947 @@
+{
+  "baseline": {
+    "config": {
+      "beta": 0.5,
+      "decide_horizon": 10,
+      "gap": 6,
+      "h1": 0.02,
+      "h2": 0.02,
+      "h_src": 0.05,
+      "max_payback": null,
+      "periods": 150,
+      "retention": "fixed",
+      "reuse": true,
+      "rule": "payback",
+      "start_full": false,
+      "storage": true,
+      "v1": 0.2,
+      "v2": 1.0
+    },
+    "events": [
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          0,
+          0
+        ],
+        "t": 5
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          0,
+          2
+        ],
+        "t": 9
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          1,
+          0
+        ],
+        "t": 12
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          1,
+          1
+        ],
+        "t": 14
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          1,
+          2
+        ],
+        "t": 16
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          2,
+          0
+        ],
+        "t": 18
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          2,
+          1
+        ],
+        "t": 19
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          2,
+          2
+        ],
+        "t": 20
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          3,
+          0
+        ],
+        "t": 22
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          3,
+          1
+        ],
+        "t": 23
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_A",
+        "site": [
+          3,
+          2
+        ],
+        "t": 24
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          12,
+          1
+        ],
+        "t": 25
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          11,
+          1
+        ],
+        "t": 25
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          10,
+          1
+        ],
+        "t": 26
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          10,
+          0
+        ],
+        "t": 27
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          10,
+          2
+        ],
+        "t": 28
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          11,
+          0
+        ],
+        "t": 28
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          11,
+          2
+        ],
+        "t": 29
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          12,
+          0
+        ],
+        "t": 29
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          12,
+          2
+        ],
+        "t": 30
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          13,
+          0
+        ],
+        "t": 31
+      },
+      {
+        "cost": 1.0,
+        "kind": "step_B",
+        "site": [
+          13,
+          2
+        ],
+        "t": 31
+      },
+      {
+        "cost": 7.0,
+        "kind": "combine",
+        "site": [
+          4,
+          0
+        ],
+        "t": 34
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          4,
+          1
+        ],
+        "t": 35
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          4,
+          2
+        ],
+        "t": 36
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          5,
+          0
+        ],
+        "t": 36
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          5,
+          1
+        ],
+        "t": 37
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          5,
+          2
+        ],
+        "t": 37
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          6,
+          0
+        ],
+        "t": 38
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          6,
+          1
+        ],
+        "t": 38
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          6,
+          2
+        ],
+        "t": 39
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          7,
+          0
+        ],
+        "t": 39
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          7,
+          1
+        ],
+        "t": 39
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          7,
+          2
+        ],
+        "t": 40
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          8,
+          0
+        ],
+        "t": 40
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          8,
+          1
+        ],
+        "t": 40
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          8,
+          2
+        ],
+        "t": 40
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          9,
+          0
+        ],
+        "t": 41
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          9,
+          1
+        ],
+        "t": 41
+      },
+      {
+        "cost": 2.0,
+        "kind": "combine",
+        "site": [
+          9,
+          2
+        ],
+        "t": 41
+      }
+    ],
+    "summary": {
+      "combos_by_end": 18,
+      "combos_in_10_periods_after_first": 18,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 7,
+      "fields_full_at": 31,
+      "first_combination_at": 34,
+      "first_combination_cost": 7.0,
+      "gap_columns": 6,
+      "gap_full_at": 41,
+      "gap_sites": 18,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 63.0,
+      "wait_after_fields_full": 3
+    }
+  },
+  "by_beta": [
+    {
+      "beta": 0.25,
+      "combos_by_end": 18,
+      "combos_in_10_periods_after_first": 10,
+      "combos_in_5_periods_after_first": 4,
+      "distance_between_fields": 7,
+      "fields_full_at": 61,
+      "first_combination_at": 68,
+      "first_combination_cost": 7.0,
+      "gap_columns": 6,
+      "gap_full_at": 81,
+      "gap_sites": 18,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 63.0,
+      "wait_after_fields_full": 7
+    },
+    {
+      "beta": 0.5,
+      "combos_by_end": 18,
+      "combos_in_10_periods_after_first": 18,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 7,
+      "fields_full_at": 31,
+      "first_combination_at": 34,
+      "first_combination_cost": 7.0,
+      "gap_columns": 6,
+      "gap_full_at": 41,
+      "gap_sites": 18,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 63.0,
+      "wait_after_fields_full": 3
+    },
+    {
+      "beta": 1.0,
+      "combos_by_end": 18,
+      "combos_in_10_periods_after_first": 18,
+      "combos_in_5_periods_after_first": 18,
+      "distance_between_fields": 7,
+      "fields_full_at": 16,
+      "first_combination_at": 17,
+      "first_combination_cost": 7.0,
+      "gap_columns": 6,
+      "gap_full_at": 21,
+      "gap_sites": 18,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 63.0,
+      "wait_after_fields_full": 1
+    }
+  ],
+  "by_distance": [
+    {
+      "combos_by_end": 6,
+      "combos_in_10_periods_after_first": 6,
+      "combos_in_5_periods_after_first": 5,
+      "distance_between_fields": 3,
+      "fields_full_at": 35,
+      "first_combination_at": 28,
+      "first_combination_cost": 4.0,
+      "gap_columns": 2,
+      "gap_full_at": 33,
+      "gap_sites": 6,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 36.0,
+      "wait_after_fields_full": -7
+    },
+    {
+      "combos_by_end": 12,
+      "combos_in_10_periods_after_first": 12,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 5,
+      "fields_full_at": 31,
+      "first_combination_at": 33,
+      "first_combination_cost": 5.0,
+      "gap_columns": 4,
+      "gap_full_at": 39,
+      "gap_sites": 12,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 49.0,
+      "wait_after_fields_full": 2
+    },
+    {
+      "combos_by_end": 18,
+      "combos_in_10_periods_after_first": 18,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 7,
+      "fields_full_at": 31,
+      "first_combination_at": 34,
+      "first_combination_cost": 7.0,
+      "gap_columns": 6,
+      "gap_full_at": 41,
+      "gap_sites": 18,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 63.0,
+      "wait_after_fields_full": 3
+    },
+    {
+      "combos_by_end": 24,
+      "combos_in_10_periods_after_first": 24,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 9,
+      "fields_full_at": 31,
+      "first_combination_at": 35,
+      "first_combination_cost": 9.0,
+      "gap_columns": 8,
+      "gap_full_at": 43,
+      "gap_sites": 24,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 77.0,
+      "wait_after_fields_full": 4
+    },
+    {
+      "combos_by_end": 30,
+      "combos_in_10_periods_after_first": 30,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 11,
+      "fields_full_at": 31,
+      "first_combination_at": 36,
+      "first_combination_cost": 11.0,
+      "gap_columns": 10,
+      "gap_full_at": 45,
+      "gap_sites": 30,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 91.0,
+      "wait_after_fields_full": 5
+    },
+    {
+      "combos_by_end": 36,
+      "combos_in_10_periods_after_first": 32,
+      "combos_in_5_periods_after_first": 8,
+      "distance_between_fields": 13,
+      "fields_full_at": 31,
+      "first_combination_at": 37,
+      "first_combination_cost": 13.0,
+      "gap_columns": 12,
+      "gap_full_at": 47,
+      "gap_sites": 36,
+      "largest_later_combo_cost": 2.0,
+      "total_spent": 105.0,
+      "wait_after_fields_full": 6
+    }
+  ],
+  "decided_retention": [
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 41,
+        "kept_at_end": 0,
+        "peak_kept_sources": 3,
+        "releases": 15
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": 41,
+      "h_src": 0.0
+    },
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 41,
+        "kept_at_end": 0,
+        "peak_kept_sources": 3,
+        "releases": 15
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": 41,
+      "h_src": 0.05
+    },
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 42,
+        "kept_at_end": 0,
+        "peak_kept_sources": 1,
+        "releases": 5
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": 43,
+      "h_src": 0.5
+    },
+    {
+      "decide": {
+        "combos_by_end": 18,
+        "gap_full_at": 45,
+        "kept_at_end": 0,
+        "peak_kept_sources": 1,
+        "releases": 4
+      },
+      "fixed_ablated_gap_full_at": 56,
+      "fixed_kept_gap_full_at": null,
+      "h_src": 1.5
+    }
+  ],
+  "kept_vs_ablated": [
+    {
+      "ablated": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 5,
+        "first_combination_at": 34,
+        "gap_full_at": 56,
+        "largest_later_combo_cost": 7.0
+      },
+      "h_src": 0.0,
+      "kept": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 18,
+        "first_combination_at": 34,
+        "gap_full_at": 41,
+        "largest_later_combo_cost": 2.0
+      }
+    },
+    {
+      "ablated": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 5,
+        "first_combination_at": 34,
+        "gap_full_at": 56,
+        "largest_later_combo_cost": 7.0
+      },
+      "h_src": 0.05,
+      "kept": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 18,
+        "first_combination_at": 34,
+        "gap_full_at": 41,
+        "largest_later_combo_cost": 2.0
+      }
+    },
+    {
+      "ablated": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 5,
+        "first_combination_at": 34,
+        "gap_full_at": 56,
+        "largest_later_combo_cost": 7.0
+      },
+      "h_src": 0.5,
+      "kept": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 18,
+        "first_combination_at": 34,
+        "gap_full_at": 43,
+        "largest_later_combo_cost": 2.0
+      }
+    },
+    {
+      "ablated": {
+        "combos_by_end": 18,
+        "combos_in_10_periods_after_first": 5,
+        "first_combination_at": 34,
+        "gap_full_at": 56,
+        "largest_later_combo_cost": 7.0
+      },
+      "h_src": 1.5,
+      "kept": {
+        "combos_by_end": 9,
+        "combos_in_10_periods_after_first": 6,
+        "first_combination_at": 34,
+        "gap_full_at": null,
+        "largest_later_combo_cost": 2.0
+      }
+    }
+  ],
+  "snapshot_transfer": [
+    {
+      "budget_kept": 20.0,
+      "gap": 6,
+      "gross_budget": 20.0,
+      "h_src": 0.0,
+      "held_out_targets": 17,
+      "horizon": 20,
+      "reached_ablated": 2,
+      "reached_kept": 10
+    },
+    {
+      "budget_kept": 19.0,
+      "gap": 6,
+      "gross_budget": 20.0,
+      "h_src": 0.05,
+      "held_out_targets": 17,
+      "horizon": 20,
+      "reached_ablated": 2,
+      "reached_kept": 9
+    },
+    {
+      "budget_kept": 10.0,
+      "gap": 6,
+      "gross_budget": 20.0,
+      "h_src": 0.5,
+      "held_out_targets": 17,
+      "horizon": 20,
+      "reached_ablated": 2,
+      "reached_kept": 5
+    },
+    {
+      "budget_kept": 0.0,
+      "gap": 6,
+      "gross_budget": 20.0,
+      "h_src": 1.0,
+      "held_out_targets": 17,
+      "horizon": 20,
+      "reached_ablated": 2,
+      "reached_kept": 0
+    }
+  ],
+  "spending_rules": [
+    {
+      "D=13": {
+        "combos_by_end": 36,
+        "fields_full_at": 31,
+        "first_combination_at": 37,
+        "first_combination_cost": 13.0,
+        "gap_full_at": 47,
+        "total_spent": 105.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 35,
+        "first_combination_at": 28,
+        "first_combination_cost": 4.0,
+        "gap_full_at": 33,
+        "total_spent": 36.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 31,
+        "first_combination_at": 34,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 41,
+        "total_spent": 63.0
+      },
+      "rule": "payback first, saves"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 36,
+        "fields_full_at": 31,
+        "first_combination_at": 37,
+        "first_combination_cost": 13.0,
+        "gap_full_at": 47,
+        "total_spent": 105.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 31,
+        "first_combination_at": 32,
+        "first_combination_cost": 3.0,
+        "gap_full_at": 36,
+        "total_spent": 35.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 31,
+        "first_combination_at": 34,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 41,
+        "total_spent": 63.0
+      },
+      "rule": "cheapest first, saves"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "payback first, no storage"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": null,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "cheapest first, no storage"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 36,
+        "fields_full_at": 0,
+        "first_combination_at": 6,
+        "first_combination_cost": 13.0,
+        "gap_full_at": 15,
+        "total_spent": 83.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 0,
+        "first_combination_at": 1,
+        "first_combination_cost": 3.0,
+        "gap_full_at": 4,
+        "total_spent": 13.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 0,
+        "first_combination_at": 3,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 10,
+        "total_spent": 41.0
+      },
+      "rule": "fields full at start, saves"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "fields full at start, no storage"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 0,
+        "first_combination_at": 0,
+        "first_combination_cost": 3.0,
+        "gap_full_at": 2,
+        "total_spent": 13.0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": 0,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 0
+      },
+      "rule": "fields full at start, no storage, beta 1"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 31,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 22.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 35,
+        "first_combination_at": 28,
+        "first_combination_cost": 4.0,
+        "gap_full_at": 33,
+        "total_spent": 36.0
+      },
+      "D=7": {
+        "combos_by_end": 0,
+        "fields_full_at": 31,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 22.0
+      },
+      "rule": "payback first, saves, horizon 5"
+    },
+    {
+      "D=13": {
+        "combos_by_end": 0,
+        "fields_full_at": 31,
+        "first_combination_at": null,
+        "first_combination_cost": null,
+        "gap_full_at": null,
+        "total_spent": 22.0
+      },
+      "D=3": {
+        "combos_by_end": 6,
+        "fields_full_at": 35,
+        "first_combination_at": 28,
+        "first_combination_cost": 4.0,
+        "gap_full_at": 33,
+        "total_spent": 36.0
+      },
+      "D=7": {
+        "combos_by_end": 18,
+        "fields_full_at": 31,
+        "first_combination_at": 34,
+        "first_combination_cost": 7.0,
+        "gap_full_at": 41,
+        "total_spent": 63.0
+      },
+      "rule": "payback first, saves, horizon 10"
+    }
+  ]
+}

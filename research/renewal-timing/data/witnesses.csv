@@ -1,0 +1,16 @@
+n,case,rules,start,cycle,route,founders,twice,retain
+2,mixed,A:B B:A,,A B,B>A,,,
+2,rescued_alive0,A:B B:AB,B,-,,B AB,B AB,B AB
+3,twice_only_vs_founders_alive1,A:B B:C C:A,A,A C B,,A AC BC AB,A AC BC ABC,A AC ABC
+3,mixed,A:B B:C C:A,,A C B,B>A,,,
+3,twice_only_vs_founders_alive0,A:B B:C C:AB,B,-,,B AB AC B A -,B AB AC ABC,B AB ABC
+3,rescued_alive0,A:B B:C C:AB,B,-,,B AB AC B A -,B AB AC ABC,B AB ABC
+3,retain_only_vs_twice_alive0,A:B B:C C:AC,C,-,,C BC AB A -,C BC AB AB A A -,C BC ABC
+3,substitution,A:B B:C C:AB|AC,,AB AC BC,AB>C,,,
+4,twice_only_vs_founders_alive1,A:B B:C C:D D:A,A,A D C B,,A AD CD BC AB,A AD CD BCD ABC ABCD,A AD ACD ABCD
+4,mixed,A:B B:C C:D D:A,,A D C B,B>A,,,
+4,twice_only_vs_founders_alive0,A:B B:C C:D D:AB,B,-,,B AB AD C B A -,B AB AD ACD BC ABC ABD ABCD,B AB ABD ABCD
+4,rescued_alive0,A:B B:C C:D D:AB,B,-,,B AB AD C B A -,B AB AD ACD BC ABC ABD ABCD,B AB ABD ABCD
+4,retain_only_vs_twice_alive0,A:B B:C C:D D:AC,C,-,,C BC AB A -,C BC AB AB A A -,C BC ABC ABCD
+4,substitution,A:B B:C C:D D:AB|AC,,AC BD,AC>D,,,
+4,mixed_active,A:B B:C C:D D:AB|AC,,ABC ABD ACD BCD,B>A,,,

@@ -1,0 +1,29 @@
+name: Predictive vortex pilot
+
+on:
+  push:
+    paths:
+      - "research/predictive-vortex/**"
+      - ".github/workflows/predictive-vortex-check.yml"
+  pull_request:
+    paths:
+      - "research/predictive-vortex/**"
+      - ".github/workflows/predictive-vortex-check.yml"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Accounting, information boundary, tensor witness
+        run: python research/predictive-vortex/scripts/check_pilot.py
+      - name: Study results reproduce
+        run: |
+          if [ -f research/predictive-vortex/results/study.json ]; then
+            python research/predictive-vortex/scripts/pilot.py --study
+          else
+            echo "no study results yet"
+          fi

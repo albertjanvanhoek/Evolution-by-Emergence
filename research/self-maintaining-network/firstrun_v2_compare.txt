@@ -1,0 +1,67 @@
+Numbers compared and changed, by section of the pipeline:
+  closure: 0 of 388 changed
+  small_runs: 165 of 1860 changed
+  tau_runs_s1: 36 of 408 changed
+  l1_runs: 62 of 697 changed
+  tau_runs_l1: 50 of 466 changed
+  l2_runs: 818 of 1099 changed
+  feedback_probes: 0 of 132 changed
+  loop_threshold_sensitivity_L1: 0 of 3 changed
+Changes outside arm 3 on S1, S2, S3 and L1 (should be none: those parts were not repaired): 0
+
+Literature benchmark (8x8 grid): loops above the threshold, first run -> converged
+  steady_single, gamma 0.25: loops 0 -> 0 (any positive: 0); destinations connected 1.000, above threshold 0.000; converged True in 61 iterations
+  steady_single, gamma 0.5: loops 0 -> 0 (any positive: 0); destinations connected 1.000, above threshold 1.000; converged True in 72 iterations
+  steady_single, gamma 0.75: loops 0 -> 0 (any positive: 1); destinations connected 1.000, above threshold 1.000; converged True in 117 iterations
+  steady_single, gamma 0.9: loops 12 -> 0 (any positive: 2); destinations connected 1.000, above threshold 1.000; converged True in 275 iterations
+  moving_sink, gamma 0.25: loops 0 -> 0 (any positive: 14); destinations connected 1.000, above threshold 0.000; converged True in 603 iterations
+  moving_sink, gamma 0.5: loops 0 -> 0 (any positive: 20); destinations connected 1.000, above threshold 0.032; converged True in 642 iterations
+  moving_sink, gamma 0.75: loops 31 -> 28 (any positive: 43); destinations connected 1.000, above threshold 1.000; converged True in 1358 iterations
+  moving_sink, gamma 0.9: loops 49 -> 48 (any positive: 48); destinations connected 1.000, above threshold 1.000; converged True in 1269 iterations
+
+S1 steady states at the balance cap (k = 1.6667): first run listed 6 supports; repaired: 11 solutions, 4 stable, 3 of the stable within budget at E = 9.0
+  edges [1, 3, 4]: 3 links, 0 loops, M = 5.0000, R = 1.8000, energy needed at cap 6.8000, least below cap 6.0000, stable (largest eigenvalue -0.5000)
+  edges [0, 2, 3, 4, 5]: 5 links, 0 loops, M = 8.3333, R = 3.0000, energy needed at cap 11.3333, least below cap 10.0000, stable (largest eigenvalue -0.5000)
+  edges [0, 1, 2, 3, 4, 5]: 6 links, 1 loops, M = 8.1163, R = 3.0220, energy needed at cap 11.1382, least below cap 9.9049, unstable (largest eigenvalue +0.1667)
+  edges [1, 2, 6]: 3 links, 0 loops, M = 5.0000, R = 1.8000, energy needed at cap 6.8000, least below cap 6.0000, stable (largest eigenvalue -0.5000)
+  edges [1, 2, 3, 4, 6]: 5 links, 1 loops, M = 4.3123, R = 2.1119, energy needed at cap 6.4242, least below cap 6.0356, unstable (largest eigenvalue +0.1667)
+  edges [0, 5, 6]: 3 links, 0 loops, M = 5.0000, R = 1.8000, energy needed at cap 6.8000, least below cap 6.0000, stable (largest eigenvalue -0.5000)
+  edges [0, 1, 2, 5, 6]: 5 links, 1 loops, M = 4.3123, R = 2.1119, energy needed at cap 6.4242, least below cap 6.0356, unstable (largest eigenvalue +0.1667)
+  edges [0, 1, 3, 4, 5, 6]: 6 links, 1 loops, M = 3.9685, R = 2.2679, energy needed at cap 6.2364, least below cap 6.0000, unstable (largest eigenvalue +0.1667)
+  edges [0, 2, 3, 4, 5, 6]: 6 links, 1 loops, M = 8.1163, R = 3.0220, energy needed at cap 11.1382, least below cap 9.9049, unstable (largest eigenvalue +0.1667)
+  edges [0, 1, 2, 3, 4, 5, 6]: 7 links, 2 loops, M = 7.9052, R = 3.0437, energy needed at cap 10.9489, least below cap 9.8104, unstable (largest eigenvalue +0.1667)
+  edges [0, 1, 2, 3, 4, 5, 6]: 7 links, 2 loops, M = 3.8461, R = 2.3634, energy needed at cap 6.2095, least below cap 6.0299, unstable (largest eigenvalue +0.1667)
+
+Closure on S1: static bound 2d*sqrt(u*delta) = 6.0000; best stationary energy needed at or below the cap 6.0000 (stable: 6.0000); local rule survives from E = 6.0 in the 5.90-6.30 scan (highest dead 5.99, lowest alive 6.0)
+  scan: 5.90-, 5.91-, 5.92-, 5.93-, 5.94-, 5.95-, 5.96-, 5.97-, 5.98-, 5.99-, 6.00+, 6.01+, 6.02+, 6.03+, 6.04+, 6.05+, 6.06+, 6.07+, 6.08+, 6.09+, 6.10+, 6.11+, 6.12+, 6.13+, 6.14+, 6.15+, 6.16+, 6.17+, 6.18+, 6.19+, 6.20+, 6.21+, 6.22+, 6.23+, 6.24+, 6.25+, 6.26+, 6.27+, 6.28+, 6.29+, 6.30+
+
+Planner (arm 3), first run -> repaired, per graph and energy (fixed job / changing jobs):
+  S1_2x3 E=7.5: feasible True/True -> True/True; material 6.0/6.4623 -> 3.0/2.5896 (largest within budget: [6.0, 6.4622632400316355]); shape converged [True, True] (final change ['6.4e-10', '1.0e-09'])
+  S1_2x3 E=9.0: feasible True/True -> True/True; material 7.8541/8.1802 -> 3.0/2.5896 (largest within budget: [7.854101966249685, 8.180199978700466]); shape converged [True, True] (final change ['6.4e-10', '1.0e-09'])
+  S1_2x3 E=12.0: feasible True/True -> True/True; material 11.1962/11.4124 -> 3.0/2.5896 (largest within budget: [11.196152422706632, 11.412381350498771]); shape converged [True, True] (final change ['6.4e-10', '1.0e-09'])
+  S2_2x4 E=7.5: feasible False/True -> False/True; material 0.0/5.5101 -> 0.0/3.3113 (largest within budget: [None, 5.510133474424793]); shape converged [True, True] (final change ['9.2e-10', '9.8e-10'])
+  S2_2x4 E=9.0: feasible True/True -> True/True; material 6.5616/7.5472 -> 4.0/3.3113 (largest within budget: [6.561552812808831, 7.547223301268008]); shape converged [True, True] (final change ['9.2e-10', '9.8e-10'])
+  S2_2x4 E=12.0: feasible True/True -> True/True; material 10.4721/11.0036 -> 4.0/3.3113 (largest within budget: [10.47213595499958, 11.003555720464266]); shape converged [True, True] (final change ['9.2e-10', '9.8e-10'])
+  S3_wheel8 E=7.5: feasible True/True -> True/True; material 6.9221/5.3928 -> 2.0/3.371 (largest within budget: [6.922144383515181, 5.392820102646571]); shape converged [True, True] (final change ['9.1e-10', '9.8e-10'])
+  S3_wheel8 E=9.0: feasible True/True -> True/True; material 8.5311/7.481 -> 2.0/3.371 (largest within budget: [8.53112887289242, 7.48099947830584]); shape converged [True, True] (final change ['9.1e-10', '9.8e-10'])
+  S3_wheel8 E=12.0: feasible True/True -> True/True; material 11.6569/10.9635 -> 2.0/3.371 (largest within budget: [11.656854248596733, 10.963502582819887]); shape converged [True, True] (final change ['9.1e-10', '9.8e-10'])
+  L1_10x10 E=24.0: feasible True/False -> True/False; material 18.6332/0.0 -> 10.0/0.0 (largest within budget: [18.63324956299002, None]); shape converged [True, True] (final change ['8.7e-10', '1.0e-09'])
+  L1_10x10 E=30.0: feasible True/True -> True/True; material 26.1803/20.9761 -> 10.0/13.756 (largest within budget: [26.180339876985283, 20.981039257497574]); shape converged [True, True] (final change ['8.7e-10', '1.0e-09'])
+  L1_10x10 E=40.0: feasible True/True -> True/True; material 37.3205/34.516 -> 10.0/13.756 (largest within budget: [37.32050806890223, 34.518017447286915]); shape converged [True, True] (final change ['8.7e-10', '1.0e-09'])
+  L2v2_seed0 E=30.0: feasible True/True -> True/True; material 29.6969/29.4207 -> 5.0/7.1873 (largest within budget: [29.14213562254123, 28.16595959527162]); shape converged [True, True] (final change ['9.3e-10', '1.0e-09'])
+  L2v2_seed1 E=30.0: feasible True/True -> True/True; material 29.6969/29.3703 -> 6.0/7.284 (largest within budget: [28.74772708145856, 28.112743033230824]); shape converged [True, False] (final change ['9.8e-10', '2.4e-06'])
+  L2v2_seed2 E=30.0: feasible True/True -> True/True; material 29.6969/29.4266 -> 6.0/7.5488 (largest within budget: [28.74772708224908, 27.962090854510304]); shape converged [True, False] (final change ['9.0e-10', '2.8e-08'])
+  L2v2_seed3 E=30.0: feasible True/True -> True/True; material 29.6969/29.535 -> 5.0/7.7566 (largest within budget: [29.142135622297157, 27.83878709392414]); shape converged [True, False] (final change ['9.2e-10', '2.5e-07'])
+  L2v2_seed4 E=30.0: feasible True/True -> True/True; material 29.6969/29.4624 -> 5.0/7.4346 (largest within budget: [29.142135621421062, 28.02790047046604]); shape converged [True, True] (final change ['9.7e-10', '9.9e-10'])
+
+L2 graphs rebuilt (first run -> repaired):
+  seed 0: 289 edges (max 294), crossings 0, min separation 0.0443, components 1
+  seed 1: 287 edges (max 294), crossings 0, min separation 0.0434, components 1
+  seed 2: 287 edges (max 294), crossings 0, min separation 0.0440, components 1
+  seed 3: 284 edges (max 294), crossings 0, min separation 0.0414, components 1
+  seed 4: 284 edges (max 294), crossings 0, min separation 0.0375, components 1
+  L2_seed0 -> L2v2_seed0: arm 1 changing material 4.8501 -> 10.4766, loops 1.0 -> 1.3333, survived 1.0 -> 1.0
+  L2_seed1 -> L2v2_seed1: arm 1 changing material 5.6021 -> 8.1617, loops 1.0 -> 2.3333, survived 1.0 -> 1.0
+  L2_seed2 -> L2v2_seed2: arm 1 changing material 5.2937 -> 8.3064, loops 1.6667 -> 1.0, survived 1.0 -> 1.0
+  L2_seed3 -> L2v2_seed3: arm 1 changing material 5.6788 -> 7.6365, loops 0.0 -> 1.0, survived 1.0 -> 1.0
+  L2_seed4 -> L2v2_seed4: arm 1 changing material 5.3671 -> 6.8993, loops 0.6667 -> 1.3333, survived 1.0 -> 1.0

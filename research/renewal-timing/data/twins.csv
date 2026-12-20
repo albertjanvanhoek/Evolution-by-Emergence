@@ -1,0 +1,3 @@
+n,cycle,visible,other,deletion,phase,probe,added,removed
+3,AC BC,A:BC B:AC C:A|B,A:AB|BC B:AC C:A|B,BC>A,AC,AB,B,C
+4,AC BD,A:B B:C C:D D:AC,A:B B:C|AD C:D D:AC,C>B,AC,AD,D,C

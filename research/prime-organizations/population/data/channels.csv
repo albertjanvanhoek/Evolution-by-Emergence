@@ -1,0 +1,11 @@
+menu,costs_replaced,change_pp,survival_change_pp
+exact,copied,0.2583404826,0.05924804646
+exact,changed,-0.06839487985,-0.04758683619
+exact,wire,0,0
+exact,delivery,0.1914102249,0.01164595115
+exact,full,0.1914102249,0.01164595115
+templates,copied,-0.6124872705,0.4852374225
+templates,changed,-0.1042075137,-0.07005583194
+templates,wire,-0.305155992,0.1592559425
+templates,delivery,-0.3918209779,0.2497497918
+templates,full,-0.7226662732,0.4174908655

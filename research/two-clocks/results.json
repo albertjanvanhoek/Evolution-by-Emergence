@@ -1,0 +1,256 @@
+{
+ "one triangle: damage and basin": {
+  "damage": {
+   "erase a link (nonzero)": {
+    "silent": 15
+   },
+   "silence an active node": {
+    "silent": 12
+   },
+   "strengthen a link": {
+    "all on": 114,
+    "same rotation": 21
+   },
+   "switch on a quiet node": {
+    "all on": 15
+   },
+   "weaken a link": {
+    "silent": 45
+   }
+  },
+  "all 5832 states: any activity, weights 0..8": {
+   "all on": 4637,
+   "other": 60,
+   "reversed rotation": 60,
+   "same rotation": 60,
+   "silent": 1015
+  }
+ },
+ "the rest rule across parameters": {
+  "rest off": {
+   "points_with_a_rotation": 17,
+   "best_basin": 0.0483,
+   "best_robustness": 0.508,
+   "periods": [
+    9
+   ],
+   "at_5_1_1": [
+    {
+     "basin": 0.0483,
+     "robust": 0.132,
+     "periods": [
+      9
+     ]
+    }
+   ]
+  },
+  "rest on": {
+   "points_with_a_rotation": 23,
+   "best_basin": 0.2317,
+   "best_robustness": 0.602,
+   "periods": [
+    9,
+    15,
+    16,
+    21,
+    28,
+    30,
+    51
+   ],
+   "at_5_1_1": [
+    {
+     "basin": 0.1283,
+     "robust": 0.364,
+     "periods": [
+      9,
+      15
+     ]
+    }
+   ]
+  },
+  "points tried": 288,
+  "random starts per point": 600
+ },
+ "two triangles that inhibit each other": {
+  "links between triangles follow #188 (18 starts each)": {
+   "inhibition 0, rest off": {
+    "runaway": 18
+   },
+   "inhibition 0, rest on": {
+    "runaway": 12,
+    "silent": 6
+   },
+   "inhibition 1, rest off": {
+    "runaway": 18
+   },
+   "inhibition 1, rest on": {
+    "runaway": 6,
+    "silent": 12
+   },
+   "inhibition 2, rest off": {
+    "runaway": 12,
+    "silent": 6
+   },
+   "inhibition 2, rest on": {
+    "silent": 18
+   },
+   "inhibition 4, rest off": {
+    "silent": 18
+   },
+   "inhibition 4, rest on": {
+    "silent": 18
+   },
+   "inhibition 8, rest off": {
+    "silent": 18
+   },
+   "inhibition 8, rest on": {
+    "silent": 18
+   },
+   "inhibition 16, rest off": {
+    "silent": 18
+   },
+   "inhibition 16, rest on": {
+    "silent": 18
+   }
+  },
+  "links between triangles grow when one fires just after the other (576 runs)": {
+   "one renews": 354,
+   "runaway": 54,
+   "silent": 168
+  },
+  "slower forgetting, with the timing rule (432 runs each)": {
+   "fade every 1 steps": {
+    "one renews": 270,
+    "runaway": 24,
+    "silent": 138
+   },
+   "fade every 2 steps": {
+    "runaway": 306,
+    "silent": 126
+   },
+   "fade every 4 steps": {
+    "runaway": 306,
+    "silent": 126
+   },
+   "fade every 8 steps": {
+    "runaway": 306,
+    "silent": 126
+   },
+   "fade every 16 steps": {
+    "runaway": 306,
+    "silent": 126
+   }
+  }
+ },
+ "two clocks": {
+  "couplings tried": 3888,
+  "couplings in which both keep rotating": 144,
+  "of which without the rest rule": 0,
+  "link strengths among them": [
+   1,
+   2,
+   3
+  ],
+  "periods among them": [
+   9
+  ],
+  "damage to one triangle, at every phase of the joint cycle": {
+   "weaken a link by 1": {
+    "both rotate again": 540,
+    "locked on": 3780,
+    "tests": 4320
+   },
+   "erase a link": {
+    "both rotate again": 540,
+    "locked on": 3780,
+    "tests": 4320
+   },
+   "silence the triangle": {
+    "both rotate again": 648,
+    "locked on": 1944,
+    "tests": 2592
+   },
+   "silence it and erase all its links": {
+    "both rotate again": 972,
+    "locked on": 1620,
+    "tests": 2592
+   }
+  },
+  "couplings that recover from every damage": 0,
+  "couplings that revive a triangle after total death at every phase, on both sides": 54,
+  "recovery share per coupling: best, median": [
+   0.625,
+   0.0312
+  ],
+  "best couplings": [
+   {
+    "rest": true,
+    "s": 3,
+    "p12": [
+     2,
+     1,
+     0
+    ],
+    "p21": [
+     0,
+     2,
+     1
+    ],
+    "off": 7,
+    "mirror": true,
+    "period": 9,
+    "recovery": 0.625,
+    "revival_after_silencing": 0.8333
+   },
+   {
+    "rest": true,
+    "s": 3,
+    "p12": [
+     2,
+     1,
+     0
+    ],
+    "p21": [
+     0,
+     2,
+     1
+    ],
+    "off": 2,
+    "mirror": true,
+    "period": 9,
+    "recovery": 0.625,
+    "revival_after_silencing": 0.8333
+   },
+   {
+    "rest": true,
+    "s": 3,
+    "p12": [
+     2,
+     0,
+     1
+    ],
+    "p21": [
+     2,
+     0,
+     1
+    ],
+    "off": 7,
+    "mirror": false,
+    "period": 9,
+    "recovery": 0.625,
+    "revival_after_silencing": 0.8333
+   }
+  ]
+ },
+ "claims checked in TwoClocks.lean": {
+  "offset 7 is a joint cycle": true,
+  "offset 2 is a joint cycle": true,
+  "both triangles renew in both cycles": true,
+  "offset 7, triangle 1 dies: same cycle, same timing": true,
+  "offset 7, triangle 2 dies: offset 2": true,
+  "offset 2, triangle 2 dies: same cycle, same timing": true,
+  "offset 2, triangle 1 dies: offset 7": true,
+  "both dead stay dead": true,
+  "fewer steps are not enough": true
+ }
+}

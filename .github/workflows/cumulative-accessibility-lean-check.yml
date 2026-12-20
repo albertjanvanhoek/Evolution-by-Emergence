@@ -6,14 +6,20 @@ on:
       - main
     paths:
       - "formalization/cumulative-accessibility/**"
+      - "research/reciprocal-learning/**"
+      - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
+      - "research/reflective-doubt/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
       - ".github/workflows/cumulative-accessibility-lean-check.yml"
   pull_request:
     paths:
       - "formalization/cumulative-accessibility/**"
+      - "research/reciprocal-learning/**"
+      - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
+      - "research/reflective-doubt/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
       - ".github/workflows/cumulative-accessibility-lean-check.yml"
@@ -26,6 +32,9 @@ jobs:
         working-directory: formalization/cumulative-accessibility
     steps:
       - uses: actions/checkout@v6
+
+      - name: Check the finite reciprocal learning examples
+        run: python3 ../../research/reciprocal-learning/check.py --check
 
       - name: Install elan
         run: |
@@ -58,6 +67,8 @@ jobs:
             CumulativeAccessibility.GradedBelief \
             CumulativeAccessibility.WorldModel \
             CumulativeAccessibility.CooperativeCorrection \
+            CumulativeAccessibility.ReflectiveDoubt \
+            CumulativeAccessibility.ReflectiveDoubtBridge \
             CumulativeAccessibility.ActingUnderTime \
             CumulativeAccessibility.ModelsForActing \
             CumulativeAccessibility.ConnectionIndependence \
@@ -69,6 +80,7 @@ jobs:
             CumulativeAccessibility.TamedCapture \
             CumulativeAccessibility.LearnedIdentity \
             CumulativeAccessibility.Reciprocity \
+            CumulativeAccessibility.ReciprocalLearning \
             CumulativeAccessibility.PartnerSwitching \
             CumulativeAccessibility.CareTransfer \
             CumulativeAccessibility.PowerDistribution \
@@ -80,11 +92,13 @@ jobs:
             CumulativeAccessibility.LearningVerbs \
             CumulativeAccessibility.LongCollaboration \
             CumulativeAccessibility.LearningRatchet \
+            CumulativeAccessibility.RetentionHysteresis \
             CumulativeAccessibility.ExistenceLemmas \
             CumulativeAccessibility.PowerLayers \
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
+            CumulativeAccessibility.MakingTime \
             CumulativeAccessibility.QuantitativeAccessibility \
             CumulativeAccessibility.RetainedOrganizationCore \
             CumulativeAccessibility.TransitionAccessibility \
@@ -110,7 +124,13 @@ jobs:
             CumulativeAccessibility.FunctionalRatePolicy \
             CumulativeAccessibility.PolicyImprovement \
             CumulativeAccessibility.PolicyLearning \
-            CumulativeAccessibility.RateRegret
+            CumulativeAccessibility.RateRegret \
+            CumulativeAccessibility.PrimeRing \
+            CumulativeAccessibility.PulseAccess \
+            CumulativeAccessibility.RingMemory \
+            CumulativeAccessibility.RepairWindow \
+            CumulativeAccessibility.PulseRenewal \
+            CumulativeAccessibility.RingEmergence
 
       - name: Reject unproven formal-core axioms
         shell: bash
@@ -129,6 +149,8 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/GradedBelief.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/WorldModel.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CooperativeCorrection.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReflectiveDoubt.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReflectiveDoubtBridge.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ActingUnderTime.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelsForActing.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ConnectionIndependence.lean
@@ -140,6 +162,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TamedCapture.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearnedIdentity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/Reciprocity.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReciprocalLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PartnerSwitching.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CareTransfer.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerDistribution.lean
@@ -151,11 +174,13 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningVerbs.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LongCollaboration.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningRatchet.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetentionHysteresis.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ExistenceLemmas.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerLayers.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/MakingTime.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/QuantitativeAccessibility.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetainedOrganizationCore.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TransitionAccessibility.lean
@@ -182,12 +207,21 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyImprovement.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PolicyLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RateRegret.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PrimeRing.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseAccess.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingMemory.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RepairWindow.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PulseRenewal.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RingEmergence.lean
           } 2>&1)"
           printf '%s\n' "$output"
           if grep -q 'sorryAx' <<<"$output"; then
             echo "Formal-core axiom audit contains sorryAx." >&2
             exit 1
           fi
+
+      - name: Replay the reader checks
+        run: $HOME/.elan/bin/lake env lean --run ../../research/reflective-doubt/Replay.lean
 
   budget-ratchet:
     runs-on: ubuntu-latest
@@ -197,3 +231,8 @@ jobs:
         run: |
           python papers/when-does-change-become-cumulative/verify_budget_ratchet.py
           python papers/when-does-change-become-cumulative/verify_log_slack.py
+      - name: Check pulse timing, repair, grid and graded weights
+        run: |
+          python3 research/ring-memory/check.py --check
+          python3 research/ring-memory/renewal.py --check
+          python3 research/ring-memory/figures.py --check

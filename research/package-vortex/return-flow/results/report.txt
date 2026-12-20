@@ -1,0 +1,10 @@
+A1 holds (slope 0.269, 0.245 to 0.293)
+A ratio slope -0.137 (-0.169 to -0.104): A2 keeps pace False, A3 speeds up False, A4 takes True
+B1 primary holds (logit slope 0.064, 0.006 to 0.121); shares {2018: 0.1153, 2019: 0.1785, 2020: 0.17, 2021: 0.1567, 2022: 0.1672, 2023: 0.2074, 2024: 0.18}
+B2 primary against (coef -0.068, -0.131 to -0.006); mean dependents 0.675 vs 0.878
+B1 strict holds (logit slope 0.089, 0.019 to 0.159); shares {2018: 0.061, 2019: 0.1111, 2020: 0.11, 2021: 0.0933, 2022: 0.1204, 2023: 0.1371, 2024: 0.12}
+B2 strict against (coef -0.096, -0.161 to -0.032); mean dependents 0.422 vs 0.894
+B1 exploratory_no_zenodo holds (logit slope 0.085, 0.021 to 0.149); shares {2018: 0.078, 2019: 0.138, 2020: 0.14, 2021: 0.1133, 2022: 0.1371, 2023: 0.1572, 2024: 0.1567}
+B2 exploratory_no_zenodo against (coef -0.099, -0.160 to -0.038); mean dependents 0.447 vs 0.904
+fields: {"neuroscience": [-0.137, -0.244, -0.031, 0], "genomics": [-0.146, -0.175, -0.117, 0], "ecology": [-0.109, -0.168, -0.051, 0], "epidemiology": [-0.099, -0.179, -0.019, 1], "clinical": [-0.132, -0.226, -0.039, 0], "imaging": [-0.146, -0.227, -0.065, 0]}
+sample: {"population_per_cohort": {"2018": 674, "2019": 1349, "2020": 1639, "2021": 2218, "2022": 2492, "2023": 1998, "2024": 2094}, "sampled": 2100, "with_pypi_record": 2090}

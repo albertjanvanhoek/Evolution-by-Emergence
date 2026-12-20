@@ -1,0 +1,426 @@
+{
+  "baseline": {
+    "extends": 5,
+    "first_bridge": 4,
+    "first_cross": null,
+    "optimal_plan": "save x4, bridge, extend x5, release, save x29",
+    "optimal_value": 654.5,
+    "params": {},
+    "release_at": 10,
+    "rule_plan": "save x4, bridge, extend x5, release, save x29",
+    "rule_value": 654.5
+  },
+  "distance D=20": {
+    "extends": 5,
+    "first_bridge": 10,
+    "first_cross": null,
+    "optimal_plan": "save x10, bridge, extend x5, release, save x23",
+    "optimal_value": 534.5,
+    "params": {
+      "D": 20
+    },
+    "release_at": 16,
+    "rule_plan": "save x10, bridge, extend x5, release, save x23",
+    "rule_value": 534.5
+  },
+  "distance D=4": {
+    "extends": 5,
+    "first_bridge": 2,
+    "first_cross": null,
+    "optimal_plan": "save x2, bridge, extend x5, release, save x31",
+    "optimal_value": 694.5,
+    "params": {
+      "D": 4
+    },
+    "release_at": 8,
+    "rule_plan": "save x2, bridge, extend x5, release, save x31",
+    "rule_value": 694.5
+  },
+  "horizon T=10": {
+    "extends": 4,
+    "first_bridge": 4,
+    "first_cross": null,
+    "optimal_plan": "save x4, bridge, extend x4, release",
+    "optimal_value": 56.5,
+    "params": {
+      "T": 10
+    },
+    "release_at": 9,
+    "rule_plan": "save x4, bridge, extend x5",
+    "rule_value": 54.5
+  },
+  "horizon T=20": {
+    "extends": 5,
+    "first_bridge": 4,
+    "first_cross": null,
+    "optimal_plan": "save x4, bridge, extend x5, release, save x9",
+    "optimal_value": 254.5,
+    "params": {
+      "T": 20
+    },
+    "release_at": 10,
+    "rule_plan": "save x4, bridge, extend x5, release, save x9",
+    "rule_value": 254.5
+  },
+  "horizon T=6": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x6",
+    "optimal_value": 12.0,
+    "params": {
+      "T": 6
+    },
+    "release_at": null,
+    "rule_plan": "save x6",
+    "rule_value": 12.0
+  },
+  "must cross, tie loss 1.0, collective": {
+    "extends": 5,
+    "first_bridge": 6,
+    "first_cross": 3,
+    "optimal_plan": "save x3, cross, save x2, bridge, extend x5, release, save x27",
+    "optimal_value": 643.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 1.0
+    },
+    "release_at": 12,
+    "rule_plan": "save x3, cross, save x2, bridge, extend x5, release, save x27",
+    "rule_value": 643.5
+  },
+  "must cross, tie loss 1.0, private": {
+    "extends": 5,
+    "first_bridge": 6,
+    "first_cross": 3,
+    "optimal_plan": "save x3, cross, save x2, bridge, extend x5, release, save x27",
+    "optimal_value": 649.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 1.0
+    },
+    "release_at": 12,
+    "rule_plan": "save x3, cross, save x2, bridge, extend x5, release, save x27",
+    "rule_value": 649.5
+  },
+  "must cross, tie loss 12.0, collective": {
+    "extends": 5,
+    "first_bridge": 20,
+    "first_cross": 19,
+    "optimal_plan": "save x19, cross, bridge, extend x5, release, save x13",
+    "optimal_value": 112.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 12.0
+    },
+    "release_at": 26,
+    "rule_plan": "save x40",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 12.0, private": {
+    "extends": 5,
+    "first_bridge": 20,
+    "first_cross": 19,
+    "optimal_plan": "save x19, cross, bridge, extend x5, release, save x13",
+    "optimal_value": 150.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 12.0
+    },
+    "release_at": 26,
+    "rule_plan": "save x40",
+    "rule_value": 80.0
+  },
+  "must cross, tie loss 14.0, collective": {
+    "extends": 5,
+    "first_bridge": 25,
+    "first_cross": 24,
+    "optimal_plan": "save x24, cross, bridge, extend x5, release, save x8",
+    "optimal_value": 30.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 14.0
+    },
+    "release_at": 31,
+    "rule_plan": "save x40",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 14.0, private": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x40",
+    "optimal_value": 80.0,
+    "params": {
+      "I0": 4.0,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 14.0
+    },
+    "release_at": null,
+    "rule_plan": "save x40",
+    "rule_value": 80.0
+  },
+  "must cross, tie loss 16.0, collective": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x40",
+    "optimal_value": 0.0,
+    "params": {
+      "I0": 4.0,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 16.0
+    },
+    "release_at": null,
+    "rule_plan": "save x40",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 16.0, private": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x40",
+    "optimal_value": 80.0,
+    "params": {
+      "I0": 4.0,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 16.0
+    },
+    "release_at": null,
+    "rule_plan": "save x40",
+    "rule_value": 80.0
+  },
+  "must cross, tie loss 3.0, collective": {
+    "extends": 5,
+    "first_bridge": 8,
+    "first_cross": 6,
+    "optimal_plan": "save x6, cross, save, bridge, extend x5, release, save x25",
+    "optimal_value": 530.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 3.0
+    },
+    "release_at": 14,
+    "rule_plan": "save x40",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 3.0, private": {
+    "extends": 5,
+    "first_bridge": 8,
+    "first_cross": 7,
+    "optimal_plan": "save x7, cross, bridge, extend x5, release, save x25",
+    "optimal_value": 543.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 3.0
+    },
+    "release_at": 14,
+    "rule_plan": "save x40",
+    "rule_value": 80.0
+  },
+  "must cross, tie loss 5, horizon 10, collective": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x10",
+    "optimal_value": 0.0,
+    "params": {
+      "I0": 4.0,
+      "T": 10,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 5.0
+    },
+    "release_at": null,
+    "rule_plan": "save x10",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 5, horizon 10, private": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x10",
+    "optimal_value": 20.0,
+    "params": {
+      "I0": 4.0,
+      "T": 10,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 5.0
+    },
+    "release_at": null,
+    "rule_plan": "save x10",
+    "rule_value": 20.0
+  },
+  "must cross, tie loss 5, horizon 14, collective": {
+    "extends": 3,
+    "first_bridge": 9,
+    "first_cross": 8,
+    "optimal_plan": "save x8, cross, bridge, extend x3, release",
+    "optimal_value": 11.0,
+    "params": {
+      "I0": 4.0,
+      "T": 14,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 5.0
+    },
+    "release_at": 13,
+    "rule_plan": "save x14",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 5, horizon 14, private": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x14",
+    "optimal_value": 28.0,
+    "params": {
+      "I0": 4.0,
+      "T": 14,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 5.0
+    },
+    "release_at": null,
+    "rule_plan": "save x14",
+    "rule_value": 28.0
+  },
+  "must cross, tie loss 5, horizon 20, collective": {
+    "extends": 5,
+    "first_bridge": 9,
+    "first_cross": 8,
+    "optimal_plan": "save x8, cross, bridge, extend x5, release, save x4",
+    "optimal_value": 106.5,
+    "params": {
+      "I0": 4.0,
+      "T": 20,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 5.0
+    },
+    "release_at": 15,
+    "rule_plan": "save x20",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 5, horizon 20, private": {
+    "extends": 5,
+    "first_bridge": 9,
+    "first_cross": 8,
+    "optimal_plan": "save x8, cross, bridge, extend x5, release, save x4",
+    "optimal_value": 122.5,
+    "params": {
+      "I0": 4.0,
+      "T": 20,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 5.0
+    },
+    "release_at": 15,
+    "rule_plan": "save x20",
+    "rule_value": 40.0
+  },
+  "must cross, tie loss 8.0, collective": {
+    "extends": 5,
+    "first_bridge": 12,
+    "first_cross": 11,
+    "optimal_plan": "save x11, cross, bridge, extend, save, extend x4, release, save x20",
+    "optimal_value": 295.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "collective",
+      "start_crossed": false,
+      "tau": 8.0
+    },
+    "release_at": 19,
+    "rule_plan": "save x40",
+    "rule_value": 0.0
+  },
+  "must cross, tie loss 8.0, private": {
+    "extends": 5,
+    "first_bridge": 13,
+    "first_cross": 12,
+    "optimal_plan": "save x12, cross, bridge, extend x5, release, save x20",
+    "optimal_value": 318.5,
+    "params": {
+      "I0": 4.0,
+      "goal": "private",
+      "start_crossed": false,
+      "tau": 8.0
+    },
+    "release_at": 19,
+    "rule_plan": "save x40",
+    "rule_value": 80.0
+  },
+  "trap: being wrong eats the whole surplus": {
+    "extends": 0,
+    "first_bridge": null,
+    "first_cross": null,
+    "optimal_plan": "save x40",
+    "optimal_value": 0.0,
+    "params": {
+      "I0": 2.0,
+      "start_crossed": false,
+      "tau": 1.0
+    },
+    "release_at": null,
+    "rule_plan": "save x40",
+    "rule_value": 0.0
+  },
+  "upkeep h=0.0": {
+    "extends": 5,
+    "first_bridge": 4,
+    "first_cross": null,
+    "optimal_plan": "save x4, bridge, extend x5, save x30",
+    "optimal_value": 665.0,
+    "params": {
+      "h": 0.0
+    },
+    "release_at": null,
+    "rule_plan": "save x4, bridge, extend x5, release, save x29",
+    "rule_value": 665.0
+  },
+  "upkeep h=2.0": {
+    "extends": 5,
+    "first_bridge": 4,
+    "first_cross": null,
+    "optimal_plan": "save x4, bridge, extend x3, release, extend x2, save x29",
+    "optimal_value": 627.0,
+    "params": {
+      "h": 2.0
+    },
+    "release_at": 8,
+    "rule_plan": "save x4, bridge, extend x5, release, save x29",
+    "rule_value": 623.0
+  },
+  "upkeep h=3.5": {
+    "extends": 5,
+    "first_bridge": 4,
+    "first_cross": null,
+    "optimal_plan": "save x4, bridge, release, save, extend x5, save x28",
+    "optimal_value": 601.5,
+    "params": {
+      "h": 3.5
+    },
+    "release_at": 5,
+    "rule_plan": "save x4, bridge, save, extend x2, save x3, extend, save x28",
+    "rule_value": 0.0
+  }
+}

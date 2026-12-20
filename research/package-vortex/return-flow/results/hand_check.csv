@@ -1,0 +1,41 @@
+n,package,first_match_class,first_match_note,own_paper_elsewhere_in_text
+1,dice-ml,a,arXiv paper of the package (FAT* 2020),yes
+2,snkit,c,Zenodo software record,no
+3,cashocs,c,Zenodo software record,yes (SoftwareX)
+4,kerrgeopy,c,Zenodo software record,unclear
+5,daqp,a,paper of the solver (IEEE TAC 2022),yes
+6,pytorch-metric-learning,a,arXiv paper of the library,yes
+7,pygsp2,b,review of the method (graph signal processing),no
+8,pypeit,c,Zenodo software record,yes (JOSS)
+9,watex,c,Zenodo software record,yes (SoftwareX)
+10,pafi,b,paper of a method it builds on,unclear
+11,gpflow,a,arXiv paper of the framework,yes
+12,cosapp,a,JOSS paper of the library,yes
+13,pytef,b,papers of the analysis framework it implements,unclear
+14,arm-test-data,c,dataset DOI,no
+15,pdfo,c,Zenodo software record,unclear
+16,pyfai-base,c,Zenodo software record,unclear
+17,threeml,c,Zenodo software record,yes (arXiv)
+18,abc-classroom,c,Zenodo software record,no
+19,pygfx,c,Zenodo software record,no
+20,km3pipe,c,Zenodo software record,no
+21,hydrotoolbox,b,papers of the methods it implements,no
+22,straditize,a,JOSS paper of the package,yes
+23,crowsetta,a,JOSS paper of the package,yes
+24,mordred,a,paper of the package (J Cheminform),yes
+25,atdict,c,Zenodo software record,no
+26,album,a,arXiv paper of the framework,yes
+27,arcos4py,a,bioRxiv paper of the method and package,yes
+28,watchme,c,Zenodo software record,yes (JOSS)
+29,rpcq,b,paper of the instruction language it serves,no
+30,aggregate,c,Zenodo software record,unclear
+31,pandera,c,Zenodo software record,no
+32,hasasia,a,JOSS paper of the package,yes
+33,pycoare,b,papers of the algorithms it implements,no
+34,recordlinkage,c,Zenodo software record,no
+35,hepunits,c,Zenodo software record,no
+36,pyfstat,b,DOI of a library it builds on (LALSuite),yes (JOSS)
+37,scvi-tools,a,paper of the package (Nature Biotechnology),yes
+38,ihm,c,Zenodo software record,no
+39,neurotic,a,paper of the package (eNeuro),yes
+40,i-pi,a,paper of the package (J Chem Phys),yes

@@ -1,0 +1,4 @@
+{"n": 96, "seed": 0, "H": 256, "lr": 0.001, "wd": 1.0, "T": 20000, "M": 350, "G": null, "grokked": false, "train_acc": 1.0, "test_acc": 0.705472019841885, "D": 0.6883583620352255, "B": 0.6666666666666666, "steps_run": 20000, "seconds": 113.1}
+{"n": 96, "seed": 1, "H": 256, "lr": 0.001, "wd": 1.0, "T": 20000, "M": 350, "G": null, "grokked": false, "train_acc": 1.0, "test_acc": 0.7494962021392032, "D": 0.6683770347385024, "B": 0.6666666666666666, "steps_run": 20000, "seconds": 111.6}
+{"n": 97, "seed": 0, "H": 256, "lr": 0.001, "wd": 1.0, "T": 20000, "M": 350, "G": null, "grokked": false, "train_acc": 1.0, "test_acc": 0.4005466140297601, "D": 0.0, "B": 0.0, "steps_run": 20000, "seconds": 114.9}
+{"n": 97, "seed": 1, "H": 256, "lr": 0.001, "wd": 1.0, "T": 20000, "M": 350, "G": null, "grokked": false, "train_acc": 1.0, "test_acc": 0.6548739750986942, "D": 0.0, "B": 0.0, "steps_run": 20000, "seconds": 115.5}

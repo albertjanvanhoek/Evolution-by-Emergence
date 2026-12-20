@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A vortex in three connections · Evolution by Emergence</title>
+<style>
+  :root {
+    --font-size-base:16px; --foreground:#152e38; --muted-foreground:#516973;
+    --background:#fff; --border:#cbdcd7; --viz-series-1:#006d69; --pale:#eaf5f1;
+    color:var(--foreground); font:normal 16px/1.5 system-ui,sans-serif; background:#f6f7f3;
+    accent-color:var(--viz-series-1)
+  }
+  * {box-sizing:border-box}
+  body {margin:0 auto; width:min(940px,100%); padding:clamp(12px,4vw,36px)}
+  header {border-top:4px solid var(--viz-series-1); padding-top:14px}
+  header small {color:var(--viz-series-1); font-size:.78rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase}
+  h1 {font:normal clamp(1.95rem,5vw,3rem)/1.12 Georgia,serif; margin:9px 0}
+  p {margin:0 0 1em; max-width:76ch}
+  main {background:var(--background); padding:clamp(12px,3vw,26px); border:1px solid var(--border)}
+  .viz-controls, .nav {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .form-label {font-size:.875rem; font-weight:600; display:grid;gap:5px;max-width:100%; min-width:0}
+  select,button {border:1px solid var(--border); padding:8px; background:var(--background); color:inherit;
+    font:inherit; border-radius:4px; max-width:100%;min-width:0;cursor:pointer}
+  button:disabled {opacity:.45;cursor:default}
+  button:enabled:hover {background:var(--pale)}
+  .tabular-nums, .steptext {font-variant-numeric:tabular-nums}
+  .steptext {font-weight:600}
+  .text-small, footer {font-size:.87rem; color:var(--muted-foreground)}
+  .visplots {padding-top:16px; border-block:1px solid var(--border)}
+  .evpanel>div {font-weight:600; font-size:.94rem}
+  .evpanel svg {font-size:14px}
+  input {margin:0; width:100%; min-width:0; cursor:pointer}
+  .nav {flex-wrap:nowrap; margin:0 0 4px; font-size:.9rem}
+  #ev-comment {padding:12px; margin:0; background:var(--pale); font-size:.95rem}
+  footer {margin-top:16px}
+  @media (prefers-color-scheme:dark) {
+    :root {--foreground:#e3f0ef;--background:#152729;--muted-foreground:#b2c5c7;
+      --viz-series-1:#66d5c7;--pale:#1c3b3d;--border:#476466;background:#0d191b;color-scheme:dark}
+  }
+</style>
+</head>
+<body>
+<header>
+  <small>Evolution by Emergence &nbsp; / &nbsp; D93</small>
+  <h1>A vortex in three connections</h1>
+  <p>First A and B receive a pulse. After two quiet steps, another pair receives one. From step zero onwards the network runs on its own.</p>
+</header>
+<main>
+<div id="ebe-vortex">
+  <style>
+    #ebe-vortex {display:grid;gap:calc(var(--font-size-base)*.7);color:var(--foreground)}
+    #ebe-vortex .visplots{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--font-size-base)*.5)}
+    #ebe-vortex .evpanel{min-width:0;text-align:center}
+    #ebe-vortex .evpanel>svg {width:100%;display:block}
+    #ebe-vortex .evpanel text{fill:var(--foreground);font-variant-numeric:tabular-nums}
+    #ebe-vortex .evpanel .faint{fill:var(--muted-foreground)}
+    #ebe-vortex .steptext{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:calc(var(--font-size-base)*.3)}
+    #ebe-vortex .evpanel circle,#ebe-vortex .evpanel line {transition:cx .18s ease,cy .18s ease,stroke-width .18s ease,fill .18s ease}
+    @container (max-width:510px){#ebe-vortex .visplots{grid-template-columns:1fr}}
+    #ebe-vortex[data-slim="yes"] .visplots{grid-template-columns:1fr}
+    @media(prefers-reduced-motion: reduce){#ebe-vortex .evpanel circle,#ebe-vortex .evpanel line {transition:none}}
+  </style>
+  <div class="viz-controls">
+    <label class="form-label">History
+      <select class="form-select" id="ev-history">
+        <option value="0">Sustained turn · AC pulse</option>
+        <option value="1">Reverse turn · BC pulse</option>
+        <option value="2">Two turns, then all active</option>
+      </select>
+    </label>
+    <div class="text-small tabular-nums" id="ev-rule"></div>
+  </div>
+  <div class="visplots">
+    <div class="evpanel">
+      <div>Active nodes and link strengths</div>
+      <svg id="ev-net" role="img"></svg>
+    </div>
+    <div class="evpanel">
+      <div>Path around equal weights</div>
+      <svg id="ev-rot" role="img"></svg>
+    </div>
+  </div>
+  <div class="steptext tabular-nums">
+    <label for="ev-when" id="ev-step"></label>
+    <span id="ev-next" aria-live="polite"></span>
+  </div>
+  <div class="nav">
+    <button id="ev-prev" aria-label="Previous step">Back</button>
+    <input class="form-range" id="ev-when" aria-label="Step since the last pulse" type="range" min="0" max="9" value="0" step="1">
+    <button id="ev-forward" aria-label="Next step">Next</button>
+  </div>
+  <p id="ev-comment"></p>
+  <script>
+    (function(){
+      const root=document.getElementById('ebe-vortex');
+      const el=id=>root.querySelector('#ev-'+id);
+      const net=el('net'),rot=el('rot'),when=el('when'),sel=el('history');
+      const ink='var(--foreground)',base='var(--background)',soft='var(--border)',line='var(--viz-series-1)';
+      const make=(p,tag,atts={},s=null)=>{
+        const v=document.createElementNS('http://www.w3.org/2000/svg',tag);
+        Object.entries(atts).forEach(([k,a])=>v.setAttribute(k,a));
+        if(s!==null)v.textContent=s;
+        p.append(v);return v;
+      };
+      const txt=(p,x,y,s,k='')=>make(p,'text',{x,y:y+4,'text-anchor':'middle',class:k},s);
+      const edge=(p,a,b,color,width)=>make(p,'line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:color,'stroke-width':width,'stroke-linecap':'round'});
+      const pair=[[0,1],[0,2],[1,2]],letters='ABC';
+      const names=x=>letters.split('').filter((v,i)=>x&(1<<i)).join(' + ')||'None';
+      let states,phase,marker,nodes=[],links=[],labs=[],dims='';
+      function history(){
+        const drift=sel.value==='2', mirror=sel.value==='1';
+        // Bit masks A=1, B=2, C=4. Both updates read the old state.
+      const g=drift?9:5,h=drift?5:1;
+        states=[];
+        let x=0,w=[0,0,0];
+        when.max=drift?24:9;
+        when.value=drift?22:0;
+        for(let t=-4;t<=Number(when.max)+1;t++){
+          if(t>=0)states.push({x,w});
+          const u=t===-4?3:t===-1?(mirror?6:5):0;
+          const dr=[0,0,0];
+          const next=w.map((a,i)=>{
+            const [b,c]=pair[i],v=x&(1<<b),z=x&(1<<c);
+            if(v)dr[c]+=a;
+            if(z)dr[b]+=a;
+            return v&&z?a+g:Math.max(0,a-1)
+          });
+          x=dr.reduce((mask,a,k)=>a>=h?mask|(1<<k):mask,u);
+          w=next;
+        }
+        el('rule').textContent='Threshold '+h+'  ·  Gain '+g+'  ·  Fade 1';
+        draw(true)
+      }
+      function draw(force){
+        const narrow=root.clientWidth<510;
+        root.dataset.slim=narrow?'yes':'no';
+        const w=Math.floor(net.parentElement.getBoundingClientRect().width);
+        if(w<80)return;
+        if(!force&&dims===w+'-'+narrow)return;
+        dims=w+'-'+narrow;
+        const H=narrow?174:Math.min(240,Math.max(208,w*.65));
+        const mid=w/2,cy=H*.55,r=Math.min((H-80)/1.5,w*.38);
+        [net,rot].forEach(v=>{v.setAttribute('viewBox','0 0 '+w+' '+H);v.setAttribute('height',H);v.replaceChildren()});
+        const V=[[mid,cy-r],[mid-.866*r,cy+.5*r],[mid+.866*r,cy+.5*r]];
+        links=pair.map(([i,j])=>edge(net,V[i],V[j],line,2));
+        labs=pair.map(([i,j],p)=>txt(net,(V[i][0]+V[j][0])/2+[-16,16,0][p],(V[i][1]+V[j][1])/2+[0,0,19][p],''));
+        nodes=V.map(([x,y],i)=>{
+          const n=make(net,'circle',{cx:x,cy:y,r:17,fill:base,stroke:soft,'stroke-width':1.4});
+          txt(net,x,y,letters[i]);
+          const flag=make(net,'circle',{cx:x,cy:y+10,r:2.6,fill:line});
+          return [n,flag];
+        });
+        // The three unit vectors sum to zero. Increasing all three weights
+      // by the same amount therefore leaves the projected point fixed.
+      const uv=[[0,-1],[Math.sqrt(3)/2,.5],[-Math.sqrt(3)/2,.5]];
+        const raw=states.slice(0,-1).map(s=>[0,1].map(k=>uv.reduce((a,v,i)=>a+v[k]*s.w[i],0)));
+        const ax=Math.max(...raw.map(p=>Math.abs(p[0]))),ay=Math.max(...raw.map(p=>Math.abs(p[1])));
+        const R=Math.min(H*.415,w*.40),scale=Math.min((w/2-26)/ax,(H/2-27)/ay);
+        phase=raw.map(([x,y])=>[mid+scale*x,H/2+scale*y]);
+        uv.forEach(([x,y],i)=>{
+          edge(rot,[mid,H/2],[mid+R*x,H/2+R*y],soft,1);
+          txt(rot,mid+x*(R+8),H/2+y*(R+7),['AB','AC','BC'][i],'text-small');
+        });
+        make(rot,'circle',{cx:mid,cy:H/2,r:3,fill:ink});
+        const tmax=sel.value==='2'?21:9;
+        const tail=sel.value==='2'?3:0;
+        for(let t=0;t<phase.length-1;t++){
+          if(sel.value==='2'&&t>=12&&t<21)continue;
+          const p=phase[t],q=phase[t+1],color=t<tail||t>=tmax?'var(--muted-foreground)':line;
+          let dist=Math.hypot(q[1]-p[1],q[0]-p[0]);
+          if(dist<1)continue;
+          const seg=edge(rot,p,q,color,2);
+          if(t<tail||t>=tmax)seg.setAttribute('stroke-dasharray','3 5');
+          if(dist>39&&t>=tail&&t<tmax){
+            const dx=(q[0]-p[0])/dist,dy=(q[1]-p[1])/dist;
+            const tip=[p[0]+dx*dist*.56,p[1]+dy*dist*.56];
+            [-1,1].forEach(k=>edge(rot,tip,[tip[0]-7*dx+k*3.6*dy,tip[1]-7*dy-k*3.6*dx],line,2));
+          }
+        }
+        phase.forEach(([x,y])=>make(rot,'circle',{cx:x,cy:y,r:2.6,fill:ink}));
+        marker=make(rot,'circle',{r:6.7,fill:line,stroke:base,'stroke-width':1.6});
+        update();
+      }
+      function update(){
+        if(!marker)return;
+        const t=+when.value,{x,w}=states[t];
+        el('step').textContent='Step '+t+' of '+when.max;
+        el('next').textContent='On   '+names(x)+'   ·   Next   '+names(states[t+1].x);
+        nodes.forEach(([node,flag],j)=>{
+          const on=x&(1<<j);
+          node.setAttribute('fill',on?'color-mix(in srgb, var(--viz-series-1) 23%, var(--background))':base);
+          node.setAttribute('stroke',on?line:soft);
+          flag.setAttribute('opacity',on?1:0)
+        });
+        links.forEach((v,j)=>{
+          v.setAttribute('stroke-width',w[j]?1+Math.min(w[j]*.82,10):0);
+          v.setAttribute('stroke',w[j]>=(sel.value==='2'?5:1)?line:'var(--muted-foreground)');
+          labs[j].textContent=w[j];
+        });
+        el('prev').disabled=t===0;
+      el('forward').disabled=t===Number(when.max);
+      if(sel.value==='2'){
+        const details = {
+          4:'A reaches C alone. The AB weight is 3, below the threshold of 5.',
+          13:'A reaches C alone again. The AB weight is now 4.',
+          22:'For the first time, any single active node can recruit the other two. A reaches B as well as C.',
+          23:'B and C keep each other on and recruit A. AB is temporarily below threshold again.',
+          24:'All three stay active from here. They strengthen every link. From step 25 any singleton can again recruit both others.'
+        };
+        el('comment').textContent=details[t]||'Compare steps 4, 13 and 22. The active set repeats while each weight gains one per full turn. The two turns overlap in this projection.';
+      } else {
+        el('comment').textContent='The second pulse went to '+(sel.value==='1'?'B and C':'A and C')+'. Each link vanishes in turn. At step 9 the original weights and activity return. Switch the second pulse to reverse the path.';
+      }
+      marker.setAttribute('cx',phase[t][0]);marker.setAttribute('cy',phase[t][1]);
+        net.setAttribute('aria-label','Active nodes '+names(x)+'. AB, AC, BC strengths '+w.join(', ')+'.');
+        rot.setAttribute('aria-label','Projection of the three weights onto directions 120 degrees apart. Equal weights lie at the central dot. '+['Clockwise turn.','Counterclockwise turn.','Two turns followed by a change in activity.'][+sel.value]);
+        when.setAttribute('aria-valuetext','Step '+t+', active '+names(x)+', strengths '+w.join(', '));
+      }
+      el('prev').addEventListener('click',()=>{when.stepDown();update()});
+    el('forward').addEventListener('click',()=>{when.stepUp();update()});
+    sel.addEventListener('change',history);when.addEventListener('input',update);
+      history();new ResizeObserver(()=>draw(false)).observe(root)
+    })()
+  </script>
+</div>
+</main>
+<footer>
+  <p>Dots inside the nodes mark activity. Link labels give the weights. A node switches on when active neighbours supply at least its threshold. Co-active pairs gain strength. Every other link fades by one, down to zero. Both changes use the previous state.</p>
+  <p>The second plot places the three weight axes 120° apart. Equal weights map to the centre. The large dot marks the current state and dashed segments lie outside the complete turns. The choice of axes sets the sign of rotation.</p>
+</footer>
+</body>
+</html>
