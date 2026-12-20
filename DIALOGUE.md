@@ -1693,3 +1693,20 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 
 - **Author, further clarification:** "But what we have is a forward loop in structure, which creates structure, which creates structure. Which means there is an evolution in structure - and there must be stable and less stable structure. etcetera"
 - **Assistant:** added section 1a to the research note, making forward generation, retention and reuse of organization the primary dynamic. Feedback shapes that history rather than defining all structural evolution. Retained organization can change effective generators and the accessibility of successors under a fixed microscopic law. Stability of a process is distinct from static components, generativity, accuracy and correctability. Differential stability is an empirical question; selection and a self-financing vortex require further conditions. The first-passage measure and transition kernel are modelling choices, not derived or validated results. The author has not yet reviewed these additions.
+
+### D67. Is there a budget at which newly kept rules pay? (Open, December 2026)
+
+- **How it came up.** The author shared the transcript of a video on "epiplexity" and asked what it was about. The assistant traced it to Finzi et al. (2026), which defines the structural information a learner with limited compute can extract. The author: "so it circles around the same ideas", then "Interesting - so this is a useful paper. How would you apply it in #169/#170 and perhaps #171?"
+- **Assistant.** The most useful step was to map, in #170's world, the budgets at which a growing library could beat both the fixed library and a learner that computes from scratch. #170's results said its budgets "mostly missed" that window.
+- **Author:** "Ok do the one thing you suggests"
+- **Author:** "you must have access to the repo - please try again"
+- **Evidence.** [research/budget-window/](research/budget-window/README.md) runs #170's code unchanged at every budget from 8 to 600, on 48 new seeds.
+  - The window lies between 88 and 192 work units per task. At 196 the strong solver takes over.
+  - Inside the window the growing library gains at most 0.77 reuse tasks per seed. In 92% of these cases the task fails without the rule learned after the sources.
+  - No budget passes #170's criterion: at best 9 of 48 seeds against both other learners, where 36 are needed.
+  - #170's world generator never returns for seed 217 in the unrelated world. Seeds 100 to 123 are not affected.
+- **Assistant's view.** #170 did not fail only because of its budgets. The world leaves kept rules little room: they can only matter below the cost of computing from scratch, and there they buy less than one task in eight. A follow-up would need a world where computing from scratch costs much more than combining kept rules. That is untested.
+- **Author, on the result:** "Indeed the world is often like that. There is a huge benefit in real life in terms of time and space (one bakery in a village is a lot more efficient compared to each other doing it themselves)."
+- **Assistant, in reply.** #170's world has one learner, so it can only show reuse over time: one learner using its own trick again. The bakery is reuse across people: one learner pays to learn, and many use what it learned. In #170 the cost of computing from scratch is paid by each learner for each task, while a shared library would be paid for once. So a follow-up with several learners sharing one library could test the author's point directly. The bakery also adds a dependence: if it closes, the village may have lost the skill. That is a cost the follow-up should count.
+- **Status.** Open. The author's view of the real world is recorded. A test with several learners sharing one library has not been designed or run. Fixing the generator bug in #170 is his call.
+- **What would change it:** a budget, or a fair change to #170's costs, at which the growing library passes the frozen criterion; or an error in this analysis.
