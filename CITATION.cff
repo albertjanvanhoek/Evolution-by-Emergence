@@ -6,7 +6,7 @@ authors:
   - family-names: "van Hoek"
     given-names: "Albert Jan"
     orcid: "https://orcid.org/0000-0002-9244-0489"
-version: "v23.4"
+version: "v24.0"
 date-released: 2026-12-20
 doi: "10.5281/zenodo.15207807"
 repository-code: "https://github.com/albertjanvanhoek/Evolution-by-Emergence"
@@ -17,35 +17,35 @@ license:
 abstract: >-
   Evolution by Emergence is an open research corpus and machine-auditable
   candidate architecture for resource-constrained cumulative evolution.
-  Version v23.4 keeps everything in v23.3: CORE.md opens with what a
+  Version v24.0 keeps everything in v23.4: CORE.md opens with what a
   functional world model is and follows one model of learning, read as a
   network, in eight steps, and formalization/ebe-core/EbECore.lean audits 96
-  machine-checked results. The core's results are unchanged; its wording now
-  says that the conduct the theory describes is derived from the conditions
-  of continued existence of a learning process, not added, with two limits:
-  the derivation concerns persistence without end, and what is owed to parts
-  a network does not depend on is open. Outside the core, v23.4 adds the
-  work of 44 pull requests. A new core-Lean project states one model, a
-  network whose connections strengthen with joint use and fade otherwise,
-  with 26 results close to their definitions and further results on
-  rotation, finite activity, splitting links, returning strength and mutual
-  restoration, all for specified rules and mostly small finite cases. A book
-  chapter on primes, reciprocity and the Riemann hypothesis was cut back
-  after three outside review rounds; pre-registered pilots and Lean modules
-  on prime rings follow. Studies of retention and reinvestment keep their
-  negative results: a newly learned method opening a new task is not
-  demonstrated, and pre-registered tests on conda-forge find a reproduction
-  ratio below one at the package level. Further work covers self-rebuilding
-  machines, mutual renewal, evolving cooperation, reciprocal learning,
-  autonomous interdependence, reflective doubt and making time. Most of it
-  was written and run by an AI assistant and is not independent; no human
-  expert has reviewed the additions of this release. DIALOGUE.md records how
-  the author and an AI assistant build the model together, now in 113
-  entries. The release title uses ‘simulation of reality’ to mean the
-  internal model through which a system experiences and acts in the world,
-  not a claim that reality itself is simulated. Formal verification
-  establishes implications under explicit premises; empirical, causal,
-  political and normative interpretations remain open. The original
+  machine-checked results, unchanged. v24.0 adds the work of four pull
+  requests, #205 to #208, on one question: how the organization of a
+  network, which a snapshot of its accounts does not show, sets how fast it
+  gains new capacity and whether that capacity survives a handover to a next
+  generation. A concept note reads learning to learn as shorter paths
+  through the space of reachable configurations, and prediction as learning
+  where functions lie in that space; it states hypotheses that could fail
+  and has no proofs. Sixteen Lean modules outside the core treat three cases
+  under stated rules. Two societies with identical accounts can face
+  different chances of a shared upgrade by a deadline, and a markup can
+  delay or speed that upgrade depending on which input is scarce. Two
+  networks with identical histories of available functions can respond in
+  opposite ways to the same reorganization; a simple rule that learns from
+  past outcomes barely helps across a complete count of small designs, while
+  knowledge of the wiring does. Successors handed the same answers but not
+  the method of finding new ones cannot grow past a fixed point under the
+  chosen prices, and a one-time grant restores growth. All results are
+  conditional on the rules written in them, mostly small constructed
+  examples. They were written and checked by AI assistants and are not
+  independent; no human expert has reviewed the additions of this release.
+  DIALOGUE.md records how the author and an AI assistant build the model
+  together, now in 118 entries. The release title uses ‘simulation of
+  reality’ to mean the internal model through which a system experiences and
+  acts in the world, not a claim that reality itself is simulated. Formal
+  verification establishes implications under explicit premises; empirical,
+  causal, political and normative interpretations remain open. The original
   repository material is dual-licensed under CC BY 4.0 OR Apache-2.0 as
   documented in DUAL-LICENSING.md; CC BY 4.0 is supplied here as the single
   Zenodo archival metadata value because the GitHub-Zenodo metadata path
@@ -78,3 +78,7 @@ keywords:
   - prime numbers
   - reciprocity
   - open-source ecosystems
+  - learning to learn
+  - evolvability
+  - institutional memory
+  - succession
