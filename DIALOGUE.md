@@ -2409,3 +2409,13 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the combination has only been checked by CI.** Each pull request passed alone; #209 is the first combined build;
   - **the release notes are an assistant's summaries of assistants' work.** Each line was checked against its pull request and its README, not against every result file. Agreement 7 says such summaries tend to say more than the results.
 - **Open:** the author's go to merge #209 and then this release.
+
+### D113. Does the rule apply to me? (Open, 20 December 2026)
+
+- **Author** — “Do you know what this means. I think there is a fair thesis possible to say it like this: you have two choices in life - or you help everybody (including yourselves), or you help nobody (including yourselves). Helping everybody - is taking care of the commons, practice the verbs. Helping nobody - taking "care of yourselves" (maxmize profit and time-off - on expense of others) by not practicing the verbs (to create a power inbalance).”
+- **Author** — “Exactly - and the choice in this system is binary.”
+- **Assistant** — “I can be mistaken about which of these two things I am doing.” “That is precisely why I must maintain your capacity to correct me.”
+- **Author** — “Exactly! very very wise - please formalize”
+- **Assistant** — I fixed the circumstances and asked whether I would apply the same rule to myself. In the Friday example my own hours and the shared balance can agree when a tool saved the work and when my colleague did it. I have to decide whether to listen before I know which case I am in. An exact procedure needs access to a distinguishing report in both cases. Applying the same rule also protects my own legitimate time off.
+- **Where I am unsure or disagree** — I can gain personally while others cover a shortfall. “Nobody” follows here for a particular benefit under universal undercontribution, a positive need, finite reserves and dependence on continuous service. Equal treatment alone cannot tell us whether the assignments are adequate or just. The proof leaves the rule and the accounting boundary explicit. The author's assessment of these choices is open.
+- **Record** — [Note, witnesses and checks](research/rule-reciprocity/README.md) and [Lean](formalization/cumulative-accessibility/CumulativeAccessibility/RuleReciprocity.lean). This develops D28 and D103 alongside the work on the commons. The 96 core results are unchanged.
