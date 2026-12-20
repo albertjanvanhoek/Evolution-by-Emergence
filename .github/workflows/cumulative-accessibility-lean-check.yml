@@ -7,6 +7,7 @@ on:
     paths:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
+      - "research/ownership-and-shared-progress/**"
       - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
       - "research/reflective-doubt/**"
@@ -17,6 +18,7 @@ on:
     paths:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
+      - "research/ownership-and-shared-progress/**"
       - "research/ring-memory/**"
       - "formalization/collective-alignment/**"
       - "research/reflective-doubt/**"
@@ -35,6 +37,9 @@ jobs:
 
       - name: Check the finite reciprocal learning examples
         run: python3 ../../research/reciprocal-learning/check.py --check
+
+      - name: Check investment routing, service deadlines and policy histories
+        run: python3 ../../research/ownership-and-shared-progress/check.py --check
 
       - name: Install elan
         run: |
@@ -99,6 +104,10 @@ jobs:
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
             CumulativeAccessibility.MakingTime \
+            CumulativeAccessibility.InterestCapture \
+            CumulativeAccessibility.LinkedPools \
+            CumulativeAccessibility.InstitutionalMemory \
+            CumulativeAccessibility.SharedProgress \
             CumulativeAccessibility.QuantitativeAccessibility \
             CumulativeAccessibility.RetainedOrganizationCore \
             CumulativeAccessibility.TransitionAccessibility \
@@ -181,6 +190,10 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/MakingTime.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/InterestCapture.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/LinkedPools.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/InstitutionalMemory.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/SharedProgress.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/QuantitativeAccessibility.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetainedOrganizationCore.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TransitionAccessibility.lean

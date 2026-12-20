@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How early can we count on the upgrade? · EbE</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172e3b;--muted:#465d68;--paper:#f8f7f2;--blue:#2549a0;--rust:#993b19;--line:#c8d1d1;--green:#006654}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,94%);margin:32px auto}
+header{border-top:4px solid var(--ink);padding:17px 0}
+.kicker,small{font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;font-weight:650;color:var(--muted)}
+h1{font:normal clamp(2rem,4.2vw,3.55rem)/1.07 Georgia,serif;letter-spacing:-.03em;margin:10px 0}
+p{margin:8px 0;max-width:79ch}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:2px 0 22px}
+button{border:1px solid var(--muted);background:transparent;color:inherit;border-radius:20px;padding:8px 15px;font:inherit;font-size:.92em;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #bb7300;outline-offset:3px}
+section{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:start}
+aside{background:#e8eeed;padding:20px 20px 12px;border-radius:10px}
+label{display:flex;justify-content:space-between;font-size:.92rem;font-weight:520}
+output{font-weight:750;color:var(--blue)}
+input{width:100%;margin:7px 0 16px;accent-color:var(--blue);cursor:pointer}
+aside p,footer,figcaption,.note{font-size:.89rem;color:var(--muted)}
+h2{font-size:1.04rem;line-height:1.25;margin:0 0 14px}
+article{min-width:0}
+#decision{font-size:clamp(1.3rem,2.4vw,1.8rem);font-family:Georgia,serif;line-height:1.2}
+#mechanism{color:var(--muted);margin:8px 0 18px}
+table{width:100%;font-size:.91rem;border-collapse:collapse;text-align:right}
+th,td{border-bottom:1px solid var(--line);padding:9px 6px}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+thead th{font-size:.8rem;color:var(--muted);font-weight:540}
+tr.selected{color:var(--blue);font-weight:700;background:#e6ecf9}
+figure{margin:19px 0 0}
+svg{display:block;width:100%;max-height:274px}
+figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:17px}
+figcaption span:before{content:"";display:inline-block;width:25px;border-top:3px solid var(--blue);margin:0 6px 4px 0}
+figcaption span+span:before{border-top:3px dashed var(--rust)}
+footer{margin-top:24px;padding-top:13px;border-top:1px solid var(--line)}
+#money{border-left:3px solid var(--green);padding-left:12px;margin-top:16px}
+@media(max-width:820px){section{grid-template-columns:1fr;gap:20px}aside{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;padding:16px}aside h2,aside p{grid-column:1/-1}input{margin-bottom:10px}main{margin:14px auto}}
+@media(max-width:540px){table{font-size:.77rem}thead th{font-size:.72rem}th,td{padding:9px 3px}aside{column-gap:12px;padding:12px}label{font-size:.82rem}nav{gap:6px}button{padding:7px 10px;font-size:.82rem}figcaption{font-size:.8rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Evolution by Emergence · A simulated service</div>
+<h1>How early can we count on the upgrade?</h1>
+<p>One attempt needs both a transport improvement and an equipment package. One success makes a faster, cheaper service available to everyone. Change who can fund each part.</p>
+</header>
+<nav aria-label="Example starting points">
+<button type="button" aria-pressed="true" data-case="2,2,1,0">Delay</button>
+<button type="button" aria-pressed="false" data-case="2,2,1,1">Same price, add a link</button>
+<button type="button" aria-pressed="false" data-case="3,1,1,0">Speed up</button>
+<button type="button" aria-pressed="false" data-case="3,1,2,0">Tie</button>
+<button type="button" aria-pressed="false" data-case="2,2,2,0">Stall</button>
+</nav>
+<section>
+<aside>
+<h2>Funding per round</h2>
+<div><label for="a">Transport <output id="oa" for="a"></output></label><input id="a" type="range" min="0" max="8" value="2"></div>
+<div><label for="b">Equipment <output id="ob" for="b"></output></label><input id="b" type="range" min="0" max="8" value="2"></div>
+<div><label for="m">Markup <output id="om" for="m"></output></label><input id="m" type="range" min="0" max="2" value="1"></div>
+<div><label for="r">To transport <output id="or" for="r"></output></label><input id="r" type="range" min="0" max="1" value="0"></div>
+<div><label for="p">Trial success <output id="op" for="p"></output></label><input id="p" type="range" min="5" max="95" step="5" value="50"></div>
+<div><label for="t">Deadline <output id="ot" for="t"></output></label><input id="t" type="range" min="1" max="10" value="2"></div>
+<div><label for="v">Value if timely <output id="ov" for="v"></output></label><input id="v" type="range" min="0" max="40" value="16"></div>
+<p>The markup comes from the transport budget. In the selected plan, owners send the chosen amount back to transport and the rest to equipment. In the cash case they keep it all.</p>
+</aside>
+<article aria-live="polite">
+<h2 id="decision"></h2>
+<p id="mechanism"></p>
+<table>
+<thead><tr><th>Plan</th><th>Price</th><th>Route<br>+ kit</th><th>Attempts<br>per round</th><th id="by">By round</th><th>First round<br>at 90%</th></tr></thead>
+<tbody id="results"></tbody>
+</table>
+<figure>
+<svg id="chart" role="img" aria-label="Probability of rollout at the end of each of ten rounds"></svg>
+<figcaption><span>Selected plan</span><span>At cost</span></figcaption>
+</figure>
+<p id="money"></p>
+<p class="note">This calculation credits the owner with every unit of markup, even if reinvested, and gives all 100 people the same value for timely access. Each of the 99 buyers pays an equal share. All payments continue to the chosen deadline.</p>
+</article>
+</section>
+<footer>These are hypothetical inputs. A success delivers the specified upgrade by assumption. Each attempt has the same chance of success conditional on all earlier attempts having failed. The chart shows availability of the service, with no inference about individual health outcomes. Very small differences may disappear on rounding.</footer>
+</main>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const read = id => Number(el(id).value);
+const percent = x => (100*x).toFixed(2).replace(/\.?0+$/,"")+"%";
+const cdf = (v, n, p) => -Math.expm1(n*v*Math.log1p(-p));
+function first(v,p){
+  if(v===0) return "Never";
+  let n=1;
+  while(cdf(v,n,p)<.9-1e-14) n++;
+  return n;
+}
+function plot(v,w,t,p){
+  const graph=el("chart"), width=Math.max(300,Math.round(graph.getBoundingClientRect().width));
+  const height=width<500?220:260;
+  graph.setAttribute("viewBox","0 0 "+width+" "+height);
+  const x=i=>45+(width-65)*i/10, y=u=>height-36-(height-55)*u;
+  let html='<g fill="#465d68" font-size="12" font-family="system-ui,sans-serif">';
+  for(const z of [0,.25,.5,.75,.9,1]){
+    html+='<path d="M45 '+y(z)+'H'+x(10)+'" stroke="'+(z===.9?"#74898f":"#d6dcdb")+'" '+(z===.9?'stroke-dasharray="3 3"':'')+'/><text text-anchor="end" x="39" y="'+(y(z)+4)+'">'+percent(z)+'</text>';
+  }
+  for(let n=0;n<=10;n++) html+='<text x="'+x(n)+'" y="'+(height-14)+'" text-anchor="middle" '+(n===t?'font-weight="800"':'')+'>'+n+'</text>';
+  html+='<path d="M'+x(t)+' 9V'+y(0)+'" stroke="#516368" stroke-width="1.5"/>';
+  for(const [speed,ink,dash] of [[w,"#2549a0",""],[v,"#993b19","7 5"]]){
+    let pts="";
+    for(let n=0;n<=10;n++) pts+=x(n)+","+y(cdf(speed,n,p))+" ";
+    html+='<polyline points="'+pts+'" fill="none" stroke="'+ink+'" stroke-width="3" stroke-dasharray="'+(dash||"none")+'"/>';
+    for(let n=0;n<=10;n++) html+='<circle cx="'+x(n)+'" cy="'+y(cdf(speed,n,p))+'" r="'+(n===t?5:2.5)+'" fill="'+ink+'" stroke="white"/>';
+  }
+  graph.innerHTML=html+"</g>";
+}
+function refresh(){
+  el("m").max=read("a");
+  el("r").max=read("m");
+  const [a,b,m,r,t,value]=["a","b","m","r","t","v"].map(read),p=read("p")/100;
+  for(const id of ["a","b","m","r","t","p","v"]) el("o"+id).value=read(id)+(id==="p"?"%":"");
+  for(const btt of document.querySelectorAll("button")) btt.setAttribute("aria-pressed",String(btt.dataset.case===[a,b,m,r].join(",")));
+  const d=m-r,spare=Math.max(a-b,0),v=Math.min(a,b),w=Math.min(a-d,b+d);
+  const base=cdf(v,t,p),chosen=cdf(w,t,p);
+  el("decision").textContent=w<v?"The markup delays the upgrade.":w>v?"The markup speeds up the upgrade.":"Both plans give the same chance of rollout.";
+  el("mechanism").textContent="The plan shifts "+d+" "+(d===1?"unit":"units")+" to equipment. Spare transport capacity is "+spare+". "+(w===v?"The number of complete pairs stays the same.":"Complete pairs per round change from "+v+" to "+w+".");
+  el("by").textContent="By round "+t;
+  const rows=[["At cost",5,a,b],["Keep cash",5+m,a-m,b],["Kit only",5+m,a-m,b+m],["Selected",5+m,a-d,b+d],["Full return",5+m,a,b]];
+  el("results").innerHTML=rows.map(([name,price,x,y])=>{
+    const k=Math.min(x,y);
+    return '<tr class="'+(name==="Selected"?"selected":"")+'"><th scope="row">'+name+'</th><td>'+price+'</td><td>'+x+' + '+y+'</td><td>'+k+'</td><td>'+percent(cdf(k,t,p))+'</td><td>'+first(k,p)+'</td></tr>';
+  }).join("");
+  const money=m*t,delta=value*(chosen-base),format=x=>(x>0?"+":"")+(Math.abs(x)<.00001?0:x).toFixed(2);
+  el("money").textContent="Compared with cost pricing, the owner gets "+money+" in gross markup through round "+t+". Counting the value of timely access, the net change is "+format(money+delta)+" for the owner and "+format(delta-money/99)+" for each buyer.";
+  plot(v,w,t,p);
+}
+for(const input of document.querySelectorAll("input")) input.addEventListener("input",refresh);
+for(const button of document.querySelectorAll("button")) button.addEventListener("click",()=>{
+  button.dataset.case.split(",").forEach((value,i)=>{
+    const id=["a","b","m","r"][i];
+    if(id==="m") el(id).max=read("a");
+    if(id==="r") el(id).max=read("m");
+    el(id).value=value;
+  });
+  refresh();
+});
+window.addEventListener("resize",refresh);
+refresh();
+</script>
+</body>
+</html>

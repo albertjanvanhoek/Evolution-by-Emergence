@@ -99,3 +99,4 @@ Unchanged in its results and its table.
 
 ## Since this release
 
+- [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). Four Lean modules, a simulator and reproducible tables. A shared bill can concentrate ownership under specified payment rules. A markup can delay or accelerate a shared upgrade depending on which input is scarce. The results are conditional research examples outside the core.
