@@ -2062,3 +2062,18 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Decision.** Leave the core unchanged. Plan, code, successful and failed comparisons, and the later exact argument are kept together. The same investigator designed and ran the study.
 - **What would change the reading.** A comparable experiment in which learned tests beat affordable manufactured or recomputed substitutes after all costs, over a changing range of problems. An independent check of the physical interpretation and the exact calculation is still needed.
 - **The author's view of the results** has yet to be recorded. D56 through D75 are used or reserved on other branches.
+
+### D77. One memory or the ability to keep learning? (Open, 15 December 2026)
+
+- **Numbering.** D73 to D76 are used by open pull requests #176, #179, #180 and #181. This entry follows D76 on the branch of #181.
+- **How it came up.** In a review of #181 the assistant argued that the test measured one kept item in a world where the other copy catches up, and that the threshold of more than one extra method is a branching test that a closed world cannot pass. The author then shared a working note by another reader (*FlySim and continual learning*, not in the repository). It proposes comparing the value of one memory with the value of keeping the ability to acquire and correct memories, in a world that keeps changing. The assistant proposed running that comparison on #181's machine.
+- **Author:** "Yes please continue"
+- **What was done** ([research/learning-capacity/drift/](research/learning-capacity/drift/README.md)): #181's machine unchanged; plates drawn from a hidden region of six terminals that moves with chance μ per round; after 20 rounds of learning, five arms on identical plates for 60 rounds (keep, erase once, freeze updating, singles, designer). The design was pushed to GitHub before any code, and the code before the run.
+- **Results:**
+  - erasing once stops mattering (D1 held);
+  - freezing updating does not cost; in a drifting world it is better by 0.016 to 0.025 plates per round (D2 and D3 against);
+  - a designer with two fixed probes beats the learner (D4 against);
+  - learning still beats having no probes, by more as the world drifts faster.
+- **Assistant:** the result runs against the note's hypothesis and against the assistant's prediction. The exploratory diagnosis: learning keeps probes inside the current region, where they mostly answer "yes"; the fixed search rule treats all 66 wirings as possible and gains more from tests that answer "no". What is learned (where plates are) is not what the fixed search can use. This points back to the author's own phrase in D71, "let kept things improve the search itself": the next test is a machine whose search learns the region.
+- **Author:** view on the results not yet recorded.
+- **Where the assistant is unsure:** the mechanism is a post-run reading; it rests on #181's controller and tie rule; the region structure and drift law are chosen; the note's mechanism in which following a memory brings new evidence is absent here.

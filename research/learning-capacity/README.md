@@ -100,6 +100,10 @@ The exact graph also shows a limit of the measure. Across different histories th
 
 The next discriminating comparison would let both branches design new switches and charge them for the search. Give the same budget to a controller that can vary its tie order. Then test whether learning still adds transferable capacity when inexpensive substitutes are available.
 
+## In a drifting world
+
+[A follow-up](drift/README.md) (D77) lets the plates come from a hidden region that moves now and then. Erasing once still stops mattering. But a copy that stops updating identifies more plates than one that keeps learning, because learning keeps the probes where the plates are, while the fixed search rule gains more from probes that answer "no".
+
 ## Prior work and scope
 
 The overlap rule is noiseless [group testing](https://arxiv.org/abs/1902.06002). The controller uses [generalized binary search](https://arxiv.org/abs/0910.4397). [DreamCoder](https://arxiv.org/abs/2006.08381) provides a broader precedent for learning abstractions used in later search. These are neighbours. We claim no priority. In the repository, [DynamicVortex](../../formalization/cumulative-accessibility/CumulativeAccessibility/DynamicVortex.lean) connects a budget and future search under hypotheses. This study tests a specific mechanism with two removals. It adds no core theorem.
