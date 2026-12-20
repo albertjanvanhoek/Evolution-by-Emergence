@@ -100,3 +100,4 @@ Unchanged in its results and its table.
 ## Since this release
 
 - **Capacity in geometry (D108).** A concept note: second-order learning read as shorter paths through accessibility space, predictability as the learned shape of that space, and learned prediction as a shortcut that leaves emergence intact. No simulation, no Lean, core unchanged. See [research/capacity-in-geometry/](research/capacity-in-geometry/README.md).
+- [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). Four Lean modules, a simulator and reproducible tables. A shared bill can concentrate ownership under specified payment rules. A markup can delay or accelerate a shared upgrade depending on which input is scarce. The results are conditional research examples outside the core.
