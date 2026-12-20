@@ -1,0 +1,50 @@
+[
+ {
+  "v": 1.25,
+  "s_over_dw": 3.1622776601683795,
+  "distance_to_line": 0.7905694150420949,
+  "stop_at": 2000,
+  "reached": 3,
+  "runs": 400
+ },
+ {
+  "v": 1.25,
+  "s_over_dw": 3.1622776601683795,
+  "distance_to_line": 0.7905694150420949,
+  "stop_at": 8000,
+  "reached": 0,
+  "runs": 400
+ },
+ {
+  "v": 1.25,
+  "s_over_dw": 3.1622776601683795,
+  "distance_to_line": 0.7905694150420949,
+  "stop_at": 32000,
+  "reached": 0,
+  "runs": 400
+ },
+ {
+  "v": 2.0,
+  "s_over_dw": 1.0,
+  "distance_to_line": 1.0,
+  "stop_at": 2000,
+  "reached": 65,
+  "runs": 400
+ },
+ {
+  "v": 2.0,
+  "s_over_dw": 1.0,
+  "distance_to_line": 1.0,
+  "stop_at": 8000,
+  "reached": 33,
+  "runs": 400
+ },
+ {
+  "v": 2.0,
+  "s_over_dw": 1.0,
+  "distance_to_line": 1.0,
+  "stop_at": 32000,
+  "reached": 17,
+  "runs": 400
+ }
+]
