@@ -1,0 +1,43 @@
+name: Retention and reinvestment checks
+
+on:
+  pull_request:
+    paths:
+      - "research/retention-and-reinvestment/**"
+      - ".github/workflows/retention-and-reinvestment-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "research/retention-and-reinvestment/**"
+      - ".github/workflows/retention-and-reinvestment-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: research/retention-and-reinvestment
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check reserve thresholds and tensor examples
+        run: python check_ebe_tensor.py
+      - name: Check the four information policies and replay the example strategies
+        run: |
+          python -B persistence/check.py
+          python -B persistence/witnesses.py
+      - name: Check archived evidence and reproduce the interactive map
+        run: |
+          cd evidence
+          python check_examples.py
+          python -B check_evidence.py
+          python -B make_report.py
+          git diff --exit-code -- paths.csv Riemann-abc-source-map.html

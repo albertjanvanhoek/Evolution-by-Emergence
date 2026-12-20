@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Riemann and abc share · A guide to the proofs</title>
+<style>
+:root{--ink:#172e37;--nav:#102d36;--paper:#fbfaf7;--green:#00695e;--gold:#ffbf62;--rule:#cbd6d3;--dim:#495e66;--blue:#245c99}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.58 system-ui,-apple-system,Segoe UI,sans-serif}
+article,header>div,nav>div,footer>div{max-width:1060px;margin:auto;padding-left:34px;padding-right:34px}
+header{background:var(--nav);color:white;padding:28px 0 42px}.meta,.sec,.tag{font:600 .76rem/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.1em}
+.meta{color:#a7dfd7;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.meta a{color:white}header h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.13}
+header h1{font-size:clamp(2.45rem,6.1vw,4.35rem);letter-spacing:-.043em;margin:40px 0 18px}header h1 em{color:var(--gold)}
+header p{max-width:790px;color:#dfeeed;font-size:1.14rem;margin:0}header code{color:var(--gold)}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:#965211}header a:hover{color:var(--gold)}nav{border-bottom:1px solid var(--rule);background:white}
+nav>div{display:flex;gap:10px 24px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}nav a{font-size:.875rem;text-decoration:none;font-weight:600}
+section{padding:42px 0;border-bottom:1px solid var(--rule);scroll-margin-top:12px}.sec{color:var(--green)}h2{font-size:clamp(1.9rem,4vw,2.52rem);letter-spacing:-.028em;margin:8px 0 18px}
+h3{font-size:1.38rem;letter-spacing:-.02em;margin:0 0 12px}p{margin:0 0 14px}p:last-child{margin-bottom:0}section>p{max-width:840px}
+code,.mono{font: .91em/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}code{color:#094e51}strong{font-weight:655}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px 36px;margin-top:24px}.wide{grid-template-columns:1.15fr 1fr}
+.box{padding:22px;border:1px solid var(--rule);background:white;border-radius:8px;min-width:0}
+.note,.mathbox{border-left:4px solid #d88a21;background:#fff2db;padding:16px 21px;margin:20px 0 0}.note p,.mathbox p{margin-bottom:7px}.note p:last-child,.mathbox p:last-child{margin-bottom:0}
+.mathbox{border-color:var(--green);background:#e5f2ee}.mini,.resource p,figcaption{font-size:.9rem;color:var(--dim)}.mini a{font-weight:520}
+label,.tag{display:block;color:var(--green);margin-bottom:6px;font-weight:650;font-size:.84rem}select,input{font:inherit;background:#fff;color:var(--ink);border:1px solid #849c9d;border-radius:5px;padding:10px 12px;min-width:0;max-width:100%;width:100%;font-size:.95rem}
+select{cursor:pointer;text-overflow:ellipsis}.cols>div{min-width:0}p,h2,h3{overflow-wrap:anywhere}select:focus,input:focus,a:focus-visible,summary:focus-visible{outline:3px solid #dc8c25;outline-offset:3px}
+#route{padding:0;margin:20px 0 0;list-style:none;counter-reset:num}#route li{counter-increment:num;padding:0 0 17px 37px;position:relative;font-size:.91rem;overflow-wrap:anywhere}
+#route li:before{content:counter(num);position:absolute;left:0;top:-1px;display:grid;place-items:center;width:25px;height:25px;border-radius:100%;background:#dfefed;color:#0b5050;font:600 13px/1 ui-monospace,monospace}
+#route li:after{content:"";position:absolute;left:12px;top:24px;height:calc(100% - 25px);border-left:1px solid #7fa8a7}
+#route li:last-child{padding-bottom:0}#route li:last-child a{color:#784308;font-weight:bold}
+#route li:last-child:before{background:var(--gold);color:var(--ink)}#route li:last-child:after{display:none}#route code{color:inherit}
+#pathinfo{margin:10px 0}#pathdesc{border-top:1px solid var(--rule);margin-top:19px;padding-top:15px}
+figure{margin:22px 0} .bar{display:flex;min-height:51px;border-radius:6px;overflow:hidden;font-variant-numeric:tabular-nums;font-weight:650;color:white}
+.bar>span{display:flex;align-items:center;justify-content:center}.blue{background:var(--blue)}.green{background:var(--green)}.gold{background:var(--gold);color:#553406}
+.legend{display:flex;flex-wrap:wrap;gap:6px 21px;margin:10px 0;font-size:.88rem}.legend i{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:2px}
+details{margin-top:20px;border:1px solid var(--rule);border-radius:8px;background:white}summary{cursor:pointer;font-weight:650;color:var(--green);padding:16px 20px}
+.tools{display:grid;grid-template-columns:2fr 1fr;gap:13px;padding:4px 20px 12px}.lists{max-height:335px;overflow:auto;overscroll-behavior:contain}
+.linkrow{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dbe3e1;gap:12px;padding:11px 20px}.linkrow a{font-size:.84rem}
+.linkrow span{white-space:nowrap;font-size:.77rem;line-height:1.25;color:var(--dim)}#counter{margin:0 20px 12px}
+.tline{display:grid;grid-template-columns:142px 1fr;gap:18px;border-top:1px solid var(--rule);padding:17px 0}.tline .when{color:var(--green);font-size:.95rem;font-weight:650}
+.num{font-family:Georgia,serif;font-size:1.3rem;font-variant-numeric:lining-nums;color:#074d50}.resources{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.resource{display:flex;gap:15px;padding:14px 0;border-top:1px solid var(--rule)}.resource a{font-weight:630}.resource p{margin:4px 0}
+.resource>span{font:600 .85rem/1.5 ui-monospace,monospace;color:#89612b;padding-top:3px}
+footer{padding:25px 0 38px;color:var(--dim);font-size:.875rem}sup,sub{line-height:0} .math{font:1.15rem/1.7 Georgia,serif;color:#134a4f;overflow-wrap:anywhere}
+@media(max-width:770px){article,header>div,nav>div,footer>div{padding-left:19px;padding-right:19px}header{padding:22px 0 32px}header h1{margin-top:28px}.cols,.resources,.tools{grid-template-columns:1fr}.cols{gap:20px}.box{padding:16px}section{padding:30px 0}.tline{display:block}.when{margin-bottom:6px}.linkrow{display:block;padding:9px 13px}.linkrow span{display:block;margin-top:4px}nav>div{gap:7px 16px}.meta{font-size:.68rem}.tools{padding-left:14px;padding-right:14px}}
+@media print{body{background:#fff;font-size:10pt}header{background:white;color:var(--ink);padding:5px 0 15px}header p,.meta,.meta a,header h1 em,header code{color:var(--ink)}header h1{font-size:29pt;margin:12px 0}nav,details{display:none}section{padding:16px 0}a{text-decoration:none}h2,h3{break-after:avoid}.resource,.tline,.box,figure,.bar,.mathbox,.note{break-inside:avoid}.bar,.legend i{print-color-adjust:exact}article,header>div,footer>div{padding:0}}
+</style></head>
+<body><header><div>
+<div class="meta"><span>Proof notes &nbsp;/&nbsp; 13 December 2026</span><span>OpenAI math &nbsp;·&nbsp; [[commit|0a7d702]]</span></div>
+<h1>What Riemann and <em>abc</em> share</h1>
+<p>Two arguments count prime factors in different ways. Inside their Lean proofs, both use the same theorem about tensors. You can trace the references all the way to <code>heightObstruction</code>.</p>
+</div></header>
+<nav aria-label="Contents"><div><a href="#paths">Proof paths</a><a href="#imports">252 files</a><a href="#prime">The prime 3</a><a href="#cutoff">The last window</a><a href="#checks">Verification</a><a href="#sources">All ten links</a></div></nav>
+<article>
+<section id="paths"><div class="sec">01 &nbsp; The shared theorem</div>
+<h2>Where the arguments meet</h2>
+<p>The [[erh|extended Riemann hypothesis]] concerns the zeros of a zeta function for each number field. The [[abc|abc conjecture]] concerns the size of a sum of coprime integers relative to its distinct prime factors. A common mathematical tool lets both proofs compare local information with a global constraint.</p>
+<div class="cols wide">
+<div class="box">
+<label for="root">Choose a result to trace</label><select id="root"></select>
+<p class="mini" id="pathinfo" aria-live="polite"></p>
+<ol id="route"></ol><p id="pathdesc" class="mini"></p><p class="mini">Compare the two calls in [[erhdirect|Riemann]] and [[abcdirect|abc]].</p>
+<noscript><p>Open the file in a browser with JavaScript enabled for the full paths and searchable file list.</p></noscript>
+</div>
+<div><h3>What does this theorem do?</h3>
+<p>Think of a tensor as a table with several indices. Place those indices at points in a plane. The geometry gives a way to measure the cost of sharing an index. The paper assigns a shared bit a geometric price. For two points the price is their distance. For a triangle it is half the perimeter. The price gives a lower bound on wire cost.</p>
+<p>The shared [[price|Lean theorem]] supplies a [[profile|tensor cost profile]] with a [[height|constraint on approximation]]. Roughly, for large powers of a nonzero integral tensor, one cannot keep beating that cost by a fixed rate while also meeting sufficiently demanding accuracy requirements across the ordinary and 2-adic measurements.</p>
+<p>On the Riemann side this helps cap the gain from distinguishing more digits. On the abc side it limits how much divisibility can be gained while controlling the size of integer matrices. Both paths reach the same intermediate result without passing through the other branch’s final theorem.</p>
+<p class="mini">Follow the mathematics from [[nov|Euclidean tensor geometry]] to [[arith|arithmetic tensor geometry]] and [[adelic|adelic comparison]]. The [[scope|scope note]] explains which general claims have their own formal checking targets.</p></div>
+</div>
+<div class="mathbox"><p><strong>How to read the path</strong></p><p>Each step links a theorem to one it cites in its exported proof. The list abbreviates the long namespace <code>ExtendedRiemannHypothesis</code> as <code>ERH</code>. Hover over a link for the full name. The links open the corresponding Lean source lines. I found a path from each of 12 named results in three exports. A path shows reuse in this construction. It cannot establish that every possible proof needs this method.</p></div>
+</section>
+<section id="imports"><div class="sec">02 &nbsp; The import count</div>
+<h2>Which 252 files?</h2>
+<p>I followed every local <code>OAI</code> import from the ERH solution and both integer abc solutions, counted the starting files and removed duplicates. This excludes Mathlib and the separate challenge files.</p>
+<figure><div class="bar" role="img" aria-label="Of 1,414 files, 829 belong only to ERH, 252 are shared and 333 belong only to abc"><span class="blue" style="flex:829">829</span><span class="gold" style="flex:252">252</span><span class="green" style="flex:333">333</span></div>
+<div class="legend"><span><i class="blue"></i>ERH only</span><span><i class="gold"></i>Shared</span><span><i class="green"></i>Integer abc only</span></div>
+<figcaption>1,081 ERH files + 585 abc files − 1,414 distinct files = 252 shared files. Of these, 116 sit under <code>Transcendence/Tensor</code> and 45 under <code>ExtendedRiemannHypothesis/Price</code>.</figcaption></figure>
+<p>Classical abc imports 507 files and shares 243 with ERH. Effective abc imports 569 and shares 252 with ERH. Counting both abc routes together gives the video’s 252. Adding higher-dimensional results would change the comparison.</p>
+<details><summary>Browse all 252 shared files</summary>
+<div class="tools"><div><label for="q">Module name</label><input id="q" placeholder="Search, e.g. TensorHeight" autocomplete="off" type="search"></div><div><label for="branch">abc route</label><select id="branch"><option value="all">Both routes combined</option><option value="class">Classical abc</option><option value="extra">Effective only</option></select></div></div>
+<p class="mini" aria-live="polite" id="counter"></p><div tabindex="0" role="region" aria-label="Shared file list" class="lists" id="shared"></div></details>
+</section>
+<section id="prime"><div class="sec">03 &nbsp; The prime 3</div>
+<h2>Where did the repeated factors go?</h2>
+<div class="cols"><div><h3>Riemann · find the multiplicity</h3>
+<p>The [[example|Vandermonde example]] uses the rows (1, x, x², x³, x⁴) for x = 0 through 4. The columns x and x³ coincide modulo 3, so the determinant is divisible by 3. Its product formula reveals two differences equal to 3, from 0 to 3 and from 1 to 4.</p>
+<p class="math">det = 1! × 2! × 3! × 4! = 288 = 2⁵ × 3²</p>
+<p>The determinant alone gives too weak an estimate. In the [[erhProof|paper’s sketch over the rationals]], tensor geometry helps amplify an excess in a weighted prime sum that a zero off the critical line would produce.</p></div>
+<div><h3>abc · keep one copy</h3>
+<p>For 1 + 80 = 81, the product 1 × 80 × 81 is 2⁴ × 5 × 3⁴. Its radical takes each prime once.</p>
+<p class="math">rad = 2 × 3 × 5 = 30 &nbsp; · &nbsp; 30<sup>1.2</sup> ≈ 59.23</p>
+<p>In the [[abcProof|direct argument]], the repeated powers supply divisibility. For 81 the quotient 81 / rad(81) = 27 captures the three extra copies of 3. The proof uses those extra copies to control the gap between the full number and its radical.</p>
+<p>In the [[line|geometric formulation]], the fraction a/c can reduce to 0, 1 or ∞ at primes dividing a, b or c. Counting each such prime once gives log rad(abc) after weighting by log p.</p></div></div>
+</section>
+<section id="cutoff"><div class="sec">04 &nbsp; The last lit window</div>
+<h2>A count cannot tell you where to stop</h2>
+<p>Fix ε &gt; 0. For a + b = c with positive coprime a and b, let R = rad(abc). The multiplier K in c ≤ K R<sup>1+ε</sup> has to work for <em>all</em> these triples. Place c in a building whose addresses run from 2 to 4, 4 to 16, 16 to 256, and so on. Each range includes its lower endpoint and excludes its upper endpoint.</p>
+<div class="cols"><div><h3>How many buildings light up?</h3>
+<p>[[abcD|Theorem D]] bounds how many ranges can contain a triple with c ≥ R<sup>1+ε</sup>. Every range contains finitely many triples, so only finitely many can exceed the basic bound. Even a single exceptional range could be arbitrarily far along the street if all we knew was its count.</p></div>
+<div><h3>How far must you walk?</h3>
+<p>[[abcA|Theorem A]] gives a number B such that for every c &gt; B, the multiplier 1 suffices. For ε = 1/5 the paper gives B = T₆(6 × 10¹⁵), where T₀(x) = x and T<sub>j+1</sub>(x) = 2<sup>T<sub>j</sub>(x)</sup>. This is a safe upper bound on the last strict exception. The address itself remains unknown here.</p></div></div>
+<div class="note"><p><strong>A window beyond 81</strong></p><p>At exponent 1.2 the first example needs a multiplier of roughly 1.368. Now take <strong>2 + 109 × 3¹⁰ = 23⁵ = 6,436,343</strong>. Here R = 2 × 109 × 3 × 23 = 15,042 and c / R<sup>1.2</sup> ≈ 62.498915. This puts a lit window in the range from 65,536 to 4,294,967,296. Any universal multiplier must be at least that ratio. I verified the strict inequality with integers by comparing c⁵ and R⁶.</p></div>
+<details><summary>Compare the announcement, the paper and the exact Lean cutoff</summary><div style="padding:0 20px 20px">
+<p><strong>Alpöge’s archive.</strong> In <code>AbcInequalityRationals.lean</code>, ε = 1/(n + 1). Taking n = 4 gives a proposed multiplier of T₃(138). The source contains a placeholder for its proof. A multiplier by itself does not give the last exceptional address at the same exponent.</p>
+<p><strong>OpenAI’s manuscript.</strong> The six-layer bound comes from [[vline|Appendix A of the Vojta companion]]. For the general algorithm to find the least multiplier, the paper uses [[least|a separate cutoff with ε/2]]. At ε = 1/5 we already have ratios above one, so no sum past B can maximize the ratio.</p>
+<p><strong>Lean.</strong> The [[limit|formal definitions]] use η = ε/(1 + 2ε) = 1/7, s = 2<sup>448000</sup>, k = 2<sup>s<sup>50</sup></sup>, H = 2<sup>k³</sup>, then L = 3<sup>H</sup>. The [[strict|strict cutoff theorem]] makes the ratio smaller than 2<sup>−ε</sup> for c ≥ L. At this ε, T₃(138) &lt; L &lt; T₆(6 × 10¹⁵). The smaller formal cutoff suffices for the paper’s numerical conclusion here. Neither OpenAI bound supplies the smaller proposed multiplier in the 7 December archive.</p>
+<p>The printed argument refers to Vojta. The Lean proof constructs the estimate for this special case directly. Neither integer abc entry point imports <code>Vojta.Main</code>. The [[abcRules|catalogue of formal results]] also distinguishes the classical finiteness statement from the manuscript’s numerical count of ranges.</p></div></details>
+</section>
+<section id="checks"><div class="sec">05 &nbsp; Evidence</div>
+<h2>What has been checked?</h2>
+<div class="tline"><div class="when">20–21 Nov 2026</div><div>Alpöge’s [[novnote|original RH announcement]] describes how AI assisted the work. The [[cert|Lean FRO and Mathlib Initiative]] certified both the statement and proof of classical RH. The certification concerns that November release.</div></div>
+<div class="tline"><div class="when">7 Dec 2026</div><div>Alpöge and a colleague announced further results. I inspected the [[arc|statements archive]]. Its 41 Lean files total 7,424 lines. Each has one theorem with the form <code>theorem statement : Statement := sorry</code>. The archive alone establishes no proof.</div></div>
+<div class="tline"><div class="when">12 Dec 2026</div><div>OpenAI’s [[release|release]] added 12 manuscripts and Lean sources. The [[abcPri|abc paper]] and [[erhPri|ERH paper]] say the work proceeded without knowledge of the proofs behind the December announcement and decline to claim priority. That is the authors’ account. The dates do not settle priority.</div></div>
+<div class="tline"><div class="when">Outside checks</div><div>[[prizmic|Mark Prizmic]] reports compilation and the standard three Lean axioms. Andrew Sutherland’s MIT reports record build, comparison and replay checks for [[mitE|ERH]] and [[mitA|abc]]. The ERH, classical abc and effective abc targets pass. A separate four-term result fails two Comparator runs because an auxiliary proof term differs. The report says its proposition agrees and the kernels accept it.</div></div>
+<div class="tline"><div class="when">This analysis</div><div>I checked the source snapshot and the numerical examples, then verified the SHA-256 digests of the three uncompressed solution exports against the MIT reports. I followed explicit theorem references inside proof values, skipping declaration types and definition bodies. I did not compile Lean, replay a kernel or audit each manuscript step. A proof checker tests a specific formal statement. Its relationship to the prose still needs mathematical judgment.</div></div>
+</section>
+<section id="sources"><div class="sec">06 &nbsp; Reading list</div>
+<h2>The ten original links</h2>
+<p>Recovered from [[video|Lone Striker’s video description]]. The six OpenAI links use the exact 12 December commit. The two MIT verification reports above are additional sources.</p>
+<div class="resources">##SOURCES##</div>
+</section></article>
+<footer><div>Snapshot of 13 December 2026 &nbsp;·&nbsp; [[commit|OpenAI release]] &nbsp;·&nbsp; [[erhRules|ERH scope]] &nbsp;·&nbsp; [[abcRules|Diophantine scope]] &nbsp;·&nbsp; [[mitE|ERH checks]] &nbsp;·&nbsp; [[mitA|abc checks]]</div></footer>
+<script>
+const paths=##PATHS##, nodes=##NODES##, allFiles=##MODULES##, base='##LEAN##';
+const byId=id=>document.getElementById(id);
+const choice=byId('root');
+function link(text,url,title){
+ let a=document.createElement('a');a.textContent=text;a.href=url;a.title=title;a.target='_blank';a.rel='noopener noreferrer';a.className='mono';return a;
+}
+paths.forEach(([label],i)=>choice.add(new Option(label,i)));
+function trace(){
+ let index=Number(choice.value),[title,steps]=paths[index],route=byId('route');route.replaceChildren();
+ byId('pathinfo').textContent=(steps.length-1)+' direct references. Select any step to read its source.';
+ steps.forEach(name=>{let li=document.createElement('li');li.append(link(name.replace('ExtendedRiemannHypothesis.','ERH.'),nodes[name],'OAI.NumberTheory.'+name));route.append(li)});
+ byId('pathdesc').textContent=index<3?'The arithmetic bound invokes a product formula for tensors. This route reaches the shared theorem through the price construction for number fields.':index<6?'The classical proof rules out a long sequence of separated exceptions. Its finite obstruction uses the same tensor price construction.':'The effective argument controls one prescribed target. It reaches the same construction through the theorem on repeated targets.';
+}
+function modules(){
+ const term=byId('q').value.trim().toLowerCase().replaceAll('/','.').replace(/^oai\.numbertheory\./,'').replace(/\.lean$/,'');
+ const val=byId('branch').value;
+ const subset=allFiles.filter(([m,c,classical])=>m.toLowerCase().includes(term)&&(val==='all'||(val==='class'?classical:!classical)));
+ byId('counter').textContent=subset.length+' of 252 files. All appear in ERH and effective abc.';
+ const list=byId('shared');list.replaceChildren();list.scrollTop=0;
+ for(let [m,c,classic] of subset){
+  let row=document.createElement('div');row.className='linkrow';let badge=document.createElement('span');
+  badge.textContent=classic?'Both abc routes':'Effective abc only';
+  row.append(link(m,base+m.replaceAll('.','/')+'.lean','OAI.NumberTheory.'+m),badge);list.append(row)
+ }
+}
+choice.addEventListener('change',trace);byId('q').addEventListener('input',modules);byId('branch').addEventListener('change',modules);
+trace();modules();
+</script></body></html>

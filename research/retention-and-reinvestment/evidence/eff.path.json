@@ -1,0 +1,64 @@
+{
+  "export": "EffectiveABC",
+  "sha256": "d7b6cb7657ced57815da34b6ff8e9aa106d4dde956e75b874bec68fa5c65c23b",
+  "paths": {
+    "OAI.NumberTheory.ABC.Effective.log_radical_bound": [
+      "OAI.NumberTheory.ABC.Effective.log_radical_bound",
+      "OAI.NumberTheory.ABC.Effective.one_target",
+      "OAI.NumberTheory.ABC.Effective.Price.obstruction",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.Effective.explicit_abc_bound": [
+      "OAI.NumberTheory.ABC.Effective.explicit_abc_bound",
+      "OAI.NumberTheory.ABC.Effective.effective_abc",
+      "OAI.NumberTheory.ABC.Effective.log_radical_bound",
+      "OAI.NumberTheory.ABC.Effective.one_target",
+      "OAI.NumberTheory.ABC.Effective.Price.obstruction",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.Effective.strict_cutoff": [
+      "OAI.NumberTheory.ABC.Effective.strict_cutoff",
+      "OAI.NumberTheory.ABC.Effective.effective_abc",
+      "OAI.NumberTheory.ABC.Effective.log_radical_bound",
+      "OAI.NumberTheory.ABC.Effective.one_target",
+      "OAI.NumberTheory.ABC.Effective.Price.obstruction",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.Effective.optimal_multiplier": [
+      "OAI.NumberTheory.ABC.Effective.optimal_multiplier",
+      "OAI.NumberTheory.ABC.Effective.effective_abc",
+      "OAI.NumberTheory.ABC.Effective.log_radical_bound",
+      "OAI.NumberTheory.ABC.Effective.one_target",
+      "OAI.NumberTheory.ABC.Effective.Price.obstruction",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.Effective.primrec_maximizers": [
+      "OAI.NumberTheory.ABC.Effective.primrec_maximizers",
+      "OAI.NumberTheory.ABC.Effective.effective_abc",
+      "OAI.NumberTheory.ABC.Effective.log_radical_bound",
+      "OAI.NumberTheory.ABC.Effective.one_target",
+      "OAI.NumberTheory.ABC.Effective.Price.obstruction",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ],
+    "OAI.NumberTheory.ABC.Effective.primrec_optimum": [
+      "OAI.NumberTheory.ABC.Effective.primrec_optimum",
+      "OAI.NumberTheory.ABC.Effective.effective_abc",
+      "OAI.NumberTheory.ABC.Effective.log_radical_bound",
+      "OAI.NumberTheory.ABC.Effective.one_target",
+      "OAI.NumberTheory.ABC.Effective.Price.obstruction",
+      "OAI.NumberTheory.ABC.Cost.prices",
+      "OAI.NumberTheory.ABC.HeightPrice.exists_price",
+      "OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.heightObstruction"
+    ]
+  }
+}
