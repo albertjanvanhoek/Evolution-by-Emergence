@@ -130,6 +130,32 @@ No run is proposed here (the author chose not to simulate at this point). These 
 
 - **H5. Scramble the learner, keep the space (the author's bet).** The author's version, for a trained network that translates English into French: "scramble the capacity - if the network still remains better at learning - I am happy to take the bet it will recover this capacity quicker - as it will be more efficient in doing so." Prediction: the scrambled network relearns the task in fewer steps than the same network started fresh. The speed-up should grow with how much structure the scramble leaves. A network carries capacity at two levels: its wiring (which units can affect which) and its weights (how strongly). Scrambling weights keeps the wiring, so even a fully scrambled network keeps that part.
 
+**What "learning to learn" means in H5.** The author: "And we have to define what learning to learn means. As in this example we should more or less assume that the network still has access to the same training data or so - so that it can in theory rerun what it did before. But with or without the gained capacity to learn."
+
+So the comparison holds everything fixed except the learner's history:
+
+- **Fixed:** the wiring, the learning rule (how weights are changed, and how fast), the training data, and the budget of steps.
+- **Varied:** whether the network has been through earlier learning.
+- **Measured:** the **cost of learning**, meaning the steps (or examples) needed to reach a set level of performance.
+
+*Learning to learn* is then: after earlier learning, the cost of learning goes down compared with a learner that has the same wiring, rule and data but no history.
+
+Relearning the *same* task cannot separate two causes. A scrambled translator that relearns French fast may just keep leftovers of French (first-order memory), or it may have kept a better ability to learn (second-order). A *new* task separates them. Five arms:
+
+| Arm | Start | Learns | What it shows |
+|---|---|---|---|
+| A | fresh weights | French | baseline for French |
+| B | trained on French, then scrambled | French | relearning (leftovers plus ability) |
+| C | fresh weights | a new task (e.g. German) | baseline for the new task |
+| D | trained on French, then scrambled | the new task | ability to learn that survived the scramble |
+| E | trained on French, not scrambled | the new task | ordinary transfer (upper bound) |
+
+- B faster than A, but D no faster than C: the scramble left leftovers of French, not a better learner.
+- D faster than C: learning to learn survived the scramble. This is the author's bet in its strict form.
+- In each arm, check first that the scramble brought French down to chance, and measure how far the weights moved.
+
+One point follows from the definition. In an ordinary network the learning rule is fixed by its builders, so the network cannot improve its own moves. Its only way to learn to learn is to move its weights to a **better starting point**: a place in accessibility space from which many tasks are near. That is capacity in geometry in its plainest form. It also explains the assistant's doubt about a full scramble: a full scramble moves the network away from that place. A learner whose rule can itself change (a network that learns how to learn) would keep part of its second-order capacity in the rule, where a weight scramble does not reach.
+
 H3 and H5 together make a two-by-two design: scramble the space or keep it, scramble the learner or keep it. Capacity in geometry predicts that only "space kept, learner kept" is fast; that scrambling the learner costs less than scrambling the space; and that scrambling both is slowest.
 
 Possible test beds, if wanted later: the repository's own small machines ([learning capacity](../learning-capacity/README.md), [cumulative compression](../cumulative-compression/README.md)), circuit evolution under changing goals as in Kashtan et al., or a lab robot that learns which stimuli produce which xenobots, scored by hit rate over rounds.
