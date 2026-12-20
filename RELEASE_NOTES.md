@@ -99,3 +99,4 @@ Unchanged in its results and its table.
 
 ## Since this release
 
+- [SCAP across generations](research/anchored-correctability/SCAP_TRANSMISSION.md) (D111). Timely correction, transferring knowledge and organization, and the cost of maintaining or increasing capacity after turnover. Includes eight Lean modules in Anchored Correctability and a reproducible simulation. The core is unchanged.
