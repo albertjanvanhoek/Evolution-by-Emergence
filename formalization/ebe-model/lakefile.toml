@@ -1,0 +1,7 @@
+name = "ebe_model"
+version = "0.1.0"
+defaultTargets = ["EbEModel"]
+
+[[lean_lib]]
+name = "EbEModel"
+globs = ["EbEModel", "EbEModel.+"]
