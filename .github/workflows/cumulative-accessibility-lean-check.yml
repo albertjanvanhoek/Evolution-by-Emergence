@@ -85,6 +85,7 @@ jobs:
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
+            CumulativeAccessibility.MakingTime \
             CumulativeAccessibility.QuantitativeAccessibility \
             CumulativeAccessibility.RetainedOrganizationCore \
             CumulativeAccessibility.TransitionAccessibility \
@@ -156,6 +157,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/MakingTime.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/QuantitativeAccessibility.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetainedOrganizationCore.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TransitionAccessibility.lean
