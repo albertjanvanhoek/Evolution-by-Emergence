@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="716" viewBox="0 0 1080 716" role="img" aria-labelledby="title description">
+<title id="title">Same geometric price, different chances of persistence</title>
+<desc id="description">Each dot or diamond marks the middle of a block of three lost sites. The three-reversal option lowers delivery work in six cases and ties in nine. The five-reversal option lowers it in ten and raises it in five. Under the full branching model only the second population has a positive chance of never going extinct.</desc>
+<rect width="1080" height="716" rx="14" fill="#f5f8fa"/><g font-family="DejaVu Sans, sans-serif">
+<text x="540" y="46" text-anchor="middle" font-size="29" font-weight="bold" fill="#143148">Same geometric price, different chances of persistence</text>
+<text x="540" y="80" text-anchor="middle" font-size="19" font-weight="normal" fill="#143148">Both start with a 17-site ring. Only the extra layout offered at 15 sites changes.</text>
+<rect x="28" y="106" width="1024" height="429" rx="12" fill="white"/><path d="M540 125V459" stroke="#d3dfe4" stroke-width="2"/>
+<text x="284" y="146" text-anchor="middle" font-size="23" font-weight="bold" fill="#143148">Three reversed edges</text>
+<polygon points="397.56,284.00 380.07,244.72 348.12,215.94 310.88,194.44 269.98,181.16 227.22,185.65 201.94,220.44 193.00,262.50 193.00,305.50 201.94,347.56 227.22,382.35 269.98,386.84 310.88,373.56 348.12,352.06 380.07,323.28" fill="#f5f8fa" stroke="#143148" stroke-width="2.5"/>
+<g transform="translate(397.56 284.00)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(380.07 244.72)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(348.12 215.94)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(310.88 194.44)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(269.98 181.16)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(227.22 185.65)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(201.94 220.44)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(193.00 262.50)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(193.00 305.50)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(201.94 347.56)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(227.22 382.35)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(269.98 386.84)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(310.88 373.56)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(348.12 352.06)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<g transform="translate(380.07 323.28)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<text x="284" y="276" text-anchor="middle" font-size="16" font-weight="normal" fill="#476477">Mean delivery</text>
+<text x="284" y="305" text-anchor="middle" font-size="24" font-weight="bold" fill="#143148">5.632</text>
+<text x="284" y="439" text-anchor="middle" font-size="18" font-weight="bold" fill="#143148">6 cheaper   ·   9 equal   ·   0 costlier</text>
+<text x="284" y="582" text-anchor="middle" font-size="18" font-weight="normal" fill="#143148">Alive at generation 100    2.505%</text>
+<text x="284" y="622" text-anchor="middle" font-size="21" font-weight="bold" fill="#ac4118">Eventual extinction is certain</text>
+<text x="796" y="146" text-anchor="middle" font-size="23" font-weight="bold" fill="#143148">Five reversed edges</text>
+<polygon points="904.14,284.00 886.65,244.72 861.37,209.93 829.42,181.16 786.65,185.65 745.76,198.94 708.52,220.44 699.58,262.50 699.58,305.50 708.52,347.56 745.76,369.06 786.65,382.35 829.42,386.84 861.37,358.07 886.65,323.28" fill="#f5f8fa" stroke="#143148" stroke-width="2.5"/>
+<g transform="translate(904.14 284.00)">
+<path d="M0 -11L11 0L0 11L-11 0Z" fill="#ac4118" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(886.65 244.72)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(861.37 209.93)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(829.42 181.16)">
+<path d="M0 -11L11 0L0 11L-11 0Z" fill="#ac4118" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(786.65 185.65)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(745.76 198.94)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(708.52 220.44)">
+<path d="M0 -11L11 0L0 11L-11 0Z" fill="#ac4118" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(699.58 262.50)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(699.58 305.50)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(708.52 347.56)">
+<path d="M0 -11L11 0L0 11L-11 0Z" fill="#ac4118" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(745.76 369.06)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(786.65 382.35)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(829.42 386.84)">
+<path d="M0 -11L11 0L0 11L-11 0Z" fill="#ac4118" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(861.37 358.07)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(886.65 323.28)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<text x="796" y="276" text-anchor="middle" font-size="16" font-weight="normal" fill="#476477">Mean delivery</text>
+<text x="796" y="305" text-anchor="middle" font-size="24" font-weight="bold" fill="#143148">5.544</text>
+<text x="796" y="439" text-anchor="middle" font-size="18" font-weight="bold" fill="#143148">10 cheaper   ·   0 equal   ·   5 costlier</text>
+<text x="796" y="582" text-anchor="middle" font-size="18" font-weight="normal" fill="#143148">Alive at generation 100    2.596%</text>
+<text x="796" y="622" text-anchor="middle" font-size="21" font-weight="bold" fill="#00766d">Chance of lasting forever ≥ 0.028%</text>
+<text x="540" y="478" text-anchor="middle" font-size="17" font-weight="normal" fill="#476477">Each mark centres a three-site loss. How much does it cost to copy that layout?</text>
+<g transform="translate(254.00 508.00)">
+<circle r="8" fill="#00766d" stroke="white" stroke-width="2"/>
+</g>
+<text x="271" y="514" text-anchor="start" font-size="16" font-weight="normal" fill="#476477">Less than the ring</text>
+<g transform="translate(471.00 508.00)">
+<circle r="6" fill="white" stroke="#476477" stroke-width="3"/>
+</g>
+<text x="488" y="514" text-anchor="start" font-size="16" font-weight="normal" fill="#476477">The same</text>
+<g transform="translate(624.00 508.00)">
+<path d="M0 -11L11 0L0 11L-11 0Z" fill="#ac4118" stroke="white" stroke-width="2"/>
+</g>
+<text x="641" y="514" text-anchor="start" font-size="16" font-weight="normal" fill="#476477">More than the ring</text>
+<path d="M42 649H1038" stroke="#c9d8df"/>
+<text x="540" y="679" text-anchor="middle" font-size="16" font-weight="normal" fill="#476477">Harvest rate 12.25, cap 9. Survival includes every size and every allowed change of layout.</text>
+</g></svg>
