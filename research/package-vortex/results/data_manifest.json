@@ -1,0 +1,14 @@
+{
+ "source": "https://conda.anaconda.org/conda-forge/{noarch,linux-64}/repodata.json.bz2",
+ "download_utc": "2026-12-15T13:16:17+00:00",
+ "files": {
+  "linux-64-repodata.json.bz2": {
+   "sha256": "4dd0743ac5d45cc08037fb66e6d1abf2f9591a9d1c03bf00a9ddfa7b0d0f06ec",
+   "bytes": 64670939
+  },
+  "noarch-repodata.json.bz2": {
+   "sha256": "1b475c20ec3d7b054d0877476cfa98987f3f0b0717f9503bf2fca030096db692",
+   "bytes": 30675094
+  }
+ }
+}

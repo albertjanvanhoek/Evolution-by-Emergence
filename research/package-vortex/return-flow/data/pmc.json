@@ -1,0 +1,1182 @@
+{
+ "source": "eutils esearch db=pmc",
+ "fetched_utc": "2026-12-15T22:01:35Z",
+ "counts": [
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2014[pdat]",
+   "count": 40
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2014,
+   "term": "github.com[body] AND 2014[pdat]",
+   "count": 1197
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2014[pdat]",
+   "count": 8
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2014,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2014[pdat]",
+   "count": 133
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2014[pdat]",
+   "count": 17
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2014,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2014[pdat]",
+   "count": 558
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2014[pdat]",
+   "count": 6
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2014,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2014[pdat]",
+   "count": 296
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2014[pdat]",
+   "count": 0
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2014,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2014[pdat]",
+   "count": 63
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2014[pdat]",
+   "count": 3
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2014,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2014[pdat]",
+   "count": 152
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2014,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2014[pdat]",
+   "count": 5
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2014,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2014[pdat]",
+   "count": 86
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2015[pdat]",
+   "count": 41
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2015,
+   "term": "github.com[body] AND 2015[pdat]",
+   "count": 2245
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2015[pdat]",
+   "count": 2
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2015,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2015[pdat]",
+   "count": 251
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2015[pdat]",
+   "count": 12
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2015,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2015[pdat]",
+   "count": 1033
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2015[pdat]",
+   "count": 6
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2015,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2015[pdat]",
+   "count": 533
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2015[pdat]",
+   "count": 1
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2015,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2015[pdat]",
+   "count": 113
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2015[pdat]",
+   "count": 1
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2015,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2015[pdat]",
+   "count": 318
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2015,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2015[pdat]",
+   "count": 2
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2015,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2015[pdat]",
+   "count": 184
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2016[pdat]",
+   "count": 53
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2016,
+   "term": "github.com[body] AND 2016[pdat]",
+   "count": 3866
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2016[pdat]",
+   "count": 3
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2016,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2016[pdat]",
+   "count": 445
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2016[pdat]",
+   "count": 25
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2016,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2016[pdat]",
+   "count": 1788
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2016[pdat]",
+   "count": 12
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2016,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2016[pdat]",
+   "count": 930
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2016[pdat]",
+   "count": 2
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2016,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2016[pdat]",
+   "count": 245
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2016[pdat]",
+   "count": 5
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2016,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2016[pdat]",
+   "count": 549
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2016,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2016[pdat]",
+   "count": 4
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2016,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2016[pdat]",
+   "count": 280
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2017[pdat]",
+   "count": 75
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2017,
+   "term": "github.com[body] AND 2017[pdat]",
+   "count": 6376
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2017[pdat]",
+   "count": 5
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2017,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2017[pdat]",
+   "count": 931
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2017[pdat]",
+   "count": 25
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2017,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2017[pdat]",
+   "count": 2776
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2017[pdat]",
+   "count": 6
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2017,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2017[pdat]",
+   "count": 1518
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2017[pdat]",
+   "count": 3
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2017,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2017[pdat]",
+   "count": 420
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2017[pdat]",
+   "count": 6
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2017,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2017[pdat]",
+   "count": 1023
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2017,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2017[pdat]",
+   "count": 9
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2017,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2017[pdat]",
+   "count": 520
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2018[pdat]",
+   "count": 107
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2018,
+   "term": "github.com[body] AND 2018[pdat]",
+   "count": 9476
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2018[pdat]",
+   "count": 17
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2018,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2018[pdat]",
+   "count": 1471
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2018[pdat]",
+   "count": 37
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2018,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2018[pdat]",
+   "count": 3902
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2018[pdat]",
+   "count": 9
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2018,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2018[pdat]",
+   "count": 2161
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2018[pdat]",
+   "count": 2
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2018,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2018[pdat]",
+   "count": 667
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2018[pdat]",
+   "count": 9
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2018,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2018[pdat]",
+   "count": 1556
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2018,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2018[pdat]",
+   "count": 7
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2018,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2018[pdat]",
+   "count": 802
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2019[pdat]",
+   "count": 134
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2019,
+   "term": "github.com[body] AND 2019[pdat]",
+   "count": 13333
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2019[pdat]",
+   "count": 8
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2019,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2019[pdat]",
+   "count": 2225
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2019[pdat]",
+   "count": 54
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2019,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2019[pdat]",
+   "count": 5494
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2019[pdat]",
+   "count": 22
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2019,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2019[pdat]",
+   "count": 2874
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2019[pdat]",
+   "count": 4
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2019,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2019[pdat]",
+   "count": 998
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2019[pdat]",
+   "count": 16
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2019,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2019[pdat]",
+   "count": 2424
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2019,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2019[pdat]",
+   "count": 11
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2019,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2019[pdat]",
+   "count": 1167
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2020[pdat]",
+   "count": 175
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2020,
+   "term": "github.com[body] AND 2020[pdat]",
+   "count": 20907
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2020[pdat]",
+   "count": 18
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2020,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2020[pdat]",
+   "count": 3587
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2020[pdat]",
+   "count": 55
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2020,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2020[pdat]",
+   "count": 7790
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2020[pdat]",
+   "count": 22
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2020,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2020[pdat]",
+   "count": 4262
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2020[pdat]",
+   "count": 13
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2020,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2020[pdat]",
+   "count": 1960
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2020[pdat]",
+   "count": 20
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2020,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2020[pdat]",
+   "count": 4328
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2020,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2020[pdat]",
+   "count": 13
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2020,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2020[pdat]",
+   "count": 1865
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2021[pdat]",
+   "count": 292
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2021,
+   "term": "github.com[body] AND 2021[pdat]",
+   "count": 30440
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2021[pdat]",
+   "count": 39
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2021,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2021[pdat]",
+   "count": 5345
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2021[pdat]",
+   "count": 66
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2021,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2021[pdat]",
+   "count": 11080
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2021[pdat]",
+   "count": 26
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2021,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2021[pdat]",
+   "count": 5942
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2021[pdat]",
+   "count": 15
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2021,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2021[pdat]",
+   "count": 3162
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2021[pdat]",
+   "count": 33
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2021,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2021[pdat]",
+   "count": 6955
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2021,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2021[pdat]",
+   "count": 30
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2021,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2021[pdat]",
+   "count": 2689
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2022[pdat]",
+   "count": 347
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2022,
+   "term": "github.com[body] AND 2022[pdat]",
+   "count": 35396
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2022[pdat]",
+   "count": 58
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2022,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2022[pdat]",
+   "count": 6201
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2022[pdat]",
+   "count": 76
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2022,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2022[pdat]",
+   "count": 12399
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2022[pdat]",
+   "count": 37
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2022,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2022[pdat]",
+   "count": 6795
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2022[pdat]",
+   "count": 17
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2022,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2022[pdat]",
+   "count": 3764
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2022[pdat]",
+   "count": 52
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2022,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2022[pdat]",
+   "count": 8053
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2022,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2022[pdat]",
+   "count": 36
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2022,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2022[pdat]",
+   "count": 3139
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2023[pdat]",
+   "count": 424
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2023,
+   "term": "github.com[body] AND 2023[pdat]",
+   "count": 38937
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2023[pdat]",
+   "count": 69
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2023,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2023[pdat]",
+   "count": 7203
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2023[pdat]",
+   "count": 88
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2023,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2023[pdat]",
+   "count": 13740
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2023[pdat]",
+   "count": 42
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2023,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2023[pdat]",
+   "count": 7290
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2023[pdat]",
+   "count": 21
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2023,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2023[pdat]",
+   "count": 3967
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2023[pdat]",
+   "count": 48
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2023,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2023[pdat]",
+   "count": 9051
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2023,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2023[pdat]",
+   "count": 32
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2023,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2023[pdat]",
+   "count": 3654
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2024[pdat]",
+   "count": 482
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2024,
+   "term": "github.com[body] AND 2024[pdat]",
+   "count": 45418
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2024[pdat]",
+   "count": 60
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2024,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2024[pdat]",
+   "count": 8459
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2024[pdat]",
+   "count": 118
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2024,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2024[pdat]",
+   "count": 15910
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2024[pdat]",
+   "count": 48
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2024,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2024[pdat]",
+   "count": 8508
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2024[pdat]",
+   "count": 36
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2024,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2024[pdat]",
+   "count": 4735
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2024[pdat]",
+   "count": 87
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2024,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2024[pdat]",
+   "count": 10841
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2024,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2024[pdat]",
+   "count": 52
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2024,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2024[pdat]",
+   "count": 4676
+  },
+  {
+   "item": "return",
+   "domain": "all",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND 2025[pdat]",
+   "count": 572
+  },
+  {
+   "item": "github",
+   "domain": "all",
+   "year": 2025,
+   "term": "github.com[body] AND 2025[pdat]",
+   "count": 56167
+  },
+  {
+   "item": "return",
+   "domain": "neuroscience",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2025[pdat]",
+   "count": 68
+  },
+  {
+   "item": "github",
+   "domain": "neuroscience",
+   "year": 2025,
+   "term": "github.com[body] AND (neuron*[tiab] OR brain[tiab] OR cortex[tiab] OR neural[tiab]) AND 2025[pdat]",
+   "count": 10703
+  },
+  {
+   "item": "return",
+   "domain": "genomics",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2025[pdat]",
+   "count": 126
+  },
+  {
+   "item": "github",
+   "domain": "genomics",
+   "year": 2025,
+   "term": "github.com[body] AND (genom*[tiab] OR sequencing[tiab] OR transcriptom*[tiab]) AND 2025[pdat]",
+   "count": 19064
+  },
+  {
+   "item": "return",
+   "domain": "ecology",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2025[pdat]",
+   "count": 67
+  },
+  {
+   "item": "github",
+   "domain": "ecology",
+   "year": 2025,
+   "term": "github.com[body] AND (ecolog*[tiab] OR biodiversity[tiab] OR species[tiab] OR evolution*[tiab]) AND 2025[pdat]",
+   "count": 10478
+  },
+  {
+   "item": "return",
+   "domain": "epidemiology",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2025[pdat]",
+   "count": 51
+  },
+  {
+   "item": "github",
+   "domain": "epidemiology",
+   "year": 2025,
+   "term": "github.com[body] AND (epidemiolog*[tiab] OR prevalence[tiab] OR cohort[tiab] OR \"public health\"[tiab]) AND 2025[pdat]",
+   "count": 6167
+  },
+  {
+   "item": "return",
+   "domain": "clinical",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2025[pdat]",
+   "count": 106
+  },
+  {
+   "item": "github",
+   "domain": "clinical",
+   "year": 2025,
+   "term": "github.com[body] AND (patient*[tiab] OR clinical[tiab] OR hospital*[tiab]) AND 2025[pdat]",
+   "count": 14071
+  },
+  {
+   "item": "return",
+   "domain": "imaging",
+   "year": 2025,
+   "term": "(\"python package\"[tiab] OR \"python library\"[tiab] OR \"python toolkit\"[tiab] OR \"python module\"[tiab] OR \"python tool\"[tiab] OR \"python framework\"[tiab] OR \"python software\"[tiab] OR \"implemented in python\"[tiab] OR \"open-source python\"[tiab]) AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2025[pdat]",
+   "count": 78
+  },
+  {
+   "item": "github",
+   "domain": "imaging",
+   "year": 2025,
+   "term": "github.com[body] AND (imaging[tiab] OR microscopy[tiab] OR MRI[tiab]) AND 2025[pdat]",
+   "count": 6141
+  }
+ ]
+}

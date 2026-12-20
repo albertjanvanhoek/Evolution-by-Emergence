@@ -1,0 +1,77 @@
+{
+ "note": "exploratory, written after the pre-registered run",
+ "E1_credit_by_origin": {
+  "2018": {
+   "initial_stock": 1032.9,
+   "born_since_2018": 159.1,
+   "stock_share": 0.866
+  },
+  "2019": {
+   "initial_stock": 1692.4,
+   "born_since_2018": 713.6,
+   "stock_share": 0.703
+  },
+  "2020": {
+   "initial_stock": 1721.0,
+   "born_since_2018": 1051.0,
+   "stock_share": 0.621
+  },
+  "2021": {
+   "initial_stock": 1937.0,
+   "born_since_2018": 1201.0,
+   "stock_share": 0.617
+  },
+  "2022": {
+   "initial_stock": 1965.0,
+   "born_since_2018": 1312.0,
+   "stock_share": 0.6
+  },
+  "2023": {
+   "initial_stock": 1473.8,
+   "born_since_2018": 1474.2,
+   "stock_share": 0.5
+  },
+  "2024": {
+   "initial_stock": 1505.7,
+   "born_since_2018": 2074.3,
+   "stock_share": 0.421
+  },
+  "2025": {
+   "initial_stock": 1228.0,
+   "born_since_2018": 1329.0,
+   "stock_share": 0.48
+  },
+  "2026": {
+   "initial_stock": 1352.9,
+   "born_since_2018": 1783.1,
+   "stock_share": 0.431
+  }
+ },
+ "E2_even_benchmark": {
+  "2019": {
+   "n": 3066,
+   "reuse_births_in_window_mean": 8891.2,
+   "R3_if_credit_even": 0.742
+  },
+  "2020": {
+   "n": 3516,
+   "reuse_births_in_window_mean": 9273.4,
+   "R3_if_credit_even": 0.599
+  },
+  "2021": {
+   "n": 3780,
+   "reuse_births_in_window_mean": 9472.2,
+   "R3_if_credit_even": 0.492
+  },
+  "2022": {
+   "n": 3845,
+   "reuse_births_in_window_mean": 9512.4,
+   "R3_if_credit_even": 0.411
+  },
+  "2023": {
+   "n": 3392,
+   "reuse_births_in_window_mean": 9243.5,
+   "R3_if_credit_even": 0.344
+  }
+ }
+}
