@@ -1,0 +1,7 @@
+C1: primary True, caps 19/19, equal ceiling True, robust True
+C2: primary True, caps 19/19, equal ceiling True, robust True
+C3a: primary True, caps 8/19, equal ceiling True, robust False
+C3b: primary True, caps 18/19, equal ceiling True, robust True
+primary values: {"C1": {"value": 0.0008069537955164297}, "C2": {"value": 0.007345189618574166}, "C3a": {"value": 0.0014335134271385996}, "C3b": {"N_rel": [1.0014335134271386, 0.978612465858246, 0.9670319429781321, 0.9562176457144885, 0.945980963258294, 0.9299841491060885], "composite": [0.3554094029909058, 0.24367509897316164, 0.17210388936071094, 0.09609405907533335, 0.036901094306507426, 0.0]}}
+check F3 >= F >= U capacity for X: {"0.25": true, "0.5": true, "1.0": true, "2.0": true, "4.0": true}
+simulation check: {"R": {"sH_after_4000": 12.266155856501213, "H_c": 12.26615585650383}, "B": {"sH_after_4000": 12.2477932191905, "H_c": 12.247793219194207}}
