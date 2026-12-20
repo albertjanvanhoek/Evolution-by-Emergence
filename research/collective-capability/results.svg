@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="827" viewBox="0 0 1160 827" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title description">
+<title id="title">What can a temporary link leave behind?</title>
+<desc id="description">A temporary link from town 0 to 8 permits construction of a link from 1 to 9, which allows messages from 2 to 10 after withdrawal. The bars show how the effect of reuse depends on which offers are accepted.</desc>
+<rect width="1160" height="827" fill="#f8faf8"/>
+<text x="38.0" y="48.0" font-size="33" fill="#102f45" font-weight="700" text-anchor="start">What can a temporary link leave behind?</text>
+<text x="38.0" y="80.0" font-size="19" fill="#455f70" font-weight="400" text-anchor="start">Sixteen towns share one network. Each period has a budget of 23 units, including upkeep.</text>
+<text x="200.0" y="131.0" font-size="21" fill="#102f45" font-weight="700" text-anchor="middle">1   Connect towns 0 and 8</text>
+<line x1="104.0" y1="264.0" x2="111.3" y2="227.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="111.3" y1="227.3" x2="132.1" y2="196.1" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="132.1" y1="196.1" x2="163.3" y2="175.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="163.3" y1="175.3" x2="200.0" y2="168.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="168.0" x2="236.7" y2="175.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="236.7" y1="175.3" x2="267.9" y2="196.1" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="267.9" y1="196.1" x2="288.7" y2="227.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="288.7" y1="227.3" x2="296.0" y2="264.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="296.0" y1="264.0" x2="288.7" y2="300.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="288.7" y1="300.7" x2="267.9" y2="331.9" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="267.9" y1="331.9" x2="236.7" y2="352.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="236.7" y1="352.7" x2="200.0" y2="360.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="360.0" x2="163.3" y2="352.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="163.3" y1="352.7" x2="132.1" y2="331.9" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="132.1" y1="331.9" x2="111.3" y2="300.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="111.3" y1="300.7" x2="104.0" y2="264.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="104.0" y1="264.0" x2="296.0" y2="264.0" stroke="#2457b0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="104.0" cy="264.0" r="15" fill="#f8faf8"/>
+<circle cx="104.0" cy="264.0" r="13" fill="#2457b0"/>
+<text x="104.0" y="269.0" font-size="14" fill="white" font-weight="700" text-anchor="middle">0</text>
+<circle cx="111.3" cy="227.3" r="5" fill="#607e8e"/>
+<circle cx="132.1" cy="196.1" r="5" fill="#607e8e"/>
+<circle cx="163.3" cy="175.3" r="5" fill="#607e8e"/>
+<circle cx="200.0" cy="168.0" r="5" fill="#607e8e"/>
+<circle cx="236.7" cy="175.3" r="5" fill="#607e8e"/>
+<circle cx="267.9" cy="196.1" r="5" fill="#607e8e"/>
+<circle cx="288.7" cy="227.3" r="5" fill="#607e8e"/>
+<circle cx="296.0" cy="264.0" r="15" fill="#f8faf8"/>
+<circle cx="296.0" cy="264.0" r="13" fill="#2457b0"/>
+<text x="296.0" y="269.0" font-size="14" fill="white" font-weight="700" text-anchor="middle">8</text>
+<circle cx="288.7" cy="300.7" r="5" fill="#607e8e"/>
+<circle cx="267.9" cy="331.9" r="5" fill="#607e8e"/>
+<circle cx="236.7" cy="352.7" r="5" fill="#607e8e"/>
+<circle cx="200.0" cy="360.0" r="5" fill="#607e8e"/>
+<circle cx="163.3" cy="352.7" r="5" fill="#607e8e"/>
+<circle cx="132.1" cy="331.9" r="5" fill="#607e8e"/>
+<circle cx="111.3" cy="300.7" r="5" fill="#607e8e"/>
+<text x="200.0" y="403.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="middle">Both networks can deliver 178</text>
+<text x="200.0" y="427.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="middle">of 240 possible messages, up from 128.</text>
+<text x="580.0" y="131.0" font-size="21" fill="#102f45" font-weight="700" text-anchor="middle">2   Let builders cross</text>
+<line x1="484.0" y1="264.0" x2="491.3" y2="227.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="491.3" y1="227.3" x2="512.1" y2="196.1" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="512.1" y1="196.1" x2="543.3" y2="175.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="543.3" y1="175.3" x2="580.0" y2="168.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="580.0" y1="168.0" x2="616.7" y2="175.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="616.7" y1="175.3" x2="647.9" y2="196.1" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="647.9" y1="196.1" x2="668.7" y2="227.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="668.7" y1="227.3" x2="676.0" y2="264.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="676.0" y1="264.0" x2="668.7" y2="300.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="668.7" y1="300.7" x2="647.9" y2="331.9" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="647.9" y1="331.9" x2="616.7" y2="352.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="616.7" y1="352.7" x2="580.0" y2="360.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="580.0" y1="360.0" x2="543.3" y2="352.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="543.3" y1="352.7" x2="512.1" y2="331.9" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="512.1" y1="331.9" x2="491.3" y2="300.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="491.3" y1="300.7" x2="484.0" y2="264.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="484.0" y1="264.0" x2="676.0" y2="264.0" stroke="#2457b0" stroke-width="6" stroke-linecap="round"/>
+<line x1="484.0" y1="264.0" x2="491.3" y2="227.3" stroke="#2457b0" stroke-width="6" stroke-linecap="round"/>
+<line x1="676.0" y1="264.0" x2="668.7" y2="300.7" stroke="#2457b0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="484.0" cy="264.0" r="15" fill="#f8faf8"/>
+<circle cx="484.0" cy="264.0" r="13" fill="#2457b0"/>
+<text x="484.0" y="269.0" font-size="14" fill="white" font-weight="700" text-anchor="middle">0</text>
+<circle cx="491.3" cy="227.3" r="15" fill="#f8faf8"/>
+<circle cx="491.3" cy="227.3" r="13" fill="#2457b0"/>
+<text x="491.3" y="232.3" font-size="14" fill="white" font-weight="700" text-anchor="middle">1</text>
+<circle cx="512.1" cy="196.1" r="5" fill="#607e8e"/>
+<circle cx="543.3" cy="175.3" r="5" fill="#607e8e"/>
+<circle cx="580.0" cy="168.0" r="5" fill="#607e8e"/>
+<circle cx="616.7" cy="175.3" r="5" fill="#607e8e"/>
+<circle cx="647.9" cy="196.1" r="5" fill="#607e8e"/>
+<circle cx="668.7" cy="227.3" r="5" fill="#607e8e"/>
+<circle cx="676.0" cy="264.0" r="15" fill="#f8faf8"/>
+<circle cx="676.0" cy="264.0" r="13" fill="#2457b0"/>
+<text x="676.0" y="269.0" font-size="14" fill="white" font-weight="700" text-anchor="middle">8</text>
+<circle cx="668.7" cy="300.7" r="15" fill="#f8faf8"/>
+<circle cx="668.7" cy="300.7" r="13" fill="#2457b0"/>
+<text x="668.7" y="305.7" font-size="14" fill="white" font-weight="700" text-anchor="middle">9</text>
+<circle cx="647.9" cy="331.9" r="5" fill="#607e8e"/>
+<circle cx="616.7" cy="352.7" r="5" fill="#607e8e"/>
+<circle cx="580.0" cy="360.0" r="5" fill="#607e8e"/>
+<circle cx="543.3" cy="352.7" r="5" fill="#607e8e"/>
+<circle cx="512.1" cy="331.9" r="5" fill="#607e8e"/>
+<circle cx="491.3" cy="300.7" r="5" fill="#607e8e"/>
+<text x="580.0" y="403.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="middle">The route 1 → 0 → 8 → 9 makes</text>
+<text x="580.0" y="427.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="middle">a permanent link from 1 to 9 affordable.</text>
+<text x="960.0" y="131.0" font-size="21" fill="#102f45" font-weight="700" text-anchor="middle">3   Remove the first link</text>
+<line x1="864.0" y1="264.0" x2="871.3" y2="227.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="871.3" y1="227.3" x2="892.1" y2="196.1" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="892.1" y1="196.1" x2="923.3" y2="175.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="923.3" y1="175.3" x2="960.0" y2="168.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="960.0" y1="168.0" x2="996.7" y2="175.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="996.7" y1="175.3" x2="1027.9" y2="196.1" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="1027.9" y1="196.1" x2="1048.7" y2="227.3" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="1048.7" y1="227.3" x2="1056.0" y2="264.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="1056.0" y1="264.0" x2="1048.7" y2="300.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="1048.7" y1="300.7" x2="1027.9" y2="331.9" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="1027.9" y1="331.9" x2="996.7" y2="352.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="996.7" y1="352.7" x2="960.0" y2="360.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="960.0" y1="360.0" x2="923.3" y2="352.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="923.3" y1="352.7" x2="892.1" y2="331.9" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="892.1" y1="331.9" x2="871.3" y2="300.7" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="871.3" y1="300.7" x2="864.0" y2="264.0" stroke="#9eb5bf" stroke-width="3" stroke-linecap="round"/>
+<line x1="871.3" y1="227.3" x2="1048.7" y2="300.7" stroke="#007569" stroke-width="6" stroke-linecap="round"/>
+<line x1="871.3" y1="227.3" x2="892.1" y2="196.1" stroke="#007569" stroke-width="6" stroke-linecap="round"/>
+<line x1="1048.7" y1="300.7" x2="1027.9" y2="331.9" stroke="#007569" stroke-width="6" stroke-linecap="round"/>
+<circle cx="864.0" cy="264.0" r="5" fill="#607e8e"/>
+<circle cx="871.3" cy="227.3" r="15" fill="#f8faf8"/>
+<circle cx="871.3" cy="227.3" r="13" fill="#007569"/>
+<text x="871.3" y="232.3" font-size="14" fill="white" font-weight="700" text-anchor="middle">1</text>
+<circle cx="892.1" cy="196.1" r="15" fill="#f8faf8"/>
+<circle cx="892.1" cy="196.1" r="13" fill="#007569"/>
+<text x="892.1" y="201.1" font-size="14" fill="white" font-weight="700" text-anchor="middle">2</text>
+<circle cx="923.3" cy="175.3" r="5" fill="#607e8e"/>
+<circle cx="960.0" cy="168.0" r="5" fill="#607e8e"/>
+<circle cx="996.7" cy="175.3" r="5" fill="#607e8e"/>
+<circle cx="1027.9" cy="196.1" r="5" fill="#607e8e"/>
+<circle cx="1048.7" cy="227.3" r="5" fill="#607e8e"/>
+<circle cx="1056.0" cy="264.0" r="5" fill="#607e8e"/>
+<circle cx="1048.7" cy="300.7" r="15" fill="#f8faf8"/>
+<circle cx="1048.7" cy="300.7" r="13" fill="#007569"/>
+<text x="1048.7" y="305.7" font-size="14" fill="white" font-weight="700" text-anchor="middle">9</text>
+<circle cx="1027.9" cy="331.9" r="15" fill="#f8faf8"/>
+<circle cx="1027.9" cy="331.9" r="13" fill="#007569"/>
+<text x="1027.9" y="336.9" font-size="14" fill="white" font-weight="700" text-anchor="middle">10</text>
+<circle cx="996.7" cy="352.7" r="5" fill="#607e8e"/>
+<circle cx="960.0" cy="360.0" r="5" fill="#607e8e"/>
+<circle cx="923.3" cy="352.7" r="5" fill="#607e8e"/>
+<circle cx="892.1" cy="331.9" r="5" fill="#607e8e"/>
+<circle cx="871.3" cy="300.7" r="5" fill="#607e8e"/>
+<text x="960.0" y="403.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="middle">A new message fits the budget.</text>
+<text x="960.0" y="427.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="middle">Town 2 can now reach 10 via 1 and 9.</text>
+<line x1="38.0" y1="461.0" x2="1122.0" y2="461.0" stroke="#c5d3d9" stroke-width="2" stroke-linecap="round"/>
+<text x="38.0" y="503.0" font-size="26" fill="#102f45" font-weight="700" text-anchor="start">Extra messages within budget after withdrawal</text>
+<text x="38.0" y="533.0" font-size="18" fill="#455f70" font-weight="400" text-anchor="start">Average difference when builders may use the temporary link, over all eight-round offer histories.</text>
+<line x1="467.0" y1="563.0" x2="467.0" y2="762.0" stroke="#819ba8" stroke-width="1.5" stroke-linecap="round"/>
+<text x="467.0" y="557.0" font-size="14" fill="#455f70" font-weight="400" text-anchor="middle">0</text>
+<text x="38.0" y="593.0" font-size="18" fill="#102f45" font-weight="700" text-anchor="start">Ring alone</text>
+<text x="323.0" y="594.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="start">Build all</text>
+<rect x="467.00" y="578" width="485.41" height="20" rx="3" fill="#2457b0"/>
+<text x="962.4" y="594.0" font-size="18" fill="#2457b0" font-weight="700" text-anchor="start">+59.93</text>
+<text x="323.0" y="630.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="start">May decline</text>
+<rect x="467.00" y="614" width="557.94" height="20" rx="3" fill="#007569"/>
+<text x="1034.9" y="630.0" font-size="18" fill="#007569" font-weight="700" text-anchor="start">+68.88</text>
+<text x="38.0" y="699.0" font-size="18" fill="#102f45" font-weight="700" text-anchor="start">Ring with another shortcut</text>
+<text x="323.0" y="700.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="start">Build all</text>
+<rect x="423.14" y="684" width="43.86" height="20" rx="3" fill="#ac3c29"/>
+<text x="477.0" y="700.0" font-size="18" fill="#ac3c29" font-weight="700" text-anchor="start">−5.41</text>
+<text x="323.0" y="736.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="start">May decline</text>
+<rect x="467.00" y="720" width="245.56" height="20" rx="3" fill="#007569"/>
+<text x="722.6" y="736.0" font-size="18" fill="#007569" font-weight="700" text-anchor="start">+30.32</text>
+<text x="38.0" y="797.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="start">Each message is a separate option. The choice to decline optimizes final access and was examined after the first run.</text>
+</svg>
