@@ -3,6 +3,7 @@ import EbEModel.ReturnMap
 import EbEModel.FiniteActivity
 import EbEModel.SplitTrigger
 import EbEModel.TwoClocks
+import EbEModel.LearnedClocks
 
 /-! Axiom audit: CI fails if any result below depends on `sorryAx`. -/
 
@@ -99,3 +100,20 @@ open EbEModel
 #print axioms TwoClocks.one_dies_at_two
 #print axioms TwoClocks.five_steps_not_enough
 #print axioms TwoClocks.revived_for_ever
+
+/- LearnedClocks -/
+#print axioms LearnedClocks.lticks_add
+#print axioms LearnedClocks.starts_unwired
+#print axioms LearnedClocks.learns
+#print axioms LearnedClocks.closes
+#print axioms LearnedClocks.follow_rows
+#print axioms LearnedClocks.learned_cycle
+#print axioms LearnedClocks.both_rotate
+#print axioms LearnedClocks.wired_one_to_one
+#print axioms LearnedClocks.restored
+#print axioms LearnedClocks.rows_on_cycle
+#print axioms LearnedClocks.restored_for_ever
+#print axioms LearnedClocks.blank_returns
+#print axioms LearnedClocks.blank_dark
+#print axioms LearnedClocks.blank_periodic
+#print axioms LearnedClocks.blank_stays_dark

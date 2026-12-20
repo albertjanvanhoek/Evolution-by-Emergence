@@ -69,7 +69,14 @@ After `lake build`, run `lake env lean HandoverAudit.lean` for the additional au
 - [TwoClocks.lean](EbEModel/TwoClocks.lean) checks two joint cycles of period nine, in which both triangles renew. Erase either triangle completely, at any of the nine phases of either cycle: six steps later the pair is back on a joint cycle, and stays there. The survivor runs on unchanged. The restored triangle takes the timing that the wiring sets, which is not always the old one. With both triangles dead, nothing starts again.
 - This is one coupling with one parameter setting. The links between the triangles are given, not learned, and the rest rule is an added rule.
 
-The 26 results above and 55 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
+## Learned clocks: triangles that wire themselves and restore each other (D100)
+
+[Study, counts and limits](../../research/learned-clocks/README.md). The links between two D93 triangles are learned too: they grow when one node fires just before another, shrink when the order reverses, fade slowly, are capped, and stay silent until mature.
+
+- [LearnedClocks.lean](EbEModel/LearnedClocks.lean) checks one learned pair. From no links, 145 steps of learning lead to a 72-step joint cycle with one-to-one wiring, on which both triangles run the D93 orbit. Erase triangle two completely at any phase: within 6 to 65 steps the pair is back on the identical cycle, and stays there.
+- The learning rule between triangles is added, not #188's rule, and this is one start of one rule.
+
+The 26 results above and 70 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 
