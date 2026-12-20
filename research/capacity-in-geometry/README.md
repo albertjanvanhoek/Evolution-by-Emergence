@@ -1,0 +1,146 @@
+# Capacity in geometry: learning to learn as shorter paths (D108)
+
+*20 December 2026 · concept note · no simulation, no Lean, no change to the core · literature partly checked (see [References](#references)) · not yet reviewed*
+
+## Where this comes from
+
+The note began with a podcast conversation between Donald Hoffman and Michael Levin. Both argue that space and time are not the basement of reality. Hoffman builds space and time from Markov chains over conscious experiences ([Hoffman et al. 2024](https://doi.org/10.20944/preprints202410.1305.v1), a preprint, not read in full). Levin shows cells, tissues and gene networks solving problems in spaces we cannot see, such as gene-expression space and the space of body shapes.
+
+The author's response:
+
+> I am totally there with Levin, really not sure about Hoffman. What my guess would be is that it moves through (network) geometry - see my EbE work. Space and time are indeed derivatives and both are a function of something else - I mean what is time if there is not change - time is only relevant as a measure if there is change/movement - and this is relative to each other - same for space. But what is not relevant for time and space is the geometry of the units of the network - and what the geometry allows. (geometry is perhaps not the best word - but is the best I can find).
+
+He then chose not to simulate emergent space, and set the focus:
+
+> I want to concentrate on the learning - and the learning of learning. This second order evolution. As second order evolution can speed up the process of going through accessibility space - this is independent of space and time - and yet speeds up everything. Hence this is where I would focus. An for me this is the capacity - to understand emergence - so the prediction of the appearance of function/capacity from individual components. It is demistifying emergence. But emergence remains emergence. But if the predictability increases it reveals something about emergence. And this is in the geometry - there is capacity in geometry.
+
+This note writes out the line that connects these points, in seven steps. Each step says what it rests on and how far it goes.
+
+## The line in seven steps
+
+### 1. Time is counted change
+
+A clock is a regular change that we compare other changes with. Without change there is nothing to count. In this note, one step is one change of the network. "Faster" then means fewer steps to reach something, not fewer seconds.
+
+*Rests on:* a choice of description, which matches the relational view of time. It is not a result.
+
+### 2. Accessibility space has a shape
+
+Take every configuration a network can be in. From each one, the network can afford some changes: its **move set** `M`, paid from slack. Link two configurations when one move turns the first into the second. Then define:
+
+> `d_M(x, y)` = the fewest affordable moves that take configuration `x` to configuration `y`, using moves from `M`.
+
+That distance is the "geometry" the author means. Strictly, it comes before geometry. It needs no positions, angles or coordinates, only what can reach what, and in how many steps. Physicists call this layer *pregeometry*.
+
+*Rests on:* a definition. Note that the distance depends on the move set. Change what the network can do, and the shape of the space changes with it.
+
+### 3. Functions sit somewhere in that space
+
+A function (a capacity, a behaviour, a solution) is a region of configurations that achieve it. How functions are arranged in the space can be measured, and two lines of work have measured it.
+
+- **How rare a function is.** Functional information is `I = −log2 F`, where `F` is the fraction of all configurations that reach at least a given degree of function. In digital organisms (Avida), the plots of `I` against degree of function show steps, which the authors trace to separate "islands" of solutions. A statistically random control shows no steps ([Hazen et al. 2007](https://doi.org/10.1073/pnas.0701744104)).
+- **How close new functions are.** In RNA molecules of length 30, sequences that fold into the same structure form large connected networks. The more robust a structure (the larger its network), the more *different* structures lie one mutation away from that network (Spearman 0.55). Robust structures make more novelty reachable, not less ([Wagner 2008](https://doi.org/10.1098/rspb.2007.1137)).
+
+So "there is capacity in geometry" has a precise and tested form: **how functions are laid out in accessibility space sets how much is within reach.** This is the **capacity of the space**.
+
+### 4. First-order learning moves. Second-order learning changes the moves.
+
+First-order learning takes steps through the space with a fixed move set. Second-order learning changes the move set. It keeps modules, reuses them as parents, recombines earlier solutions and builds new kinds of trial. If kept moves stay available and new ones are added, then:
+
+> `d_{M(t+1)}(x, y) ≤ d_{M(t)}(x, y)` for every `x` and `y`,
+
+and the inequality is strict wherever a new move opens a shorter path. **Second-order learning contracts distances in accessibility space.** This is the precise sense in which it "speeds up everything" without speeding up any clock: the same new function costs fewer steps.
+
+This is a reading of what the repository already has, not a new result. Step 5 of [CORE.md](../../CORE.md) turns a search over `q^k` joint possibilities into `k·q` trials, and calls the widening of what can be tried a *second-order click*, checked in [`ModuleGeneratedEvolvability.lean`](../../formalization/cumulative-accessibility/CumulativeAccessibility/ModuleGeneratedEvolvability.lean) (`new_parent_set_implies_secondOrderClick`). That theorem says the search operator strictly expands. This note adds the view of that expansion as a contraction of distance. The inequality itself is close to trivial: more moves cannot make shortest paths longer. The content lies in which moves arrive, how much shorter they make the paths, and what they cost (step 7).
+
+Three findings from outside the repository fit this reading.
+
+- **Evolvability as fewer steps to novelty.** Kirschner and Gerhart define evolvability as the capacity to produce heritable, selectable variation. One of its two parts is reducing the number of mutations needed for a new trait. They name properties that do this: weak regulatory links, compartments, redundancy, and exploratory processes such as the immune repertoire. They argue that evolvability can itself evolve, while calling that hard to prove ([Kirschner & Gerhart 1998](https://doi.org/10.1073/pnas.95.15.8420)). "Fewer mutations per new trait" is a shorter distance in accessibility space.
+- **Changing goals can speed evolution.** Kashtan, Noor and Alon evolved logic circuits, neural networks and RNA structures. In one circuit model, the median time to solve a goal fell about tenfold, from 80,000 to 8,000 generations, when the goal switched every 20 generations between versions that share sub-goals. For the hardest goals the speed-up reached about 100 to 1,000 times, and it grew with how hard the goal was. The speed-up needed hard goals, switches that come neither too fast nor too slow, and successive solutions only a few changes apart. Their proposed mechanism is that switching moves the population to a region where the solutions for both goals lie close together ([Kashtan et al. 2007](https://doi.org/10.1073/pnas.0611630104)). That is a searcher relocating to where the shape of the space favours it.
+- **Learning to learn in animals.** Monkeys trained on hundreds of discrimination problems came to solve new ones almost at once ([Harlow 1949](https://doi.org/10.1037/h0062474), not read in full; the original text could not be reached here).
+
+**An analogy from epidemiology.** Measured by air-travel flows rather than kilometres, two cities can be "close" despite being far apart. Epidemic arrival times follow that effective distance, not the map ([Brockmann & Helbing 2013](https://doi.org/10.1126/science.1245200), not read in full). A kept module acts like a new flight route in accessibility space, and the author's "bridge between two fields" (D62) is the extreme case. One costly link makes a whole region cheap to reach.
+
+### 5. Predicting function is learning the shape
+
+A searcher that can tell, before building a configuration, whether it will do something useful does not need to try everything. Let `Q_t` predict the function of configurations the searcher has not yet built. Its accuracy on such configurations is the **predictability** at time `t`.
+
+The claim of this note:
+
+> **Rising predictability and shrinking effective distance are two views of one learned structure: the searcher's model of where functions lie.**
+
+A better map lets the searcher pick moves that head toward functions, so fewer steps are wasted. The author's earlier question of whether one can predict which configuration of a network yields a function, without testing it (D59b, [outside reconfiguration](../outside-reconfiguration/README.md)), is the same idea seen from outside. Levin's lab works on it in biology: automated exploration tools map which goal states gene regulatory networks can reach ([Etcheverry et al. 2025](https://doi.org/10.7554/eLife.92683), not read in full).
+
+### 6. Emergence stays emergence
+
+A function is emergent when it lives in the relations between parts, not in any one part. Learning does not change that. What it changes is the cost of seeing the function coming.
+
+The precise limit comes from Bedau's *weak emergence*. A state of a system is weakly emergent when it can be derived from the parts and their rules, but only by running the system step by step. Bedau treats this as a fact about the system, not about who is looking. Even an ideal calculator would have to simulate. Some states have shortcuts and so are not weakly emergent in his sense ([Bedau 1997](https://doi.org/10.1111/0029-4624.31.s11.17); the paraphrase here comes from an automatic account of the full text, not the text itself).
+
+That gives the author's sentence "if the predictability increases it reveals something about emergence" an exact reading. **A learner cannot remove weak emergence from a single configuration.** It can do two other things:
+
+- find the parts of the space that have shortcuts (regularities, modules, symmetries), and predict exactly there;
+- learn which *regions* are rich in function, and predict in a statistical sense, without deriving any single case.
+
+A rising predictability curve therefore **maps the compressible part of accessibility space.** Where predictability stays flat, the space is unstructured or truly weakly emergent there. This demystifies emergence in the author's sense while emergence remains: what we learn is where the structure is, not a way around it.
+
+### 7. It costs
+
+Kept modules, extra moves and a predictor all need upkeep, paid from slack. A contraction of distance counts only if the steps it saves are worth more than its upkeep. The repository already has three mixed results on this:
+
+- in [learning capacity](../learning-capacity/README.md) (D76), a learned test helps learn the next one in 175 of 274,560 starts at one price schedule, and the advantage fades as a deprived machine catches up (at most 0.321 extra methods);
+- in the [predictive vortex](../predictive-vortex/README.md) pilot, kept source rules pay under a tight budget, but rules learned later did not build on each other;
+- in [cumulative compression](../cumulative-compression/README.md), cumulative expansion through newly kept compressions was not demonstrated.
+
+So the repository has not yet shown that second-order learning pays its way over many rounds. This note does not change that.
+
+## Two kinds of capacity
+
+| | Capacity of the space | Capacity of the searcher |
+|---|---|---|
+| What it is | How functions are laid out: how rare they are, and how close to each other | How quickly a searcher reaches them: its move set and its predictor |
+| Changed by | The rules of the substrate (chemistry, physics, the network's update rule) | First-order learning (where it stands) and second-order learning (what it can do) |
+| Measured by | Functional information; number of distinct functions within `k` moves | Steps to the next new function; predictability on configurations not yet built |
+| Examples | RNA neutral networks; islands of solutions in Avida | Kept modules; learning sets; changing goals; an AI that learns which stimuli make which xenobots |
+
+Observed speed depends on both. Second-order learning raises the searcher's capacity directly. By adding shortcuts it also changes how near functions are *from where the searcher stands*. The space itself does not change. What changes is the searcher's distance to what was always there. Levin's "pre-established harmony", where gene networks have competencies nothing selected for, is capacity of the space waiting for a searcher.
+
+## Hypotheses that could fail
+
+No run is proposed here (the author chose not to simulate at this point). These are the forms a test would take.
+
+- **H1. Steps shrink.** With second-order learning, the number of steps to each new function falls across successive functions, more than for the same learner with its move set frozen.
+- **H2. Steps and predictability move together.** The fall in H1 comes with a rise in predictability on configurations not yet built. If steps fall while predictability stays flat, or the reverse, step 5's claim fails.
+- **H3. No shape, no gain.** Shuffle which configuration has which function, keeping how often each function occurs, so the layout carries no structure. Second-order learning should then give no speed-up, and predictability should stay at chance. If the speed-up survives the shuffle, it does not come from capacity in geometry.
+- **H4. Net of costs.** Steps saved must exceed the upkeep of what is kept. If not, there is no click (consistent with D76).
+
+Possible test beds, if wanted later: the repository's own small machines ([learning capacity](../learning-capacity/README.md), [cumulative compression](../cumulative-compression/README.md)), circuit evolution under changing goals as in Kashtan et al., or a lab robot that learns which stimuli produce which xenobots, scored by hit rate over rounds.
+
+## Where I'm unsure or disagree
+
+- **"Independent of space and time."** The speed-up does not depend on space and time *as a description*. It still runs on a substrate and has to be paid for, and counting steps is itself a clock. I would say "measured in steps, not seconds" rather than "independent".
+- **The core inequality is nearly trivial.** Adding moves cannot lengthen shortest paths. The substance is in which moves arrive and what they cost. I present step 4 as a reading of the existing second-order click, not as a new result.
+- **Bedau's limit cuts both ways.** It supports "emergence remains emergence". It also means predictability can rise only where the space has shortcuts or in a statistical sense. If the author means that a learner can eventually predict every emergent function exactly, the literature on weak emergence says no. His view on this is not yet recorded.
+- **Is step 5 new?** The links between evolvability, robustness and the shape of genotype space are well studied, and so is meta-learning in machine learning. The new part, if any, is joining predictability and distance contraction into one measurable claim, with the shuffle control of H3. I have not checked that this is new. Working agreement 7 asks for a literature audit before calling it so.
+- **Hoffman.** The author rejects Hoffman's view that consciousness is basic. This note keeps the network as basic. It shares Hoffman's mathematics (chains over states, nested communities) but none of his metaphysics.
+- **The word "geometry".** I use it for step counts on a network of allowed changes. No other geometric property is assumed.
+- **Reviewed by:** nobody yet. The literature summaries below say how each paper was read.
+
+## References
+
+Read through an automatic account of the full text (methods and results seen; check exact numbers against the paper before reusing them):
+
+- Hazen, R.M., Griffin, P.L., Carothers, J.M. & Szostak, J.W. (2007). Functional information and the emergence of biocomplexity. *PNAS* 104, 8574–8581. [doi:10.1073/pnas.0701744104](https://doi.org/10.1073/pnas.0701744104). Free in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC1876432/).
+- Kashtan, N., Noor, E. & Alon, U. (2007). Varying environments can speed up evolution. *PNAS* 104, 13711–13716. [doi:10.1073/pnas.0611630104](https://doi.org/10.1073/pnas.0611630104). Free in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC1948871/).
+- Kirschner, M. & Gerhart, J. (1998). Evolvability. *PNAS* 95, 8420–8427. [doi:10.1073/pnas.95.15.8420](https://doi.org/10.1073/pnas.95.15.8420). Free in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC33871/).
+- Wagner, A. (2008). Robustness and evolvability: a paradox resolved. *Proc. R. Soc. B* 275, 91–100. [doi:10.1098/rspb.2007.1137](https://doi.org/10.1098/rspb.2007.1137). Free in [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC2562401/).
+- Bedau, M.A. (1997). Weak emergence. *Noûs* 31 (Philosophical Perspectives 11), 375–399. [doi:10.1111/0029-4624.31.s11.17](https://doi.org/10.1111/0029-4624.31.s11.17). Paraphrased from an automatic account of a full-text copy.
+
+Not read in full (record and abstract only, or less):
+
+- Brockmann, D. & Helbing, D. (2013). The hidden geometry of complex, network-driven contagion phenomena. *Science* 342, 1337–1342. [doi:10.1126/science.1245200](https://doi.org/10.1126/science.1245200).
+- Etcheverry, M., Moulin-Frier, C., Oudeyer, P.-Y. & Levin, M. (2025). AI-driven automated discovery tools reveal diverse behavioral competencies of biological networks. *eLife* 13, RP92683. [doi:10.7554/eLife.92683](https://doi.org/10.7554/eLife.92683).
+- Harlow, H.F. (1949). The formation of learning sets. *Psychological Review* 56, 51–65. [doi:10.1037/h0062474](https://doi.org/10.1037/h0062474).
+- Hoffman, D.D., Prakash, C. & Chattopadhyay, S. (2024). Traces of consciousness. Preprint, not peer-reviewed. [doi:10.20944/preprints202410.1305.v1](https://doi.org/10.20944/preprints202410.1305.v1).
+
+Every DOI above resolves to the paper named, and Crossref lists no retraction or correction for any of them (checked 20 December 2026).
