@@ -1585,3 +1585,15 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **sources are excerpts.** Every 2026 paper in the note was seen as a search excerpt. A literature audit is needed before anything is called open (D47);
   - **the hypotheses cost compute.** None should be run without the author's go (D1).
 - **Open:** a literature audit; the author's choice of whether and which hypothesis to test first.
+
+### D61. What a video on losing control of AI asks of the theory (Open, December 2026)
+- **How it came up.** The author shared the transcript of a YouTube explainer on loss of control of AI and asked: "How does relate to EbE". After the assistant's answer he said: "Yes please write this in the repo."
+- **Assistant:** the video fits the theory in four places: grown, not built; AI building AI as learning to learn; the race as capture; narrow training changing what a model is. It challenges the theory in three:
+  1. **irreversibility:** the derivation is about persistence without end, and does not protect against a single loss that cannot be undone;
+  2. **deduction against training:** conduct may come from what training pushed, not from what a model can derive;
+  3. **verification that can be recognised:** a model that knows it is being tested can game the verification procedure.
+  It also found that the outside change PR #164 proposes has been done in practice (Wang et al. 2025), so a literature audit is needed before calling it new.
+- **Author:** view on the three challenges not yet recorded.
+- **Evidence:** two papers were checked (Betley et al. 2025; Wang et al. 2025). The video's own figures were not checked. See [research/loss-of-control/](research/loss-of-control/README.md).
+- **Decision:** none yet. The note is added as a reading note.
+- **What would close it:** the author's view on the three challenges, and a decision on whether irreversibility goes on the "Not yet formal" list in `CORE.md`.
