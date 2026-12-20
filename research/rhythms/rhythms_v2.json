@@ -1,0 +1,110 @@
+{
+ "slips": {
+  "0": {
+   "composite": {
+    "reached_90_in": 0,
+    "median_day90": null,
+    "median_final_share": 0.497
+   },
+   "prime": {
+    "reached_90_in": 20,
+    "median_day90": 20.5,
+    "median_final_share": 0.915
+   },
+   "ratio_composite_over_prime": null
+  },
+  "0.01": {
+   "composite": {
+    "reached_90_in": 20,
+    "median_day90": 35.0,
+    "median_final_share": 0.925
+   },
+   "prime": {
+    "reached_90_in": 20,
+    "median_day90": 21.5,
+    "median_final_share": 0.915
+   },
+   "ratio_composite_over_prime": 1.63
+  },
+  "0.05": {
+   "composite": {
+    "reached_90_in": 20,
+    "median_day90": 22.0,
+    "median_final_share": 0.923
+   },
+   "prime": {
+    "reached_90_in": 20,
+    "median_day90": 20.0,
+    "median_final_share": 0.923
+   },
+   "ratio_composite_over_prime": 1.1
+  },
+  "0.2": {
+   "composite": {
+    "reached_90_in": 20,
+    "median_day90": 19.5,
+    "median_final_share": 0.913
+   },
+   "prime": {
+    "reached_90_in": 20,
+    "median_day90": 17.0,
+    "median_final_share": 0.915
+   },
+   "ratio_composite_over_prime": 1.15
+  }
+ },
+ "places": {
+  "P=3, rho=0.0, s=0": {
+   "composite": {
+    "reached_90_in": 0,
+    "median_day90": null,
+    "median_final_share": 0.165
+   },
+   "prime": {
+    "reached_90_in": 0,
+    "median_day90": null,
+    "median_final_share": 0.333
+   },
+   "ratio_composite_over_prime": null
+  },
+  "P=3, rho=0.0, s=0.05": {
+   "composite": {
+    "reached_90_in": 0,
+    "median_day90": null,
+    "median_final_share": 0.33
+   },
+   "prime": {
+    "reached_90_in": 0,
+    "median_day90": null,
+    "median_final_share": 0.33
+   },
+   "ratio_composite_over_prime": null
+  },
+  "P=3, rho=0.1, s=0": {
+   "composite": {
+    "reached_90_in": 0,
+    "median_day90": null,
+    "median_final_share": 0.495
+   },
+   "prime": {
+    "reached_90_in": 20,
+    "median_day90": 28.5,
+    "median_final_share": 0.91
+   },
+   "ratio_composite_over_prime": null
+  },
+  "P=3, rho=0.1, s=0.05": {
+   "composite": {
+    "reached_90_in": 20,
+    "median_day90": 35.0,
+    "median_final_share": 0.91
+   },
+   "prime": {
+    "reached_90_in": 20,
+    "median_day90": 28.5,
+    "median_final_share": 0.913
+   },
+   "ratio_composite_over_prime": 1.23
+  }
+ }
+}
