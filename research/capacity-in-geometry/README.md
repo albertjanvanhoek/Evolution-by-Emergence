@@ -91,7 +91,12 @@ A rising predictability curve therefore **maps where shortcuts exist in accessib
 - exact or near-exact prediction where the space has regularities, modules or symmetries;
 - prediction in a statistical sense, where a learner knows which regions are rich in function without deriving any single case.
 
-**Is there a floor?** For computer programs in general there is one. No general method can predict the long-run behaviour of every program without running it (the halting problem). Whether natural functions ever reach such a floor, and where, is an empirical question. The second-order view predicts that the border moves as learners improve, but that it may not disappear.
+**Is there a floor?** The two views are recorded in D108.
+
+- **The assistant:** for computer programs in general there is one. No general method can predict the long-run behaviour of every program without running it (the halting problem). So within any one fixed system, some questions have no shortcut.
+- **The author:** "I think there is no floor - as the learning changes the environment and new things emerge - that is the power of emergence - and geometry."
+
+The two can both hold. The floor result is about a fixed system. The author's point is that a learning network never stays fixed: what it learns changes its environment and its own moves, and so changes the space itself. Then there is no fixed floor, but a **moving frontier**. Each shortcut found makes new combinations reachable, and some of those are new things no one can yet predict. This has a consequence: if prediction ever caught up completely, nothing new would be emerging. "No floor" and "never fully predictable" would then be two sides of the same open-ended process.
 
 ### 7. It costs
 
@@ -129,7 +134,7 @@ Possible test beds, if wanted later: the repository's own small machines ([learn
 
 - **"Independent of space and time."** The speed-up does not depend on space and time *as a description*. It still runs on a substrate and has to be paid for, and counting steps is itself a clock. I would say "measured in steps, not seconds" rather than "independent".
 - **The core inequality is nearly trivial.** Adding moves cannot lengthen shortest paths. The substance is in which moves arrive and what they cost. I present step 4 as a reading of the existing second-order click, not as a new result.
-- **The meaning of emergence.** My first draft of step 6 put Bedau's limit first. The author disagreed (D108), and step 6 now uses his meaning. We agree that prediction does not remove emergence, and that learned models bring real shortcuts. What stays open is the floor: for programs in general there is provably no shortcut, and it is not known whether, or where, natural functions reach that point.
+- **The meaning of emergence.** My first draft of step 6 put Bedau's limit first. The author disagreed (D108), and step 6 now uses his meaning. We agree that prediction does not remove emergence, and that learned models bring real shortcuts. On the floor, the author holds there is none, because learning keeps changing the space. I read that as a moving frontier rather than a floor (step 6). Whether that reading matches his view is open.
 - **Is step 5 new?** The links between evolvability, robustness and the shape of genotype space are well studied, and so is meta-learning in machine learning. The new part, if any, is joining predictability and distance contraction into one measurable claim, with the shuffle control of H3. I have not checked that this is new. Working agreement 7 asks for a literature audit before calling it so.
 - **Hoffman.** The author rejects Hoffman's view that consciousness is basic. This note keeps the network as basic. It shares Hoffman's mathematics (chains over states, nested communities) but none of his metaphysics.
 - **The word "geometry".** I use it for step counts on a network of allowed changes. No other geometric property is assumed.
