@@ -54,6 +54,7 @@ import CumulativeAccessibility.ReciprocalLearning
 import CumulativeAccessibility.PartnerSwitching
 import CumulativeAccessibility.CareTransfer
 import CumulativeAccessibility.PowerDistribution
+import CumulativeAccessibility.PrimeRing
 import CumulativeAccessibility.HealthProfile
 import CumulativeAccessibility.CuriosityValue
 import CumulativeAccessibility.ExitOption

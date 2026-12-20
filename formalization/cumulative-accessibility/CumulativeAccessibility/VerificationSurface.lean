@@ -953,3 +953,10 @@ open CumulativeAccessibility.RecursiveAccessibility
 #print axioms CumulativeAccessibility.ReciprocalLearning.Convention.correct_iff
 #print axioms CumulativeAccessibility.ReciprocalLearning.Convention.repair_iff
 #print axioms CumulativeAccessibility.ReciprocalLearning.Convention.simultaneous_cycle
+#print axioms CumulativeAccessibility.PrimeRing.ring7_every_rhythm_reaches_all
+#print axioms CumulativeAccessibility.PrimeRing.ring6_rhythm2_misses_node1
+#print axioms CumulativeAccessibility.PrimeRing.ring8_rhythm2_misses_node1
+#print axioms CumulativeAccessibility.PrimeRing.ring6_not_every_rhythm
+#print axioms CumulativeAccessibility.PrimeRing.ring8_not_every_rhythm
+#print axioms CumulativeAccessibility.PrimeRing.same_local_view
+#print axioms CumulativeAccessibility.PrimeRing.prime_ring_witness
