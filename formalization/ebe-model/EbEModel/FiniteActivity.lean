@@ -129,9 +129,9 @@ theorem clipping_exact (b : Bounds N H) (u : Nat → V → Nat) (t : Nat) :
     exact (clip_step b (u t) (safe_run b u t)).symm
 
 /-! A finite-coordinate pigeonhole argument without a finiteness library. -/
-private def Often (P : Nat → Prop) : Prop := ∀ n, ∃ t, n ≤ t ∧ P t
+def Often (P : Nat → Prop) : Prop := ∀ n, ∃ t, n ≤ t ∧ P t
 
-private theorem fixed_value (P : Nat → Prop) (h : Often P) (f : Nat → Nat)
+theorem fixed_value (P : Nat → Prop) (h : Often P) (f : Nat → Nat)
     (m : Nat) (hf : ∀ t, P t → f t ≤ m) : ∃ a, Often (fun t => P t ∧ f t = a) := by
   induction m generalizing P with
   | zero =>
@@ -153,7 +153,7 @@ private theorem fixed_value (P : Nat → Prop) (h : Often P) (f : Nat → Nat)
       obtain ⟨t, ht, ⟨_, hp⟩, heq⟩ := ha k
       exact ⟨t,ht,hp,heq⟩
 
-private theorem fixed_coords {I : Type} (l : List I) (P : Nat → Prop) (h : Often P)
+theorem fixed_coords {I : Type} (l : List I) (P : Nat → Prop) (h : Often P)
     (f : Nat → I → Nat) (m : Nat) (hf : ∀ t i, f t i ≤ m) :
     ∃ Q : Nat → Prop, Often Q ∧ (∀ t, Q t → P t) ∧
       ∀ a b, Q a → Q b → ∀ i, i ∈ l → f a i = f b i := by

@@ -53,6 +53,16 @@ Three computed examples show that every premise can hold:
 
 The 26 results above and 39 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
+## When can activity escape repetition? (D95)
+
+[Result, figure and controls](../../research/returning-strength/README.md). With a finite readout and separate weight updates, activity has no eventual period exactly when some single link becomes arbitrarily strong and also returns below the readout cutoff arbitrarily late. This is a separate extension. The original `step` and the proof in D93 are unchanged.
+
+- [ReturningStrength.lean](EbEModel/ReturningStrength.lean) proves both directions and the finite-storage control.
+- [Handover.lean](EbEModel/Handover.lean) changes only the activation test. Each link vanishes repeatedly and is rebuilt. The rotating roles have increasing durations.
+- [EventOrder.lean](EbEModel/EventOrder.lean) checks that the joint order of two such independent histories need never repeat even when idle ticks are erased.
+
+After `lake build`, run `lake env lean HandoverAudit.lean` for the additional audit.
+
 ## How it reads the core
 
 | CORE.md | In this model |

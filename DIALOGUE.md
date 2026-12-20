@@ -2148,6 +2148,8 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 
 ### D93. Can the order survive the loss of each link? (Open, 18 December 2026)
 
+**[D95. When can accumulated strength matter again?](research/returning-strength/README.md#dialogue)** (Open follow-up, 18 December 2026). The author asked, "PLease explore this further - as it seems a very interesting question." The follow-up keeps the node set fixed and tests when the same link can both accumulate and lose strength. The exchange, evidence and open question are recorded with the calculation.
+
 - **Author.** "Exactly - this is a loop. And somehow I have a feeling it is a vortex. There must be maths that is able to describe it. And I was searching for this structure as documented in the EbE repo. So if you have an idea, please help me."
 - **Assistant.** I tried a first-return map in the network of D89. Keep the labels fixed and ask what remains when the same set of nodes next becomes active. In one three-node example every link disappears and is rebuilt in turn. Two pulses select the direction. At step zero both choices have the same weights. The activity at that moment matters too. In a second example the weights rise over two turns, changing what a single active node can do. That response ends the rotation.
 - **Author.** "Thank you. That seems really amazing. Please does strore it in the repo. And if possible write the Lean code too."
