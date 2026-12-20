@@ -2,6 +2,7 @@ import EbEModel
 import EbEModel.ReturnMap
 import EbEModel.FiniteActivity
 import EbEModel.SplitTrigger
+import EbEModel.TwoClocks
 
 /-! Axiom audit: CI fails if any result below depends on `sorryAx`. -/
 
@@ -78,3 +79,23 @@ open EbEModel
 #print axioms FiniteActivity.pair_loss
 #print axioms EbEModel.FiniteActivity.above_cap_persists
 #print axioms EbEModel.FiniteActivity.split_only_locked
+
+/- TwoClocks -/
+#print axioms TwoClocks.ticks_add
+#print axioms TwoClocks.steps_seven
+#print axioms TwoClocks.steps_two
+#print axioms TwoClocks.together_mod
+#print axioms TwoClocks.together_add_nine
+#print axioms TwoClocks.step_all
+#print axioms TwoClocks.ticks_from
+#print axioms TwoClocks.cycle_of
+#print axioms TwoClocks.cycle_seven
+#print axioms TwoClocks.cycle_two
+#print axioms TwoClocks.all_renew
+#print axioms TwoClocks.dead_stays_dead
+#print axioms TwoClocks.one_dies_at_seven
+#print axioms TwoClocks.two_dies_at_seven
+#print axioms TwoClocks.two_dies_at_two
+#print axioms TwoClocks.one_dies_at_two
+#print axioms TwoClocks.five_steps_not_enough
+#print axioms TwoClocks.revived_for_ever

@@ -7,12 +7,14 @@ on:
       - 'formalization/ebe-model/**'
       - 'research/three-node-vortex/ebe_vortex.py'
       - 'research/returning-strength/check.py'
+      - 'research/two-clocks/two_clocks.py'
       - '.github/workflows/ebe-model-check.yml'
   pull_request:
     paths:
       - 'formalization/ebe-model/**'
       - 'research/three-node-vortex/ebe_vortex.py'
       - 'research/returning-strength/check.py'
+      - 'research/two-clocks/two_clocks.py'
       - '.github/workflows/ebe-model-check.yml'
 
 permissions:
@@ -49,3 +51,8 @@ jobs:
           test "$(grep -c 'axioms' handover-audit.txt)" -eq 32
           python3 ../../research/returning-strength/check.py
           lake env lean --run ReplayHandover.lean | python3 ../../research/returning-strength/check.py --compare-lean
+          test "$(grep -c "axioms" audit.txt)" -eq 81
+      - name: Replay both turns, removals and parameter checks
+        run: python3 ../../research/three-node-vortex/ebe_vortex.py
+      - name: Check the two-clock claims against the Python model
+        run: python3 ../../research/two-clocks/two_clocks.py --rows
