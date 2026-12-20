@@ -1,0 +1,29 @@
+name: Cumulative compression study
+
+on:
+  push:
+    paths:
+      - "research/cumulative-compression/**"
+      - ".github/workflows/cumulative-compression-check.yml"
+  pull_request:
+    paths:
+      - "research/cumulative-compression/**"
+      - ".github/workflows/cumulative-compression-check.yml"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Accounting, information boundary, tensor witness, world construction
+        run: python research/cumulative-compression/scripts/check_cumulative.py
+      - name: Study results reproduce
+        run: |
+          if [ -f research/cumulative-compression/results/study.json ]; then
+            python research/cumulative-compression/scripts/cumulative.py --study
+          else
+            echo "no study results yet"
+          fi
