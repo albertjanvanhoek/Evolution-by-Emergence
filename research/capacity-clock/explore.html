@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What changes the speed of a network? · EbE</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#193548;--blue:#314f75;--green:#006654;--rust:#a0391b;--muted:#4a5f6b;--paper:#f9f8f4;--line:#cdd7d4}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1040px,93%);margin:28px auto;border-top:4px solid var(--ink)}
+small{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:650;margin-top:16px}
+h1{font:normal clamp(2.1rem,4.2vw,3.8rem)/1.08 Georgia,serif;letter-spacing:-.03em;margin:10px 0}
+h2{font-size:1.04rem;margin:0 0 12px}
+p{margin:10px 0;max-width:81ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+button{color:inherit;font:inherit;background:#fff;border:1px solid var(--muted);padding:7px 14px;border-radius:20px;cursor:pointer}
+button:hover{border-color:var(--blue);background:#e2e8ee}
+button[aria-pressed=true]{color:white;background:var(--blue)}
+:focus-visible{outline:3px solid #ca7000;outline-offset:3px}
+#slots{margin-left:auto;display:flex;gap:8px;align-items:center;font-size:.9rem}
+input{accent-color:var(--green);max-width:160px}
+output{min-width:1em;font-weight:700}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+article{border-block:1px solid var(--line);padding:16px 0 22px}
+.grid{display:grid;align-items:center;grid-template-columns:5em repeat(8,1fr);gap:5px;text-align:center;margin:10px 0}
+.grid>span{font-size:.82rem;color:var(--muted)}
+.grid>span:first-child{text-align:left}
+.grid button,.cell{padding:0;border:0;border-radius:4px;height:34px;background:#dfe6e6}
+.grid button[aria-pressed=true]{background:var(--blue)}
+.cell.on{background:var(--green)}
+.grid button:hover{outline:2px solid #6983a9}
+.metric{font-size:1.08rem;font-weight:600;line-height:1.35;margin-top:18px}
+.bars{display:flex;align-items:flex-end;height:150px;gap:5px;padding-top:24px;border-bottom:1px solid var(--line)}
+.bar{position:relative;flex:1;background:var(--blue);border-radius:4px 4px 0 0;min-width:0}
+.bar span{position:absolute;top:-23px;left:50%;transform:translateX(-50%);font-size:.85rem}
+#changed .bar{background:var(--green)}
+.round{display:flex;font-size:.78rem;color:var(--muted);text-align:center;gap:5px}
+.round span{flex:1;min-width:0}
+.subtle,footer{font-size:.91rem;color:var(--muted)}
+#verdict{font:normal clamp(1.3rem,2.4vw,1.8rem)/1.28 Georgia,serif;margin:23px 0 10px}
+#verdict strong{color:var(--green)}
+details{padding:14px 0 8px}
+summary{font-weight:600;cursor:pointer}
+footer{padding-top:12px;border-top:1px solid var(--line);margin-top:12px}
+@media(max-width:820px){#slots{margin-left:0}section{gap:15px}.grid{grid-template-columns:3em repeat(8,1fr);gap:3px}.grid>span{font-size:.72rem}.grid button,.cell{height:30px}}
+@media(max-width:675px){main{margin:14px auto}section{grid-template-columns:1fr;gap:8px}article{border-bottom:0;padding:12px 0 4px}.bars{height:116px}nav button{font-size:.87rem;padding:7px 10px}#slots{width:100%;margin-top:7px}.grid{grid-template-columns:4em repeat(8,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<small>Evolution by Emergence · D110</small>
+<h1>What changes the speed of a network?</h1>
+<p>Choose A and then B. Both networks have the same history at nine slots. The same change of wiring sends them in opposite directions. Each row is a method. Its two coloured squares are services it can deliver.</p>
+<nav aria-label="Starting network">
+<button data-name="A">Network A</button>
+<button data-name="B">Network B</button>
+<button data-name="overlap">Full overlap</button>
+<button data-name="spread">Full spread</button>
+<label id="slots">Slots per round <input id="budget" type="range" min="1" max="9" value="9"><output id="k" for="budget"></output></label>
+</nav>
+<p class="subtle">Select an empty square to move the oldest selection in its row. Each change preserves the number of links at every node. The bars count new functions per round, including methods and the gate.</p>
+<section>
+<article>
+<h2>Existing organization</h2>
+<div class="grid" id="old"></div>
+<div class="metric" id="before"></div>
+<div id="baseline"></div>
+</article>
+<article>
+<h2>After the same local reassignment</h2>
+<div class="grid" id="new"></div>
+<div class="metric" id="after"></div>
+<div id="changed"></div>
+</article>
+</section>
+<div aria-live="polite">
+<p id="verdict"></p>
+<p id="summary"></p>
+</div>
+<details>
+<summary>Which rules are fixed?</summary>
+<p>One seed enables four early methods. The first early method also offers a gate. The gate enables four late methods. Each late method covers its early partner’s six remaining services. Each completed function stays available. It can enable other functions starting in the next round.</p>
+<p>The reassignment changes destination j in row i to j XOR (2i), a reversible permutation of eight labels. Both early and late partners change together. Services run in parallel up to the slot limit. If too many jobs are ready, choose early methods first, then the gate, late methods and finally services in numerical order.</p>
+<p>Acceleration here means arrivals in round two minus arrivals in round one. The service comparison counts only the eight final functions. The one-bit rule recommends changing when fewer than eight services arrived by round two. Preview compares both assignments directly and keeps the original on ties. The preview assumes exact information and ignores the cost of obtaining it.</p>
+</details>
+<footer>This deterministic experiment shows a possibility within a chosen network. The numbers are illustrative. No historical or clinical rates were fitted.</footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const presets={A:[[0,1],[0,2],[1,5],[3,4]],B:[[0,1],[0,4],[1,3],[2,5]],
+  overlap:[[0,1],[0,1],[0,1],[0,1]],spread:[[0,1],[2,3],[4,5],[6,7]]};
+let rows;
+function layout(k){rows=presets[k].map(p=>p.slice());render()}
+const permute=m=>m.map((pair,i)=>pair.map(x=>x^(2*i)));
+function run(m,k){
+ const edges=Array.from({length:18},()=>[]);
+ edges[0]=[1,2,3,4];edges[1]=[5];edges[5]=[6,7,8,9];
+ for(let i=0;i<4;i++)for(let j=0;j<8;j++) edges[m[i].includes(j)?1+i:6+i].push(10+j);
+ const known=new Set([0]), arrivals=[], services=[];
+ while(known.size<18){
+  const next=Array.from(new Set(Array.from(known).flatMap(x=>edges[x])))
+    .filter(x=>!known.has(x)).sort((a,b)=>a-b).slice(0,k);
+  if(!next.length) throw Error("No path from the seed");
+  next.forEach(x=>known.add(x));
+  arrivals.push(next.length);
+  services.push(Array.from(known).filter(x=>x>=10).length);
+ }
+ return {arrivals,due:services[1],done:services.indexOf(8)+1,a:arrivals[1]-arrivals[0]};
+}
+function matrix(id,m,edit){
+ const root=$(id);
+ root.replaceChildren();
+ function label(x){const s=document.createElement("span");s.textContent=x;root.append(s)}
+ label("Method");
+ for(let j=0;j<8;j++)label(j);
+ m.forEach((p,i)=>{
+  label(i);
+  for(let j=0;j<8;j++){
+   const active=p.includes(j);
+   const item=document.createElement(edit?"button":"div");
+   item.setAttribute("aria-label","Method "+i+", service "+j+(active?", connected":", unconnected"));
+   if(edit){
+    item.setAttribute("aria-pressed",active);
+    item.onclick=()=>{if(!active){rows[i]=[p[1],j];render();$("old").querySelectorAll("button")[8*i+j].focus()}};
+   } else {item.className=active?"cell on":"cell";item.setAttribute("role","img")}
+   root.append(item);
+  }
+ });
+}
+const signed=n=>n>0?"+"+n:String(n);
+function chart(id,result,len){
+ const box=$(id);let bars="",labels="";
+ for(let i=0;i<len;i++){
+  const n=result.arrivals[i]||0;
+  bars+='<div class="bar" style="height:'+n/9*100+'%"><span>'+n+'</span></div>';
+  labels+='<span>'+(i+1)+'</span>';
+ }
+ box.innerHTML='<div class="bars">'+bars+'</div><div class="round">'+labels+'</div><div class="subtle">Round · Acceleration '+signed(result.a)+' · All services by round '+result.done+'</div>';
+}
+function render(){
+ const k=Number($("budget").value), other=permute(rows);
+ $("k").value=k;
+ for(const b of document.querySelectorAll("button[data-name]")){
+  b.setAttribute("aria-pressed",String(presets[b.dataset.name].every((p,i)=>p.every(x=>rows[i].includes(x)))));
+ }
+ matrix("old",rows,true);matrix("new",other,false);
+ const a=run(rows,k),b=run(other,k),len=Math.max(4,a.arrivals.length,b.arrivals.length);
+ chart("baseline",a,len);chart("changed",b,len);
+ $("before").textContent=a.due+" of 8 services by round two";
+ $("after").textContent=b.due+" of 8 services by round two";
+ const gain=b.due-a.due;
+ $("verdict").textContent=gain===0?"Both arrangements deliver the same number of services by round two.":
+  "Reassignment delivers "+Math.abs(gain)+(gain>0?" more":" fewer")+(Math.abs(gain)===1?" service":" services")+" by round two.";
+ $("summary").textContent="The one-bit rule would "+(a.due<8?"change the assignment":"keep the assignment")+
+  ". With both simulations available, the preview would "+(gain>0?"change it":"keep it")+".";
+}
+for(const btn of document.querySelectorAll("button[data-name]"))btn.onclick=()=>layout(btn.dataset.name);
+$("budget").oninput=render;layout("A");
+</script>
+</body>
+</html>

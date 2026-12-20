@@ -56,6 +56,10 @@ import CumulativeAccessibility.ReciprocalLearning
 import CumulativeAccessibility.PartnerSwitching
 import CumulativeAccessibility.CareTransfer
 import CumulativeAccessibility.PowerDistribution
+import CumulativeAccessibility.CapacityClock
+import CumulativeAccessibility.CapacityGeometry
+import CumulativeAccessibility.CapacityTransfer
+import CumulativeAccessibility.CapacityGrowth
 import CumulativeAccessibility.PrimeRing
 import CumulativeAccessibility.PulseAccess
 import CumulativeAccessibility.RingMemory
