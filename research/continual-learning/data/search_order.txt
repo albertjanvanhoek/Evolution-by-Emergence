@@ -1,0 +1,62 @@
+Input SHA-256 verified. Lower mean rank is better.
+Field              pairs    frozen    lagged    static    yearly  vsFrozen  vsStatic
+all               215729   5.48076   4.99752   5.04124   4.94890    8.817%    0.867%
+clinical           70244   5.02178   4.62843   4.70850   4.57283    7.833%    1.701%
+ecology            21723   5.81653   5.49719   5.51660   5.45035    5.490%    0.352%
+epidemiology       21492   5.19468   4.65613   4.68649   4.59804   10.367%    0.648%
+genomics           36952   6.53607   5.54837   5.55843   5.49800   15.112%    0.181%
+imaging            29751   4.98135   4.41825   4.48005   4.36590   11.304%    1.379%
+neuroscience       60954   4.33797   4.14039   4.18850   4.10907    4.555%    1.149%
+Total checks (frozen, lagged, static hindsight, yearly hindsight): 1182359 1078109 1087541 1067622
+Time variation, lag loss, net vs best static: 19919 10487 9432
+Break-even total update cost per target vs best static: 0.04372152098234359
+Positive, negative and neutral pairs: 14 13 126
+Five largest pair gains and three largest losses (checks):
+numpy tensorflow potential 2473 lag loss 369 net 2104
+matplotlib keras potential 1985 lag loss 163 net 1822
+matplotlib tensorflow potential 1871 lag loss 56 net 1815
+pandas keras potential 2754 lag loss 948 net 1806
+scipy tensorflow potential 1766 lag loss 433 net 1333
+keras pytorch potential 821 lag loss 1038 net -217
+statsmodels scanpy potential 221 lag loss 467 net -246
+matplotlib pytorch potential 43 lag loss 529 net -486
+Start-year sensitivity, all ending 2025. Frozen uses the year before each start.
+2020-25           215729   5.48076   4.99752   5.04124   4.94890    8.817%    0.867%
+2021-25           200870   5.44660   5.00936   5.03089   4.95831    8.028%    0.428%
+2022-25           176445   5.31315   5.01737   5.01876   4.96575    5.567%    0.028%
+2023-25           144640   5.26533   5.03872   5.01683   4.98872    4.304%   -0.436%
+2024-25           109819   5.09487   5.02847   4.99395   4.98885    1.303%   -0.691%
+Omit one tool and rerank both policies:
+numpy             196777   5.02805   4.58686   4.62103   4.53896    8.775%    0.739%
+scipy             191362   5.11011   4.61827   4.65833   4.56931    9.625%    0.860%
+matplotlib        198554   5.02780   4.59279   4.62442   4.54374    8.652%    0.684%
+scikit-learn      176337   5.48172   4.89052   4.94401   4.83105   10.785%    1.082%
+pandas            199942   5.03455   4.59496   4.63397   4.55615    8.731%    0.842%
+seaborn           205933   5.18477   4.67854   4.72434   4.63212    9.764%    0.969%
+statsmodels       209404   5.21712   4.74803   4.79521   4.70140    8.991%    0.984%
+networkx          212680   5.30619   4.84667   4.89181   4.79911    8.660%    0.923%
+biopython         212598   5.30438   4.84431   4.88830   4.79660    8.673%    0.900%
+tensorflow        195137   5.04994   4.60814   4.62625   4.57498    8.749%    0.391%
+keras             201497   5.00397   4.62556   4.65223   4.59131    7.562%    0.573%
+pytorch           186772   4.89596   4.67403   4.72366   4.64034    4.533%    1.051%
+xarray            215522   5.46584   4.98498   5.02879   4.93640    8.798%    0.871%
+dask              215352   5.45753   4.97565   5.01934   4.92698    8.830%    0.870%
+plotly            212473   5.31509   4.83957   4.88353   4.79099    8.947%    0.900%
+scanpy            209942   5.21163   4.76265   4.80855   4.71592    8.615%    0.955%
+napari            214898   5.43235   4.95231   4.99614   4.90361    8.837%    0.877%
+snakemake         212213   5.30567   4.83090   4.87481   4.78275    8.948%    0.901%
+Yearly example. Columns are year, NumPy count, TensorFlow count.
+2019 703 1256
+2020 1212 2217
+2021 2061 3294
+2022 2679 3978
+2023 2867 3443
+2024 3763 3394
+2025 6370 4266
+2025 paper-tool pairs and papers naming any listed tool: 66803 36962
+Temporal-order diagnostic (includes observed sequence): at least as good 1 of 720 median total checks 1136087
+primary flagged 235 mean k*q 2.905733 positive PMC hits 130 of which no two-year dependent 81
+distinct flagged 143 mean k*q 1.400931 positive PMC hits 63 of which no two-year dependent 37
+post-hoc flagged 213 mean k*q 0.263472 positive PMC hits 108 of which no two-year dependent 70
+2025 return-paper proxy: 572
+Same-year illustration of multiplicity, not the D85 estimate: 1033.8000108219253

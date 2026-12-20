@@ -1,0 +1,7 @@
+shape,placement,solved,triples,fraction,rate
+touching,inside,359520,831600,214/495,0.432323232
+touching,unrestricted,3557400,9147600,7/18,0.388888889
+touching,outside,302400,831600,4/11,0.363636364
+disjoint,inside,361350,623700,73/126,0.579365079
+disjoint,unrestricted,9355500,20582100,5/11,0.454545455
+disjoint,outside,222750,623700,5/14,0.357142857
