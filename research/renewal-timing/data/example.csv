@@ -1,0 +1,8 @@
+history,t0,t1,t2,t3,t4,t5,t6
+turns,AB,AC,AB,AC,AB,AC,AB
+permanent,AB,C,A,-,-,-,-
+miss_at_AB,AB,C,A,-,-,-,-
+miss_at_AC,AC,AB,AC,AB,AC,AB,AC
+overlap,AB,ABC,ABC,ABC,ABC,ABC,ABC
+overlap_then_permanent,AB,ABC,ABC,ABC,ABC,ABC,ABC
+overlap_then_no_A,AB,ABC,BC,-,-,-,-
