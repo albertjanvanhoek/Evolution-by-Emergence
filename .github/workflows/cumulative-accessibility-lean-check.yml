@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "formalization/cumulative-accessibility/**"
+      - "research/reciprocal-learning/**"
       - "formalization/collective-alignment/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
@@ -13,6 +14,7 @@ on:
   pull_request:
     paths:
       - "formalization/cumulative-accessibility/**"
+      - "research/reciprocal-learning/**"
       - "formalization/collective-alignment/**"
       - "papers/when-does-change-become-cumulative/**"
       - "papers/the-room-learning-constitution/**"
@@ -26,6 +28,9 @@ jobs:
         working-directory: formalization/cumulative-accessibility
     steps:
       - uses: actions/checkout@v6
+
+      - name: Check the finite reciprocal learning examples
+        run: python3 ../../research/reciprocal-learning/check.py --check
 
       - name: Install elan
         run: |
@@ -69,6 +74,7 @@ jobs:
             CumulativeAccessibility.TamedCapture \
             CumulativeAccessibility.LearnedIdentity \
             CumulativeAccessibility.Reciprocity \
+            CumulativeAccessibility.ReciprocalLearning \
             CumulativeAccessibility.PartnerSwitching \
             CumulativeAccessibility.CareTransfer \
             CumulativeAccessibility.PowerDistribution \
@@ -141,6 +147,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TamedCapture.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearnedIdentity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/Reciprocity.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReciprocalLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PartnerSwitching.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CareTransfer.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerDistribution.lean
