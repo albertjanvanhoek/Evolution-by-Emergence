@@ -1,6 +1,6 @@
 # A network that must remake itself
 
-**Status:** brief, first run and Amendments 1 to 5 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D73.
+**Status:** brief, first run and Amendments 1 to 5 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68b, D70 and D73. (This brief was numbered D68 on its own branch; the files here still say D68. On integration it became D68b, because #174 also used D68; see D106.)
 
 **In short (after Amendment 4, which repaired the accounting the external review found faulty):**
 - A self-maintaining network can grow from a seed to fill its world, but a single network is a lottery: most never land a job before their start-up money runs out.
@@ -19,6 +19,15 @@
 - [AMENDMENT_4.md](AMENDMENT_4.md), [emergence4.py](emergence4.py), [emergence4_report.py](emergence4_report.py), [RESULTS_AMENDMENT_4.md](RESULTS_AMENDMENT_4.md): repaired accounting, reruns and a direct test of the vortex, by the assistant (not independent).
 - [AMENDMENT_5.md](AMENDMENT_5.md), [emergence5.py](emergence5.py), [emergence5_report.py](emergence5_report.py), [RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md): needs that kept things create, after #177, and a vortex test where money is the limit, by the assistant (not independent).
 - [firstrun_v2.py](firstrun_v2.py), [firstrun_v2_compare.py](firstrun_v2_compare.py), [RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md): the first run's broken parts repaired and rerun (Amendment 4, Part 4).
+
+**Raw results are compressed.** The five per-run files `emergence_results.json`, `emergence3_results.json`, `emergence3b_results.json`, `emergence4_results.json` and `emergence5_results.json` are stored as `.json.gz` (about 7 MB instead of 59 MB). The code and the result notes still name the `.json` files, and the code is unchanged, so that it stays as it was committed before each run. Unpack before running a report or spot check:
+
+```bash
+gunzip -k *_results.json.gz
+sha256sum -c RAW_RESULTS.sha256   # the unpacked files are byte-identical to the originals
+```
+
+The unpacked files are ignored by git. They are kept, not dropped: every number in the result notes is regenerated from them by the report scripts, and producing them again takes about 15 to 31 minutes per amendment on two cores.
 
 ## Where this comes from
 
