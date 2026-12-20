@@ -2246,3 +2246,23 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **What changed.** The [order test](research/ring-memory/RENEWAL.md) fixes both losses and the recovery allowance. With six or seven ticks between losses, only erasing B first saves the pair. With automatic retention removed, the one-pulse guarantee on that ring rises from eight to fourteen ticks. A separate ten-site construction with a four-tick deadline can rebuild the whole from one active position when three positions are available. Lean proves the lower bound for a binary state with no start from zero and no solitary self-renewal.
 - **Where the assistant is unsure or disagrees.** The [prior work](research/ring-memory/PRIOR-WORK.md) includes timing-based repair, serial lesions and Boolean dynamics. The three-position rule has an established description as a disjunctive network. The construction depends on placement and clock. A false activation also spreads. Neither benefit on a task nor reproduction of the substrate follows.
 - **Open.** Whether a costed model with endogenous pulses can maintain this behaviour, and whether a system can acquire the locations of its writable positions. The author's reading and independent assessment of novelty remain open.
+
+### D102. Is there a mathematical form of autonomous mutual dependence, and does it bring peace? (Open, December 2026)
+- **How it came up.** The author wrote, in Dutch, about lasting peace: "De grootste kans op langdurige vrede is als we als mensheid anders overelkaar nadenken en elkaar anders zien en benaderen." He described a person as a network of cells and a process, society as a network across borders, and all of us as mutually dependent. The assistant agreed with the core and added a counterpoint from memory, unchecked (D6): economic interdependence has not always prevented war, and uneven dependence can breed resentment.
+- **Author:** "Je hebt gelijk - het is geformaliseerd idee van autonome wederzijdse afhankelijkheid en het van daaruit inrichten - omdat netwerken zo werken - we werken met nodes die anders van elkaar kunnen/moeten zijn. Ze zijn autonomoom maar wederzijds afhankelijk en verbonden"
+- **Author:** "Precies - maar ik ben op zoek naar de wiskundige vertaling. Dus als je daar ideeen voor hebt: graag!"
+- **Author:** "Werk het eerst zelf uit - en voeg het daarna toe aan de repo"
+- **What was done:** definitions and a toy simulation in [research/autonomous-interdependence/](research/autonomous-interdependence/README.md). The assistant proposed three conditions: (a) flows close into loops, (b) no node has high leverage, (c) dependence is seen.
+- **What the model showed** (toy model, parameters chosen by the assistant, 20 seeds):
+  - specialisation alone raised dependence *and* breaks. Breaks per node per 100 steps went from 0.00 to 5.08;
+  - attacks landed on ties that carried little dependence: 0.27 against 2.80 on the average tie at *h* = 0.8. Ties between nodes making the same good took more than their share of the attacks;
+  - unseen dependence was the strongest lever. It tipped the network into collapse: 0.12 to 0.97 of nodes collapsed as μ went from 0 to 0.75. The single-tie threshold is built in; the network-wide collapse is not;
+  - concentration lowered breaks but raised leverage and collapse;
+  - condition (a), as defined, did not predict peace. Net transfer towards need behaved as solidarity, not capture.
+- **Assistant:** the model supports the author's emphasis on *seeing* each other over interdependence as such. Its proposal is to revise the hypothesis: no extraction and net transfer only towards need, in place of (a); (b) and (c) as they are; and a new (d), dependence along every tie.
+- **Where the assistant is unsure:**
+  - the results depend on how loot, need and grievance were written, and on calibration choices made while building. All are listed in the note. Only one robustness check was done (a higher attack cost);
+  - the threshold behind (c) is put in by hand, so (c) is partly true by construction;
+  - in the model "seeing" is a fixed dial. In the author's frame it is learned, so the next step is to let nodes learn *P*;
+  - nothing is called new. The literature on trade and conflict was not read for this note; an audit should come first (D47).
+- **Author:** view on the results not yet recorded.
