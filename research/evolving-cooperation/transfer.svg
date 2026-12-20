@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700" role="img" aria-labelledby="title description">
+<title id="title">The same transfer reverses its effect under two rules</title>
+<desc id="description">Moving one unit from B to A reduces joint survival under 0211 and increases survival under 0202. Both arms face identical losses.</desc>
+<rect width="1040" height="700" fill="#fcfcfa"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="44" y="49" text-anchor="start" fill="#142f41" font-size="32" font-weight="700">Ten units, two ways to share them</text>
+<text x="44" y="86" text-anchor="start" fill="#486072" font-size="21" font-weight="400">Chance that both partners survive the next 48 rounds under identical future losses</text>
+<text x="286" y="142" text-anchor="middle" fill="#142f41" font-size="23" font-weight="700">A gets 4, B gets 6</text>
+<line x1="286" y1="163" x2="286" y2="466" stroke="#e0e7e8" stroke-width="1"/>
+<text x="730" y="142" text-anchor="middle" fill="#142f41" font-size="23" font-weight="700">A gets 5, B gets 5</text>
+<line x1="730" y1="163" x2="730" y2="466" stroke="#e0e7e8" stroke-width="1"/>
+<line x1="132" y1="466" x2="982" y2="466" stroke="#e0e7e8" stroke-width="1"/>
+<text x="108" y="473" text-anchor="end" fill="#486072" font-size="19" font-weight="400">35%</text>
+<line x1="132" y1="401" x2="982" y2="401" stroke="#e0e7e8" stroke-width="1"/>
+<text x="108" y="408" text-anchor="end" fill="#486072" font-size="19" font-weight="400">40%</text>
+<line x1="132" y1="336" x2="982" y2="336" stroke="#e0e7e8" stroke-width="1"/>
+<text x="108" y="343" text-anchor="end" fill="#486072" font-size="19" font-weight="400">45%</text>
+<line x1="132" y1="271" x2="982" y2="271" stroke="#e0e7e8" stroke-width="1"/>
+<text x="108" y="278" text-anchor="end" fill="#486072" font-size="19" font-weight="400">50%</text>
+<line x1="132" y1="206" x2="982" y2="206" stroke="#e0e7e8" stroke-width="1"/>
+<text x="108" y="213" text-anchor="end" fill="#486072" font-size="19" font-weight="400">55%</text>
+<line x1="286" y1="278.21" x2="730" y2="238.82" stroke="#006f70" stroke-width="5"/>
+<circle cx="286" cy="278.21" r="9" stroke="#fcfcfa" stroke-width="2" fill="#006f70"/>
+<circle cx="730" cy="238.82" r="9" stroke="#fcfcfa" stroke-width="2" fill="#006f70"/>
+<text x="266" y="286.21" text-anchor="end" fill="#006f70" font-size="24" font-weight="700">49.45%</text>
+<text x="750" y="246.82" text-anchor="start" fill="#006f70" font-size="24" font-weight="700">52.48%</text>
+<text x="508" y="237.515" text-anchor="middle" fill="#006f70" font-size="23" font-weight="700">Rule 0202</text>
+<line x1="286" y1="364.66" x2="730" y2="423.83" stroke="#aa451f" stroke-width="5"/>
+<circle cx="286" cy="364.66" r="9" stroke="#fcfcfa" stroke-width="2" fill="#aa451f"/>
+<circle cx="730" cy="423.83" r="9" stroke="#fcfcfa" stroke-width="2" fill="#aa451f"/>
+<text x="266" y="372.66" text-anchor="end" fill="#aa451f" font-size="24" font-weight="700">42.80%</text>
+<text x="750" y="431.83" text-anchor="start" fill="#aa451f" font-size="24" font-weight="700">38.24%</text>
+<text x="508" y="434.245" text-anchor="middle" fill="#aa451f" font-size="23" font-weight="700">Rule 0211</text>
+<rect x="38" y="498" width="964" height="162" rx="8" fill="#edf2f2"/>
+<text x="63" y="536" text-anchor="start" fill="#486072" font-size="19" font-weight="700">A’s rule</text>
+<text x="450" y="536" text-anchor="end" fill="#486072" font-size="19" font-weight="700">Only 5–5 survives</text>
+<text x="700" y="536" text-anchor="end" fill="#486072" font-size="19" font-weight="700">Only 4–6 survives</text>
+<text x="975" y="536" text-anchor="end" fill="#486072" font-size="19" font-weight="700">Net change</text>
+<text x="63" y="584" text-anchor="start" fill="#006f70" font-size="22" font-weight="700">0202</text>
+<text x="450" y="584" text-anchor="end" fill="#142f41" font-size="22" font-weight="400">10.46%</text>
+<text x="700" y="584" text-anchor="end" fill="#142f41" font-size="22" font-weight="400">7.43%</text>
+<text x="975" y="584" text-anchor="end" fill="#006f70" font-size="22" font-weight="700">+3.03 points</text>
+<text x="63" y="629" text-anchor="start" fill="#aa451f" font-size="22" font-weight="700">0211</text>
+<text x="450" y="629" text-anchor="end" fill="#142f41" font-size="22" font-weight="400">5.93%</text>
+<text x="700" y="629" text-anchor="end" fill="#142f41" font-size="22" font-weight="400">10.49%</text>
+<text x="975" y="629" text-anchor="end" fill="#aa451f" font-size="22" font-weight="700">−4.55 points</text>
+<text x="44" y="686" text-anchor="start" fill="#486072" font-size="17" font-weight="400">Net changes use unrounded probabilities. B follows the same rule throughout.</text>
+</g></svg>

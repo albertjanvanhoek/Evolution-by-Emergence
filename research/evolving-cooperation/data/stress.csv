@@ -1,0 +1,7 @@
+q,u,v,transitions_checked,lethal_by,first_unavoidable_failure_from_full
+2,3,4,10,5,3
+3,4,6,43,8,6
+4,5,8,111,10,8
+5,6,10,226,13,10
+6,7,12,400,15,13
+7,8,14,645,18,15
