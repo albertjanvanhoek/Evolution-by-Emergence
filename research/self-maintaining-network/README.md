@@ -1,0 +1,63 @@
+# A network that must remake itself
+
+**Status:** one brief, nothing built yet (13 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
+
+- [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
+- [check_174_review.py](check_174_review.py): two checks from the review that led here.
+
+## Where this comes from
+
+The author asked for an adversarial review of pull request #174 (vortex building costs). Then he asked:
+
+> "Are the network autopeiotic? I mean I think the idea was based on this thought experiment of reproducing robots - it is in the repo somewhere."
+
+The thought experiment is [*The Arithmetic of Staying Alive*](../../Individual_essays/The%20artihmetic%20of%20staying%20alive.tex). Its robot is nothing but its own rebuilding. It must harvest at least what rebuilding costs, every cycle, or it is gone. It has no durable core and cannot coast. [CORE.md](../../CORE.md) names autopoiesis as the root of the ledger: "a system that is its own rebuilding".
+
+The network in #174 is not like that:
+
+| | The robot | The #174 network |
+|---|---|---|
+| What must be rebuilt | all of itself, every cycle | nothing; links never wear, the base star is fixed |
+| What happens if it cannot pay | it is gone | its account goes negative; the links stay |
+| Who builds | the robot | partly the network itself: the flow that builds a link runs through its own links |
+| Who decides | the system | a planner outside it, who knows the future |
+| What it makes | itself, and copies | a transport service for a customer |
+
+A machine that makes something other than itself, like a factory, is what Maturana and Varela call allopoietic. The #174 network is one.
+
+The author then said:
+
+> "Yes go straight to the brief though - lets explore this new direction"
+
+## What the review of #174 found
+
+The review was written by an assistant of the same model family as the one that wrote #174. It is not an independent reading. Four points matter here:
+
+1. **The gain in reach is built into the cost rule.** In #174, building a link costs more when the resistance between its ends is higher. Adding conductance anywhere never raises any resistance. So any improvement makes nearby links cheaper to build.
+2. **The paid link may not be upgraded.** #174 keeps the link 0–4 fixed. `check_174_review.py` lets it gain up to 1 extra conductance. The outlay needed to survive the price cut then falls from 3.54 to 1.76, against an opening grant of 1.60. The resistance on the test link 1–2 falls only from 2 to 1.82, not to 1.16. Most of the staged financing and most of the gain in reach disappear.
+3. **"Eight stages" is set by the deadline.** The closer the deadline is to the fastest possible time, the more often the network must reinvest, as with compound interest. Any number of stages can be forced this way.
+4. **Upkeep.** The planned test used upkeep 0.1 per link. The follow-ups used 1/400. In #174's own access test, the final state's advantage vanishes at upkeep 0.026 (`check_174_review.py`). At 0.1 it reverses.
+
+Point 4 is a hint for this direction. In #174 the more a network has to pay to keep its structure, the less that structure buys. A self-maintaining network makes that cost central.
+
+## The idea, in plain words
+
+- A self-making network keeps itself by delivering a flow and spending what it earns on rebuilding its own links.
+- Published adaptive network models come close. In them, a link's strength responds to the flow it carries. As the assistant recalls, links that carry little flow fade (to be checked in the sources; the brief asks for this). Optimal networks for one steady flow are trees; loops appear when flows fluctuate or links can fail (Katifori, Szöllősi and Magnasco 2010; Corson 2010; abstracts read).
+- So the expectation is the reverse of #174. A network that keeps itself alive by serving one job should prune what that job does not use, and lose reach. Reach should survive only when the world keeps changing.
+
+## Hypotheses (conjecture)
+
+1. **Closure:** a network with a local rule can pay for its own upkeep from the flow it delivers, in some range of conditions.
+2. **Pruning:** under one fixed job, keeping itself alive costs it reach for other jobs, beyond what the amount of material explains.
+3. **Variation keeps reach:** under a changing demand, it keeps structure that makes a new demand cheaper to take on, after upkeep, than for a network that never met variation.
+4. **The vortex:** that retained structure can pay for itself, so that reach and upkeep feed each other rather than upkeep eating reach.
+
+If 1 to 3 hold and 4 holds somewhere, the reading for Evolution by Emergence would be this: a system that must remake itself widens its reach only when the world keeps changing, and only where the extra structure pays its own way. That reading would still need its own argument. The experiment tests only the hypotheses.
+
+## What is known and what is not
+
+- **Sources checked.** The bibliographic details of the papers in the brief were checked against publisher or repository pages. Some abstracts were read. No full text was read. The brief asks the modeller for exact passages.
+- **Not known to the assistant:** whether a network that pays its own upkeep from its own flow has already been modelled, and whether it keeps reach for flows it was not shaped by.
+- **Related:** pull request #160 has a brief on loops and hysteresis in the same family of models. A modeller may share code between the two, but the runs and failure criteria are separate.
+- **Who builds it:** another modeller, from the brief (D47, D51). The assistant chose not to build it.
