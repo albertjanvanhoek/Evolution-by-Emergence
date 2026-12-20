@@ -39,6 +39,7 @@ Each has a reason in [DIALOGUE.md](DIALOGUE.md).
   - develop on the branch the session assigns;
   - open pull requests against `main`;
   - CI runs Lean builds, audits and README checks, and every check must pass.
+- **Dialogue numbers:** before taking a D-number, check `DIALOGUE.md` on `main` and the open pull requests. When two branches still collide, the later one gets a "b" on merging, with a line in the merge entry (D106).
 - **The transfer test** ([experiments/transfer-test/](experiments/transfer-test/)) carries a canary string. Never show its materials to a reader before a test.
 - **Adding a Lean module:** prefer core Lean with no Mathlib, include a witness theorem, and update all of these places together:
   1. the module list and the `lake env lean` lines in `.github/workflows/cumulative-accessibility-lean-check.yml`;

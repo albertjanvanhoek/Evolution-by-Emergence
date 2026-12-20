@@ -48,10 +48,7 @@ Three computed examples show that every premise can hold:
 - [ThreeNodeVortex.lean](EbEModel/ThreeNodeVortex.lean) checks both directions, deletion at every phase, the counterfactual singleton test and two interventions.
 - [ReturnMap.lean](EbEModel/ReturnMap.lean) derives all four regimes for the stated pulse history and proves that the first visible disagreement can be delayed arbitrarily.
 - [FiniteActivity.lean](EbEModel/FiniteActivity.lean) proves eventual periodicity of activity under the finite blank-start assumptions once input stops. It classifies the true weights even when some grow without bound.
-
 - [SplitTrigger.lean](EbEModel/SplitTrigger.lean) (D94) shows that a link above the cap joins two nodes that stay active from then on, so a splitting rule acts only on locked pairs. See [the exploration](../../research/link-splitting/README.md).
-
-The 26 results above and 39 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## When can activity escape repetition? (D95)
 
@@ -62,6 +59,7 @@ The 26 results above and 39 additional public theorems are included in [Audit.le
 - [EventOrder.lean](EbEModel/EventOrder.lean) checks that the joint order of two such independent histories need never repeat even when idle ticks are erased.
 
 After `lake build`, run `lake env lean HandoverAudit.lean` for the additional audit.
+
 ## Two clocks: a dead triangle restarted by its partner (D99)
 
 [Study, counts and limits](../../research/two-clocks/README.md). Two D93 triangles, joined by fixed one-way links between single nodes, with a rest rule (a node active now is not active next). Each triangle still changes with use by `step`; the other triangle enters as outside input.
@@ -82,7 +80,7 @@ After `lake build`, run `lake env lean HandoverAudit.lean` for the additional au
 
 [The D101 review](../../research/second-loss/SCAR.md) relates this vulnerability to D100's neighbour disagreement. [Healing.lean](EbEModel/SecondLoss/Healing.lean) checks a marker of the phase difference and one designed correction with extra messages. From the vulnerable phase the corrected trajectory rejoins the full undamaged state in seven ticks and remains identical. The rule fails to restore other phase arrangements.
 
-The 26 results above and 102 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
+The 26 results above and 104 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 
