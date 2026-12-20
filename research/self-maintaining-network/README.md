@@ -1,9 +1,24 @@
 # A network that must remake itself
 
-**Status:** one brief, nothing built yet (13 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68.
+**Status:** brief, first run and Amendments 1 to 5 done (15 December 2026). See [DIALOGUE.md](../../DIALOGUE.md), D68, D70 and D73.
+
+**In short (after Amendment 4, which repaired the accounting the external review found faulty):**
+- A self-maintaining network can grow from a seed to fill its world, but a single network is a lottery: most never land a job before their start-up money runs out.
+- Honest open routing keeps more networks functioning than going it alone (more in 16 of 20 paired worlds, fewer in 0). Policing turns free riding from a gain into a loss.
+- Memory that maintains without growing keeps more structure through lean seasons, but changes no network's survival.
+- The direct test of a self-financing vortex could barely be run in this world. Where money was actually invested (5 pairs), it paid itself back in 3 and fully financed a further round in 1. The question stays open.
+- **Amendment 5** brings #177's needs loop into the network: each newly connected place creates `v` new needs. With `v` ≤ 1 no network grows past a small area; with `v` = 1.5 or 2 almost all do. Growth stops when new needs land where the network already is. In a world where money is the limit, investing in expansion paid itself back and funded further exploration in 10 of 17 pairs where kept things create needs, against 5 of 26 where they do not. It brought growth forward, not further ([RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md)).
+- The first run's broken parts are repaired ([RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md)). All results are the assistant's and provisional. See [the review and response](../../verification/audits/2026-12-15-pr176/RESPONSE.md).
 
 - [BRIEF.md](BRIEF.md): for an outside modeller. Give them that file only.
 - [check_174_review.py](check_174_review.py): two checks from the review that led here.
+- First run, by an outside modeller: [LITERATURE.md](LITERATURE.md), [DESIGN.md](DESIGN.md), [simulate.py](simulate.py), [RESULTS.md](RESULTS.md).
+- [AMENDMENT_1.md](AMENDMENT_1.md), [amendment.py](amendment.py), [RESULTS_AMENDMENT_1.md](RESULTS_AMENDMENT_1.md): a follow-up after a review of the first run, by the assistant (not independent).
+- [AMENDMENT_2.md](AMENDMENT_2.md), [emergence.py](emergence.py), [emergence_report.py](emergence_report.py), [sanity_cap.py](sanity_cap.py), [RESULTS_AMENDMENT_2.md](RESULTS_AMENDMENT_2.md): a new model with emergence, innovation and collaboration, by the assistant (not independent).
+- [AMENDMENT_3.md](AMENDMENT_3.md), [emergence3.py](emergence3.py), [emergence3_report.py](emergence3_report.py), [RESULTS_AMENDMENT_3.md](RESULTS_AMENDMENT_3.md): reality and same-history counterfactuals, by the assistant (not independent).
+- [AMENDMENT_4.md](AMENDMENT_4.md), [emergence4.py](emergence4.py), [emergence4_report.py](emergence4_report.py), [RESULTS_AMENDMENT_4.md](RESULTS_AMENDMENT_4.md): repaired accounting, reruns and a direct test of the vortex, by the assistant (not independent).
+- [AMENDMENT_5.md](AMENDMENT_5.md), [emergence5.py](emergence5.py), [emergence5_report.py](emergence5_report.py), [RESULTS_AMENDMENT_5.md](RESULTS_AMENDMENT_5.md): needs that kept things create, after #177, and a vortex test where money is the limit, by the assistant (not independent).
+- [firstrun_v2.py](firstrun_v2.py), [firstrun_v2_compare.py](firstrun_v2_compare.py), [RESULTS_FIRSTRUN_V2.md](RESULTS_FIRSTRUN_V2.md): the first run's broken parts repaired and rerun (Amendment 4, Part 4).
 
 ## Where this comes from
 
@@ -60,4 +75,4 @@ If 1 to 3 hold and 4 holds somewhere, the reading for Evolution by Emergence wou
 - **Sources checked.** The bibliographic details of the papers in the brief were checked against publisher or repository pages. Some abstracts were read. No full text was read. The brief asks the modeller for exact passages.
 - **Not known to the assistant:** whether a network that pays its own upkeep from its own flow has already been modelled, and whether it keeps reach for flows it was not shaped by.
 - **Related:** pull request #160 has a brief on loops and hysteresis in the same family of models. A modeller may share code between the two, but the runs and failure criteria are separate.
-- **Who builds it:** another modeller, from the brief (D47, D51). The assistant chose not to build it.
+- **Who built it:** an outside modeller ran the first study. The assistant ran Amendment 1 after that modeller could not continue.
