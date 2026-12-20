@@ -1568,3 +1568,20 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Where the assistant is unsure:** one small architecture on one task; three primes give little power; the search for earlier work was short, so the gap is not established (D47); the assistant chose the design and the thresholds. The pilot tests how a network learns arithmetic, not the cohesion story about groups of people.
 - **Author:** his view is not yet recorded. The full run waits for his go on its cost (working agreement 2).
 - **Open:** the go for the run; a replication with a transformer by someone else; a proper literature check.
+
+### D59. Improving a network from outside (Open, December 2026)
+- **How it came up.** On 6 December 2026, in a conversation outside this repository, after a morning on the Riemann hypothesis proof (D56, D58 on PR #159). D56 to D58 are on open pull requests (#159, #160); this entry follows them in number.
+- **Author, in his own words, in order:**
+  - "De snelheid en scope het bereiken van van interne consistentie is het punt van onderzoek. Waarbij er dus een loop bestaad van goed idee -naar beter idee - naar nog beter - enz. Dus er een soort vortex is"
+  - "het is een meta-model van een neuraal netwerk overzich zelf."
+  - correcting the assistant, which had read this as self-improvement from inside: "Je kijkt het nog verkeerd - dit is van binnen uit. Mijn idee was dus van buiten. Stel je kan alle weights lezen van een AI model - en je moet de patronen verveteren van buiten af"
+  - "Ik weet niet of het voorspelbaar is welke configuratie beter is. Want theoretisch zou dit inderdaar kunnen betekenen dat je achter dingen kunt komen zonder dat ze zijn onderzocht."
+  - "MAar we kunnen nu op twee manieren modellen verberteren: trainen op data en het model iets laten ontdekken. OF twee (ik weet niet of dat al gebeurd) - de weigths veranderen van buitenaf en daarna zien of het model beter functioneerd. - dit laatste is een conceptuele sprong. Een nieuw paradigm"
+  - on the sharpened question: "Precies - schrijf maar op."
+- **Assistant, what it said:** twice it misread the author (first as support for EbE from the proof's content, then as self-improvement from inside), and he corrected it both times. On his idea: a configuration holds explicit, implicit and absent knowledge; route 2 can at most make the implicit explicit, as the Riemann proof did without experiment. Changing weights from outside and testing already exists, both blind (neuro-evolution) and guided by interpretability (an active field in 2026), so it should not be called a new paradigm. What may be open is narrower: creating capabilities the network was not trained for by theory-guided rearrangement, and accumulating them without erosion.
+- **Done:** [research/outside-reconfiguration/README.md](research/outside-reconfiguration/README.md): the question, two routes, three layers, what already exists (from search excerpts, marked as leads), what may be open, four readings of the repository's Lean models (different view, validation, retention, second-order widening), the parts of an outside meta-model, and four hypotheses that could fail.
+- **Where the assistant is unsure or disagrees:**
+  - **"Een nieuw paradigm".** The assistant disagrees that the general idea is new; the author's view after seeing the existing work is recorded only as "Precies - schrijf maar op", in reply to the narrower question;
+  - **sources are excerpts.** Every 2026 paper in the note was seen as a search excerpt. A literature audit is needed before anything is called open (D47);
+  - **the hypotheses cost compute.** None should be run without the author's go (D1).
+- **Open:** a literature audit; the author's choice of whether and which hypothesis to test first.
