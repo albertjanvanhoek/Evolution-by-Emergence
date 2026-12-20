@@ -99,3 +99,4 @@ Unchanged in its results and its table.
 
 ## Since this release
 
+- [The speed of access to new functions](research/capacity-clock/README.md) (D110). Four Lean modules and a simulation show how overlap and spare resources affect first arrivals, and when a network can use past delivery to improve its next project. Includes two networks with identical histories and opposite responses to the same change.

@@ -2326,3 +2326,13 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the release archives work that no human has read in full,** from 44 pull requests. Each is labelled where it stands;
   - **the release notes are the assistant's summaries of the assistant's work.** Each line was checked against its pull request, not against every result file. Agreement 7 says such summaries tend to say more than the results; a reader should check the lines that matter to them.
 - **Open:** the author's go to merge #203 and then this release.
+
+### D110. The speed at which a capacity becomes available (Open, 20 December 2026)
+
+- **Author** — “Exactly think you! Your insight and role about organization is spot on and very important. To understand its importance read PR205. Where I define organization as "geometry" but read it as the same.”
+- **Author** — “Exactly - and there is some speed to it - in the capicity becoming available (which depends on the strucutre/organzation of the current). It is interesting”
+- **Author** — “Exactly - what can you formalize about this. If any - please do and add to the repo. Thank you.”
+- **Assistant** — I counted first arrivals of distinct functions per round. With retained functions, monotone offers and full use of a fixed slot budget, a batch gives positive acceleration exactly when there were spare slots and it opens more distinct offers than it completes. In one pair of graphs the same observed speed of four becomes three or nine. In another pair even every labelled stock at every date and all degrees agree, yet the same reassignment changes early service from six to four or from six to eight.
+- **Assistant, where I am unsure** — I chose the list of functions, equal duration, unit work and permanent retention. Those choices can hide maintenance, unequal usefulness and the value of backups. I supplied the sensor and the possible change of wiring. A remembered observation pays under a precise condition on reuse and changes of context. Its advantage almost vanishes in a larger design space. The proofs leave open how a network acquires the ability to model and change its own organization.
+- **Record** — [Capacity clock](research/capacity-clock/README.md) and [proof guide](research/capacity-clock/PROOFS.md). Four Lean modules in cumulative accessibility, a simulation, a complete count for the small design space and a browser experiment. The core is unchanged.
+- **Open** — The author's reading of these choices and results, and independent testing of the proposed connection to real networks.
