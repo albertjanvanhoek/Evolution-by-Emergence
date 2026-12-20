@@ -2312,7 +2312,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **old numbers in files.** A reader who meets "D68" in `research/self-maintaining-network/` has to know it means D68b. Only the table above says so.
 - **Decision:** merge the integration branch into `main` as one merge commit once all checks are green, on the author's go.
 
-### D107. Release v23.4 (Open, 20 December 2026)
+### D107. Release v23.4 (Decided, 20 December 2026)
 
 - **Author:** "Please prepare a merge and new release".
 - **Assistant, what was prepared:** v23.4, on a branch built on the integration of D106. `RELEASE_NOTES.md` is rewritten for it. `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example, the integration check and the verification index are brought up to date. `CORE.md` and the core are unchanged.
@@ -2326,6 +2326,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the release archives work that no human has read in full,** from 44 pull requests. Each is labelled where it stands;
   - **the release notes are the assistant's summaries of the assistant's work.** Each line was checked against its pull request, not against every result file. Agreement 7 says such summaries tend to say more than the results; a reader should check the lines that matter to them.
 - **Open:** the author's go to merge #203 and then this release.
+- **Outcome:** #203 and #204 were merged into `main`, and v23.4 was published on 20 December 2026.
 
 ### D108. Capacity in geometry: does learning to learn shorten the paths to new function? (Open, 20 December 2026)
 
@@ -2390,3 +2391,21 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Assistant, where I am unsure** — The possibility of discovering a new source has a fixed price here. A single attempt is critical to the value of route information in the two-route example. The example grants the source knowledge of the next route, reliable tests and a stable world for the archived facts. It prices teaching without deriving its costs. The general pooling result reserves a whole review and permits large messages. I would test the claim about turnover on changed routes and new questions, with equal resources and a second-attempt control.
 - **Record** — [Argument](research/anchored-correctability/SCAP_TRANSMISSION.md), [proofs and checks](research/anchored-correctability/SCAP_CHECKS.md) and D-P7 in [PREDICTIONS.md](PREDICTIONS.md). The optional joint Lean check uses the two layouts in #207. No change to the 96 core results.
 - **Open** — The author's assessment of the transmission model, and how the first workable correction procedure arises.
+
+### D112. Release v24.0 (Open, 20 December 2026)
+
+- **Author:** "Please read the new PRs on EbE. To be honest - perhaps this might be worth a new release - eventhough we had one this morning."
+- **Assistant:** read #205 to #208. All had green checks and none touched the core. Found one thread through them: how a network's organization, which its accounts do not show, sets how fast it gains capacity and whether that survives a handover. Said that by the precedent of D49, D54 and D107 the number would be v23.5, since nothing enters the core. Raised three cautions: merging the release publishes it under the author's name with a DOI; the four pull requests were written within one afternoon and none has an outside reader; they conflict when combined, so an integration branch must come first. Suggested reading the capacity-clock note (D110) before the release.
+- **Author:** "Prepare for a v24 release"
+- **Assistant, what was prepared:**
+  - **the integration** (#209): #205 to #208 merged in that order with merge commits. Conflicts in `DIALOGUE.md`, `RELEASE_NOTES.md` and the cumulative-accessibility workflow were resolved by keeping both sides; no dialogue numbers collided. One README line was added for D108;
+  - **the release** on top of it: `RELEASE_NOTES.md` rewritten for v24.0; `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example and the integration check brought to v24.0; D107 marked decided, as v23.4 was published. `CORE.md` and the core are unchanged.
+- **Choices the assistant made, for the author to confirm:**
+  - **the number:** v24.0, as the author asked. It breaks the precedent that a major version marks a change to the core. The author's reason is not recorded;
+  - **the keywords:** "learning to learn", "evolvability", "institutional memory" and "succession" are added to the citation and Zenodo metadata;
+  - **the tone:** the notes say in their opening lines that this release is not new theory, that the four pull requests were written in one afternoon, and that no human expert has reviewed them.
+- **Where the assistant is unsure or disagrees:**
+  - **merging the release publishes it.** The publish workflow tags it and Zenodo archives it under the author's name with a DOI. That cannot be undone in the way a commit can;
+  - **the combination has only been checked by CI.** Each pull request passed alone; #209 is the first combined build;
+  - **the release notes are an assistant's summaries of assistants' work.** Each line was checked against its pull request and its README, not against every result file. Agreement 7 says such summaries tend to say more than the results.
+- **Open:** the author's go to merge #209 and then this release.

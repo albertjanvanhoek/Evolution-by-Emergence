@@ -3,103 +3,83 @@
 *How You Live in Your Own Simulation of Reality — and How We Can Still Share a World*  
 **A Theory of Persistence, Emergence, Learning, and Correctable Intelligence**
 
-**Evolution by Emergence v23.4**
+**Evolution by Emergence v24.0**
 
-v23.4 keeps everything in v23.3 and adds the work of 24 November to 20 December 2026: 44 pull requests, #158 to #202. None of it enters the core:
-- [`CORE.md`](CORE.md) and [`EbECore.lean`](formalization/ebe-core/EbECore.lean) are unchanged in their results; the core still audits **96** results. Their wording now says that the conduct the theory describes is derived, not added (D55).
-- **One model for EbE** (D89, D93 to D95, D99 to D101): a new core-Lean project, [`formalization/ebe-model/`](formalization/ebe-model/README.md), in which evolution, hysteresis and emergence are facts about one network that changes with use.
-- **Primes, reciprocity and rings** (D56 to D60, D72, D75, D97, D98): a book chapter, five pilots, a geometry note and seven Lean modules.
-- **Retention, reinvestment and the vortex** (D62 to D71, D73): what kept work pays for, in models and on data. Several results are negative and are kept as such.
-- **A real commons** (D74, D78 to D86): pre-registered tests on conda-forge and PubMed Central.
-- **Learning capacity, renewal and cooperation** (D76, D77, D86b to D91, D96): self-rebuilding machines, mutual renewal and reciprocal learning.
-- **Notes** on outside reconfiguration, loss of control, informing, autonomous interdependence, reflective doubt, making time and structural epistemic dynamics, and one archived conversation.
-- [`DIALOGUE.md`](DIALOGUE.md) now runs to D106. Six numbers that two branches used are told apart by a "b" (D106).
+v24.0 keeps everything in v23.4 and adds the work of the afternoon of 20 December 2026: four pull requests, #205 to #208. None of it enters the core:
+- [`CORE.md`](CORE.md) and [`EbECore.lean`](formalization/ebe-core/EbECore.lean) are unchanged; the core still audits **96** results.
+- **One question runs through all four:** how the organization of a network, which a snapshot of its accounts does not show, sets how fast it gains new capacity, and whether that capacity survives a handover.
+- **Capacity in geometry** (D108): a concept note. No proofs.
+- **The same present, two different futures** (D109): four Lean modules, a simulator and tables.
+- **The capacity clock** (D110): four Lean modules, a complete count of a small design space and a simulation.
+- **SCAP across generations** (D111): eight Lean modules, a handover simulation and a new prediction, D-P7.
+- [`DIALOGUE.md`](DIALOGUE.md) now runs to D112.
 
-Nothing is removed. **This release should not be read as new theory.** Each addition is labelled where it stands as a working note, a pilot, a brief or an exploration. Most were written and run by the assistant, so they are not independent. **No human expert has reviewed any of the additions.**
+Nothing is removed. **This release should not be read as new theory.** The four pull requests were written within one afternoon. Three were written and checked by AI assistants; the fourth was written by the assistant with the author. None is independent, and **no human expert has reviewed any of them.**
 
 ## 1. The core
 
-Unchanged in its results and its table.
+Unchanged in its results, its wording and its table.
 
-- **The ethics is derived, not added (D55).** Working agreement 6, `CORE.md`, the creed, the live research notes and four Lean comments said that values are stated separately. They now say that the conduct the theory describes is derived from the conditions of continued existence of a learning process. Two limits stay: the derivation is about persistence without end, so lasting for a while proves nothing; and what is owed to parts the network does not depend on is open (D7). No Lean result changed. The archive is kept as written.
-- `CLAUDE.md` gains one convention: how to choose a dialogue number (D106).
+## 2. Capacity in geometry (D108)
 
-## 2. One model for EbE (D89, D93 to D95, D99 to D101)
+[`research/capacity-in-geometry/`](research/capacity-in-geometry/README.md). It began with a podcast conversation between Donald Hoffman and Michael Levin. The author's reply: space and time are derived from change, and what lies underneath is the network's organization and what it allows, its "geometry".
 
-[`formalization/ebe-model/`](formalization/ebe-model/README.md), core Lean with no Mathlib, beside the core and not in it. The author's correction set its form: "the model is a network model with evolution and hysteresis - there is no ledger".
+- **The line in seven steps:** time as counted change; distance in accessibility space as the fewest affordable moves; functions laid out in that space; learning to learn as a change of the moves, which shortens paths; prediction as learning where functions lie; emergence that stays emergence when it is predicted; and the cost of all of this.
+- **The author's meaning of emergence** is used: a function that no part has appears when the parts combine, and predicting it does not remove the emergence. The author holds that there is no floor to prediction, because learning keeps changing the space; the note reads this as a moving frontier, and he agreed.
+- **Five hypotheses that could fail**, including a shuffle control (no layout of functions, no gain) and the author's bet that a scrambled network relearns faster, with a five-arm design that separates leftovers of the old task from a better ability to learn.
+- **An open thought:** two clocks on Earth, the sun clock and a capacity clock that speeds up in blooms and slows in quiet periods.
+- **Status:** words only. Step 4 is a reading of the existing second-order click, not a new result. Five papers were read through automatic accounts of their full text; the others are marked. No literature audit has been done (D47).
 
-- **The model:** nodes; connections with a whole-number strength; a node fires when outside input plus input from active nodes reaches its threshold; connections between nodes active together strengthen, and the rest fade.
-- **26 results** about that rule: variation, selection, a derived ledger, efficiency, hysteresis and emergence. They are close to their definitions.
-- **Three-node rotation and finite activity (D93):** two pulses can select a nine-step rotation in which every link vanishes and is rebuilt. Under the stated finite assumptions, a fixed network of this kind repeats its activity once input stops.
-- **Links that make nodes (D94):** a lemma that only locked pairs can trigger a split, and simulations of splitting at one parameter point.
-- **Returning strength (D95):** with a finite readout and separate weight updates, activity never repeats exactly when some single link grows without bound.
-- **Two clocks, learned clocks and a second loss (D99 to D101):** two triangles can restart each other through fixed links, and also through learned ones. A ring that recovers from one loss can be left unable to recover from a matched second loss.
-- **Checks:** `Audit.lean` prints 130 axiom lines and `HandoverAudit.lean` 32, none with `sorryAx`. Python replays agree with Lean. Each result is one rule, often one parameter setting.
+## 3. The same present, two different futures (D109)
 
-## 3. Primes, reciprocity and rings (D56 to D60, D72, D75, D97, D98)
+[`research/ownership-and-shared-progress/`](research/ownership-and-shared-progress/README.md).
 
-- **Book, Chapter 14** (D56, D58): [`Chapters/Chapter_14.tex`](Chapters/Chapter_14.tex), on primes, reciprocity and the Riemann hypothesis. Three outside review rounds found the synthesis stronger than its results; the chapter was cut back to what holds ([reviews and response](verification/audits/2026-12-05-chapter-14/RESPONSE.md)). Its reading of the proof as a budget is an analogy with two hypotheses that are not yet tests.
-- **A brief on hysteresis** (D57): [`research/loop-hysteresis/`](research/loop-hysteresis/BRIEF.md), for another modeller, with `RetentionHysteresis.lean`. The module is close to arithmetic; switching-cost hysteresis is known.
-- **Pre-registered pilots** on cohesive sizes (D58b), rhythms (D59) and grokking at prime and composite moduli (D60). Properties of single things (a prime size) shrank under testing; properties of relations (a shared divisor) held.
-- **Prime organizations** (D72) and **a shared ceiling** (D75): at odd sizes the regular polygon uniquely maximizes one shared price exactly when the number of sites is prime, which is classical geometry. A population model fails its own robustness criterion.
-- **Prime rings and ring memory** (D97, D98): six Lean modules, `PrimeRing` to `RingEmergence`. In a ring of 7 every rhythm reaches every node; in rings of 6 and 8 some do not, while each node sees the same locally. After a ring of seven grows to eight, a shortcut formed at seven can help the new site acquire its own, which can then restore the first.
+- **What can be forecast from the same accounts:** a forecast can be read from observations alone exactly when all states that give the same observations agree on it. The general statement is close to its definition; the substance is the worked example.
+- **The example:** two societies with the same prices, profits and budgets. In one, owners can fund transport; in the other, only equipment. The chance that a new service is ready by round 2 is 93.75% against 75%.
+- **Ownership:** under specified payment rules, a shared bill can concentrate ownership. Equal compound returns alone keep shares as they are; concentration needs a mismatch between who pays and who owns.
+- **A markup can delay or speed** a shared upgrade, depending on which input is scarce. The results do not support a general claim that profit slows progress.
+- **Status:** four Lean modules in cumulative accessibility. The institutional rules (a reset, a levy, a switch, a veto) are hypotheses, not models of real politics.
 
-## 4. Retention, reinvestment and the vortex (D62 to D71, D73)
+## 4. The capacity clock (D110)
 
-- **Tensor prices** (D62): substituting tensor-price increments for the vortex's building cost fails; a counterexample raises a rank at zero price.
-- **Predictive vortex** (D64): retaining learned rules makes later untrained tasks accessible. What carries it is keeping the source rules, and at a larger budget a solver that keeps nothing does better. Compressions building on compressions are not shown.
-- **Cumulative compression** (D65) and **its budget window** (D67b): a newly learned method opening a new task is **not demonstrated**. A window exists where it helps a little; no budget passes the pre-registered criterion.
-- **Retention and the cost of forgoing learning** (D66, D67) and **reinvestment under a deadline** (D68): timing bounds and worked costs in specified models.
-- **A network that must remake itself** (D68b, D69, D70, D73): a brief, a first run by an outside modeller and five amendments by the assistant. An external review found the energy accounting faulty; it was repaired and rerun. Investment brought growth forward, not further. The raw results are stored compressed.
-- **The needs loop** (D71): going on needs more than one new need per kept thing, a profit on keeping it, and a search that is not diluted. The number of needs per invention is assumed, not shown.
+[`research/capacity-clock/`](research/capacity-clock/README.md). The most direct sequel to D108.
 
-## 5. A real commons (D74, D78 to D86)
+- **Acceleration:** with retained functions, offers that are never withdrawn and full use of a fixed number of work slots, the rate of new functions rises exactly when there were spare slots and the round opened more new offers than it completed.
+- **Distance:** when one supplier is enough and every offer fits, the round in which a function first appears equals its shortest distance from the start. This is step 4 of D108 in a special case.
+- **Same history, opposite futures:** two networks with identical histories of available functions, and identical numbers of links per node, respond in opposite ways to the same reorganization (six services become four, or eight).
+- **Learning from outcomes barely helps:** across all 614,656 small designs, a simple rule that learns from the pilot's outcome gains in 207,740 and loses in 205,308. Simulating both options from the known wiring never loses. This supports D108's claim that prediction means learning the map.
+- **Lasting acceleration needs growing room to work:** under a fixed number of slots, speeds cannot keep rising.
+- **Status:** four Lean modules. The functions, unit work, common rounds and retention were chosen; maintenance failures and backups are left out.
 
-[`research/package-vortex/`](research/package-vortex/SYNTHESIS.md): pre-registered tests on conda-forge (35,057 package names) and PubMed Central.
+## 5. SCAP across generations (D111)
 
-- **At the package level conda-forge is not a self-amplifying vortex:** mean R is 0.20 to 0.39, below 1 in all five cohorts. Offspring per package fall as the stock grows. It persists on input from outside the channel.
-- **The coupled loop with science is closed but not balanced:** science returns more each year, but less than it draws.
-- The verdicts depend on the credit rule, and one prediction was close to decided by the design. Both are stated in the study.
+[`research/anchored-correctability/SCAP_TRANSMISSION.md`](research/anchored-correctability/SCAP_TRANSMISSION.md).
 
-## 6. Learning capacity, renewal and cooperation (D76, D77, D86b to D91, D96)
+- **Teaching against copying:** two departing teams spend the same and hand over the same two answers. Only one teaches how to find the next. Under the chosen prices, its successors can add an answer each generation; the others cannot get past two under any allowed plan. A one-time grant of 1, 3 or 5 restarts growth at different costs to the old answers.
+- **Transfer of decisions:** with faithful pooling and a deadline, every earlier yes-or-no decision transfers exactly when the successors can still tell apart every pair of situations they could tell apart before.
+- **A relay:** a working source can send a new answer together with the instruction for finding the next source, across any number of generations.
+- **A new prediction, D-P7** in [`PREDICTIONS.md`](PREDICTIONS.md): after turnover, a group taught how to restore its working relationships should outperform one given the same answers alone. Not run.
+- **Status:** eight Lean modules in Anchored Correctability. The prices of teaching and rebuilding are stipulated, and the strongest result depends on them.
 
-- **A self-rebuilding machine** (D76, D77, D86b): a learned test can help acquire another, but the amplification prediction failed. In a drifting world, the value of continued updating reverses sign with the order in which equally ranked tests are tried.
-- **Shared access, mutual renewal and evolving cooperation** (D87, D88, D89b, D90): exact counts in small specified models of what a temporary link leaves behind, when a pair depends on its own expansion, which local rules spread under selection for joint survival, and when a brief overlap creates a lasting substitute.
-- **A renewal audit** (D91): what has to come back for a network to continue, with an inventory of all Lean sources.
-- **Reciprocal learning** (D96): `ReciprocalLearning.lean`. A fresh reply can make a coincidence possible that simultaneous reads cannot, within an exact timing window.
+## 6. Front door and metadata
 
-## 7. Notes, briefs and an archive
+- [`README.md`](README.md) lists the four notes.
+- `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example and the integration check are synchronized to v24.0. The public title is unchanged. Four keywords are added: learning to learn, evolvability, institutional memory, succession.
+- The stable Zenodo DOI used across the release lineage is `10.5281/zenodo.15207807`. Zenodo assigns the exact v24.0 version DOI when this GitHub release is archived.
 
-- **Improving a network from outside** (D59b), **what a video on losing control asks of the theory** (D61), **informing and learning** (D63), **structural epistemic dynamics** (D105): concept notes and open questions. Nothing in them is machine-checked.
-- **Autonomous mutual dependence** (D102): a first mathematical translation and a toy model. Unseen dependence was the strongest lever towards collapse. Nothing is called new.
-- **Reflective doubt** (D103) and **making a future, making a past** (D104): Lean modules on when a network can check its own reader, and when the maker of a change can leave.
-- **Discimus, ergo sumus** (D92): an archived conversation. The assistant knew the theory, so its agreement is not independent support.
+## 7. Status of the claims
 
-## 8. Front door and metadata
+- **Proved:** the new Lean results are conditional implications about the rules written in them, mostly small constructed examples. None enters the core.
+- **Not proved:** the concept note of D108 is words and hypotheses only.
+- **Numerical results** hold for the models written. They were written and run by AI assistants.
+- **Not new:** each note names close prior work where it knows it. No literature audit has been done (D47).
 
-- [`README.md`](README.md) lists the new work. [`verification/README.md`](verification/README.md) lists the reviews of Chapter 14 and of the self-maintaining network.
-- `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example and the integration check are synchronized to v23.4. The public title is unchanged.
-- The stable Zenodo DOI used across the release lineage is `10.5281/zenodo.15207807`. Zenodo assigns the exact v23.4 version DOI when this GitHub release is archived.
+## 8. Open work
 
-## 9. Status of the claims
-
-- **Proved:** the new Lean results are conditional implications about the rules written in them, mostly small finite models, and many are close to their definitions. None enters the core.
-- **Numerical results** hold for the models written. Most of those models were written and run by the assistant.
-- **Negative results are kept:** cumulative compression (D65, D67b), the vortex on conda-forge (D74), the amplification prediction (D76) and the robustness criterion of the prime population model (D72).
-- **Not new:** many pull requests name close prior work. No literature audit has been done for most of them (D47).
-- **The conduct is derived, not added** (D55), with the two limits in section 1.
-
-## 10. Open work
-
-- **A human reader** for all of sections 2 to 7.
-- **The author's reading** of the work he has not commented on, as each dialogue entry records.
-- **Independent runs** of the briefs on hysteresis (D57), a self-rebuilding network (D68) and incompatible accounts.
+- **A human reader** for all of sections 2 to 5.
+- **The author's reading** of D109 to D111, which record his questions but not yet his assessment of the answers.
+- **Tests:** the shuffle control and the scramble bet (D108), dependency maps in a real service network (D110), and the turnover test D-P7 (D111).
 - **Literature audits** before anything here is called new.
-- **Carried forward:** the open work of v23.3, and the "Not yet formal" list in [`CORE.md`](CORE.md).
+- **Carried forward:** the open work of v23.4, and the "Not yet formal" list in [`CORE.md`](CORE.md).
 
 ## Since this release
-
-- **Capacity in geometry (D108).** A concept note: second-order learning read as shorter paths through accessibility space, predictability as the learned shape of that space, and learned prediction as a shortcut that leaves emergence intact. No simulation, no Lean, core unchanged. See [research/capacity-in-geometry/](research/capacity-in-geometry/README.md).
-- [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). Four Lean modules, a simulator and reproducible tables. A shared bill can concentrate ownership under specified payment rules. A markup can delay or accelerate a shared upgrade depending on which input is scarce. The results are conditional research examples outside the core.
-- [The speed of access to new functions](research/capacity-clock/README.md) (D110). Four Lean modules and a simulation show how overlap and spare resources affect first arrivals, and when a network can use past delivery to improve its next project. Includes two networks with identical histories and opposite responses to the same change.
-- [SCAP across generations](research/anchored-correctability/SCAP_TRANSMISSION.md) (D111). Timely correction, transferring knowledge and organization, and the cost of maintaining or increasing capacity after turnover. Includes eight Lean modules in Anchored Correctability and a reproducible simulation. The core is unchanged.
