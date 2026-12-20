@@ -2311,3 +2311,18 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **#169 and #170 were drafts.** The author did not say to leave them out, so they are included. #170 is a negative result, kept as such;
   - **old numbers in files.** A reader who meets "D68" in `research/self-maintaining-network/` has to know it means D68b. Only the table above says so.
 - **Decision:** merge the integration branch into `main` as one merge commit once all checks are green, on the author's go.
+
+### D107. Release v23.4 (Open, 20 December 2026)
+
+- **Author:** "Please prepare a merge and new release".
+- **Assistant, what was prepared:** v23.4, on a branch built on the integration of D106. `RELEASE_NOTES.md` is rewritten for it. `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example, the integration check and the verification index are brought up to date. `CORE.md` and the core are unchanged.
+- **Choices the assistant made, for the author to confirm:**
+  - **the number.** v23.4, a minor release, because nothing entered the core (as for v23.2 in D49 and v23.3 in D54). A reader could argue for v24.0: this release adds a new Lean project of fourteen modules and eleven modules in the cumulative-accessibility library, all outside the core, and more work than any release before it;
+  - **the tone.** The notes say in their opening lines that this release is not new theory, that most additions were written and run by the assistant, and that no human expert has reviewed them. They list the negative results by name;
+  - **the keywords.** "network model", "hysteresis", "prime numbers", "reciprocity" and "open-source ecosystems" are added to the citation and Zenodo metadata.
+- **The merge of D106:** in this session the assistant's own tools refused to merge the integration pull request (#203) into `main` without a further confirmation. The release pull request contains the integration, so merging it brings in #203 as well; merging #203 first keeps the two steps apart.
+- **Where the assistant is unsure or disagrees:**
+  - **merging the release publishes it.** The publish workflow tags it and Zenodo archives it under the author's name with a DOI. It cannot be taken back in the way a commit can;
+  - **the release archives work that no human has read in full,** from 44 pull requests. Each is labelled where it stands;
+  - **the release notes are the assistant's summaries of the assistant's work.** Each line was checked against its pull request, not against every result file. Agreement 7 says such summaries tend to say more than the results; a reader should check the lines that matter to them.
+- **Open:** the author's go to merge #203 and then this release.
