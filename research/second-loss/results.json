@@ -1,0 +1,490 @@
+{
+  "controls": {
+    "outcomes": {
+      "intact_control": {
+        "rotate": 72
+      },
+      "mute_0_to_1_now": {
+        "rotate": 72
+      },
+      "mute_0_to_1_one_tick_later": {
+        "rotate": 48,
+        "silent": 24
+      },
+      "mute_2_to_1_now": {
+        "rotate": 24,
+        "silent": 48
+      },
+      "repaired": {
+        "rotate": 48,
+        "silent": 24
+      },
+      "replace_cross_weights": {
+        "rotate": 48,
+        "silent": 24
+      },
+      "replace_triangle_0_state": {
+        "rotate": 72
+      }
+    },
+    "silent_by_target_phase": {
+      "1": 8,
+      "4": 8,
+      "7": 8
+    }
+  },
+  "rings": {
+    "12": {
+      "after_1": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0
+        ],
+        "offsets": [
+          2,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotate": 816,
+        "silent": 48,
+        "silent_by_target": [
+          0,
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        "ticks_to_cycle": [
+          4,
+          65
+        ]
+      },
+      "after_11": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "offsets": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "rotate": 384,
+        "silent": 480,
+        "silent_by_target": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          0,
+          48,
+          48,
+          48,
+          48,
+          48,
+          0
+        ],
+        "ticks_to_cycle": [
+          62,
+          79
+        ]
+      },
+      "initial_cycle_silent_by_target": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_per_cycle": 864
+    },
+    "3": {
+      "after_1": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0
+        ],
+        "offsets": [
+          2,
+          7,
+          0
+        ],
+        "rotate": 168,
+        "silent": 48,
+        "silent_by_target": [
+          0,
+          24,
+          24
+        ],
+        "ticks_to_cycle": [
+          4,
+          65
+        ]
+      },
+      "after_2": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0,
+          1
+        ],
+        "offsets": [
+          2,
+          0,
+          7
+        ],
+        "rotate": 168,
+        "silent": 48,
+        "silent_by_target": [
+          24,
+          24,
+          0
+        ],
+        "ticks_to_cycle": [
+          4,
+          65
+        ]
+      },
+      "initial_cycle_silent_by_target": [
+        0,
+        0,
+        0
+      ],
+      "probes_per_cycle": 216
+    },
+    "4": {
+      "after_1": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0
+        ],
+        "offsets": [
+          2,
+          7,
+          0,
+          0
+        ],
+        "rotate": 240,
+        "silent": 48,
+        "silent_by_target": [
+          0,
+          24,
+          0,
+          24
+        ],
+        "ticks_to_cycle": [
+          4,
+          65
+        ]
+      },
+      "after_3": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0,
+          1,
+          2
+        ],
+        "offsets": [
+          2,
+          2,
+          7,
+          7
+        ],
+        "rotate": 192,
+        "silent": 96,
+        "silent_by_target": [
+          48,
+          0,
+          48,
+          0
+        ],
+        "ticks_to_cycle": [
+          5,
+          66
+        ]
+      },
+      "initial_cycle_silent_by_target": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_per_cycle": 288
+    },
+    "6": {
+      "after_1": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0
+        ],
+        "local_silent_by_target": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "offsets": [
+          2,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotate": 384,
+        "silent": 48,
+        "silent_by_target": [
+          0,
+          24,
+          0,
+          0,
+          0,
+          24
+        ],
+        "ticks_to_cycle": [
+          4,
+          65
+        ]
+      },
+      "after_5": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "local_silent_by_target": [
+          72,
+          72,
+          0,
+          72,
+          72,
+          0
+        ],
+        "offsets": [
+          2,
+          2,
+          2,
+          7,
+          7,
+          7
+        ],
+        "rotate": 240,
+        "silent": 192,
+        "silent_by_target": [
+          48,
+          48,
+          0,
+          48,
+          48,
+          0
+        ],
+        "ticks_to_cycle": [
+          6,
+          76
+        ]
+      },
+      "initial_cycle_silent_by_target": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_per_cycle": 432
+    },
+    "8": {
+      "after_1": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0
+        ],
+        "offsets": [
+          2,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotate": 528,
+        "silent": 48,
+        "silent_by_target": [
+          0,
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        "ticks_to_cycle": [
+          4,
+          65
+        ]
+      },
+      "after_7": {
+        "all_first_phases_reach_one_cycle": 72,
+        "first_block": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "offsets": [
+          2,
+          2,
+          2,
+          2,
+          7,
+          7,
+          7,
+          7
+        ],
+        "rotate": 288,
+        "silent": 288,
+        "silent_by_target": [
+          48,
+          48,
+          48,
+          0,
+          48,
+          48,
+          48,
+          0
+        ],
+        "ticks_to_cycle": [
+          45,
+          76
+        ]
+      },
+      "initial_cycle_silent_by_target": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_per_cycle": 576
+    }
+  },
+  "same_input": [
+    {
+      "action_outcomes": {
+        "both": "silent",
+        "left": "silent",
+        "neither": "rotate",
+        "right": "rotate"
+      },
+      "first": [
+        0
+      ],
+      "next_target": 1,
+      "signals": {
+        "clock": 2,
+        "left": [
+          4,
+          3
+        ],
+        "right": [
+          6,
+          1
+        ]
+      },
+      "wait": 9
+    },
+    {
+      "action_outcomes": {
+        "both": "rotate",
+        "left": "rotate",
+        "neither": "silent",
+        "right": "silent"
+      },
+      "first": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "next_target": 4,
+      "signals": {
+        "clock": 2,
+        "left": [
+          4,
+          3
+        ],
+        "right": [
+          6,
+          1
+        ]
+      },
+      "wait": 65
+    }
+  ],
+  "witness": {
+    "changed_activity_index": [
+      4
+    ],
+    "first_at": 73,
+    "first_dark_after_second": 123,
+    "rescue_cycle_after_second": 28,
+    "second_at": 82
+  }
+}

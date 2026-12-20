@@ -76,7 +76,13 @@ After `lake build`, run `lake env lean HandoverAudit.lean` for the additional au
 - [LearnedClocks.lean](EbEModel/LearnedClocks.lean) checks one learned pair. From no links, 145 steps of learning lead to a 72-step joint cycle with one-to-one wiring, on which both triangles run the D93 orbit. Erase triangle two completely at any phase: within 6 to 65 steps the pair is back on the identical cycle, and stays there.
 - The learning rule between triangles is added, not #188's rule, and this is one start of one rule.
 
-The 26 results above and 70 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
+## What survives a second loss? (D101)
+
+[Study, counts and limits](../../research/second-loss/README.md) · [Lean witness](EbEModel/SecondLoss.lean). One learned ring of six returns to rotation after losing triangle 0. Erase 1 at the matched time and all activity ends 123 ticks later, even after waiting any number of extra complete periods. Without the first loss the ring recovers. Withholding the first drive from 0 to 1 also restores rotation. The witness preserves the sites, learning mechanism and inter-triangle weights at erasure.
+
+[The D101 review](../../research/second-loss/SCAR.md) relates this vulnerability to D100's neighbour disagreement. [Healing.lean](EbEModel/SecondLoss/Healing.lean) checks a marker of the phase difference and one designed correction with extra messages. From the vulnerable phase the corrected trajectory rejoins the full undamaged state in seven ticks and remains identical. The rule fails to restore other phase arrangements.
+
+The 26 results above and 102 additional public theorems are included in [Audit.lean](Audit.lean). The model rule and the separate core audit are unchanged.
 
 ## How it reads the core
 
