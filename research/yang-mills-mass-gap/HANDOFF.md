@@ -3,7 +3,7 @@
 **Snapshot prepared:** 8 November 2026  
 **Status:** open research record; analytic arguments and numerical pilots, **not** a mass-gap proof, a peer-reviewed article, or a new theorem in the EbE core.  
 **Repository PR:** [#144](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/144)  
-**Open tasks:** [human mathematical review #145](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/145) · [strong multi-gateway networks #146](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/146) · [multiple annular boundary sites #147](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/147)
+**Current work is tracked in [#214](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/214).** The original specifications remain available for [human mathematical review #145](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/145) · [strong multi-gateway networks #146](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/146) · [multiple annular boundary sites #147](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/147)
 
 ## Read this first
 
@@ -111,7 +111,7 @@ Earlier notes are kept as written. Where a later note corrects one, the earlier 
 
 ## Contributing and reporting
 
-- Open an issue or PR against the repository, link one of #145–#147, and specify the **exact theorem/definition/equation** addressed.
+- Link contributions to [#214](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/214), identify the corresponding original specification in [#145](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/145), [#146](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/146) or [#147](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/147), and specify the **exact theorem/definition/equation** addressed.
 - For a proof, state the graph class, allowed edge strengths, dimension `q`, event definition, volume dependence and boundary conditions. Distinguish full exponential interactions from any edge-count truncation.
 - For a computation, provide exact input couplings, random seeds (if applicable), numerical error method or rational certificate, software dependencies and a minimal command. Never report a small-grid non-counterexample as a theorem.
 - Say plainly if a result matches known literature, if the primary source was not read, or if it relies on an unverified lemma. A corrected failed approach is part of the project.

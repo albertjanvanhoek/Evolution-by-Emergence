@@ -24,6 +24,7 @@
 |---|---|
 | see the core dynamic on one page | [CORE.md](CORE.md), checked in one Lean file: [EbECore.lean](formalization/ebe-core/EbECore.lean) |
 | see what the framework predicts, and how it could be wrong | [PREDICTIONS.md](PREDICTIONS.md) |
+| choose an open question and see what it depends on | [Research agenda](RESEARCH_AGENDA.md) · [Live checklist](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213) · [Source inventory](research/AGENDA_INVENTORY.md) |
 | explore the health of intelligence, and of the commons it lives in (concept notes) | [research/health-of-intelligence/](research/health-of-intelligence/) |
 | see how the author and an AI assistant build this model together, where they disagreed and what decided it | [DIALOGUE.md](DIALOGUE.md) (AI assistants: start with [CLAUDE.md](CLAUDE.md)) |
 | understand the central argument quickly | [SCAP Seed](scap-seed/SEED.md), then [Anchor-Safety](research/anchored-correctability/ANCHOR_SAFETY.md) |

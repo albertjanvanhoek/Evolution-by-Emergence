@@ -2409,3 +2409,14 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the combination has only been checked by CI.** Each pull request passed alone; #209 is the first combined build;
   - **the release notes are an assistant's summaries of assistants' work.** Each line was checked against its pull request and its README, not against every result file. Agreement 7 says such summaries tend to say more than the results.
 - **Open:** the author's go to merge #209 and then this release.
+
+---
+
+### D115. What should the issue list tell a new contributor? (Open, 21 December 2026)
+
+- **Question.** How should the open questions across the repository be organised, and which questions would help answer others?
+- **Author.** "Ok good idea - please do this. And after you have done this we replace the current three with this new list."
+- **Assistant.** I would start by testing whether the internal organisation predicts the next usable capability better than the service history does. That comparison can be reused four times. In parallel I would separate the chance of forming a reciprocal link from the chance of keeping it. I do not know which study will ultimately change the theory more.
+- **Evidence.** The three earlier issues all came from the physics handoff. The [inventory](research/AGENDA_INVENTORY.md) maps the research folders, prediction register, dialogue and formal work at the v24.0 snapshot. D113 and D114 were in [PR #211](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/211) and [PR #212](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/212) when this was prepared.
+- **Action.** The [agenda](RESEARCH_AGENDA.md) links to the live checklist in [#213](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213). The three original specifications are preserved in [#145](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/145), [#146](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/146) and [#147](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/147) and continue as separate tasks within [#214](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/214). Their scientific status is unchanged.
+- **Open.** The grouping, order and proposed tests are the assistant’s recommendations. A cheaper decisive comparison, an existing result covering a task, or a conflict with an independent design would change the order or scope. The author has not ranked these questions.
