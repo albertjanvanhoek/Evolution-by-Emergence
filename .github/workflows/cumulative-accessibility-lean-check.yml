@@ -7,6 +7,7 @@ on:
     paths:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
+      - "research/rule-reciprocity/**"
       - "research/ownership-and-shared-progress/**"
       - "research/capacity-clock/**"
       - "research/ring-memory/**"
@@ -19,6 +20,7 @@ on:
     paths:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
+      - "research/rule-reciprocity/**"
       - "research/ownership-and-shared-progress/**"
       - "research/capacity-clock/**"
       - "research/ring-memory/**"
@@ -42,6 +44,9 @@ jobs:
 
       - name: Check the finite reciprocal learning examples
         run: python3 ../../research/reciprocal-learning/check.py --check
+
+      - name: Check shared work, review and repair deadlines
+        run: python3 ../../research/rule-reciprocity/check.py
 
       - name: Check investment routing, service deadlines and policy histories
         run: python3 ../../research/ownership-and-shared-progress/check.py --check
@@ -90,6 +95,7 @@ jobs:
             CumulativeAccessibility.TamedCapture \
             CumulativeAccessibility.LearnedIdentity \
             CumulativeAccessibility.Reciprocity \
+            CumulativeAccessibility.RuleReciprocity \
             CumulativeAccessibility.ReciprocalLearning \
             CumulativeAccessibility.PartnerSwitching \
             CumulativeAccessibility.CareTransfer \
@@ -180,6 +186,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/TamedCapture.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearnedIdentity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/Reciprocity.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/RuleReciprocity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ReciprocalLearning.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PartnerSwitching.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CareTransfer.lean

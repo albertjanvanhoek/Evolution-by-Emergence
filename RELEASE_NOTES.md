@@ -83,3 +83,5 @@ Unchanged in its results, its wording and its table.
 - **Carried forward:** the open work of v23.4, and the "Not yet formal" list in [`CORE.md`](CORE.md).
 
 ## Since this release
+
+- [Does the rule apply to me?](research/rule-reciprocity/README.md) (D113). A Lean model of reciprocal duties and permissions, access to correction and the cost of delayed repair. Includes a worked example and a finite check. The 96 core results are unchanged.
