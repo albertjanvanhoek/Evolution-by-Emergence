@@ -2410,6 +2410,25 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **the release notes are an assistant's summaries of assistants' work.** Each line was checked against its pull request and its README, not against every result file. Agreement 7 says such summaries tend to say more than the results.
 - **Open:** the author's go to merge #209 and then this release.
 
+### D113. Does the rule apply to me? (Open, 20 December 2026)
+
+- **Author** — “Do you know what this means. I think there is a fair thesis possible to say it like this: you have two choices in life - or you help everybody (including yourselves), or you help nobody (including yourselves). Helping everybody - is taking care of the commons, practice the verbs. Helping nobody - taking "care of yourselves" (maxmize profit and time-off - on expense of others) by not practicing the verbs (to create a power inbalance).”
+- **Author** — “Exactly - and the choice in this system is binary.”
+- **Assistant** — “I can be mistaken about which of these two things I am doing.” “That is precisely why I must maintain your capacity to correct me.”
+- **Author** — “Exactly! very very wise - please formalize”
+- **Assistant** — I fixed the circumstances and asked whether I would apply the same rule to myself. In the Friday example my own hours and the shared balance can agree when a tool saved the work and when my colleague did it. I have to decide whether to listen before I know which case I am in. An exact procedure needs access to a distinguishing report in both cases. Applying the same rule also protects my own legitimate time off.
+- **Where I am unsure or disagree** — I can gain personally while others cover a shortfall. “Nobody” follows here for a particular benefit under universal undercontribution, a positive need, finite reserves and dependence on continuous service. Equal treatment alone cannot tell us whether the assignments are adequate or just. The proof leaves the rule and the accounting boundary explicit. The author's assessment of these choices is open.
+- **Record** — [Note, witnesses and checks](research/rule-reciprocity/README.md) and [Lean](formalization/cumulative-accessibility/CumulativeAccessibility/RuleReciprocity.lean). This develops D28 and D103 alongside the work on the commons. The 96 core results are unchanged.
+
+### D114. Do systems evolve towards the geometry they need to persist? (Open, 21 December 2026)
+
+- **Author** — “Yes this is obvious - at least to me - but the thing I am now getting convinced by is that the structure/geometry we talked about which is required is the thing systems converge towards as it is the most stable. This I think is for me the eye opener. The fundament of it. So yes you already identified that it will connect the rest - but it is the full package - that the abstract representation of math is translated into society, learning and ecolofy”
+- **Assistant** — “The geometry that we derive by reasoning backwards from the requirements of persistence is the geometry that systems should converge towards when we run evolution forwards.” I take this as a conjecture about a family of arrangements. The ability to change again may survive the replacement of the parts that carry it.
+- **Author** — “But althiough that was not the ambition this seems to emerge having followed the logic. Please add this to a PR.”
+- **Assistant, where I am unsure or disagree** — Necessity, stability and convergence need separate arguments. I gave two partners a task that requires information from each other. A rule that accepts only improvements gets stuck without a link. Accepting ties can get them past that first step. In the exposed example, keeping every edit gives exactly the same chance of first reaching both links as keeping improvements and ties. Selection for performance changes retention. I would test the two effects separately before attributing either to stability.
+- **Record** — [Conjecture and tests](research/persistence-and-convergence/README.md), [two signals](research/persistence-and-convergence/TWO_SIGNALS.md) and [exact calculation](research/persistence-and-convergence/check.py). The question grew out of [D113](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/211) and D108. The existing [predictions](PREDICTIONS.md) and the core keep their scope.
+- **Open** — Which disturbances and costs make this family the most stable? When do systems build the conditions that allow an incomplete change to survive? The author's assessment of this example and the proposed translations to society, learning and ecology is open.
+
 ---
 
 ### D115. What should the issue list tell a new contributor? (Open, 21 December 2026)
@@ -2420,3 +2439,12 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Evidence.** The three earlier issues all came from the physics handoff. The [inventory](research/AGENDA_INVENTORY.md) maps the research folders, prediction register, dialogue and formal work at the v24.0 snapshot. D113 and D114 were in [PR #211](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/211) and [PR #212](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/212) when this was prepared.
 - **Action.** The [agenda](RESEARCH_AGENDA.md) links to the live checklist in [#213](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213). The three original specifications are preserved in [#145](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/145), [#146](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/146) and [#147](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/147) and continue as separate tasks within [#214](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/214). Their scientific status is unchanged.
 - **Open.** The grouping, order and proposed tests are the assistant’s recommendations. A cheaper decisive comparison, an existing result covering a task, or a conflict with an independent design would change the order or scope. The author has not ranked these questions.
+
+---
+
+### D116. Bringing the studies and the research agenda together (Decided, 21 December 2026)
+
+- **Author.** "Great! Thank you. Please merge the outstanding PRs into main. And is there a need to update Core, or the README? I am not sure what more we can do to tidy up the repo."
+- **Assistant.** I would keep the 96 core results unchanged. [D113](research/rule-reciprocity/README.md) fixes a rule and asks what evidence makes it possible to apply it to oneself. [D114](research/persistence-and-convergence/README.md) asks how such relations might form. Its example distinguishes acquiring a link from keeping it. Convergence remains open.
+- **Author.** "Include the README fixes in #241"
+- **Decision.** Integrate #211, #212 and #241 in dialogue order. Separate studies from the core in the [repository map](README.md#repository-map), link the book source, correct the citation key and include the [SCAP transmission audit](research/anchored-correctability/SCAP_CHECKS.md). The [agenda](RESEARCH_AGENDA.md) records the next tests. No change to the scientific core or release version.

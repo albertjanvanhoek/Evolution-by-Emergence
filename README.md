@@ -32,7 +32,7 @@
 | see what one turn of learning consists of in a small model, and what an independent audit made of it | [LEARNING_DECOMPOSITION.md](research/discovarianism/LEARNING_DECOMPOSITION.md), then the [audit](verification/audits/2026-11-11-learning-verbs/AUDIT.md) and the [response](verification/audits/2026-11-11-learning-verbs/RESPONSE.md) |
 | read the book sources | [Chapters/](Chapters/) and the [online book edition](https://albertjanvanhoek.github.io/Evolution-by-Emergence/) |
 | check the proofs | [Verify](#verify) below |
-| see what is proved, assumed and open | [CLAIMS_V21.md](CLAIMS_V21.md), [ANCHOR_SAFETY.md](research/anchored-correctability/ANCHOR_SAFETY.md), [SELF_MODEL.md](research/anchored-correctability/SELF_MODEL.md) |
+| see what is proved, assumed and open | [Current scope](CORE.md#what-this-page-does-and-does-not-claim), [v21 claims](CLAIMS_V21.md), [ANCHOR_SAFETY.md](research/anchored-correctability/ANCHOR_SAFETY.md), [SELF_MODEL.md](research/anchored-correctability/SELF_MODEL.md) |
 | start from the smallest replayable formal object | [scap-seed/](scap-seed/) |
 | browse the papers | [papers/](papers/) |
 | listen or watch | [Listen and watch](#listen-and-watch) below |
@@ -69,9 +69,15 @@ What else a healthy intelligence needs (grounding, learning that keeps what stil
 
 ### Current core
 
-- **The core on one page:** [CORE.md](CORE.md) — the opening on world models and the eight steps from the ledger to the commons, with every result collected and checked in [formalization/ebe-core/EbECore.lean](formalization/ebe-core/EbECore.lean).
-- **The full v21 statement of the universal theory** (centred on accessibility; read its framing through CORE.md): [THEORY_CORE_V21.md](THEORY_CORE_V21.md), [FORMAL_THEORY_MAP.md](FORMAL_THEORY_MAP.md), [FORMAL_THEORY_ENDPOINT.md](FORMAL_THEORY_ENDPOINT.md), and the specialization seam [UNIVERSAL_TO_INTELLIGENCE.md](UNIVERSAL_TO_INTELLIGENCE.md).
-- **Universal Lean formalization:** [formalization/](formalization/) and especially [formalization/cumulative-accessibility/](formalization/cumulative-accessibility/).
+[CORE.md](CORE.md) sets out the theory in eight steps. [EbECore.lean](formalization/ebe-core/EbECore.lean) lists the 96 checked results and their assumptions. The studies below explore extensions, examples and open questions.
+
+The [v21 statement](THEORY_CORE_V21.md), [proof map](FORMAL_THEORY_MAP.md), [review scope](FORMAL_THEORY_ENDPOINT.md) and [specialization to intelligence](UNIVERSAL_TO_INTELLIGENCE.md) provide the technical background. The [Lean packages](formalization/) include [cumulative accessibility](formalization/cumulative-accessibility/).
+
+### How networks persist and gain new capabilities
+
+- [Capacity in geometry](research/capacity-in-geometry/README.md) (D108). Learning to learn read as shorter paths through accessibility space, and prediction as learning where functions lie. A concept note with hypotheses, no proofs.
+- [How fast does a capacity become available?](research/capacity-clock/README.md) (D110). Two networks gain the same four functions, then gain three or nine. A second pair shows why even the full history of available functions may leave the effect of a reorganization undecided. Lean proofs and an interactive example.
+- [Do systems evolve towards the geometry they need to persist?](research/persistence-and-convergence/README.md) (D114). An open conjecture about society, learning and ecology. In a two-signal example, selection changes how long reciprocal links last while leaving their first appearance unchanged.
 - **Collective capability** — [research/collective-capability/](research/collective-capability/) counts what people can do at fixed cost and tests what remains when a shared link is withdrawn.
 - **Regenerative capacity** — [research/regenerative-capacity/](research/regenerative-capacity/) tests how mutual renewal, timing and the cost of past investments constrain future survival.
 - **Evolving cooperation** — [research/evolving-cooperation/](research/evolving-cooperation/) tests which local rules can spread under selection for joint survival and when the same transfer helps or hurts a pair.
@@ -83,32 +89,39 @@ What else a healthy intelligence needs (grounding, learning that keeps what stil
 - **Cumulative Reproduction Model:** [research/cumulative-reproduction/](research/cumulative-reproduction/) — production, loss, resource dynamics and numerical experiments.
 - **Can learning reproduce learning capacity?** [A self-rebuilding machine](research/learning-capacity/README.md) can acquire a test that helps it acquire another. A paired experiment and an exact bound show how the lead fades in this finite model.
 - **Continual learning** — [research/continual-learning/](research/continual-learning/) asks what it costs to lose an answer, the ability to check it, or the means to repair that ability. Includes a FlySim source check and exact comparisons in a changing world.
-- **Health of intelligence and of the commons:** [research/health-of-intelligence/](research/health-of-intelligence/) — concept notes, not results: a shared measure of the health of intelligence for people, AI systems and institutions, the health of the commons they live in, the research briefs and reports behind them, and their review.
-- **Yang–Mills routes and CP loop pinning (unreviewed research archive):** [research handoff](research/yang-mills-mass-gap/HANDOFF.md) — conditional Lean bookkeeping, exploratory pilots, candidate finite-graph arguments and open questions; **no mass-gap result**.
-- **Learning as a loop, in small models (working note, audited):** [research/discovarianism/LEARNING_DECOMPOSITION.md](research/discovarianism/LEARNING_DECOMPOSITION.md) — what one turn of learning as ruling out consists of, the blind spot and correction by another, being told and being taught, and the same loop on a resource ledger; three core-Lean modules outside the core. An [independent literature audit](verification/audits/2026-11-11-learning-verbs/AUDIT.md) judged it mainly a reconstruction of known ideas, and the repository accepts that.
-- **The creed, and duties to a relationship:** [research/discovarianism/](research/discovarianism/README.md) — the current creed; its two newest sections, on what a learner does and on sins, are a draft that awaits the author's corrections. [research/relational-duties/](research/relational-duties/README.md) — duties to the quality of a relationship, with a [legal concept note](research/relational-duties/FALLIBLE_NOT_INCOMPETENT.md) that is a proposal and not law.
-- **Building the future:** [research/building-the-future/](research/building-the-future/README.md) — an essay, not a result: what changes when answers become cheap, and why responsibility shifts toward uptake.
-- [Capacity in geometry](research/capacity-in-geometry/README.md) (D108). Learning to learn read as shorter paths through accessibility space, and prediction as learning where functions lie. A concept note with hypotheses, no proofs.
-- [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). How payment rules change ownership and when profit speeds or delays a shared upgrade. Includes Lean proofs and a simulation.
-- **Transparent pricing:** [research/transparent-pricing/](research/transparent-pricing/README.md) — an application to economics: access at cost, a separate bounty for solving problems, every choice visible; with a standalone Lean package in [formalization/transparent-pricing/](formalization/transparent-pricing/README.md).
-- [How fast does a capacity become available?](research/capacity-clock/README.md) (D110). Two networks gain the same four functions, then gain three or nine. A second pair shows why even the full history of available functions may leave the effect of a reorganization undecided. Lean proofs and an interactive example.
+
+### Learning, evidence and correction
+
 - **World models, and what makes one functional:** [research/world-model/](research/world-model/README.md) — a definition note: world model and functional world model, sharpness subject to calibration, correctability, and what a collective world model needs from its contributors and from how it combines them; with independent reviews and the responses; and a companion on the other models an intelligence keeps in order to act and persist.
-- **Progress in an open commons (pre-registered tests on conda-forge and PubMed Central):** [synthesis](research/package-vortex/SYNTHESIS.md) and [studies](research/package-vortex/README.md) — R per package stays below 1; most work is upkeep, aimed at what others depend on; new layers first draw more than their size, then settle; Python tools reach a fast-growing share of life-science papers, but new tools do not spread faster; science gives tools back, but less than it draws, and at the edge; the coupled loop probably runs below one, so growth comes from openness; the gain shows as reach, what each package can use, growing about 19% a year. Correlation; unreviewed (D74, D78–D86).
 - **Cooperative error identification:** [research/cooperative-correction/](research/cooperative-correction/README.md) — conjectures under investigation, revised after an independent review and an audit: whether different world models can expose each other's errors without a shared worldview, build a shared standard of evidence through interaction, and improve together, how much diversity of methods to keep, and when to stop investigating and act; with formal models and seeded simulations.
-- **Tensor prices and the vortex model (partial execution):** [research/tensor-prices-vortex/](research/tensor-prices-vortex/README.md) — exact geometric scores in a restricted model, but a midpoint-copying counterexample shows that zero price increment need not mean zero reference cost. Task 3 is a negative gate; task 5 then shows, in a declared wire-buying model, that the first combination of two fields costs at least the distance between them by any route, and later nearby ones are cheap; task 8 does the accounting of why not accepting a fact can be the cheaper choice; task 6 runs the derived costs in a small vortex loop (D62).
+- **Anchored Correctability:** [research/anchored-correctability/](research/anchored-correctability/) — semantics, tracking, networks, persistence, SCAP, alignment, Anchor-Safety, self-model, shared layers and correction-preserving transitions.
+- **Portable seed:** [scap-seed/](scap-seed/) — a smaller self-contained Lean project with its own ledger and simulations.
+- [SCAP across generations](research/anchored-correctability/SCAP_TRANSMISSION.md) (D111). When can successors reproduce a way of learning? Identical archives can conceal different futures. Lean proofs and a handover simulation.
+- **Learning as a loop, in small models (working note, audited):** [research/discovarianism/LEARNING_DECOMPOSITION.md](research/discovarianism/LEARNING_DECOMPOSITION.md) — what one turn of learning as ruling out consists of, the blind spot and correction by another, being told and being taught, and the same loop on a resource ledger; three core-Lean modules outside the core. An [independent literature audit](verification/audits/2026-11-11-learning-verbs/AUDIT.md) judged it mainly a reconstruction of known ideas, and the repository accepts that.
 - **The Ten Verbs Hypothesis:** [research/ten-verbs-hypothesis/](research/ten-verbs-hypothesis/README.md) — a hypothesis that learning splits into ten separable functions, versions 0.1 to 0.5 kept as lineage, and a feasibility study in one model of whether a task can tell them apart (parameter and model recovery, seeded), with four outside reviews. Nothing established; the model was written by the assistant. Next: an independent experiment, briefed in [research/incompatible-accounts/](research/incompatible-accounts/BRIEF.md).
 - **A probabilistic ledger for learning:** [research/probabilistic-ledger/](research/probabilistic-ledger/README.md) — a working note with a script: counting wrong worlds compared with the log-loss of the actual world. Revised after an [outside review](verification/audits/2026-11-17-probabilistic-ledger/REVIEW.md), which found nothing mathematical added.
-- **The needs loop:** [research/needs-loop/](research/needs-loop/README.md) — a working note with two seeded simulations: when kept inventions create enough new needs to keep going, given upkeep and fading needs. In this model more than one new need per invention is not enough; the search must also pay for itself and not be diluted. The number of needs is assumed, not shown; no outside review.
 - **Perplexity as the Workbench's Clock:** [papers/perplexity-workbench-clock/](papers/perplexity-workbench-clock/README.md) — a working note: OpenAI's published pretraining curve read as a scale for functional information, five predictions with what would count against each (one already fails a first check), and a study design on open checkpoints that has not been run.
 - **Loss of control (reading note):** [research/loss-of-control/](research/loss-of-control/README.md) — what a video on AI safety asks of the theory: four matches in words, and three challenges (irreversibility, deduction against training, verification that can be recognised). Not a result; the author's view is open (D61).
 - **Integrity of world models:** [research/world-model-integrity/](research/world-model-integrity/README.md) — a concept note: deliberate manipulation by words or by devices as two routes to one harm, and the neurorights read as part of existing human rights, which name principles and set boundaries.
 - **Informing and learning:** [research/informing-and-learning/](research/informing-and-learning/README.md) — a concept note comparing an essay on seven virtues of informing with the creed's verbs, and a first look at where informing (the edges) and learning (the nodes) meet. Checked against the page text; nothing established.
-- [SCAP across generations](research/anchored-correctability/SCAP_TRANSMISSION.md) (D111). When can successors reproduce a way of learning? Identical archives can conceal different futures. Lean proofs and a handover simulation.
-- **Anchored Correctability:** [research/anchored-correctability/](research/anchored-correctability/) — semantics, tracking, networks, persistence, SCAP, alignment, Anchor-Safety, self-model, shared layers and correction-preserving transitions.
-- **Portable seed:** [scap-seed/](scap-seed/) — a smaller self-contained Lean project with its own ledger and simulations.
-- **Independent verification material:** [verification/](verification/).
-- **Papers:** [papers/](papers/).
-- **Book:** [Chapters/](Chapters/), [Backmatter/](Backmatter/), `main.tex`, and the website sources under [docs/](docs/) with [mkdocs.yml](mkdocs.yml).
+
+### Cooperation and the commons
+
+- [Does the rule apply to me?](research/rule-reciprocity/README.md) (D113). A free Friday can mean the software saved four hours or a colleague did the work. When does applying the same rule to myself require hearing from someone else?
+- [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). How payment rules change ownership and when profit speeds or delays a shared upgrade. Includes Lean proofs and a simulation.
+- **Transparent pricing:** [research/transparent-pricing/](research/transparent-pricing/README.md) — an application to economics: access at cost, a separate bounty for solving problems, every choice visible; with a standalone Lean package in [formalization/transparent-pricing/](formalization/transparent-pricing/README.md).
+- **Progress in an open commons (pre-registered tests on conda-forge and PubMed Central):** [synthesis](research/package-vortex/SYNTHESIS.md) and [studies](research/package-vortex/README.md) — R per package stays below 1; most work is upkeep, aimed at what others depend on; new layers first draw more than their size, then settle; Python tools reach a fast-growing share of life-science papers, but new tools do not spread faster; science gives tools back, but less than it draws, and at the edge; the coupled loop probably runs below one, so growth comes from openness; the gain shows as reach, what each package can use, growing about 19% a year. Correlation; unreviewed (D74, D78–D86).
+- **Tensor prices and the vortex model (partial execution):** [research/tensor-prices-vortex/](research/tensor-prices-vortex/README.md) — exact geometric scores in a restricted model, but a midpoint-copying counterexample shows that zero price increment need not mean zero reference cost. Task 3 is a negative gate; task 5 then shows, in a declared wire-buying model, that the first combination of two fields costs at least the distance between them by any route, and later nearby ones are cheap; task 8 does the accounting of why not accepting a fact can be the cheaper choice; task 6 runs the derived costs in a small vortex loop (D62).
+- **The needs loop:** [research/needs-loop/](research/needs-loop/README.md) — a working note with two seeded simulations: when kept inventions create enough new needs to keep going, given upkeep and fading needs. In this model more than one new need per invention is not enough; the search must also pay for itself and not be diluted. The number of needs is assumed, not shown; no outside review.
+- **Health of intelligence and of the commons:** [research/health-of-intelligence/](research/health-of-intelligence/) — concept notes, not results: a shared measure of the health of intelligence for people, AI systems and institutions, the health of the commons they live in, the research briefs and reports behind them, and their review.
+- **The creed, and duties to a relationship:** [research/discovarianism/](research/discovarianism/README.md) — the current creed; its two newest sections, on what a learner does and on sins, are a draft that awaits the author's corrections. [research/relational-duties/](research/relational-duties/README.md) — duties to the quality of a relationship, with a [legal concept note](research/relational-duties/FALLIBLE_NOT_INCOMPETENT.md) that is a proposal and not law.
+- **Building the future:** [research/building-the-future/](research/building-the-future/README.md) — an essay, not a result: what changes when answers become cheap, and why responsibility shifts toward uptake.
+
+### Book, papers and separate research archive
+
+- **Book.** Start with the [LaTeX source](Instructions_to_complile_the_book.tex), [chapters](Chapters/) and [back matter](Backmatter/). The [website sources](docs/) and [site navigation](mkdocs.yml) cover the historical online edition.
+- [Papers](papers/) and [independent verification material](verification/).
+- **Yang–Mills routes and CP loop pinning (unreviewed research archive):** [research handoff](research/yang-mills-mass-gap/HANDOFF.md) — conditional Lean bookkeeping, exploratory pilots, candidate finite-graph arguments and open questions; **no mass-gap result**.
 
 ### Archive and lineage — kept in place, as written
 
@@ -124,13 +137,15 @@ Nothing in this release deletes, moves, renames or rewrites the historical corpu
 - [Discovarian_creed.tex](Discovarian_creed.tex), [Discoverian_creed_better.tex](Discoverian_creed_better.tex), [Discoverinan_creed_better_improved.tex](Discoverinan_creed_better_improved.tex) — historical creeds, kept as written. The current creed, with each line marked by what it rests on, is in [research/discovarianism/](research/discovarianism/README.md).
 - [Presentations/](Presentations/) — presentation sources, kept as written; among them [Kwalitijd](Presentations/2026-10-08-kwalitijd/README.md) (October 2026, in Dutch), the story of this repository told through quality of life, looking ahead and choosing together.
 - Rendered and source papers under [papers/](papers/) — including historical PDFs; source lineage is preserved rather than normalized.
-- [RESEARCH_GUIDE.md](RESEARCH_GUIDE.md) provides a wider map of the corpus.
+- [RESEARCH_GUIDE.md](RESEARCH_GUIDE.md) maps the corpus as of v21. The [research inventory](research/AGENDA_INVENTORY.md) maps the v24.0 snapshot to the current questions.
 
 ## Verify
 
-The current Lean toolchain for the principal formal packages is **`leanprover/lean4:v4.33.0`**.
+The principal packages use **`leanprover/lean4:v4.33.0`**. Start each check from the repository root.
 
-The core in one file — the 96 results behind [CORE.md](CORE.md), with every statement and axiom set printed (also usable as a Lean dependency; see [formalization/ebe-core/README.md](formalization/ebe-core/README.md)):
+**EbE core**
+
+The commands below print the statements and axioms of the 96 results behind [CORE.md](CORE.md). The [package guide](formalization/ebe-core/README.md) also explains how to use them as a Lean dependency.
 
 ```bash
 cd formalization/ebe-core
@@ -140,7 +155,7 @@ lake build EbECore
 lake env lean EbECore.lean
 ```
 
-Universal retained-organization/accessibility core:
+**Cumulative accessibility**
 
 ```bash
 cd formalization/cumulative-accessibility
@@ -150,16 +165,16 @@ lake build CumulativeAccessibility.AuditAll CumulativeAccessibility.Verification
 lake env lean CumulativeAccessibility/VerificationSurface.lean
 ```
 
-Deep intelligent-system package:
+**Anchored Correctability**
 
 ```bash
 cd research/anchored-correctability/lean
 lake build
 ```
 
-Its audit surfaces are in `lean/AnchoredEvolution/*Audit.lean`. CI rejects `sorryAx` and pins these counts:
+The audit files in `lean/AnchoredEvolution/` list the declarations checked for each topic. CI verifies the counts and rejects `sorryAx`.
 
-| Audit | Headline results |
+| Audit | Declarations checked |
 |---|---:|
 | `Audit.lean` | 227 |
 | `AnchorSafetyAudit.lean` | 16 |
@@ -167,22 +182,16 @@ Its audit surfaces are in `lean/AnchoredEvolution/*Audit.lean`. CI rejects `sorr
 | `GlobalLayerAudit.lean` | 4 |
 | `SharedLayerDynamicsAudit.lean` | 11 |
 | `CorrectionTransitionAudit.lean` | 16 |
+| [`SCAPTransmissionAudit.lean`](research/anchored-correctability/lean/AnchoredEvolution/SCAPTransmissionAudit.lean) · [Handover checks](research/anchored-correctability/SCAP_CHECKS.md) | 82 |
 
 Within the 16-result **Anchor-Safety** audit, 15 results are axiom-free; `anchorSafe_iff_cuts_separated` uses classical logic in one direction. Other older formal surfaces have their own explicit axiom reports; machine checking proves implications under stated premises, not empirical truth.
 
-Cumulative Reproduction Model:
+Two further packages have their own checks. Each command runs in a Bash subshell.
 
-```bash
-cd research/cumulative-reproduction/lean
-lean CumulativeReproduction.lean
-```
-
-SCAP Seed:
-
-```bash
-cd scap-seed
-scripts/verify.sh
-```
+| Package | Command |
+| --- | --- |
+| [Cumulative Reproduction Model](research/cumulative-reproduction/) | `(cd research/cumulative-reproduction/lean && lean CumulativeReproduction.lean)` |
+| [SCAP Seed](scap-seed/) | `(cd scap-seed && scripts/verify.sh)` |
 
 The seed audits **184 headline results**. The integrated release matrix is [.github/workflows/v21-integration-check.yml](.github/workflows/v21-integration-check.yml); the deep package has its own [anchored-correctability workflow](.github/workflows/anchored-correctability-check.yml).
 
@@ -213,7 +222,7 @@ The website is the historical online book edition; this README is the current re
 The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15207807**. Cite the exact tagged release/Zenodo version when reproducibility requires a fixed snapshot; Zenodo assigns the v24.0 version DOI after archival.
 
 ```bibtex
-@software{vanhoek_welcome_real_world_v22_3,
+@software{vanhoek_welcome_real_world_v24_0,
   author  = {van Hoek, Albert Jan},
   title   = {Welcome to the Real World: How You Live in Your Own Simulation of Reality — and How We Can Still Share a World. A Theory of Persistence, Emergence, Learning, and Correctable Intelligence},
   version = {v24.0},

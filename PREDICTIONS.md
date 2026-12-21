@@ -19,6 +19,8 @@ In a world that changes, a configuration whose fit is fixed in advance runs out 
 
 The predictions are therefore of the form **"what persists will have this architecture; what lacks it will be over-represented among failures"**, not "every collective converges to it".
 
+[D114](research/persistence-and-convergence/README.md) asks a further question. Under what conditions do systems starting elsewhere evolve towards the same family of arrangements? The conjecture stays open. Its worked example separates acquiring a relation, keeping it and finding it among survivors.
+
 ---
 
 ## Part I — Descriptive predictions
