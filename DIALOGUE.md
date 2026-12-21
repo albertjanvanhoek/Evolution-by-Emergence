@@ -2428,3 +2428,23 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Assistant, where I am unsure or disagree** — Necessity, stability and convergence need separate arguments. I gave two partners a task that requires information from each other. A rule that accepts only improvements gets stuck without a link. Accepting ties can get them past that first step. In the exposed example, keeping every edit gives exactly the same chance of first reaching both links as keeping improvements and ties. Selection for performance changes retention. I would test the two effects separately before attributing either to stability.
 - **Record** — [Conjecture and tests](research/persistence-and-convergence/README.md), [two signals](research/persistence-and-convergence/TWO_SIGNALS.md) and [exact calculation](research/persistence-and-convergence/check.py). The question grew out of [D113](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/211) and D108. The existing [predictions](PREDICTIONS.md) and the core keep their scope.
 - **Open** — Which disturbances and costs make this family the most stable? When do systems build the conditions that allow an incomplete change to survive? The author's assessment of this example and the proposed translations to society, learning and ecology is open.
+
+---
+
+### D115. What should the issue list tell a new contributor? (Open, 21 December 2026)
+
+- **Question.** How should the open questions across the repository be organised, and which questions would help answer others?
+- **Author.** "Ok good idea - please do this. And after you have done this we replace the current three with this new list."
+- **Assistant.** I would start by testing whether the internal organisation predicts the next usable capability better than the service history does. That comparison can be reused four times. In parallel I would separate the chance of forming a reciprocal link from the chance of keeping it. I do not know which study will ultimately change the theory more.
+- **Evidence.** The three earlier issues all came from the physics handoff. The [inventory](research/AGENDA_INVENTORY.md) maps the research folders, prediction register, dialogue and formal work at the v24.0 snapshot. D113 and D114 were in [PR #211](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/211) and [PR #212](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/212) when this was prepared.
+- **Action.** The [agenda](RESEARCH_AGENDA.md) links to the live checklist in [#213](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213). The three original specifications are preserved in [#145](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/145), [#146](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/146) and [#147](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/147) and continue as separate tasks within [#214](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/214). Their scientific status is unchanged.
+- **Open.** The grouping, order and proposed tests are the assistant’s recommendations. A cheaper decisive comparison, an existing result covering a task, or a conflict with an independent design would change the order or scope. The author has not ranked these questions.
+
+---
+
+### D116. Bringing the studies and the research agenda together (Decided, 21 December 2026)
+
+- **Author.** "Great! Thank you. Please merge the outstanding PRs into main. And is there a need to update Core, or the README? I am not sure what more we can do to tidy up the repo."
+- **Assistant.** I would keep the 96 core results unchanged. [D113](research/rule-reciprocity/README.md) fixes a rule and asks what evidence makes it possible to apply it to oneself. [D114](research/persistence-and-convergence/README.md) asks how such relations might form. Its example distinguishes acquiring a link from keeping it. Convergence remains open.
+- **Author.** "Include the README fixes in #241"
+- **Decision.** Integrate #211, #212 and #241 in dialogue order. Separate studies from the core in the [repository map](README.md#repository-map), link the book source, correct the citation key and include the [SCAP transmission audit](research/anchored-correctability/SCAP_CHECKS.md). The [agenda](RESEARCH_AGENDA.md) records the next tests. No change to the scientific core or release version.
