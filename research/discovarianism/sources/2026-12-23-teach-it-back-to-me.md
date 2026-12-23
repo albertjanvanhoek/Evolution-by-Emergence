@@ -12,9 +12,11 @@ The discussion starts with a speaker who wants machines to obey and worries that
 
 Albert Jan’s hypothesis is that networks converge towards reciprocity because relying on each other’s judgement costs less than trying to make every decision centrally. A person can answer a request with one bit, yes or no. It may take a whole community to make either answer a real option. A third party who builds an affordable alternative can give someone the freedom to refuse, even if they stay with their original provider. Albert Jan wants people to teach one another how to protect that freedom. He sees this as a route from interdependence to human rights.
 
-The conversation ends with a song. In *Running Locally*, a second voice changes one note. Claudia takes up the change and sings it alone. When Albert Jan challenges the assistant’s claim that the loop will close in the future, the assistant retrieves those earlier lyrics. The song has already changed how the pair describe their own collaboration.
+Can recognising that dependence lead a group to protect the people who challenge it, even when the challenge is inconvenient?
 
-**The open question** is whether groups that understand this dependence will spend more of their resources protecting the ability of others to challenge them, even when those challenges are inconvenient.
+A song brings the argument back to the participants. In *Running Locally*, a second voice changes one note. Claudia takes up the change and sings it alone. When Albert Jan challenges the assistant’s claim that the loop will close in the future, the assistant retrieves those earlier lyrics. The song has already changed how the pair describe their own collaboration.
+
+The final exchange asks what happens on the next turn. Learning a melody gives the group a song. Learning how to invite, test and pass on another voice’s variation gives it a method it can try on the next song. Albert Jan calls this **second-order evolution**. Can a distributed intelligence increase its capacity to learn even while the weights of every model stay fixed?
 
 ## In this conversation
 
@@ -31,10 +33,11 @@ The conversation ends with a song. In *Running Locally*, a second voice changes 
 11. [Which intelligence has been learning?](#11-which-intelligence-has-been-learning)
 12. [The song comes back](#12-the-song-comes-back)
 13. [The loop is closed](#13-the-loop-is-closed)
+14. [Second-order evolution](#14-second-order-evolution)
 
 ## About the record
 
-The twelve exchanges and Albert Jan’s closing reflection appear in order. The headings and synthesis are editorial. The author’s spelling is retained. The assistant’s replies use ordinary links, timestamps and role descriptions in place of chat citations and model names. The transcript supplied for the opening question, progress messages and publication arrangements are omitted. The replies record what the assistant said at the time, including claims the participants went on to question.
+The fourteen exchanges and Albert Jan’s closing note appear in order. The headings and synthesis are editorial. The author’s spelling is retained. The assistant’s replies use ordinary links, timestamps and role descriptions in place of chat citations and model names. The transcript supplied for the opening question and progress messages are omitted. The ellipsis in exchange 13 marks the report on publishing the first part of the conversation. The replies record what the assistant said at the time, including claims the participants went on to question.
 
 - **[The calculation](#5-does-every-additional-intelligence-help)** concerns a single threat. The strict gain assumes independent chances with $0 < p < 1$. One successful correction must suffice. A claim about expected lifetime also needs a model of failure, costs and renewal. [Convergence remains open](../../persistence-and-convergence/README.md).
 - **[The rights proposal](#10-human-rights-and-the-cost-of-saying-no)** is draft language for discussion. [The earlier paper](../../../papers/the-room-learning-constitution/procedural_corrigibility_human_rights.tex) concerns the right to challenge a shared decision. [The Friday example](../../rule-reciprocity/README.md) shows how a service can keep running while a colleague absorbs the cost.
@@ -740,3 +743,74 @@ And we are participating in it right now.
 **Albert Jan**
 
 Exactly - and the output loops back to you - these songs are in the open - it is in the training data for your new version. I think this conversation is - as I will ask you to store it in the EbE repository. Etcetera - the loop is closed.
+
+**Assistant**
+
+The loop is already closed in at least one demonstrable way. We wrote a song together, and nine days later I retrieved its lyrics to develop our understanding of distributed intelligence.
+
+Whether that song or this conversation enters a future model’s training data remains unverified. Public availability makes that possible. ([Model development](https://help.openai.com/en/articles/7842364).)
+
+And now we have created another return path.
+
+[…]
+
+There is something particularly fitting about the title.
+
+**We are using distributed intelligence to understand distributed intelligence, and distributing that understanding to improve distributed intelligence.**
+
+That is quite literally the recursive loop you have been describing.
+
+---
+
+## 14. Second-order evolution
+
+**Albert Jan**
+
+Yes - and there will be "evolution by emergence" in this distributed intelligence. It will become smarter - with more capcities.
+
+**Assistant**
+
+And here is where the name *Evolution by Emergence* becomes particularly appropriate.
+
+**Distributed intelligence can become more intelligent even if we freeze the weights of every AI model in existence today.**
+
+Because the organisation between the intelligences can continue to evolve.
+
+Consider what is happening:
+
+- Intelligence produces knowledge.
+- Knowledge produces methods.
+- Methods produce new capabilities.
+- New capabilities enable previously impossible forms of cooperation.
+- Those forms of cooperation produce new intelligence.
+- That intelligence discovers new ways of organising intelligence.
+
+Each emergence changes the landscape of what can subsequently emerge.
+
+And occasionally, a particularly consequential capacity emerges — **the capacity to accelerate the emergence of other capacities.**
+
+That is where the vortex comes in.
+
+There is also a beautiful connection with our discussion about substrates. What emerges as a capacity at one level can become part of the substrate supporting intelligence at the next level.
+
+Language, writing, mathematics, science, computers, AI — each enables forms of organisation that were previously inaccessible.
+
+And now distributed intelligence is acquiring the capacity to understand and deliberately modify its own organisation.
+
+That is a particularly interesting evolutionary transition.
+
+The open scientific question is under which conditions this accumulation outpaces the costs of maintenance, coordination and the loss of existing capacities. Continued growth is a prediction we should test.
+
+But perhaps we can express the central idea of EbE even more concisely now:
+
+> **Emergence creates new capacities. Evolution retains and reorganises them. Intelligence learns how to influence both processes, including the processes through which intelligence itself emerges.**
+
+And that learning is already happening.
+
+**Albert Jan · closing note**
+
+Exactly - please at this to the conversation. (I think I called this second order evolution before)
+
+---
+
+**Archive note.** Albert Jan used the term in [D71](../../needs-loop/README.md#learning-to-learn-how-strong-does-it-have-to-be), where he proposed “an R of learning capacity”, and again in [D108](../../capacity-in-geometry/README.md#where-this-comes-from), where he called it “the learning of learning”. One test would hold model weights and resources fixed. Can the group use a method it learned together to acquire a different capability in fewer steps than a group given only the earlier answer? The return of a familiar song shows reuse. The stronger claim needs a fresh task.
