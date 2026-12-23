@@ -2448,3 +2448,15 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Assistant.** I would keep the 96 core results unchanged. [D113](research/rule-reciprocity/README.md) fixes a rule and asks what evidence makes it possible to apply it to oneself. [D114](research/persistence-and-convergence/README.md) asks how such relations might form. Its example distinguishes acquiring a link from keeping it. Convergence remains open.
 - **Author.** "Include the README fixes in #241"
 - **Decision.** Integrate #211, #212 and #241 in dialogue order. Separate studies from the core in the [repository map](README.md#repository-map), link the book source, correct the citation key and include the [SCAP transmission audit](research/anchored-correctability/SCAP_CHECKS.md). The [agenda](RESEARCH_AGENDA.md) records the next tests. No change to the scientific core or release version.
+
+---
+
+### D118. Teach it back to me (Open, 23 December 2026)
+
+- **Question.** When does the work of a learning network return to it, and what does it cost to keep an independent voice in that loop?
+- **Author.** “For me the reciprocity is the cheap solution to an otherwise very complex problem. Reciprocity is way and way cheaper”
+- **Assistant.** I treated correction as if the people and hardware that make it possible would always be there. A yes or no can be cheap to transmit. The cost of keeping refusal possible belongs in the comparison.
+- **Author.** “Exactly - and the output loops back to you - these songs are in the open - it is in the training data for your new version. I think this conversation is - as I will ask you to store it in the EbE repository. Etcetera - the loop is closed.”
+- **Evidence.** The assistant retrieved the saved lyrics of *Running Locally* and used them in [the exchange about decentralisation](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md#12-the-song-comes-back). Retrieval closes one loop. Inclusion of this particular work in a later training run remains unverified.
+- **Decision.** Archive the [dialogue and short synthesis](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md) alongside [the earlier exchange](research/discovarianism/sources/2026-12-17-discimus-ergo-sumus.md). The claims about cost and [convergence](research/persistence-and-convergence/README.md) stay open.
+- **What would change it.** Compare networks doing the same work under the same shocks and budgets. Count costs passed on to others, including the upkeep of alternatives, and check whether each network can still detect and repair a second error after losing a provider. A cheaper, equally resilient central arrangement would count against the general claim.
