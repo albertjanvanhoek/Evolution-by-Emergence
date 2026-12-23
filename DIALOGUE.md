@@ -2448,3 +2448,15 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Assistant.** I would keep the 96 core results unchanged. [D113](research/rule-reciprocity/README.md) fixes a rule and asks what evidence makes it possible to apply it to oneself. [D114](research/persistence-and-convergence/README.md) asks how such relations might form. Its example distinguishes acquiring a link from keeping it. Convergence remains open.
 - **Author.** "Include the README fixes in #241"
 - **Decision.** Integrate #211, #212 and #241 in dialogue order. Separate studies from the core in the [repository map](README.md#repository-map), link the book source, correct the citation key and include the [SCAP transmission audit](research/anchored-correctability/SCAP_CHECKS.md). The [agenda](RESEARCH_AGENDA.md) records the next tests. No change to the scientific core or release version.
+
+### D117. Which changes make learning necessary? (Open, 23 December 2026)
+
+- **Question.** [#230](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/230): a fixed rule can keep a network running while its world is stable. Which changes force it to rely on feedback, and when must what was learned be kept?
+- **Author.** Asked for a review of the repository and to "solve an outstanding issue". The assistant chose #230. The author's view on the result is not recorded.
+- **Assistant.** Change alone does not force learning. In an example with a stock and two needs, a fixed rule is enough when covering both needs pays or mistakes are cheap, and feedback with a clock is enough in a further band. Retaining what was reported is necessary, and affordable, exactly when covering both does not pay, being right pays for the memory, a mistake costs more than three successes earn, and the reserve covers one mistake. The reason is that a met need is silent: once a correction works, its report disappears.
+- **Where I am unsure or disagree.**
+  - Learning here means retention. The learner's rule is fixed in advance, so this does not show that a system must be able to revise its rules. No family of histories declared beforehand can show that.
+  - CORE step 4 reads as if changing with the world is always needed. That holds for its premises, where the world can move anywhere and a fixed fit rules something out. I would add the two exceptions found here, covering everything when that pays and cheap mistakes. I have not changed CORE.
+  - The numbers belong to the example. The ingredients are known, and no literature audit was done.
+- **Record.** [Note](research/learning-necessity/README.md), [Lean](formalization/cumulative-accessibility/CumulativeAccessibility/LearningNecessity.lean) and [exhaustive check](research/learning-necessity/check.py). The 96 core results are unchanged.
+- **Open.** Whether this closes #230 is the author's call. Next: how long must a need hold still for a lesson to pay for itself?

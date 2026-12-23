@@ -8,6 +8,7 @@ on:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
       - "research/rule-reciprocity/**"
+      - "research/learning-necessity/**"
       - "research/ownership-and-shared-progress/**"
       - "research/capacity-clock/**"
       - "research/ring-memory/**"
@@ -21,6 +22,7 @@ on:
       - "formalization/cumulative-accessibility/**"
       - "research/reciprocal-learning/**"
       - "research/rule-reciprocity/**"
+      - "research/learning-necessity/**"
       - "research/ownership-and-shared-progress/**"
       - "research/capacity-clock/**"
       - "research/ring-memory/**"
@@ -47,6 +49,9 @@ jobs:
 
       - name: Check shared work, review and repair deadlines
         run: python3 ../../research/rule-reciprocity/check.py
+
+      - name: Check when retaining feedback is necessary
+        run: python3 ../../research/learning-necessity/check.py --check
 
       - name: Check investment routing, service deadlines and policy histories
         run: python3 ../../research/ownership-and-shared-progress/check.py --check
@@ -110,6 +115,7 @@ jobs:
             CumulativeAccessibility.LearningRatchet \
             CumulativeAccessibility.RetentionHysteresis \
             CumulativeAccessibility.ExistenceLemmas \
+            CumulativeAccessibility.LearningNecessity \
             CumulativeAccessibility.PowerLayers \
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
@@ -201,6 +207,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningRatchet.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/RetentionHysteresis.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ExistenceLemmas.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningNecessity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerLayers.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
