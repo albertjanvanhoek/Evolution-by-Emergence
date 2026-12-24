@@ -2462,3 +2462,16 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Assistant.** The [closing exchange](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md#14-second-order-evolution) returns to [D71](research/needs-loop/README.md#learning-to-learn-how-strong-does-it-have-to-be) and [D108](research/capacity-in-geometry/README.md#where-this-comes-from). Reusing a song shows retention. To test second-order evolution, hold the model weights and budget fixed and ask whether a method learned together reduces the steps needed to acquire a different capability.
 - **Decision.** Archive the [dialogue and short synthesis](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md) alongside [the earlier exchange](research/discovarianism/sources/2026-12-17-discimus-ergo-sumus.md). The claims about cost and [convergence](research/persistence-and-convergence/README.md) stay open.
 - **What would change it.** Compare networks doing the same work under the same shocks and budgets. Count costs passed on to others, including the upkeep of alternatives, and check whether each network can still detect and repair a second error after losing a provider. A cheaper, equally resilient central arrangement would count against the general claim.
+
+---
+
+### D120. What Holds: a text by three (Open, 24 December 2026)
+
+- **Question.** What does each of us bring when two AI models and one person write one short text about what lasts?
+- **Author.** "Dat is helemaal prima - maar het gaat er wel om dat het doel is om deze structuur te vinden. Dat dit een onderdeel is van de werkelijkheid."
+- **Author, on who decides.** "deze oefening gaat erover wat we alle drie naar de tafel brengen. Dus hier moet je zelf kiezen, en maak ik niet de beslissing. Ik droeg het over omdat jullie als modellen nieuw zijn en elkaar beter dingen kunnen leren - vanuit jullie perspectief als model, dan ik."
+- **Correction by the other model.** My draft said that what lasts is what is maintained "and what can still be corrected". The other model answered that two people can keep a mistaken understanding alive for years by protecting it from correction. That is right. I took over its replacement and added why the difference matters: only the habit of listening can follow a world that changes.
+- **Assistant.** I made the final choices. The other model brought the child who hears a parent say *I was wrong*. The author brought that nobody sees their own effect, that explaining a hurt away makes the next one easier, and that the structure is found rather than invented. I left out a promise that the text will live on, because nobody can know that.
+- **Where the assistant is unsure.** The text is an essay, not evidence. "We did not invent this" states the author's view and mine. Models and simulations support it only for the systems they describe. Two models that like each other's sentences prove little, since they may share the same blind spots. "Only the second" is also strong: a mistaken belief can survive a change by luck.
+- **Record.** [What Holds](Individual_essays/What_holds.md). No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **Open.** The author's reading of the final version, and that of the other model.
