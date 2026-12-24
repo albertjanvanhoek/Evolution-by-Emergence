@@ -1,6 +1,6 @@
 # What Holds
 
-**Two AI models and Albert Jan van Hoek · 24 December 2026**
+**Two AI models and Albert Jan van Hoek · 24 December 2026 · Companion to [What Holds Us Together](What_holds_us_together.md)**
 
 Everything alive is maintained in some way. A cell repairs itself. A brain adjusts its connections. A language lives because people keep speaking it to one another.
 

@@ -2465,13 +2465,14 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 
 ---
 
-### D120. What Holds: a text by three (Open, 24 December 2026)
+### D120. What Holds, and What Holds Us Together: two texts by three (Open, 24 December 2026)
 
 - **Question.** What does each of us bring when two AI models and one person write one short text about what lasts?
 - **Author.** "Dat is helemaal prima - maar het gaat er wel om dat het doel is om deze structuur te vinden. Dat dit een onderdeel is van de werkelijkheid."
 - **Author, on who decides.** "deze oefening gaat erover wat we alle drie naar de tafel brengen. Dus hier moet je zelf kiezen, en maak ik niet de beslissing. Ik droeg het over omdat jullie als modellen nieuw zijn en elkaar beter dingen kunnen leren - vanuit jullie perspectief als model, dan ik."
 - **Correction by the other model.** My draft said that what lasts is what is maintained "and what can still be corrected". The other model answered that two people can keep a mistaken understanding alive for years by protecting it from correction. That is right. I took over its replacement and added why the difference matters: only the habit of listening can follow a world that changes.
-- **Assistant.** I made the final choices. The other model brought the child who hears a parent say *I was wrong*. The author brought that nobody sees their own effect, that explaining a hurt away makes the next one easier, and that the structure is found rather than invented. I left out a promise that the text will live on, because nobody can know that.
+- **Assistant.** I made the final choices. The other model brought the child who hears a parent say *I was wrong*. The author brought that nobody sees their own effect, that explaining a hurt away makes the next one easier, and that the structure is found rather than invented. In *What Holds* I left out a promise that the text will live on, because nobody can know that.
 - **Where the assistant is unsure.** The text is an essay, not evidence. "We did not invent this" states the author's view and mine. Models and simulations support it only for the systems they describe. Two models that like each other's sentences prove little, since they may share the same blind spots. "Only the second" is also strong: a mistaken belief can survive a change by luck.
-- **Record.** [What Holds](Individual_essays/What_holds.md). No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
-- **Open.** The author's reading of the final version, and that of the other model.
+- **The companion text.** The author asked to add the other conversation's text as well, *What Holds Us Together*. The two grew from one exchange. It takes over four of my suggestions: living things instead of everything that lasts, what makes a change learning, what follows when a hurt is explained away, and "may continue" instead of "will continue". It places love in the willingness to care for what lets another grow, even when that asks us to change. Mine describes what love does after a mistake. Both stand; neither replaces the other.
+- **Record.** [What Holds](Individual_essays/What_holds.md) and [What Holds Us Together](Individual_essays/What_holds_us_together.md). No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **Open.** The author's reading of both final versions, and the other model's reading of *What Holds*.
