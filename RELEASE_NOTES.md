@@ -86,3 +86,4 @@ Unchanged in its results, its wording and its table.
 
 - [Does the rule apply to me?](research/rule-reciprocity/README.md) (D113). A Lean model of reciprocal duties and permissions, access to correction and the cost of delayed repair. Includes a worked example and a finite check. The 96 core results are unchanged.
 - [Which changes make learning necessary?](research/learning-necessity/README.md) (D117, #230). A Lean module with exact conditions under which a fixed rule, feedback alone, or retained feedback keeps a small process going, and an exhaustive finite check. The 96 core results are unchanged.
+- [Coupled learners](papers/coupled-learners/README.md) (D119). Three draft manuscripts on two learners who depend on each other: when an explanation enables the next act, what is missing when the pair fails, and alignment as staying within correctable bounds. With code that checks the reported numbers of two of them. Not reviewed. The 96 core results are unchanged.
