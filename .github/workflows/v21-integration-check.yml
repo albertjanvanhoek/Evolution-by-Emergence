@@ -59,14 +59,14 @@ jobs:
         uses: citation-file-format/cffconvert-github-action@2.0.0
         with:
           args: '--validate'
-      - name: Check v24.0, README, core front door and Zenodo metadata
+      - name: Check v24.1, README, core front door and Zenodo metadata
         shell: bash
         run: |
           set -euo pipefail
           VERSION="$(tr -d '[:space:]' < RELEASE_VERSION)"
-          test "$VERSION" = "v24.0"
-          test "$(cat RELEASE_TITLE)" = "Welcome to the Real World — How You Live in Your Own Simulation of Reality — and How We Can Still Share a World — A Theory of Persistence, Emergence, Learning, and Correctable Intelligence"
-          grep -q '^# Welcome to the Real World$' RELEASE_NOTES.md
+          test "$VERSION" = "v24.1"
+          test "$(cat RELEASE_TITLE)" = "Love is not just an emotion, it is a way of life"
+          grep -q '^# Love is not just an emotion, it is a way of life$' RELEASE_NOTES.md
           grep -q '^# Welcome to the Real World$' README.md
           test -s THEORY_CORE_V21.md
           test -s FORMAL_THEORY_MAP.md
@@ -101,8 +101,8 @@ jobs:
           zenodo = json.loads(Path('.zenodo.json').read_text(encoding='utf-8'))
           readme = Path('README.md').read_text(encoding='utf-8')
           expected_title = (
-              'Welcome to the Real World: How You Live in Your Own Simulation of Reality '
-              '— and How We Can Still Share a World. A Theory of Persistence, Emergence, '
+              'Love is not just an emotion, it is a way of life. '
+              'Evolution by Emergence: A Theory of Persistence, Emergence, '
               'Learning, and Correctable Intelligence'
           )
 
@@ -131,9 +131,7 @@ jobs:
               raise SystemExit('.zenodo.json must name at least one creator')
 
           expected_release_title = (
-              'Welcome to the Real World — How You Live in Your Own Simulation of Reality '
-              '— and How We Can Still Share a World — A Theory of Persistence, Emergence, '
-              'Learning, and Correctable Intelligence'
+              'Love is not just an emotion, it is a way of life'
           )
           if release_title != expected_release_title:
               raise SystemExit('RELEASE_TITLE does not match the confirmed display title')

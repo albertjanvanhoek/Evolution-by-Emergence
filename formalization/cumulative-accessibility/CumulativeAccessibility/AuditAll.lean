@@ -77,6 +77,7 @@ import CumulativeAccessibility.LongCollaboration
 import CumulativeAccessibility.LearningRatchet
 import CumulativeAccessibility.RetentionHysteresis
 import CumulativeAccessibility.ExistenceLemmas
+import CumulativeAccessibility.LearningNecessity
 import CumulativeAccessibility.PowerLayers
 import CumulativeAccessibility.CrossScaleLedger
 import CumulativeAccessibility.ModelOfLargerReality

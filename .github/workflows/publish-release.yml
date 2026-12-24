@@ -53,19 +53,17 @@ jobs:
           cff = Path('CITATION.cff').read_text(encoding='utf-8')
           zenodo = json.loads(Path('.zenodo.json').read_text(encoding='utf-8'))
           expected_release_title = (
-              'Welcome to the Real World — How You Live in Your Own Simulation of Reality '
-              '— and How We Can Still Share a World — A Theory of Persistence, Emergence, '
-              'Learning, and Correctable Intelligence'
+              'Love is not just an emotion, it is a way of life'
           )
           expected_archive_title = (
-              'Welcome to the Real World: How You Live in Your Own Simulation of Reality '
-              '— and How We Can Still Share a World. A Theory of Persistence, Emergence, '
+              'Love is not just an emotion, it is a way of life. '
+              'Evolution by Emergence: A Theory of Persistence, Emergence, '
               'Learning, and Correctable Intelligence'
           )
 
           if title != expected_release_title:
               raise SystemExit('RELEASE_TITLE does not match the confirmed public title')
-          if not notes.startswith('# Welcome to the Real World\n') or version not in notes:
+          if not notes.startswith('# Love is not just an emotion, it is a way of life\n') or version not in notes:
               raise SystemExit('Release notes do not match the confirmed title/version')
           if f'version: "{version}"' not in cff:
               raise SystemExit('CITATION.cff version does not match RELEASE_VERSION')

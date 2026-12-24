@@ -3,7 +3,7 @@
 *How You Live in Your Own Simulation of Reality — and How We Can Still Share a World*  
 **A Theory of Persistence, Emergence, Learning, and Correctable Intelligence**
 
-**Evolution by Emergence v24.0** — a substrate-agnostic candidate theory of persistence and cumulative organization, with a machine-checked specialization for correctable intelligent systems. **New here? Start with [CORE.md](CORE.md):** what a functional world model is, then one model of learning, read as a network, and what follows from it, in eight steps on one page, checked in one Lean file.
+**Evolution by Emergence v24.1, “Love is not just an emotion, it is a way of life”** — a substrate-agnostic candidate theory of persistence and cumulative organization, with a machine-checked specialization for correctable intelligent systems. **New here? Start with [CORE.md](CORE.md):** what a functional world model is, then one model of learning, read as a network, and what follows from it, in eight steps on one page, checked in one Lean file.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15207807.svg)](https://doi.org/10.5281/zenodo.15207807)
 [![EbE Core](https://github.com/albertjanvanhoek/Evolution-by-Emergence/actions/workflows/ebe-core-check.yml/badge.svg)](https://github.com/albertjanvanhoek/Evolution-by-Emergence/actions/workflows/ebe-core-check.yml)
@@ -97,6 +97,7 @@ The [v21 statement](THEORY_CORE_V21.md), [proof map](FORMAL_THEORY_MAP.md), [rev
 - **Anchored Correctability:** [research/anchored-correctability/](research/anchored-correctability/) — semantics, tracking, networks, persistence, SCAP, alignment, Anchor-Safety, self-model, shared layers and correction-preserving transitions.
 - **Portable seed:** [scap-seed/](scap-seed/) — a smaller self-contained Lean project with its own ledger and simulations.
 - [SCAP across generations](research/anchored-correctability/SCAP_TRANSMISSION.md) (D111). When can successors reproduce a way of learning? Identical archives can conceal different futures. Lean proofs and a handover simulation.
+- [Which changes make learning necessary?](research/learning-necessity/README.md) (D117). When is a fixed rule enough, when is feedback enough, and when does the lesson have to be kept? Exact conditions in a small example, with Lean proofs and an exhaustive check.
 - **Learning as a loop, in small models (working note, audited):** [research/discovarianism/LEARNING_DECOMPOSITION.md](research/discovarianism/LEARNING_DECOMPOSITION.md) — what one turn of learning as ruling out consists of, the blind spot and correction by another, being told and being taught, and the same loop on a resource ledger; three core-Lean modules outside the core. An [independent literature audit](verification/audits/2026-11-11-learning-verbs/AUDIT.md) judged it mainly a reconstruction of known ideas, and the repository accepts that.
 - **The Ten Verbs Hypothesis:** [research/ten-verbs-hypothesis/](research/ten-verbs-hypothesis/README.md) — a hypothesis that learning splits into ten separable functions, versions 0.1 to 0.5 kept as lineage, and a feasibility study in one model of whether a task can tell them apart (parameter and model recovery, seeded), with four outside reviews. Nothing established; the model was written by the assistant. Next: an independent experiment, briefed in [research/incompatible-accounts/](research/incompatible-accounts/BRIEF.md).
 - **A probabilistic ledger for learning:** [research/probabilistic-ledger/](research/probabilistic-ledger/README.md) — a working note with a script: counting wrong worlds compared with the log-loss of the actual world. Revised after an [outside review](verification/audits/2026-11-17-probabilistic-ledger/REVIEW.md), which found nothing mathematical added.
@@ -109,6 +110,7 @@ The [v21 statement](THEORY_CORE_V21.md), [proof map](FORMAL_THEORY_MAP.md), [rev
 
 - [Does the rule apply to me?](research/rule-reciprocity/README.md) (D113). A free Friday can mean the software saved four hours or a colleague did the work. When does applying the same rule to myself require hearing from someone else?
 - [The same present, two different futures](research/ownership-and-shared-progress/README.md) (D109). How payment rules change ownership and when profit speeds or delays a shared upgrade. Includes Lean proofs and a simulation.
+- **Coupled learners (three draft manuscripts):** [papers/coupled-learners/](papers/coupled-learners/README.md) (D119) — how a pair gets stuck when harm is explained away instead of repaired, which behaviour is then missing, and why alignment lies in bounds rather than in agreement. Mathematics and simulation, not reviewed, no Lean proofs.
 - **Transparent pricing:** [research/transparent-pricing/](research/transparent-pricing/README.md) — an application to economics: access at cost, a separate bounty for solving problems, every choice visible; with a standalone Lean package in [formalization/transparent-pricing/](formalization/transparent-pricing/README.md).
 - **Progress in an open commons (pre-registered tests on conda-forge and PubMed Central):** [synthesis](research/package-vortex/SYNTHESIS.md) and [studies](research/package-vortex/README.md) — R per package stays below 1; most work is upkeep, aimed at what others depend on; new layers first draw more than their size, then settle; Python tools reach a fast-growing share of life-science papers, but new tools do not spread faster; science gives tools back, but less than it draws, and at the edge; the coupled loop probably runs below one, so growth comes from openness; the gain shows as reach, what each package can use, growing about 19% a year. Correlation; unreviewed (D74, D78–D86).
 - **Tensor prices and the vortex model (partial execution):** [research/tensor-prices-vortex/](research/tensor-prices-vortex/README.md) — exact geometric scores in a restricted model, but a midpoint-copying counterexample shows that zero price increment need not mean zero reference cost. Task 3 is a negative gate; task 5 then shows, in a declared wire-buying model, that the first combination of two fields costs at least the distance between them by any route, and later nearby ones are cheap; task 8 does the accounting of why not accepting a fact can be the cheaper choice; task 6 runs the derived costs in a small vortex loop (D62).
@@ -219,13 +221,13 @@ The website is the historical online book edition; this README is the current re
 
 ## Cite
 
-The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15207807**. Cite the exact tagged release/Zenodo version when reproducibility requires a fixed snapshot; Zenodo assigns the v24.0 version DOI after archival.
+The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15207807**. Cite the exact tagged release/Zenodo version when reproducibility requires a fixed snapshot; Zenodo assigns the v24.1 version DOI after archival.
 
 ```bibtex
-@software{vanhoek_welcome_real_world_v24_0,
+@software{vanhoek_evolution_by_emergence_v24_1,
   author  = {van Hoek, Albert Jan},
-  title   = {Welcome to the Real World: How You Live in Your Own Simulation of Reality — and How We Can Still Share a World. A Theory of Persistence, Emergence, Learning, and Correctable Intelligence},
-  version = {v24.0},
+  title   = {Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence},
+  version = {v24.1},
   year    = {2026},
   doi     = {10.5281/zenodo.15207807},
   url     = {https://github.com/albertjanvanhoek/Evolution-by-Emergence}
@@ -234,7 +236,7 @@ The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15
 
 Plain text:
 
-> van Hoek, Albert Jan. (2026). *Welcome to the Real World: How You Live in Your Own Simulation of Reality — and How We Can Still Share a World. A Theory of Persistence, Emergence, Learning, and Correctable Intelligence* (v24.0). Zenodo. https://doi.org/10.5281/zenodo.15207807
+> van Hoek, Albert Jan. (2026). *Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence* (v24.1). Zenodo. https://doi.org/10.5281/zenodo.15207807
 
 See [CITATION.cff](CITATION.cff) for machine-readable citation metadata. The project was developed with substantial AI-assisted drafting, critique and formalization support; formal claims are checked by Lean, while authorship and responsibility for the released work remain with the named author.
 

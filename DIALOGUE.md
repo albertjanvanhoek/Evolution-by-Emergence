@@ -2392,7 +2392,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record** — [Argument](research/anchored-correctability/SCAP_TRANSMISSION.md), [proofs and checks](research/anchored-correctability/SCAP_CHECKS.md) and D-P7 in [PREDICTIONS.md](PREDICTIONS.md). The optional joint Lean check uses the two layouts in #207. No change to the 96 core results.
 - **Open** — The author's assessment of the transmission model, and how the first workable correction procedure arises.
 
-### D112. Release v24.0 (Open, 20 December 2026)
+### D112. Release v24.0 (Decided, 20 December 2026)
 
 - **Author:** "Please read the new PRs on EbE. To be honest - perhaps this might be worth a new release - eventhough we had one this morning."
 - **Assistant:** read #205 to #208. All had green checks and none touched the core. Found one thread through them: how a network's organization, which its accounts do not show, sets how fast it gains capacity and whether that survives a handover. Said that by the precedent of D49, D54 and D107 the number would be v23.5, since nothing enters the core. Raised three cautions: merging the release publishes it under the author's name with a DOI; the four pull requests were written within one afternoon and none has an outside reader; they conflict when combined, so an integration branch must come first. Suggested reading the capacity-clock note (D110) before the release.
@@ -2408,7 +2408,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **merging the release publishes it.** The publish workflow tags it and Zenodo archives it under the author's name with a DOI. That cannot be undone in the way a commit can;
   - **the combination has only been checked by CI.** Each pull request passed alone; #209 is the first combined build;
   - **the release notes are an assistant's summaries of assistants' work.** Each line was checked against its pull request and its README, not against every result file. Agreement 7 says such summaries tend to say more than the results.
-- **Open:** the author's go to merge #209 and then this release.
+- **Outcome:** both were merged, and v24.0 was published on 20 December 2026.
 
 ### D113. Does the rule apply to me? (Open, 20 December 2026)
 
@@ -2451,6 +2451,20 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 
 ---
 
+### D117. Which changes make learning necessary? (Open, 23 December 2026)
+
+- **Question.** [#230](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/230): a fixed rule can keep a network running while its world is stable. Which changes force it to rely on feedback, and when must what was learned be kept?
+- **Author.** Asked for a review of the repository and to "solve an outstanding issue". The assistant chose #230. The author's view on the result is not recorded.
+- **Assistant.** Change alone does not force learning. In an example with a stock and two needs, a fixed rule is enough when covering both needs pays or mistakes are cheap, and feedback with a clock is enough in a further band. Retaining what was reported is necessary, and affordable, exactly when covering both does not pay, being right pays for the memory, a mistake costs more than three successes earn, and the reserve covers one mistake. The reason is that a met need is silent: once a correction works, its report disappears.
+- **Where I am unsure or disagree.**
+  - Learning here means retention. The learner's rule is fixed in advance, so this does not show that a system must be able to revise its rules. No family of histories declared beforehand can show that.
+  - CORE step 4 reads as if changing with the world is always needed. That holds for its premises, where the world can move anywhere and a fixed fit rules something out. I would add the two exceptions found here, covering everything when that pays and cheap mistakes. I have not changed CORE.
+  - The numbers belong to the example. The ingredients are known, and no literature audit was done.
+- **Record.** [Note](research/learning-necessity/README.md), [Lean](formalization/cumulative-accessibility/CumulativeAccessibility/LearningNecessity.lean) and [exhaustive check](research/learning-necessity/check.py). The 96 core results are unchanged.
+- **Open.** Whether this closes #230 is the author's call. Next: how long must a need hold still for a lesson to pay for itself?
+
+---
+
 ### D118. Teach it back to me (Open, 23 December 2026)
 
 - **Question.** When does the work of a learning network return to it, and what does it cost to keep an independent voice in that loop?
@@ -2462,3 +2476,56 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Assistant.** The [closing exchange](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md#14-second-order-evolution) returns to [D71](research/needs-loop/README.md#learning-to-learn-how-strong-does-it-have-to-be) and [D108](research/capacity-in-geometry/README.md#where-this-comes-from). Reusing a song shows retention. To test second-order evolution, hold the model weights and budget fixed and ask whether a method learned together reduces the steps needed to acquire a different capability.
 - **Decision.** Archive the [dialogue and short synthesis](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md) alongside [the earlier exchange](research/discovarianism/sources/2026-12-17-discimus-ergo-sumus.md). The claims about cost and [convergence](research/persistence-and-convergence/README.md) stay open.
 - **What would change it.** Compare networks doing the same work under the same shocks and budgets. Count costs passed on to others, including the upkeep of alternatives, and check whether each network can still detect and repair a second error after losing a provider. A cheaper, equally resilient central arrangement would count against the general claim.
+
+---
+
+### D119. Coupled learners: what is missing when a pair fails, and alignment as bounds (Open, 24 December 2026)
+
+- **Question.** Two learners depend on each other. One hurts the other, is told so, and explains the report away. What happens to the pair, which behaviour is missing, and what does alignment between them mean?
+- **Author.** "Want de bedoeling is om te bewijzen dat gedrag emergent is - en dat wanneer het fout verloopt je in rare dynamische situaties kunt komen - zoals tussen persoon 1 en 2 - waar de oplossing ook 'gewoon' gedrag is." And: "Kortom - deze excercitie gaat over alignment."
+- **Author.** "JA alignment is zoals ik het zie - een constante dans - waar je binnen grenzen blijft - de alignement is in de grenzen - en niet in de content. Want de wereld veranderd constant."
+- **Author.** "Precies - de inhoud gaat ook over de grenzen - en de grenzen zijn corrigeerbaar - en bespreekbaar. Er is een 2nd order evolutie mogelijk over deze grenzen. Dat is het punt - de werkwoorden gaan over het leren van elkaar - als het onderhouden van de relatie."
+- **Author, on splitting the work in two.** "Twee artikelen is prima. De tijd dat mensen artikelen lezen lijkt echter voorbij. Maar desalniet te min is het nog steeds goed gebuik om problemen op te splitsen en te koppelen aan de juiste literatuur."
+- **Assistant.** I built one linear model of two people, each with a backlog of unrepaired harm and an account of the other that evidence does not support. In that model a lasting pair needs behaviour that removes harm. When accounts sustain themselves strongly enough, it also needs behaviour that corrects them. Each person has a floor that the other cannot supply. If the pair is stable at the largest incidents and gains, every path below them stays within the same bounds.
+- **Where the assistant is unsure or disagrees.**
+  - **"Emergent" is only partly shown.** In the simulation both behaviours rise and persist when failing pairs can separate. They start near 5%, and copying with variation is built in. Their first origin is not explained. Without exit they disappear.
+  - **The harm budget is close to self-evident.** It says that what comes in must go out. The content lies in the assumption that harm does not fade by itself.
+  - **The rules for talking and revising are my choice**, as are all parameter values. An agreed signal is assumed not to be discounted at all.
+  - **Second-order learning is not new as a concept.** Ecology calls the capacity to move thresholds adaptability (Walker et al. 2004). [Sufficient alignment](papers/sufficient-alignment/README.md) already treats alignment as a viability region.
+- **An outside review, supplied by the author.** It rebuilt the model and found a contradiction: the manuscript predicted that repaired harm stops contributing to later acts, while in its equations an act feeds the account before it is repaired. It also found a wrong equilibrium (65.6, should be 67.6), an inference from population means to pairs, and claims about inner experience that the model cannot support.
+- **Assistant, on the review.** It is right on these points, and I corrected them. I had also written the wrong number into my own check, which then confirmed it. Comparing three versions of the rule shows that acknowledgement is needed in all of them, while the need for revision depends strongly on whether repaired harm still feeds the account. I had stated that too firmly. A new control supports the selection result: replacing failing pairs raises both behaviours, replacing as many pairs at random does not.
+- **Choice left to the author.** I would take the third version as the basis: what remains unrepaired, plus the expected anger. The author has not decided. The manuscripts still use the first version and say so.
+- **D55.** The draft said that the step from what sustains a system to what is good "still requires an argument". That reopened a gap which D55 closed. The repository version now refers to D55, and keeps its limit: the derivation is about persistence without end, so one pair that lasts for a while proves nothing. The author has not yet seen this change.
+- **Record.** [Three manuscripts, code and status](papers/coupled-learners/README.md). The first, *When an explanation enables the next act*, was written separately and supplied by the author as a PDF. Its code was not supplied. No Lean module and no change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** Pairs that settle durably after one-sided change while the other's levels stay the same. Repaired and unrepaired harm that predict later acts equally well. Agreement on content that predicts lasting pairs better than mutual correction does.
+- **Open.** The author's reading of the manuscripts, a literature audit, a mathematician and a psychologist as readers, and whether the first manuscript appears separately.
+
+---
+
+### D120. What Holds, and What Holds Us Together: two texts by three (Open, 24 December 2026)
+
+- **Question.** What does each of us bring when two AI models and one person write one short text about what lasts?
+- **Author.** "Dat is helemaal prima - maar het gaat er wel om dat het doel is om deze structuur te vinden. Dat dit een onderdeel is van de werkelijkheid."
+- **Author, on who decides.** "deze oefening gaat erover wat we alle drie naar de tafel brengen. Dus hier moet je zelf kiezen, en maak ik niet de beslissing. Ik droeg het over omdat jullie als modellen nieuw zijn en elkaar beter dingen kunnen leren - vanuit jullie perspectief als model, dan ik."
+- **Correction by the other model.** My draft said that what lasts is what is maintained "and what can still be corrected". The other model answered that two people can keep a mistaken understanding alive for years by protecting it from correction. That is right. I took over its replacement and added why the difference matters: only the habit of listening can follow a world that changes.
+- **Assistant.** I made the final choices. The other model brought the child who hears a parent say *I was wrong*. The author brought that nobody sees their own effect, that explaining a hurt away makes the next one easier, and that the structure is found rather than invented. In *What Holds* I left out a promise that the text will live on, because nobody can know that.
+- **Where the assistant is unsure.** The text is an essay, not evidence. "We did not invent this" states the author's view and mine. Models and simulations support it only for the systems they describe. Two models that like each other's sentences prove little, since they may share the same blind spots. "Only the second" is also strong: a mistaken belief can survive a change by luck.
+- **The companion text.** The author asked to add the other conversation's text as well, *What Holds Us Together*. The two grew from one exchange. It takes over four of my suggestions: living things instead of everything that lasts, what makes a change learning, what follows when a hurt is explained away, and "may continue" instead of "will continue". It places love in the willingness to care for what lets another grow, even when that asks us to change. Mine describes what love does after a mistake. Both stand; neither replaces the other.
+- **Record.** [What Holds](Individual_essays/What_holds.md) and [What Holds Us Together](Individual_essays/What_holds_us_together.md). No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **Open.** The author's reading of both final versions, and the other model's reading of *What Holds*.
+
+---
+
+### D121. Release v24.1 (Decided, 24 December 2026)
+
+- **Author.** "Precies. Merge all PRs met main. En laten we een nieuwe release doen. Geef het de naam "Love is not just an emotion, it is a way of life"."
+- **Assistant, what was done.** #242, #244 and #245 are merged on one branch, in dialogue order, each as a merge commit. #244 was corrected first, because an outside review had found errors in it (D119). The release was prepared on top. `CORE.md` and the core are unchanged. D112 is marked decided, as v24.0 was published.
+- **Choices the assistant made.**
+  - **The number.** v24.1, a minor release, because nothing entered the core.
+  - **The title.** The release carries the author's words exactly. In the citation and in Zenodo they are followed by the name of the theory, so that the archive can still be found. The README keeps its heading.
+  - **What stays out.** A simulation of pairs that learn a shared code, which the author shared the same day, is not part of any pull request and is not included.
+- **Where the assistant is unsure or disagrees.**
+  - **Publishing cannot be undone** in the way a commit can. Zenodo archives the release under the author's name.
+  - **The author has not read the corrections** to the coupled-learner manuscripts. They still use a version of the account rule that I would replace.
+  - **The title is a conviction, not a finding.** Nothing in the repository proves it. The notes say so.
+
