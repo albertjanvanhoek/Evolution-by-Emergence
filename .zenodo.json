@@ -5,14 +5,14 @@
       "orcid": "0000-0002-9244-0489"
     }
   ],
-  "title": "Welcome to the Real World: How You Live in Your Own Simulation of Reality — and How We Can Still Share a World. A Theory of Persistence, Emergence, Learning, and Correctable Intelligence",
-  "version": "v24.0",
-  "publication_date": "2026-12-20",
+  "title": "Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence",
+  "version": "v24.1",
+  "publication_date": "2026-12-24",
   "upload_type": "software",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
-  "description": "Evolution by Emergence is an open research corpus and machine-auditable candidate architecture for resource-constrained cumulative evolution. Version v24.0 keeps everything in v23.4: CORE.md opens with what a functional world model is and follows one model of learning, read as a network, in eight steps, and formalization/ebe-core/EbECore.lean audits 96 machine-checked results, unchanged. v24.0 adds the work of four pull requests, #205 to #208, on one question: how the organization of a network, which a snapshot of its accounts does not show, sets how fast it gains new capacity and whether that capacity survives a handover to a next generation. A concept note reads learning to learn as shorter paths through the space of reachable configurations, and prediction as learning where functions lie in that space; it states hypotheses that could fail and has no proofs. Sixteen Lean modules outside the core treat three cases under stated rules. Two societies with identical accounts can face different chances of a shared upgrade by a deadline, and a markup can delay or speed that upgrade depending on which input is scarce. Two networks with identical histories of available functions can respond in opposite ways to the same reorganization; a simple rule that learns from past outcomes barely helps across a complete count of small designs, while knowledge of the wiring does. Successors handed the same answers but not the method of finding new ones cannot grow past a fixed point under the chosen prices, and a one-time grant restores growth. All results are conditional on the rules written in them, mostly small constructed examples. They were written and checked by AI assistants and are not independent; no human expert has reviewed the additions of this release. DIALOGUE.md records how the author and an AI assistant build the model together, now in 118 entries. The release title uses ‘simulation of reality’ to mean the internal model through which a system experiences and acts in the world, not a claim that reality itself is simulated. Formal verification establishes implications under explicit premises; empirical, causal, political and normative interpretations remain open. The original repository material is dual-licensed under CC BY 4.0 OR Apache-2.0 as documented in DUAL-LICENSING.md; CC BY 4.0 is supplied here as the single Zenodo archival metadata value because the GitHub-Zenodo metadata path accepts one license value.",
+  "description": "Evolution by Emergence is an open research corpus and machine-auditable candidate architecture for resource-constrained cumulative evolution. Version v24.1 keeps everything in v24.0: CORE.md follows one model of learning, read as a network, in eight steps, and formalization/ebe-core/EbECore.lean audits 96 machine-checked results, unchanged. v24.1 adds the work of 20 to 24 December 2026 on what learners who depend on each other need from one another. Two Lean modules outside the core ask when evidence from another person is needed to apply a rule to oneself, and when a process has to retain what feedback reported. A conjecture and an exact small example ask whether systems evolve towards the relations they need to persist; convergence remains open. Three draft manuscripts model two learners in which harm is explained away instead of repaired: which behaviour is then missing, how much is enough, and alignment as staying within correctable bounds. They were corrected after an outside review and are not peer-reviewed. A dialogue on reciprocity and two short essays, written by AI models in exchange with one person, are part of the record and not evidence. All results are conditional on the rules written in them, mostly small constructed examples. They were written and checked by AI assistants and are not independent; no human expert has reviewed the additions of this release. DIALOGUE.md records how the author and AI assistants build the model together. The release title is the author's and names a way of living, not a measured result. Formal verification establishes implications under explicit premises; empirical, causal, political and normative interpretations remain open. The original repository material is dual-licensed under CC BY 4.0 OR Apache-2.0 as documented in DUAL-LICENSING.md; CC BY 4.0 is supplied here as the single Zenodo archival metadata value because the GitHub-Zenodo metadata path accepts one license value.",
   "keywords": [
     "cumulative evolution",
     "emergence",
@@ -46,7 +46,10 @@
     "learning to learn",
     "evolvability",
     "institutional memory",
-    "succession"
+    "succession",
+    "coupled learners",
+    "repair",
+    "alignment"
   ],
   "related_identifiers": [
     {

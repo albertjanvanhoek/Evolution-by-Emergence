@@ -2392,7 +2392,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record** — [Argument](research/anchored-correctability/SCAP_TRANSMISSION.md), [proofs and checks](research/anchored-correctability/SCAP_CHECKS.md) and D-P7 in [PREDICTIONS.md](PREDICTIONS.md). The optional joint Lean check uses the two layouts in #207. No change to the 96 core results.
 - **Open** — The author's assessment of the transmission model, and how the first workable correction procedure arises.
 
-### D112. Release v24.0 (Open, 20 December 2026)
+### D112. Release v24.0 (Decided, 20 December 2026)
 
 - **Author:** "Please read the new PRs on EbE. To be honest - perhaps this might be worth a new release - eventhough we had one this morning."
 - **Assistant:** read #205 to #208. All had green checks and none touched the core. Found one thread through them: how a network's organization, which its accounts do not show, sets how fast it gains capacity and whether that survives a handover. Said that by the precedent of D49, D54 and D107 the number would be v23.5, since nothing enters the core. Raised three cautions: merging the release publishes it under the author's name with a DOI; the four pull requests were written within one afternoon and none has an outside reader; they conflict when combined, so an integration branch must come first. Suggested reading the capacity-clock note (D110) before the release.
@@ -2408,7 +2408,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **merging the release publishes it.** The publish workflow tags it and Zenodo archives it under the author's name with a DOI. That cannot be undone in the way a commit can;
   - **the combination has only been checked by CI.** Each pull request passed alone; #209 is the first combined build;
   - **the release notes are an assistant's summaries of assistants' work.** Each line was checked against its pull request and its README, not against every result file. Agreement 7 says such summaries tend to say more than the results.
-- **Open:** the author's go to merge #209 and then this release.
+- **Outcome:** both were merged, and v24.0 was published on 20 December 2026.
 
 ### D113. Does the rule apply to me? (Open, 20 December 2026)
 
@@ -2513,3 +2513,19 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **The companion text.** The author asked to add the other conversation's text as well, *What Holds Us Together*. The two grew from one exchange. It takes over four of my suggestions: living things instead of everything that lasts, what makes a change learning, what follows when a hurt is explained away, and "may continue" instead of "will continue". It places love in the willingness to care for what lets another grow, even when that asks us to change. Mine describes what love does after a mistake. Both stand; neither replaces the other.
 - **Record.** [What Holds](Individual_essays/What_holds.md) and [What Holds Us Together](Individual_essays/What_holds_us_together.md). No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
 - **Open.** The author's reading of both final versions, and the other model's reading of *What Holds*.
+
+---
+
+### D121. Release v24.1 (Decided, 24 December 2026)
+
+- **Author.** "Precies. Merge all PRs met main. En laten we een nieuwe release doen. Geef het de naam "Love is not just an emotion, it is a way of life"."
+- **Assistant, what was done.** #242, #244 and #245 are merged on one branch, in dialogue order, each as a merge commit. #244 was corrected first, because an outside review had found errors in it (D119). The release was prepared on top. `CORE.md` and the core are unchanged. D112 is marked decided, as v24.0 was published.
+- **Choices the assistant made.**
+  - **The number.** v24.1, a minor release, because nothing entered the core.
+  - **The title.** The release carries the author's words exactly. In the citation and in Zenodo they are followed by the name of the theory, so that the archive can still be found. The README keeps its heading.
+  - **What stays out.** A simulation of pairs that learn a shared code, which the author shared the same day, is not part of any pull request and is not included.
+- **Where the assistant is unsure or disagrees.**
+  - **Publishing cannot be undone** in the way a commit can. Zenodo archives the release under the author's name.
+  - **The author has not read the corrections** to the coupled-learner manuscripts. They still use a version of the account rule that I would replace.
+  - **The title is a conviction, not a finding.** Nothing in the repository proves it. The notes say so.
+
