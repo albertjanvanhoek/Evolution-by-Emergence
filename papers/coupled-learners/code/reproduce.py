@@ -55,6 +55,19 @@ def margin(a, r, k, u=U, q=Q):
     return a - (1 - r) * ((1 + q) * k + a * u)
 
 
+FEEDS = {"whole act": lambda a: 1 + Q, "unrepaired only": lambda a: (1 + Q) * (1 - a),
+         "unrepaired plus expected anger": lambda a: 1 - a + Q}
+
+
+def matrix_fed(a, r, k, feed):
+    """As matrix(), with one unit of harm feeding the account by feed(alpha)."""
+    A = matrix(a, r, k)
+    for i in (0, 1):
+        A[2 * i + 1, 2 * i] = (1 - r[i]) * feed(a[i])
+        A[2 * i + 1, 2 * i + 1] = (1 - r[i]) * (U + feed(a[i]) * k)
+    return A
+
+
 def stable(a, r, k, u=U, q=Q, h=H):
     d1, d2 = margin(a[0], r[0], k, u, q), margin(a[1], r[1], k, u, q)
     return d1 > 0 and d2 > 0 and d1 * d2 > a[0] * a[1] * (1 - r[0]) * (1 - r[1]) * (h * k) ** 2
@@ -114,8 +127,10 @@ def paper_one():
                             ("0.35 and 0.6", (.35, .6), .999, 297)):
         burden, _ = path(lv, lv, 3000 if g < 1.05 else 60)
         check(f"{name}: growth, break step", [growth(matrix(lv, lv)), break_step(burden)], [g, br], 6e-4)
-        if br == 297:
-            check("  its equilibrium burden", burden[-1], 65.6, .06)
+        if br == 297:                              # solved, because 3,000 steps are not enough to reach it
+            c = np.array([1 - lv[0], (1 - lv[0]) * M, 1 - lv[1], (1 - lv[1]) * M]) * B
+            x = np.linalg.solve(np.eye(4) - matrix(lv, lv), c)
+            check("  its equilibrium burden", max(x[0] + x[1], x[2] + x[3]), 67.6, .06)
     burden, _ = path((.5, .5), (.5, .5), 3000)
     check("both 0.5: burden at rest", burden[-1], .28, 5e-3)
     check("  the same after switching at step 8", path((0, 0), (0, 0), 200, switch=(8, .5))[0][-1], .28, 5e-3)
@@ -136,6 +151,26 @@ def paper_one():
         P, V = path(a, r, 20, .5)[1][-1]
         check(f"diagnosis, {name}: backlog, account", [P[0], V[0]], want, 6e-3 if want[0] < 100 else .6)
     check("limited acts, s = 5, level 0.2: burden at rest", path((.2, .2), (.2, .2), 4000, s=5)[0][-1], 12.2, .06)
+    check("one-sided change: growth at 0.36 and 0.36, 0.36 and 0.50",
+          [growth(matrix((.36, e), (.36, e))) for e in (.36, .5)], [1.008, .985], 6e-4)
+    check("same means, growth: both 0.51, and 0.20 with 0.82 (revision 0.29)",
+          [growth(matrix(a, (.29, .29))) for a in ((.51, .51), (.2, .82))], [.948, 1.170], 6e-4)
+    check("q cannot be identified: largest difference between two transition matrices",
+          np.abs(matrix((.5, .5), (.5, .5)) - matrix((.5, .5), (.4, .4), u=5 / 12, q=0, h=.25)).max(), 0, 1e-12)
+    for (name, feed), want in zip(FEEDS.items(), ((.36, .33, .365), (0, 1.67, .300), (.06, 1.00, .310))):
+        own = np.random.default_rng(7)
+        wrong = 0
+        for _ in range(20_000):
+            k, a, r = own.uniform(.01, 2), own.uniform(0, 1, 2), own.uniform(0, 1, 2)
+            g = growth(matrix_fed(a, r, k, feed))
+            d = [a[i] - (1 - r[i]) * (k * feed(a[i]) + a[i] * U) for i in (0, 1)]
+            ok = min(d) > 0 and d[0] * d[1] > a.prod() * (1 - r).prod() * (H * k) ** 2
+            wrong += abs(g - 1) >= 1e-7 and (g < 1) != ok
+        ks = next(k for k in np.arange(.001, 3, .001) if growth(matrix_fed((1, 1), (0, 0), k, feed)) >= 1)
+        es = next(e for e in np.arange(.25, .5, .0002) if growth(matrix_fed((e, e), (e, e), .3, feed)) < 1)
+        check(f"account fed by {name}: next act after full repair, k where repair alone fails, common level",
+              [.3 * feed(1.), ks, es], want, 6e-3)
+        check("  boundary disagrees with the eigenvalue, of 20,000", wrong, 0)
     # Random licensing gain: continues the random stream used above, as in the original run.
     share = []
     for e in (.2, .3, .365, .4, .5):
@@ -157,21 +192,30 @@ def paper_one():
         runs[mode] = np.array([x[0] for x in z])
         late = runs[mode][:, -1000:].mean((0, 1))
         check(f"selection, {mode}: alpha, rho, share stable", [*late, np.mean([x[1] for x in z])], [a, r, st], 6e-3)
+        if mode == "anyone":
+            schedule = [x[2] for x in z]
+    z = [population("random", 100 + s, schedule=schedule[s]) for s in range(10)]
+    late = np.array([x[0] for x in z])[:, -1000:].mean((0, 1))
+    check("selection, random pairs replaced at the same rate: alpha, rho, share stable",
+          [*late, np.mean([x[1] for x in z])], [.02, .02, 0], 6e-3)
     return runs
 
 
-def population(mode, seed, cost=.0005, N=500, T=6000, mut=.05, cap=50.):
+def population(mode, seed, cost=.0005, N=500, T=6000, mut=.05, cap=50., schedule=None):
     g = np.random.default_rng(seed)
     E = np.clip(g.normal(.05, .03, (2, N, 2)), 0, 1)          # E[0] alpha, E[1] rho
-    P = np.zeros((N, 2)); V = P.copy(); out = []
-    for _ in range(T):
+    P = np.zeros((N, 2)); V = P.copy(); out = []; replaced = []
+    for t in range(T):
         E = np.clip(E - cost, 0, 1)
         X = P + g.exponential(B, P.shape) + .3 * V
         Vn = (1 - E[1]) * (U * V + M * X + H * .3 * V[:, ::-1])
         P = np.minimum((1 - E[0]) * X, cap); V = np.minimum(Vn, cap)
-        S = P + V
-        if mode in ("intact", "anyone"):
-            bad = (S > K).any(1); n = bad.sum()
+        S = P + V; n = 0
+        if mode in ("intact", "anyone", "random"):
+            bad = (S > K).any(1)
+            if mode == "random":              # as many pairs, but not the failing ones
+                bad = np.zeros(N, bool); bad[g.choice(N, schedule[t], replace=False)] = True
+            n = int(bad.sum())
             if n:
                 source = np.where(~bad)[0] if mode == "intact" and (~bad).any() else np.arange(N)
                 i, j = g.choice(source, (n, 2)), g.integers(0, 2, (n, 2))
@@ -183,11 +227,11 @@ def population(mode, seed, cost=.0005, N=500, T=6000, mut=.05, cap=50.):
                 o, j = g.integers(0, N, len(i)), g.integers(0, 2, len(i))
                 ok = S[o].max(1) < S[i].max(1)
                 E[:, i[ok], s[ok]] = np.clip(E[:, o[ok], j[ok]] + g.normal(0, mut, (2, ok.sum())), 0, 1)
-        out.append(E.mean((1, 2)))
+        out.append(E.mean((1, 2))); replaced.append(n)
     a, r = E
     d = margin(a, r, .3)
     st = (d > 0).all(1) & (d.prod(1) > a.prod(1) * (1 - r).prod(1) * (H * .3) ** 2)
-    return np.array(out), st.mean()
+    return np.array(out), st.mean(), replaced
 
 
 # ---------------------------------------------------------------- paper 2

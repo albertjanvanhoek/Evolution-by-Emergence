@@ -1,12 +1,12 @@
 # What is missing when two learners fail: deriving corrective behaviour from coupled dynamics
 
-Draft manuscript, part 1 of 2 · 24 December 2026 · \[AUTHOR: names, affiliations, contributions\]
+Draft manuscript, part 1 of 2 · 24 December 2026, corrected after an outside review the same day · \[AUTHOR: names, affiliations, contributions\]
 
 ## Abstract
 
 Two learners who depend on each other can become trapped in escalation, although neither intends it. We start from such a pair and include no corrective or moral rule. Small errors occur, unrepaired harm accumulates, and each learner forms an account of the other that licenses further harm. The pair fails. We then ask what behaviour is absent.
 
-Two behaviours follow from the dynamics. If harm persists until it is removed, any lasting pair must contain behaviour that removes it. If accounts sustain themselves strongly enough, behaviour that corrects them is also required. Their absence can be diagnosed by comparing what enters and leaves each stock. We derive exactly how much of each is enough. Each person has a floor that the other cannot supply. When failing pairs can separate, both behaviours emerge in simulated populations without being prescribed.
+Two behaviours follow from the dynamics. If harm persists until it is removed, any lasting pair must contain behaviour that removes it. If accounts sustain themselves strongly enough, behaviour that corrects them is also required. How soon that happens depends strongly on whether repaired harm still feeds the account, which we compare in three versions. For our linear model we derive exactly how much of each behaviour is enough. Each person has a floor that the other cannot supply. When failing pairs can separate, both behaviours rise from low levels in simulated populations; when the same number of pairs is replaced at random, they do not.
 
 We propose that these derived behaviours are part of what is usually called ethics. On this reading, ethical behaviour is ordinary behaviour with a function, which can be absent, too weak or lost. The results are mathematical and do not establish that real relationships follow these rules.
 
@@ -111,7 +111,7 @@ Averaged over T steps, this gives
 
 If the pair stays together with a bounded backlog, the last term vanishes as T grows. Average removal must then equal average inflow, which is at least *b*.
 
-**A lasting pair must therefore contain behaviour that removes harm.** This does not depend on our equations for licensing, anticipation or reaction. It follows from two facts: errors occur, and harm does not vanish by itself. Doing nothing is not neutral.
+**A lasting pair must therefore contain behaviour that removes harm.** The statement is close to bookkeeping; its content lies in the assumption that harm does not fade by itself. It does not depend on our equations for licensing, anticipation or reaction. It follows from two facts: errors occur, and harm does not vanish by itself. Doing nothing is not neutral.
 
 ### The account budget
 
@@ -122,6 +122,8 @@ g = u + (1+q)k + hk
 ```
 
 If g ≥ 1, the account grows without bound even though every harm is repaired. **Behaviour that corrects the account is then also required.** If g < 1, enough repair can suffice by itself. With k = 0.3, g is 0.95. With k = 0.5, it is 1.25.
+
+This result depends on a modelling choice. In our equations an act feeds the account in full, even if its consequences are then repaired. The next section but one compares alternatives.
 
 ### The two missing behaviours
 
@@ -136,6 +138,20 @@ V_i' = (1-\rho_i)\,\bigl[\,u V_i + (1+q)\, X_i + h k V_j\,\bigr]
 ```
 
 We call them **acknowledgement** and **revision**. At this point they are only names for two outflows. Setting both to zero returns the failing pair.
+
+### Does repaired harm still feed the account?
+
+Our equation for V uses X, the harm outstanding *before* repair. A person who repairs everything can therefore still build an account, for example because they expect the other to remain angry. That is a hypothesis, and it is not the only reasonable one. Write f(α) for how strongly one unit of X feeds the account when a share α is repaired:
+
+| What feeds the account | f(α) | Extra licensed act after one unit of harm, fully repaired | Licensing gain from which full repair without revision fails | Critical common level at k = 0.3 |
+| --- | --- | --- | --- | --- |
+| The whole act (used in this paper) | 1 + q | 0.36 | 0.33 | 0.365 |
+| Only what remains unrepaired | (1 + q)(1 − α) | 0 | 1.67 | 0.300 |
+| What remains, plus the expected anger | (1 − α) + q | 0.06 | 1.00 | 0.310 |
+
+The licensed act in the third column assumes no revision and k = 0.3. In all three versions acknowledgement stays necessary and each person keeps a floor of their own. **How soon revision becomes necessary as well differs by a factor of five.** The claim that a pair needs both behaviours is therefore much weaker if repaired harm stops feeding the account.
+
+The third version may be the most natural reading of the mechanism: guilt about what is still open, plus the expectation that the other is angry. It also makes *q* testable, because it predicts that the account still grows a little after complete repair. The results below use the first version. They have not been recomputed for the other two.
 
 ### Who must supply them?
 
@@ -196,7 +212,7 @@ The only entries linking the two people are −β₁hk and −β₂hk, between V
 
 The two levels are partial substitutes. More revision lowers the acknowledgement required, and the reverse.
 
-| Acknowledgement α | Minimum revision ρ, k = 0.3 | Minimum revision ρ, k = 0.03 |
+| Acknowledgement α | Critical revision ρ, rounded, k = 0.3 | Critical revision ρ, rounded, k = 0.03 |
 | --- | --- | --- |
 | 0.05 | 0.87 | 0.19 |
 | 0.10 | 0.76 | 0 |
@@ -223,6 +239,8 @@ The condition d₁ > 0 contains only person 1’s own levels. Rearranged, it is 
 At α = ρ and k = 0.3 the floor is 0.348. Below it, the pair escalates even if person 2 acknowledges and revises everything.
 
 **Corrective capacity.** We define person 2’s corrective capacity as the largest reduction in λ that person 2 can achieve by any choice of their own levels. If neither contributes, λ is 1.576. If person 2 contributes fully, λ is 1.534. Person 2’s corrective capacity is therefore 0.042, far less than the 0.576 needed. In this model, person 2 cannot change person 1’s levels directly. Where that is possible, corrective capacity would be larger.
+
+**One person’s change can be enough, but only close to the boundary.** If person 1 stays at 0.36, above their own floor of 0.348 but below the common level of 0.365, the pair escalates when person 2 is also at 0.36 and settles when person 2 moves to 0.50.
 
 ![Two panels showing where a pair is stable, by levels of acknowledgement and revision and by the levels of each person](figures/missing-2-boundary.png)
 
@@ -257,7 +275,7 @@ The process therefore undermines what sustains it. It requires two people who re
 | 0.35 and 0.6 | 0.999 | Breaks at step 297 |
 | Both 0.5 | 0.788 | Persists, burden 0.28 |
 
-The fifth row adds a condition. The pair is mathematically stable, but its equilibrium burden (65.6) lies above the breaking point. Persistence requires levels that are far enough above the boundary, not merely above it.
+The fifth row adds a condition. The pair is mathematically stable, but its equilibrium burden (67.6, if it could continue past the break) lies above the breaking point. Persistence requires levels that are far enough above the boundary, not merely above it.
 
 Reversal is possible late. If both people move from 0 to 0.5 at step 8, three steps before the break, the burden returns to the same low equilibrium.
 
@@ -305,22 +323,23 @@ We simulated 500 pairs for 6,000 steps, in ten runs per rule. Everyone starts ne
 | Exit possible, copy someone from an intact pair | 0.51 (0.30–0.72) | 0.29 (0.10–0.52) | 40% |
 | Exit possible, copy anyone | 0.53 (0.33–0.71) | 0.27 (0.10–0.47) | 37% |
 | Exit impossible | 0.00 | 0.00 | 0% |
+| Control: random pairs replaced, as many per step as in the second row | 0.02 | 0.02 | 0% |
 
 Three observations follow.
 
-1. **Both levels rise without a rule that prescribes them.** Copying successful pairs is not needed. Pairs below the boundary break and change, while pairs above it stay as they are.
-2. **Selection fixes the boundary, not the mixture.** Runs end at very different combinations of acknowledgement and revision, all slightly above the same curve.
+1. **Both levels rise without a rule that prescribes them.** Copying successful pairs is not needed. Pairs below the boundary break and change, while pairs above it stay as they are. Replacing as many pairs at random does not raise the levels, so it matters that *failing* pairs are the ones replaced. This shows increase and persistence, not a first origin: everyone starts near 0.05, and copying with variation is built in.
+2. **Selection does not fix the mixture.** Runs end at very different combinations of acknowledgement and revision. Their population means lie near the boundary for equal levels. A mean is not a pair, however: two people at 0.20 and 0.82 have the same mean acknowledgement as two at 0.51, yet with revision at 0.29 the first pair escalates and the second settles.
 3. **The result is a balance, not perfection.** Cost pulls levels down until pairs break again. At any moment, most pairs lie below the boundary and are slowly moving towards a break.
 
 ![Two panels showing population levels over time and final levels against the stability boundary](figures/missing-4-selection.png)
 
-Figure 4. When exit is possible, both levels rise from near zero and settle just above the boundary. (a) Population mean over 6,000 steps; lines are means of ten runs, bands run from the lowest to the highest run. (b) Mean levels over the last 1,000 steps of each run, against the boundary for equal levels at k = 0.3. Each run has 500 pairs.
+Figure 4. When exit is possible, both levels rise from near zero, and their population means end near the boundary. (a) Population mean over 6,000 steps; lines are means of ten runs, bands run from the lowest to the highest run. (b) Mean levels over the last 1,000 steps of each run, against the boundary for equal levels at k = 0.3. Each run has 500 pairs.
 
 Without exit, selection has nothing to act on and cost removes both levels. We also tested a rule without exit in which people copy pairs with a lower burden. Levels again fell to zero. That test is inconclusive, because all burdens reached the simulation’s upper limit and no longer differed.
 
 ### Do the results depend on the form of the model?
 
-- **Limited acts.** If licensed acts level off at a maximum size, a pair that contributes nothing still escalates without limit, as Result 3 requires. Pairs with partial levels can now settle below the boundary, at a high burden. With a maximum set by s = 5 (Methods), a common level of 0.2 settles at 12.2, below K = 20. Such a pair is stable and stuck.
+- **Limited acts.** The boundary is necessary for the linear model only. If licensed acts level off at a maximum size, a pair that contributes nothing still escalates without limit, as Result 3 requires. Pairs with partial levels can now settle below the boundary, at a high burden. With a maximum set by s = 5 (Methods), a common level of 0.2 settles at 12.2, below K = 20. Such a pair is stable and stuck.
 - **Random variation.** If the licensing gain varies randomly around 0.3, all 400 simulated pairs at a common level of 0.3 broke within 500 steps, 97% did at the critical level, and none did at 0.4.
 - **Parameter choice.** The boundary conditions matched the computed eigenvalues in all 100,000 random parameter sets, with different levels for each person.
 
@@ -330,18 +349,20 @@ Without exit, selection has nothing to act on and cost removes both levels. We a
 
 If harm, repair and acts are recorded, α follows directly from the drop in backlog. Revision does not. The update rule for V contains only the products (1 − ρ)u, (1 − ρ)m and (1 − ρ)h. A person who revises a lot but retains and anticipates strongly produces exactly the same sequence as one who revises little but retains and anticipates weakly.
 
+The same holds for *q*, the expected anger. A model with q = 0.2, ρ = 0.5, u = 0.5 and h = 0.3 gives exactly the same sequences as one with q = 0, ρ = 0.4, u = 5/12 and h = 0.25. Even a perfect record of both stocks would not show that anticipation plays a role in the version used here.
+
 ρ therefore becomes measurable only if the account is recorded twice within a step, before and after the person considers evidence. This is a requirement on study design, not a statistical refinement.
 
 ### Escalation alone is not evidence for this mechanism
 
-In the companion manuscript’s simulations, an ordinary fading memory predicted later acts nearly as well as the backlog did. The backlog won in 510 of 1,000 panels. Real danger can also produce the same order of events: reports, warnings and stronger precautions. A sequence cannot by itself show who started, whose account is accurate, or who is responsible.
+In the companion manuscript’s simulations, an ordinary fading memory predicted later acts nearly as well as the backlog did. In a direct comparison of the two, the backlog scored better in 510 of 1,000 panels. Real danger can also produce the same order of events: reports, warnings and stronger precautions. A sequence cannot by itself show who started, whose account is accurate, or who is responsible.
 
 ### Predictions
 
 | Prediction | Observation that would count against it |
 | --- | --- |
-| Harm that was repaired stops contributing to later acts | Repaired and unrepaired harm predict later acts equally well |
-| One person’s change cannot stabilise the pair while the other stays below their floor | Pairs settle durably after one-sided change, with the other’s levels independently measured as unchanged |
+| Repaired harm contributes less to later acts than unrepaired harm. In the version used here it still contributes through the account; if only unrepaired harm feeds the account, it contributes nothing | Repaired and unrepaired harm predict later acts equally well. A first test between the versions: does the account still grow after complete repair? |
+| One person’s change in their own levels cannot stabilise the pair while the other stays below their floor | Pairs settle durably after one-sided change, with the other’s levels independently measured as unchanged |
 | Less contact lowers the level needed to settle | Pairs with equal levels settle equally often at low and high contact |
 | Revising the account while harm remains gives only temporary relief | Relief lasts although harm stays unrepaired |
 | Where exit is easier, both levels are higher among lasting pairs | No relation between ease of exit and either level |
@@ -368,11 +389,11 @@ If this reading is right, ethical behaviour is not a separate kind of behaviour.
 
 The remedy is also ordinary behaviour. This changes the question from “who is bad?” to “which outflow has stopped, and what would restart it?”
 
-For coupled learners, part of what is called ethics is therefore how a control parameter appears from the inside. Observed from outside, it is a rate of repair and correction. Experienced from within, it is guilt, honesty and responsibility.
+For coupled learners, part of what is called ethics can therefore be described from outside as a rate of repair and correction. Whether such a rate comes from guilt, honesty, support or outside enforcement is a separate question. The model says nothing about what the people experience.
 
 Temperature offers a comparison. Explaining heat as molecular motion did not abolish heat. It said what heat is. In the same way, this reading does not remove ethics. It identifies one part of it with something that can be measured.
 
-One feature separates these parameters from most others. A virus does not choose its reproduction number. A person can notice their own rate of acknowledgement and change it. The system contains components that can represent and adjust the parameter that governs it. This may be why it is experienced as a choice.
+One feature separates these parameters from most others. A virus does not choose its reproduction number. A person can notice their own rate of acknowledgement and change it. The system contains components that can represent and adjust the parameter that governs it.
 
 ### Avoiding a circular claim
 
@@ -406,7 +427,7 @@ The third condition of Result 1 resembles the stability condition of coupled esc
 
 ### Limitations
 
-The model is linear apart from the variants tested. It has two people, no third parties, no institutions, and no unequal power beyond different parameter values. Repair is assumed to remove harm completely, which some harm does not allow. Levels are constant within a relationship, whereas real people may acknowledge less as the backlog grows. That would add a tipping point and make late reversal harder. The unsupported part of an account is assumed to be known, but establishing it is often the core of the dispute.
+The model is linear apart from the variants tested. It has two people, no third parties, no institutions, and no unequal power beyond different parameter values. Repair is assumed to remove harm completely, which some harm does not allow. Levels are constant within a relationship, whereas real people may acknowledge less as the backlog grows. That would add a tipping point and make late reversal harder. The unsupported part of an account is assumed to be known, but establishing it is often the core of the dispute. The equation for V also breaks its own definition: through *h*, a real act by the other feeds an account that is defined as unsupported. A warranted response to that act should be left out, and only an unjustified increment should count. As written, the model may treat a justified response by the harmed person as a defect.
 
 ## Methods
 
@@ -420,7 +441,7 @@ The model is linear apart from the variants tested. It has two people, no third 
 
 **Random variation.** Each person’s licensing gain was drawn at each step from a lognormal distribution with mean 0.3 and log standard deviation 0.5. We ran 400 pairs per level for up to 500 steps.
 
-**Populations.** Initial levels were drawn from a normal distribution with mean 0.05 and standard deviation 0.03, truncated to between 0 and 1. Incidents were exponential with mean 0.05. Copied levels received normal variation with standard deviation 0.05. Each stock was limited to 50. Reported means cover the last 1,000 steps of each run. The share of stable pairs refers to the final step.
+**Populations.** Initial levels were drawn from a normal distribution with mean 0.05 and standard deviation 0.03, truncated to between 0 and 1. Incidents were exponential with mean 0.05. Copied levels received normal variation with standard deviation 0.05. Each stock was limited to 50. Reported means cover the last 1,000 steps of each run. The share of stable pairs refers to the final step. The control replaces randomly chosen pairs, as many at each step as broke in the matching run in which people copy anyone, whether or not the chosen pairs were failing.
 
 **Literature.** Sources were found by targeted search, not a systematic review. Where the text says “not read in full”, only the abstract, a bibliographic record or a secondary description was consulted. These must be read before submission.
 

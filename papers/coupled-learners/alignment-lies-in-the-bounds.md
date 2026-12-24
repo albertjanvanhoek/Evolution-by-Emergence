@@ -1,6 +1,6 @@
 # Alignment lies in the bounds: conversation, changing worlds and second-order learning in coupled learners
 
-Draft manuscript, part 2 of 2 · 24 December 2026 · \[AUTHOR: names, affiliations, contributions\]
+Draft manuscript, part 2 of 2 · 24 December 2026, corrected after an outside review the same day · \[AUTHOR: names, affiliations, contributions\]
 
 ## Abstract
 
@@ -23,7 +23,7 @@ This paper takes a different starting point. Two learners remain aligned if they
 | What stays stable in a changing world? | Viability and resilience | Persistence can be defined by staying within constraints ([Martin 2004](https://www.ecologyandsociety.org/vol9/iss2/art8/)) | Bounds derived for a pair of learners, with the room to move they leave |
 | Who sets the bounds, and how do they last? | Organisational learning, institutions, cultural evolution | People can change governing rules, and rules can evolve ([Argyris 1976](https://doi.org/10.2307/2391848), [Ostrom 2014](https://doi.org/10.1007/s10818-013-9154-8), neither read in full) | Revising and passing on compared within one model |
 
-The closest relative deserves separate mention. [Walker et al. 2004](https://www.ecologyandsociety.org/vol9/iss2/art5/) distinguish how far a system can change before it cannot recover, how close it is to a threshold, and the capacity of its actors to move thresholds. They call the last one adaptability. Our second-order learning is adaptability in this sense, applied to a pair of learners. We do not claim it as a new concept.
+The closest relative deserves separate mention. [Walker et al. 2004](https://www.ecologyandsociety.org/vol9/iss2/art5/) distinguish how far a system can change before it cannot recover, how close it is to a threshold, and the capacity of its actors to move thresholds. They call the last one adaptability. Our second-order learning is adaptability in this sense, applied to a pair of learners. We do not claim it as a new concept. Treating alignment as a region rather than a point is not new either: [Sufficient alignment](../sufficient-alignment/README.md) does so for networks. We compute explicit bounds for a pair.
 
 In research on AI, a review of more than 400 papers argues that alignment between people and machines should be seen as mutual and changing over time ([Shen et al. 2024](https://doi.org/10.48550/arXiv.2406.09264), not read in full). In a simple game, a machine has reason to let a person switch it off as long as it is uncertain about what the person wants ([Hadfield-Menell et al. 2016](https://doi.org/10.48550/arXiv.1611.08219)). We add a dynamical question: how long does a pair remain correctable once errors accumulate?
 
@@ -49,7 +49,7 @@ V_i' = (1-\rho_i)\,\bigl[\,u V_i + (1+q)\, X_i + h k V_j\,\bigr]
 
 Here k is how strongly the account permits harmful acts, u how much of it carries over, q the extra account from expecting the other to be angry, and h the response to the other’s acts. The burden is P + V. The relationship breaks when either burden exceeds K. We use k = 0.3, u = 0.5, q = 0.2, h = 0.3, b = 0.05 and K = 20. These values are illustrative.
 
-Without acknowledgement and revision the burden grows by a factor of 1.576 per step and the pair breaks at step 11. If both levels are equal for both people, the pair is stable above a critical level of 0.365. Neither person can meet the other’s minimum.
+Without acknowledgement and revision the burden grows by a factor of 1.576 per step and the pair breaks at step 11. If both levels are equal for both people, the pair is stable above a critical level of 0.365. Neither person can meet the other’s minimum. The equation for V lets repaired harm still feed the account. The companion paper shows that thresholds change when it does not, and the results here have not been recomputed for that case.
 
 ## Talking about the pattern
 
@@ -155,7 +155,7 @@ Breaks are per 1,000 pairs per step, over the last quarter of the period or, in 
 1. **A strict fixed agreement can be better, as long as the world stays within what it can handle.** In two of the three worlds it prevented every break, at higher effort. It was chosen with hindsight, which real pairs do not have.
 2. **Beyond that range, only revision with passing on keeps up.** In the much harder world, the strict agreement begins to fail and continues to worsen, while the break rate of pairs that revise and pass on levels off.
 3. **Passing on matters as much as revising.** Without it, every new pair has to rediscover what earlier pairs learned, and many break before they do. This agrees with a model of cumulative culture in which the fidelity of transmission mattered more than new invention ([Lewis and Laland 2012](https://doi.org/10.1098/rstb.2012.0119), not read in full).
-4. **Revision has to come from both sides.** If only person 2 revises, breaks fall only moderately, and person 2 carries most of the effort (0.82 against 0.37 for person 1 in the harder world).
+4. **In this simulation, revision has to come from both sides.** That is not a general law. Where the other person keeps taking part and only a shared code has to be relearned, one person’s adaptation could be enough. Here, if only person 2 revises, breaks fall only moderately, and person 2 carries most of the effort (0.82 against 0.37 for person 1 in the harder world).
 
 ![Two panels showing break rates over time for fixed and revised agreements in two changing worlds](figures/bounds-2-second-order.png)
 
