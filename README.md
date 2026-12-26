@@ -3,7 +3,7 @@
 *How You Live in Your Own Simulation of Reality — and How We Can Still Share a World*  
 **A Theory of Persistence, Emergence, Learning, and Correctable Intelligence**
 
-**Evolution by Emergence v24.1, “Love is not just an emotion, it is a way of life”** — a substrate-agnostic candidate theory of persistence and cumulative organization, with a machine-checked specialization for correctable intelligent systems. **New here? Start with [CORE.md](CORE.md):** what a functional world model is, then one model of learning, read as a network, and what follows from it, in eight steps on one page, checked in one Lean file.
+**Evolution by Emergence v24.2, “Love is not just an emotion, it is a way of life”** — a substrate-agnostic candidate theory of persistence and cumulative organization, with a machine-checked specialization for correctable intelligent systems. **New here? Start with [CORE.md](CORE.md):** what a functional world model is, then one model of learning, read as a network, and what follows from it, in eight steps on one page, checked in one Lean file.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15207807.svg)](https://doi.org/10.5281/zenodo.15207807)
 [![EbE Core](https://github.com/albertjanvanhoek/Evolution-by-Emergence/actions/workflows/ebe-core-check.yml/badge.svg)](https://github.com/albertjanvanhoek/Evolution-by-Emergence/actions/workflows/ebe-core-check.yml)
@@ -103,6 +103,7 @@ The [v21 statement](THEORY_CORE_V21.md), [proof map](FORMAL_THEORY_MAP.md), [rev
 - **A probabilistic ledger for learning:** [research/probabilistic-ledger/](research/probabilistic-ledger/README.md) — a working note with a script: counting wrong worlds compared with the log-loss of the actual world. Revised after an [outside review](verification/audits/2026-11-17-probabilistic-ledger/REVIEW.md), which found nothing mathematical added.
 - **Perplexity as the Workbench's Clock:** [papers/perplexity-workbench-clock/](papers/perplexity-workbench-clock/README.md) — a working note: OpenAI's published pretraining curve read as a scale for functional information, five predictions with what would count against each (one already fails a first check), and a study design on open checkpoints that has not been run.
 - **Loss of control (reading note):** [research/loss-of-control/](research/loss-of-control/README.md) — what a video on AI safety asks of the theory: four matches in words, and three challenges (irreversibility, deduction against training, verification that can be recognised). Not a result; the author's view is open (D61).
+- **Artificial dumbness (two essays on one brief):** [research/artificial-dumbness/](research/artificial-dumbness/) (D122) — what follows when an intelligence organises itself around the fact that it can always be wrong. The [first](research/artificial-dumbness/ESSAY.md) separates what an intelligence may do now from what it can achieve over time; the [second](research/artificial-dumbness/SECOND_ESSAY.md) argues that fallibility never says where the error is, and adds a [toy simulation](research/artificial-dumbness/simulation/three_communities.py). They disagree on where constraints come from. Essays, not results; no literature audit.
 - **Integrity of world models:** [research/world-model-integrity/](research/world-model-integrity/README.md) — a concept note: deliberate manipulation by words or by devices as two routes to one harm, and the neurorights read as part of existing human rights, which name principles and set boundaries.
 - **Informing and learning:** [research/informing-and-learning/](research/informing-and-learning/README.md) — a concept note comparing an essay on seven virtues of informing with the creed's verbs, and a first look at where informing (the edges) and learning (the nodes) meet. Checked against the page text; nothing established.
 
@@ -117,6 +118,7 @@ The [v21 statement](THEORY_CORE_V21.md), [proof map](FORMAL_THEORY_MAP.md), [rev
 - **The needs loop:** [research/needs-loop/](research/needs-loop/README.md) — a working note with two seeded simulations: when kept inventions create enough new needs to keep going, given upkeep and fading needs. In this model more than one new need per invention is not enough; the search must also pay for itself and not be diluted. The number of needs is assumed, not shown; no outside review.
 - **Health of intelligence and of the commons:** [research/health-of-intelligence/](research/health-of-intelligence/) — concept notes, not results: a shared measure of the health of intelligence for people, AI systems and institutions, the health of the commons they live in, the research briefs and reports behind them, and their review.
 - **The creed, and duties to a relationship:** [research/discovarianism/](research/discovarianism/README.md) — the current creed; its two newest sections, on what a learner does and on sins, are a draft that awaits the author's corrections. [research/relational-duties/](research/relational-duties/README.md) — duties to the quality of a relationship, with a [legal concept note](research/relational-duties/FALLIBLE_NOT_INCOMPETENT.md) that is a proposal and not law.
+- **No god in the system:** [the essay](Individual_essays/No-god-in-the-system.md) — why no part of a network needs to be the source of what the whole can do, and why a network in a changing world may need to be able to undo its own centralization. An essay with hypothetical curves, not data.
 - **Building the future:** [research/building-the-future/](research/building-the-future/README.md) — an essay, not a result: what changes when answers become cheap, and why responsibility shifts toward uptake.
 
 ### Book, papers and separate research archive
@@ -221,13 +223,13 @@ The website is the historical online book edition; this README is the current re
 
 ## Cite
 
-The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15207807**. Cite the exact tagged release/Zenodo version when reproducibility requires a fixed snapshot; Zenodo assigns the v24.1 version DOI after archival.
+The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15207807**. Cite the exact tagged release/Zenodo version when reproducibility requires a fixed snapshot; Zenodo assigns the v24.2 version DOI after archival.
 
 ```bibtex
-@software{vanhoek_evolution_by_emergence_v24_1,
+@software{vanhoek_evolution_by_emergence_v24_2,
   author  = {van Hoek, Albert Jan},
   title   = {Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence},
-  version = {v24.1},
+  version = {v24.2},
   year    = {2026},
   doi     = {10.5281/zenodo.15207807},
   url     = {https://github.com/albertjanvanhoek/Evolution-by-Emergence}
@@ -236,7 +238,7 @@ The long-lived Zenodo DOI used across the release lineage is **10.5281/zenodo.15
 
 Plain text:
 
-> van Hoek, Albert Jan. (2026). *Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence* (v24.1). Zenodo. https://doi.org/10.5281/zenodo.15207807
+> van Hoek, Albert Jan. (2026). *Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence* (v24.2). Zenodo. https://doi.org/10.5281/zenodo.15207807
 
 See [CITATION.cff](CITATION.cff) for machine-readable citation metadata. The project was developed with substantial AI-assisted drafting, critique and formalization support; formal claims are checked by Lean, while authorship and responsibility for the released work remain with the named author.
 

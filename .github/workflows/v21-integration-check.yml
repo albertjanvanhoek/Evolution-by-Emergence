@@ -59,12 +59,12 @@ jobs:
         uses: citation-file-format/cffconvert-github-action@2.0.0
         with:
           args: '--validate'
-      - name: Check v24.1, README, core front door and Zenodo metadata
+      - name: Check v24.2, README, core front door and Zenodo metadata
         shell: bash
         run: |
           set -euo pipefail
           VERSION="$(tr -d '[:space:]' < RELEASE_VERSION)"
-          test "$VERSION" = "v24.1"
+          test "$VERSION" = "v24.2"
           test "$(cat RELEASE_TITLE)" = "Love is not just an emotion, it is a way of life"
           grep -q '^# Love is not just an emotion, it is a way of life$' RELEASE_NOTES.md
           grep -q '^# Welcome to the Real World$' README.md
