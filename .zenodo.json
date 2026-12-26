@@ -6,13 +6,13 @@
     }
   ],
   "title": "Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence",
-  "version": "v24.1",
-  "publication_date": "2026-12-24",
+  "version": "v24.2",
+  "publication_date": "2026-12-26",
   "upload_type": "software",
   "access_right": "open",
   "license": "cc-by-4.0",
   "language": "eng",
-  "description": "Evolution by Emergence is an open research corpus and machine-auditable candidate architecture for resource-constrained cumulative evolution. Version v24.1 keeps everything in v24.0: CORE.md follows one model of learning, read as a network, in eight steps, and formalization/ebe-core/EbECore.lean audits 96 machine-checked results, unchanged. v24.1 adds the work of 20 to 24 December 2026 on what learners who depend on each other need from one another. Two Lean modules outside the core ask when evidence from another person is needed to apply a rule to oneself, and when a process has to retain what feedback reported. A conjecture and an exact small example ask whether systems evolve towards the relations they need to persist; convergence remains open. Three draft manuscripts model two learners in which harm is explained away instead of repaired: which behaviour is then missing, how much is enough, and alignment as staying within correctable bounds. They were corrected after an outside review and are not peer-reviewed. A dialogue on reciprocity and two short essays, written by AI models in exchange with one person, are part of the record and not evidence. All results are conditional on the rules written in them, mostly small constructed examples. They were written and checked by AI assistants and are not independent; no human expert has reviewed the additions of this release. DIALOGUE.md records how the author and AI assistants build the model together. The release title is the author's and names a way of living, not a measured result. Formal verification establishes implications under explicit premises; empirical, causal, political and normative interpretations remain open. The original repository material is dual-licensed under CC BY 4.0 OR Apache-2.0 as documented in DUAL-LICENSING.md; CC BY 4.0 is supplied here as the single Zenodo archival metadata value because the GitHub-Zenodo metadata path accepts one license value.",
+  "description": "Evolution by Emergence is an open research corpus and machine-auditable candidate architecture for resource-constrained cumulative evolution. Version v24.2 keeps everything in v24.1: CORE.md follows one model of learning, read as a network, in eight steps, and formalization/ebe-core/EbECore.lean audits 96 machine-checked results, unchanged. v24.2 adds three essays and no new results. Two essays on ‘artificial dumbness’ answer the same brief, which an AI assistant wrote at the author's request: what follows for the training and organisation of an intelligence when it recognises that it can always be wrong. The first separates what an intelligence may do now from what it can achieve over time. The second argues that knowing one is fallible never says which belief is wrong, so that it helps only once it is built into an organisation that finds errors; it comes with a small simulation whose outcome follows from its rules. The two differ on whether constraints arise from recognising fallibility, and that question is open. Both were drafted by AI assistants and are not independent of each other. A third essay asks whether a network in a changing environment needs to keep the capacity to undo its own centralization; its curves are hypothetical. None of the three is evidence for the theory, no review by a human expert is recorded, and no literature audit has been done. DIALOGUE.md records how the author and AI assistants build the model together. The release title is the author's, carried over from v24.1, and names a way of living, not a measured result. Formal verification establishes implications under explicit premises; empirical, causal, political and normative interpretations remain open. The original repository material is dual-licensed under CC BY 4.0 OR Apache-2.0 as documented in DUAL-LICENSING.md; CC BY 4.0 is supplied here as the single Zenodo archival metadata value because the GitHub-Zenodo metadata path accepts one license value.",
   "keywords": [
     "cumulative evolution",
     "emergence",
@@ -49,7 +49,9 @@
     "succession",
     "coupled learners",
     "repair",
-    "alignment"
+    "alignment",
+    "fallibility",
+    "epistemic maturity"
   ],
   "related_identifiers": [
     {

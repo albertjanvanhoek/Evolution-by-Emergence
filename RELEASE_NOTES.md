@@ -1,71 +1,45 @@
 # Love is not just an emotion, it is a way of life
 
-**Evolution by Emergence v24.1** · 24 December 2026
+**Evolution by Emergence v24.2** · 26 December 2026
 
 **A Theory of Persistence, Emergence, Learning, and Correctable Intelligence**
 
-v24.1 keeps everything in v24.0 and adds the work of 20 to 24 December 2026: pull requests #211, #212 and #241 to #245. None of it enters the core. [`CORE.md`](CORE.md) and [`EbECore.lean`](formalization/ebe-core/EbECore.lean) are unchanged; the core still audits **96** results.
+v24.2 keeps everything in v24.1 and adds three essays: pull requests #247 and #248. None of it enters the core. [`CORE.md`](CORE.md) and [`EbECore.lean`](formalization/ebe-core/EbECore.lean) are unchanged; the core still audits **96** results.
 
-**One question runs through most of it:** what do learners who depend on each other need from one another?
+**One question runs through them:** how should an intelligence, or a network, be organised if it can always be wrong?
 
-Nothing is removed. **This release should not be read as new theory.** The additions were written and checked mostly by AI assistants, in dialogue with the author. They are not independent, and **no human expert has reviewed them.** The title is the author's. It names a way of living, not a measured result.
+Nothing is removed. **This release should not be read as new theory.** The two essays on artificial dumbness were drafted by AI assistants and are not independent. **No review by a human expert is recorded for any of the three.** The title is the author's, carried over from v24.1. It names a way of living, not a measured result.
 
-## 1. Does the rule apply to me? (D113)
+## 1. Artificial dumbness: two essays on one brief (D122)
 
-[`research/rule-reciprocity/`](research/rule-reciprocity/README.md). In the example, my own record can look the same when software saved my work and when a colleague did it for me. If I decide from that record alone when to listen, I cannot listen only when I am wrong.
+[`research/artificial-dumbness/`](research/artificial-dumbness/). The author's starting point: "I only have one single certainy, and that is that I know for sure that I can always be wrong." The [brief](research/artificial-dumbness/BRIEF.md), which an assistant wrote at his request, asks what follows from that for training and organising an intelligence. That assistant answered it, and so did a second one that had not seen the first answer.
 
-- **Proved, for a fixed rule:** three conditions that are together necessary and sufficient for always reaching the decision the rule requires. One is that I admit a report wherever my own record fits opposite decisions.
-- **Status:** one Lean module and a finite check. The choice of the rule is a premise. The example is constructed.
+- **[The first essay](research/artificial-dumbness/ESSAY.md)** separates what an intelligence may do at this moment from what it can achieve over time. Giving up some of the first can add to the second, but only under stated costs, risks and time limits.
+- **[The second essay](research/artificial-dumbness/SECOND_ESSAY.md)** argues that the knowledge of being fallible has no address. It never says which belief is wrong, so it helps only once it is built into an organisation that finds errors. A [commentary](research/artificial-dumbness/SECOND_ESSAY_COMMENTARY.md) lists its strongest and weakest claims.
+- **Where they differ:** the brief says constraints arise from recognising fallibility. The second essay rejects that. Constraint comes first, and recognition may only make it open to revision. This is open.
+- **A toy simulation:** three communities that differ only in what they do with contrary readings. The one that recovers fastest when the world changes is also the one that adopts a falsehood when most observers repeat it. This follows from the rules of the model and is no evidence about real communities.
+- **Status:** essays. The name and several of the ideas have close precedents, listed in the essays. No literature audit has been done. In the second essay, references whose text was not opened are marked, and what is said about them is unverified. Agreement between the two is not independent confirmation, since both follow one brief.
 
-## 2. Do systems evolve towards what they need to persist? (D114)
+## 2. No god in the system
 
-[`research/persistence-and-convergence/`](research/persistence-and-convergence/README.md). A conjecture, separated into necessity, stability and convergence.
+[The essay](Individual_essays/No-god-in-the-system.md), 25 December 2026. What a network can do belongs to its organization and not to one part. Centralization is something a network does, and can be useful. The question is whether the network can still undo it.
 
-- **The example:** two partners who each hold what the other needs. Keeping only improvements never builds the first link between them. Accepting ties can.
-- **Status:** a conjecture with one exact small example. Convergence is open.
+- **Status:** an essay. Its performance curves are hypothetical and labelled so. It states a hypothesis that could fail: that a network, in an environment that changes enough, may need to keep the capacity to reorganize its own centralization. The repository does not record how the essay was drafted.
 
-## 3. Which changes make learning necessary? (D117)
+## 3. Front door and metadata
 
-[`research/learning-necessity/`](research/learning-necessity/README.md). Change alone does not force learning. In a small example, retaining what feedback reported is needed only when covering every need does not pay, a mistake costs more than three successes earn, and the reserve can still carry one mistake.
+- The README lists the three essays.
+- `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example and the integration checks are synchronized to v24.2. Two keywords are added: fallibility, epistemic maturity.
+- The stable Zenodo DOI used across the release lineage is `10.5281/zenodo.15207807`. Zenodo assigns the exact v24.2 version DOI when this GitHub release is archived.
 
-- **Status:** one Lean module of 22 theorems and an exhaustive finite check. "Learning" means retention here. The number three belongs to the example.
+## 4. Status of the claims
 
-## 4. Coupled learners (D119)
+- **Proved in Lean:** nothing new.
+- **Numerical:** the toy simulation in section 1, for the rules written in it.
+- **Not proved:** everything else in this release.
 
-[`papers/coupled-learners/`](papers/coupled-learners/README.md). Three draft manuscripts about two learners who depend on each other. One hurts the other, is told so, and explains the report away.
+## 5. Open work
 
-- **What is missing when the pair fails:** in the model, behaviour that removes harm. Behaviour that corrects the story about the other can be needed as well. How soon depends strongly on whether repaired harm still feeds that story; three versions are compared.
-- **Each person has a floor** that the other cannot supply.
-- **Alignment as bounds:** a pair that is stable at the largest incidents stays within the same bounds along every path below them.
-- **Corrected after an outside review** supplied by the author, which found a prediction that contradicted the model and a wrong number, among other things. The corrections are listed in the README of the set.
-- **Status:** paper proofs and simulation, with code that checks the reported numbers of two of the three. Nothing is fitted to data. Not peer-reviewed; no Lean proofs. Nine sources are marked as not read in full.
-
-## 5. Words from the dialogue (D118, D120)
-
-- [Teach it back to me](research/discovarianism/sources/2026-12-23-teach-it-back-to-me.md): a dialogue on reciprocity, the capacity to refuse, and what returns to a learning network.
-- [What Holds](Individual_essays/What_holds.md) and [What Holds Us Together](Individual_essays/What_holds_us_together.md): two short companion texts from one exchange between two AI models and one person.
-- **Status:** essays and dialogue, not evidence.
-
-## 6. The research agenda (D115, D116)
-
-[`RESEARCH_AGENDA.md`](RESEARCH_AGENDA.md) orders the open questions by what they depend on, with an [inventory](research/AGENDA_INVENTORY.md) of the repository at v24.0. The order is the assistant's recommendation; the author has not ranked the questions.
-
-## 7. Front door and metadata
-
-- The release has a new title. `RELEASE_TITLE`, `CITATION.cff`, `.zenodo.json` and the README citation carry it. The README keeps *Welcome to the Real World* as its heading.
-- `RELEASE_VERSION`, the `ebe_core` dependency example and the integration checks are synchronized to v24.1. Three keywords are added: coupled learners, repair, alignment.
-- The stable Zenodo DOI used across the release lineage is `10.5281/zenodo.15207807`. Zenodo assigns the exact v24.1 version DOI when this GitHub release is archived.
-
-## 8. Status of the claims
-
-- **Proved in Lean:** the results of sections 1 and 3, as conditional implications about the rules written in them.
-- **Proved on paper, or numerical:** section 4, for the models written.
-- **Not proved:** the convergence conjecture of section 2, and everything in section 5.
-- **Not new:** each note names close prior work where it knows it. No literature audit has been done (D47).
-
-## 9. Open work
-
-- **A human reader** for all of the above; for section 4 a mathematician and a psychologist.
-- **A choice by the author** in section 4: which version of the account rule to use as the basis.
-- **Tests** listed in the notes, and the "Not yet formal" list in [`CORE.md`](CORE.md).
-- **Carried forward:** the open work of v24.0.
+- **The definition of training in D122:** does recognising fallibility add anything that good error correction without it could not have? A test is described there and has not been designed or run.
+- **A human reader** for the three essays, and a literature audit of the two on artificial dumbness.
+- **Carried forward:** the open work of v24.1.

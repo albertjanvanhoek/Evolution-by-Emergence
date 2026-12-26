@@ -2558,3 +2558,18 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Author.** "No worries - add my words to the dialogue if needed. And merge the PRs - and do a new release. Amend the readme with the new content."
 - **Open.** Independent review and a systematic literature audit, possible formal and empirical tests, and whether the proposed definition adds anything beyond existing accounts of fallibilism, metacognition and corrigibility.
 - **Open, from the second essay.** The author's view of the three objections to the definition, which of the two essays (or what combination) to go on with, and whether recognition adds anything to error correction that a system without it could not have.
+
+---
+
+### D123. Release v24.2 (Decided, 26 December 2026)
+
+- **Author.** "No worries - add my words to the dialogue if needed. And merge the PRs - and do a new release. Amend the readme with the new content."
+- **Assistant, what was done.** The author's words were added to D122. #248 was merged as a merge commit; it was the only open pull request. No CI check covers the files it touched, so none ran on it. The release was prepared on top. It also covers #247, *No god in the system*, which was merged on 25 December, after v24.1, and has no entry of its own here. `CORE.md` and the core are unchanged.
+- **Choices the assistant made.**
+  - **The number.** v24.2, a minor release, because nothing entered the core.
+  - **The title.** Kept from v24.1. The author named v24.1 and gave no new name for this one.
+  - **The README.** One line for the two essays on artificial dumbness and one for *No god in the system*, each with its status.
+- **Where the assistant is unsure or disagrees.**
+  - **Publishing cannot be undone** in the way a commit can. Zenodo archives the release under the author's name.
+  - **The second essay speaks in the author's voice.** A note at its top says that only his quoted words are confirmed as his. He has said that he is happy with both essays; he has not commented on single claims.
+  - **This is the fourth release in seven days, and it adds essays only.** A reader may take the number for progress in the theory. The notes say that it is not.
