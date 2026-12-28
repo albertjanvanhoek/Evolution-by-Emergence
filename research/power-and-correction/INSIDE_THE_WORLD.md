@@ -1,6 +1,6 @@
 # Inside the world
 
-> **Note, D128.** This text was supplied by the author on 28 December 2026, who has not said who wrote it. It is kept as written below this note. Its opening line is the author's own, from the exchange recorded in D124. It describes the package it came with, which has 92 new theorems. The modules in this repository, [EmbeddedObservers](../../formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) and [VerificationBridge](../../formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean), keep those and add ten. The [README](README.md#part-iv-inside-the-world) says what was added and how to read this text.
+> **Note, D128.** This text was supplied by the author on 28 December 2026. It was written by an assistant from another model family ([D130](../../DIALOGUE.md)). It is kept as written below this note. Its opening line is the author's own, from the exchange recorded in D124. It describes the package it came with, which has 92 new theorems. The modules in this repository, [EmbeddedObservers](../../formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) and [VerificationBridge](../../formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean), keep those and add ten. The [README](README.md#part-iv-inside-the-world) says what was added and how to read this text.
 
 *Power and correction IV · The limits of a shared record*
 

@@ -1,6 +1,6 @@
 # The paradox of waiting for certainty
 
-> **Note, D124.** This text was supplied by the author on 28 December 2026, who has not said who wrote it. It is kept as written below this note. It describes the Lean file it came with, which has 78 theorems. The [module in this repository](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean) combines that file with an earlier version and has 84. The [README](README.md) says what was added and how to read this text.
+> **Note, D124.** This text was supplied by the author on 28 December 2026. It was written by an assistant from another model family ([D130](../../DIALOGUE.md)). It is kept as written below this note. It describes the Lean file it came with, which has 78 theorems. The [module in this repository](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean) combines that file with an earlier version and has 84. The [README](README.md) says what was added and how to read this text.
 
 > I will stop controlling you as soon as I know what you will do when I stop controlling you.
 

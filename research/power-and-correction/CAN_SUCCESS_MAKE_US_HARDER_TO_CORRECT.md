@@ -1,6 +1,6 @@
 # Can success make us harder to correct?
 
-> **Note, D125.** This text was supplied by the author on 28 December 2026, who has not said who wrote it. It is kept as written below this note. It describes the package it came with, which has 72 new theorems. The [module in this repository](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean) keeps those and adds nine. The [README](README.md#part-ii-can-success-make-us-harder-to-correct) says what was added and how to read this text. Two of its numerical checks are in [check.py](check.py).
+> **Note, D125.** This text was supplied by the author on 28 December 2026. It was written by an assistant from another model family ([D130](../../DIALOGUE.md)). It is kept as written below this note. It describes the package it came with, which has 72 new theorems. The [module in this repository](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean) keeps those and adds nine. The [README](README.md#part-ii-can-success-make-us-harder-to-correct) says what was added and how to read this text. Two of its numerical checks are in [check.py](check.py).
 
 > We build something neither of us could build alone. Who can take it away from whom once we depend on it?
 

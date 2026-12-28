@@ -1,6 +1,6 @@
 # What we rely on
 
-> **Note, D129.** The author supplied this text as a PDF on 28 December 2026 and has not said who wrote it. It calls itself a discussion draft for Evolution by Emergence. The wording is kept; only the layout is changed. It is an ethical proposal, not law, and no lawyer has read it. What it rests on, three suggested changes and what was checked are in the [notes at the end](#notes-by-the-assistant-d129).
+> **Note, D129.** The author supplied this text as a PDF on 28 December 2026. It was written by an assistant from another model family ([D130](../../DIALOGUE.md)). It calls itself a discussion draft for Evolution by Emergence. The wording is kept; only the layout is changed. It is an ethical proposal, not law, and no lawyer has read it. What it rests on, three suggested changes and what was checked are in the [notes at the end](#notes-by-the-assistant-d129).
 
 > *I can accept that you have changed your mind. What I find hard to accept is that you let me go on making plans as if you hadn’t.*
 

@@ -1,6 +1,6 @@
 # A Constitution for Cooperation under Uncertainty
 
-> **Note, D130.** The author supplied this text on 28 December 2026 and has not said who wrote it. It is kept as written, below this note. It is a voluntary proposal, not law, and no lawyer has read it. The Lean file it mentions is [Cooperation.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean), which here has 13 added theorems. The supplied PDF has the same text with forms that can be filled in, and is not included. Five suggested changes, kept apart from the text, are in [the note, part V](README.md#five-suggested-changes).
+> **Note, D130.** The author supplied this text on 28 December 2026. It was written by an assistant from another model family ([D130](../../DIALOGUE.md)). It is kept as written, below this note. It is a voluntary proposal, not law, and no lawyer has read it. The Lean file it mentions is [Cooperation.lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean), which here has 13 added theorems. The supplied PDF has the same text with forms that can be filled in, and is not included. Five suggested changes, kept apart from the text, are in [the note, part V](README.md#five-suggested-changes).
 
 *Evolution by Emergence · For humans and other intelligences     /     Proposed text     /     Version 0.1*
 
