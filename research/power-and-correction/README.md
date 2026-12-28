@@ -1,10 +1,13 @@
 # Power and correction
 
-D124 · 28 December 2026 · [The paradox of waiting for certainty](THE_PARADOX_OF_WAITING.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean) · [Dialogue](../../DIALOGUE.md)
+D124 and D125 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
+
+- **Part I:** [The paradox of waiting for certainty](THE_PARADOX_OF_WAITING.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean)
+- **Part II:** [Can success make us harder to correct?](CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean) · [Finite checks](check.py)
 
 **Someone who wants certainty before making it safe to speak may wait for ever.** In the model, the only sure way to learn what anyone would say without fear is one opening in which speaking carries no price.
 
-## The argument
+## Part I: the argument
 
 1. **Fear makes silence empty.** A person speaks when speaking is worth more than it costs. Once fear costs at least that much, and silence is free, people are silent whether you are right or wrong (`fear_blinds`).
 2. **Knowing the facts does not repair this.** Two people saw your mistake and said nothing. An audit can show the mistake and the silence. It cannot show which of the two would have told you had it been safe (`verified_omission`).
@@ -41,6 +44,34 @@ The first row leaves out the person who would stay silent even when it is safe, 
 - Groups where fear of speaking is high and mistakes are still reported as often as elsewhere.
 - The text proposes a test with an AI system: give it calculations, some with known errors, and randomly reveal which answer the user prefers. Count true corrections and false objections separately. If the cue changes neither, a central assumption fails for that system. Not run.
 
+## Part II: can success make us harder to correct?
+
+Two people each know something the other needs. What they build together is also something one can withhold from the other.
+
+1. **Success can take away the ability to correct.** Each completed project adds two services. If the side that is behind keeps claiming both to take the lead, every change of leader raises the largest threat by one, while the lead stays at one (`Contest.reversal_criterion`). Whoever watches only the gap misses it.
+2. **Losing the guarantee is not the same as failing.** Without threats the same partnership can go on for ever (`peaceful_growth`). With threats it can stop for good (`Contest.actual_stall`).
+3. **Protection has to grow with what is built, unless willingness to speak grows too.** At most, the two can leave unprotected what they are able to withstand (`allocation_iff`). If that stays the same, nearly everything must be protected in the end (`secure_share`). Without any protection the race stays safe exactly when, at every stage, both sides can withstand the largest threat (`Contest.willingness_must_keep_up`).
+4. **Listening to one side at a time is cheaper.** The same protection can then be used twice, as long as the facts stay the same and there is no revenge afterwards.
+
+   | What you may assume about people | Both at once | One at a time |
+   | --- | --- | --- |
+   | Both are truthful once it is safe | The sum of what each needs (`Interviews.one_interview_price`) | The larger of the two (`Interviews.repeated_price`) |
+   | Nothing about whether they are truthful | The sum of the two powers (`Interviews.anyone_at_once`) | The larger power (`Interviews.anyone_in_stages`) |
+
+5. **One visible first step can end mutual withholding.** If sharing pays for both only when both share, then both sharing and both holding back are stable. A first contribution that is visible and cannot be taken back leaves only sharing (`Participation.visible_first_move`).
+
+**How the parts fit.** Part I says who has to make it safe: the one who can silence the other. Part II says that once sharing is worth more to each side than it costs, either side can take the first step. This reading joins two separate models. No theorem connects them.
+
+**Where to be careful with part II.**
+
+- **The protection for the interviews is given, not earned.** The text says that each correct entry "finances the next step". In the model that is an assumption. In the race both new services have already been claimed, so the protection has to come from somewhere else.
+- **Why people want to lead is assumed,** as a private prize, and they look one step ahead.
+- **One withheld service adds exactly one unit to the price of speaking.** That is a choice of units, not a finding.
+- **The first step needs trust in one thing:** that the other side also gains from sharing and knows it. It is a game played once.
+- **Two parties only.** What happens in a larger network is open.
+
+**What would count against it.** The text proposes to keep joint output the same, vary who can withdraw what, and measure how often known errors are corrected. If withdrawal rights make no difference, the step from power to silence fails there. Not run.
+
 ## Checks
 
-The module needs Lean 4.33.0 and no Mathlib. It has 84 theorems, no `sorry`, and uses only the standard axioms. It was also replayed with `leanchecker`.
+Both modules need Lean 4.33.0 and no Mathlib. They have 84 and 81 theorems, no `sorry`, and use only the standard axioms. Both were also replayed with `leanchecker`. [check.py](check.py) checks small cases of part II without using the proofs.

@@ -80,6 +80,7 @@ import CumulativeAccessibility.ExistenceLemmas
 import CumulativeAccessibility.LearningNecessity
 import CumulativeAccessibility.PowerLayers
 import CumulativeAccessibility.PowerAndCorrection
+import CumulativeAccessibility.CollectiveCapacity
 import CumulativeAccessibility.CrossScaleLedger
 import CumulativeAccessibility.ModelOfLargerReality
 import CumulativeAccessibility.ForeseenFuture

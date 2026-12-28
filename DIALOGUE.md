@@ -2616,3 +2616,22 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record.** [Note](research/power-and-correction/README.md), [the supplied text](research/power-and-correction/THE_PARADOX_OF_WAITING.md) as written, and [PowerAndCorrection.lean](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean), core Lean, 84 theorems: the first version, the supplied file and the two additions. Some steps restate results the repository already had; the module says which. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
 - **What would change it.** Groups where fear of speaking is high and mistakes are still reported as often as elsewhere. Checked and safe settings where false reports still drown the true ones.
 - **Open.** Who wrote the second version, and so whether it counts as a view from outside. The author's view of the rest of the draft text. A check that costs something or can be captured, deciding at a level of confidence instead of certainty, a literature audit, and a test with people or with an AI system.
+
+---
+
+### D125. Can success make us harder to correct? (Open, 28 December 2026)
+
+- **Question.** Two parties need each other's knowledge. What they build together also gives each something to withhold. Can their own success take away the ability to correct each other?
+- **Author**, sending a text, a Lean file and a package with checks. "PLease read and add to the repo if it add anything". He has not said who wrote them.
+- **Assistant, on whether it adds something.** It does. `PowerDistribution` lists "several powerful parties, and how power is gained or lost" as not covered. This covers it for two parties and one way of gaining power. The result I find most useful is that the lead can stay at one unit while the largest threat keeps growing, so watching the gap is not enough. It also answers part of an open point in D124, whether anyone would choose to go first. In a separate game, one visible first contribution is enough, if both sides gain from sharing.
+- **What the assistant tested and added.**
+  - **The text promises that both speakers are truthful once it is safe.** That is the assumption I removed in D124. Without it, listening to one side at a time still costs less than hearing both at once: the larger of the two powers instead of their sum.
+  - **The text shows one example in which rising stakes make protection unnecessary.** The exact condition is that both sides can withstand the largest threat at every stage.
+- **Where the assistant is unsure or disagrees.**
+  - **The protection is given, not earned.** The text says that each correct entry "finances the next step". In the race both new services have already been claimed, so in the model the protection comes from outside. Who pays for it is open, and I think that is the hardest question here.
+  - **Fixed willingness carries the strongest claim.** That nearly everything must be protected in the end holds if willingness to speak does not grow with the stakes. People may speak up more when more is at stake, or less. That needs data.
+  - **It is a worst case.** Losing the guarantee does not mean that things go wrong.
+  - **The two parts are not one model.** Part I says who has to make it safe. Part II says who can take a first step once it is. No theorem connects them.
+- **Record.** [Note, part II](research/power-and-correction/README.md#part-ii-can-success-make-us-harder-to-correct), [the supplied text](research/power-and-correction/CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) as written, [CollectiveCapacity.lean](formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean) (81 theorems, 72 of them supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, data table and example program are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **What would change it.** Partnerships in which who can withdraw what makes no difference to how often known errors are corrected.
+- **Open.** Who wrote the supplied work. Who pays for protection, and whether it can be paid from what the two build. More than two parties. A safeguard that is itself captured. A literature audit.
