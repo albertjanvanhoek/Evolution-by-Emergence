@@ -125,6 +125,7 @@ jobs:
             CumulativeAccessibility.PowerAndCorrection \
             CumulativeAccessibility.CollectiveCapacity \
             CumulativeAccessibility.IndependentCollaborators \
+            CumulativeAccessibility.Verification \
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
@@ -220,6 +221,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerAndCorrection.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CollectiveCapacity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/IndependentCollaborators.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/Verification.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean

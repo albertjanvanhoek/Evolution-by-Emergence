@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Finite checks beside CollectiveCapacity.lean (D125) and
-IndependentCollaborators.lean (D126). Standard library only.
+"""Finite checks beside CollectiveCapacity.lean (D125),
+IndependentCollaborators.lean (D126) and Verification.lean (D127). Standard
+library only.
 
 protection_prices, contest_histories, recovery and best_counts come from the
 verification scripts supplied with the texts, shortened. The others were added
 here. None of them uses the Lean proofs. They illustrate the theorems on small
 numbers and prove nothing beyond the cases they run.
 """
+from fractions import Fraction
 from itertools import combinations, product
 
 
@@ -177,6 +179,44 @@ def response_window():
     return checks
 
 
+def error(p, a, b, after_yes, after_no):
+    """Expected squared error, from the four joint events."""
+    return (p * a * (1 - after_yes) ** 2 + (1 - p) * b * after_yes ** 2
+            + p * (1 - a) * (1 - after_no) ** 2 + (1 - p) * (1 - b) * after_no ** 2)
+
+
+def beliefs(p, a, b):
+    yes = p * a + (1 - p) * b
+    return p * a / yes, p * (1 - a) / (1 - yes)
+
+
+def misjudged_checks():
+    """A report with chances a and b, used as if its chances were c and d."""
+    grid = [Fraction(i, 6) for i in range(1, 6)]
+    checks = 0
+    for p, a, b in product(grid, repeat=3):
+        before = p * (1 - p)
+        u, v = beliefs(p, a, b)
+        gain = before - error(p, a, b, u, v)
+        assert (gain > 0) == (a != b) and gain >= 0
+        for c, d in product(grid, repeat=2):
+            used = before - error(p, a, b, *beliefs(p, c, d))
+            assert used <= gain
+            assert used < 0 or a != b or c == d
+            checks += 1
+        for k in [Fraction(j, 4) for j in range(-2, 11)]:
+            moved = before - error(p, a, b, p + k * (u - p), p + k * (v - p))
+            assert moved == k * (2 - k) * gain
+            assert (moved > 0) == (gain > 0 and 0 < k < 2)
+    # C repeats A with chance q and otherwise looks for itself, right 3 times in 4.
+    p, look = Fraction(9, 10), (Fraction(3, 4), Fraction(1, 4))
+    for q, helps in [(Fraction(0), True), (Fraction(1, 2), True), (Fraction(3, 4), False)]:
+        a, b = (q + (1 - q) * x for x in look)
+        assert p * (1 - p) > error(p, a, b, *beliefs(p, a, b))
+        assert (p * (1 - p) > error(p, a, b, *beliefs(p, *look))) == helps
+    return checks
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so that the checks stay active.")
@@ -187,3 +227,4 @@ if __name__ == "__main__":
     print(best_counts(), "costs per member checked against every count up to 144")
     print(fear(), "report tables with frightened witnesses checked")
     print(response_window(), "responses to misuse checked")
+    print(misjudged_checks(), "reports used with the right or the wrong trust checked")

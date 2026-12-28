@@ -1,14 +1,87 @@
-# Power and correction III
+# The need for verification
 
-## Independent collaborators
+> **Note, D126 and D127.** This text was supplied by the author on 28 December 2026, who has not said who wrote it. It is the revised edition of part III and takes the place of an earlier one, *Independent collaborators*. It is kept as written below this note. It describes the package it came with. The modules in this repository, [Verification](../../formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) and [IndependentCollaborators](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean), keep its theorems and add to them. The [README](README.md#part-iii-independent-collaborators) says what was added, what was known before, and how to read this text.
 
-> **Note, D126.** This text was supplied by the author on 28 December 2026, who has not said who wrote it. It is kept as written below this note. It describes the package it came with, which has 70 new theorems. The [module in this repository](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) keeps those and adds ten. The [README](README.md#part-iii-independent-collaborators) says what was added, what was known before, and how to read this text.
+*Power and correction III · Independent collaborators · Revised edition*
 
-## 1. Why would two train a third?
+## 1. We can be wrong together
 
-> If the two of us can already work out the truth together, why would either of us pay for a third opinion?
+> I am uncertain, so I ask you to check. You agree with me. What have we learned?
 
-A and B each see the setting of one device. Each needs to know the other setting. When they can exchange readings, both know the full state. Sometimes the link between them fails.
+It depends on how you came to agree.
+
+Suppose I tell you it is noon. You look at the clock on the wall and confirm it. If I read that same clock, you may have caught a mistake in my reading. We have learned very little about whether the clock itself is right.
+
+A third person looks at a different clock. Before we count that as another check, we need to know how the clocks were set. They might both have been set by me.
+
+### What I need from you
+
+I can look again. I can check my reasoning. You can find a mistake in an argument I have read a dozen times. Yet if two possible situations leave exactly the same record and require different answers, even perfect reasoning from that record has a limit. It must give the same answer in both situations. In at least one, it will be wrong.
+
+That gives me a reason to seek another observation. It gives me a reason to seek **you** when your experience, tools or position let you make a check I cannot make for myself. And once I depend on your judgment, I have a reason to protect your freedom to tell me when I am wrong.
+
+### Why the question stays open
+
+Two people can settle a particular question. That says little about the assumptions that made the answer possible. To study persistent uncertainty, let us stay with just one claim and allow every observer to be fallible. Even if all messages arrive and everyone is honest, could the next observer still help?
+
+The starting premise is fallibility. The proof makes it precise on the next page. It does not derive universal uncertainty from intelligence itself. See `Records.limit`, `Records.reprocessing` and `Records.two_can_settle` in the accompanying Lean source.
+
+## 2. What if all three agree?
+
+Start with two equally plausible answers to a yes-or-no question. Give each observer a separate check that returns the right answer three times out of four, whichever answer is true. In this example their errors are independent given the truth.
+
+| Checks so far | Report from C | Probability the claim is true |
+| --- | --- | --- |
+| A and B say yes | Before asking C | 90% |
+| A and B say yes | Independent yes | 96.4% |
+| A and B say yes | Independent no | 75% |
+| A and B say yes | C repeats A | 90% |
+
+A and B both say yes. The probability that the claim is true is now 90%. If C agrees after checking independently, it rises to 96.4%. If C disagrees, it falls to 75%. Either way, yes remains the better guess. **C can improve our judgment without changing our answer.**
+
+C’s dissent makes us less certain. That can be exactly what we needed. If C simply repeats A, the probability stays at 90%. Treating that echo as independent would make our estimate worse.
+
+### A test for a useful contribution
+
+Take everything the group already knows. Would C’s report be more likely if the claim were true than if it were false, or vice versa? If so, hearing it lowers the expected squared error of the group’s probability estimate. This remains true for correlated observers when we account for what has already been heard.
+
+**Expected reduction in error = w(1 − w)(u − v)²**
+
+In this example even a hundred unanimous reports are possible when the claim is false. As long as another informative check is available, it has positive expected value. Uncertainty alone cannot guarantee we will find one.
+
+Here w is the probability of hearing yes, and u and v are the chances the claim is true after hearing yes and no. The formula assumes the conditional probabilities are correct. Every finite history leaves room for doubt if both truth values are possible initially and every report remains possible under either truth. See `finite_uncertainty`, `gain_iff` and `Example.same_verdict`.
+
+## 3. What keeps a collaborator valuable?
+
+> Today I can give you an answer. Tomorrow you may remember it perfectly and still need me to look again.
+
+A report can enter our shared knowledge once. An independent observer can return to the world when it changes, test a new prediction or notice that an old assumption has stopped working. That ongoing capacity is what a group may have good reason to maintain.
+
+### Can the next check pay for itself?
+
+Consider the same observer as on the previous page. Give one point of value to one unit of reduction in expected squared error. The check costs 0.02 points. Its value depends on the evidence we already have.
+
+| Situation | Expected gain | Cost | Net gain |
+| --- | --- | --- | --- |
+| A and B disagree | 0.06250 | 0.02 | +0.04250 |
+| A and B agree | 0.00964 | 0.02 | −0.01036 |
+| C repeats what A said | 0 | 0.02 | −0.02000 |
+
+If the benefit exceeds the cost, the group can pay a fee that leaves both the group and the observer better off. They can agree on the fee before learning which answer the observer will bring. Paying only for agreement would give the observer a reason to hide a useful result.
+
+There is a limit on a single question. Even perfect information can remove at most 0.25 units of expected squared error. Thirteen checks at 0.02 cost 0.26. On thirteen fresh, equally uncertain questions, however, one such check per question produces a total expected gain of 0.8125.
+
+### The distinction that matters for power
+
+A group can still need verification after it has ceased to need a particular report. And an observer may still be able to see an error after the group has made it impossible to say so. If the replies we allow are the same whatever the observer finds, we have destroyed the value of asking.
+
+The model prices a service under a chosen objective. It makes no claim about a person’s worth. See `heard_iff`, `accounting`, `price_interval`, `Example.useful_but_costly` and `Example.renewed_work`.
+
+## 4. When is a third observer worth training?
+
+Let us isolate a second reason to support C. Even when two people can answer one narrow question together, they can lose the ability to check it. Here the measurements are exact and communication can fail.
+
+A and B each see the setting of one device. Each needs to know the other setting. While their link works, they can identify both settings. Sometimes that link fails.
 
 They can train C to observe independently whether the devices differ. C has no access to the individual readings. The comparison must come from the devices themselves. Computing it from the two messages after they arrive would fail precisely when needed.
 
@@ -31,9 +104,9 @@ In general each partner gains two points per set of four cases. If both have at 
 
 The agreement is voluntary and binding once accepted. If everyone declines, one person alone cannot start it. The model establishes a strict equilibrium at joint acceptance and leaves the coordination problem open. See `Training.cofinance_iff` and `Training.no_start`.
 
-## 2. What does another voice add?
+## 5. What does another voice add?
 
-C added no information about the settings when the original link worked. C changed which failures the partnership could survive. To measure that contribution, compare two possible worlds that require different answers. Count how many independently controlled reports would differ between them.
+In the device example, C protects against failure. To see which failures a group can survive, compare two possible worlds that require different answers. Count how many independently controlled reports would differ between them.
 
 Now take the smallest such count over all the relevant pairs of worlds. Call it D. This is the minimum number of witnesses to a difference that matters for this task.
 
@@ -54,11 +127,11 @@ A missing report removes one distinction. With a possible lie, the listener has 
 
 The fourth observer repeats A’s measurement independently. That helps in some cases. Two worlds can still differ only in B’s setting, so the weakest distinction stays at two. An independent repeat of B’s reading closes the remaining gap.
 
-Independence here concerns who can alter a report. Two sensors can measure exactly the same thing and still have different owners. The model makes no assumption that measurement errors are statistically independent.
+Here independence concerns control. Two sensors can measure exactly the same thing and have different owners. The model puts a bound on the number of faulty reports and makes no statistical assumption about their errors.
 
 Here the task is to recover both settings. A new voice raises D exactly when it distinguishes every relevant pair currently at the minimum. The proof allows arbitrary report contents and tasks. See `Evidence.recovery_iff`, `Evidence.new_member` and `Pair.five`.
 
-## 3. Who can stop a correction?
+## 6. Who can stop a correction?
 
 Keep the same three measurements. A and B report their settings, and C reports whether they differ. Compare two ways of getting these reports to a fourth person who must decide what happened.
 
@@ -79,7 +152,7 @@ The test applies from each listener’s position. A colleague may be able to cor
 
 A route is a list of permissions. Any one controller on it can stop delivery. Relays cannot forge reports. The listener can identify available sources and is outside the failure set. Two lines sharing one gate still depend on that gate. See `Routes.one_closure_iff`, `Routes.dual_works` and `Evidence.merge_exact`.
 
-## 4. What can the strongest still learn?
+## 7. What can the strongest still learn?
 
 Change the task. This time there are 144 distinct, equally valuable facts to learn in each round. Divide the observations among specialists. Each sees a different part and can share it directly with every other member. We now count how many facts remain available after one withdrawal.
 
@@ -100,9 +173,9 @@ With n active members, at least one must control the total divided by n, rounded
 
 For example, set the price of access to the other members’ reports at 80. The largest member in the uneven three-person team can learn only 72 new facts and would decline. In the equal three-person team, each can learn 96 and would accept.
 
-This identity relies on fresh, non-overlapping observations with equal value. Repeated observations, complementary clues and correlations can change it. The broader test on page 2 still applies to exact recovery. See `Specialists.retained_iff`, `Specialists.participation_iff` and `Specialists.attainable`.
+This identity relies on fresh, non-overlapping observations with equal value. Repeated observations, complementary clues and correlations can change it. The broader test on page 5 still applies to exact recovery. See `Specialists.retained_iff`, `Specialists.participation_iff` and `Specialists.attainable`.
 
-## 5. When should units get smaller?
+## 8. When should units get smaller?
 
 Let each autonomous unit cost c points to maintain per round. Keep the 144 observations fixed and maximize what remains after the largest possible single withdrawal and the total maintenance bill. For each possible number of units we use the best allocation. A lower loss is better.
 
@@ -127,7 +200,7 @@ More generally, if only the common cost per unit falls, the optimal count can ri
 
 The example treats each independent owner as one unit. Prices measure overhead in units of evidence value. The objective requires at least one unit and prices a worst case. See `Specialists.square_optimum`, `Specialists.cheaper_means_at_least_as_many` and `Specialists.plateau`.
 
-## 6. Can a fourth partner weaken the pact?
+## 9. Can a fourth partner weaken the pact?
 
 Four equal specialists preserve more evidence after a withdrawal than three. Each individual now supplies less. What happens if a partner exploits a disclosure and only the person harmed can respond?
 
@@ -147,6 +220,6 @@ With a unit price of nine and a fixed bonus of 36, four specialists are optimal 
 
 The comparison assumes verified misuse, a binding one-round response and fresh information that cannot be obtained elsewhere. Lean checks every finite sequence of deviations including the final settlement. It leaves open how partners verify abuse and why they would commit to the response. A correction or an honest mistake never triggers it.
 
-> The design challenge is to reduce what any one person can take away while preserving what each can contribute to the others.
+> I need you to be able to check my conclusions. In a larger network I may also need to help you stay free to check someone else’s.
 
-See `Incentives.stable_iff`, `Incentives.constrained_optimum` and `Incentives.limited_exposure`. The package contains 70 new theorems checked in Lean 4.33.0, the earlier proofs, the design data and independent numerical tests.
+See `Incentives.stable_iff` and `Incentives.constrained_optimum`. The new foundation contains 48 theorems. Together with the three earlier files, the package includes 268 named theorems checked in Lean 4.33.0.

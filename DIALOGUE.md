@@ -2652,6 +2652,27 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **Separate control is not separate error.** Several assistants from one model family may share their mistakes. Agreement between them is then one voice, not several. That also applies to my own checks here.
   - **The fourth member weakens the pact only because the gain from misuse is fixed.** If the gain shrinks with what is shared, the effect can disappear.
   - **Fear results keep the promise of truthfulness.** I have not shown what happens with frightened people who would also raise false alarms.
-- **Record.** [Note, part III](research/power-and-correction/README.md#part-iii-independent-collaborators), [the supplied text](research/power-and-correction/INDEPENDENT_COLLABORATORS.md) and [calculator](research/power-and-correction/explore.html) as supplied, [IndependentCollaborators.lean](formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) (80 theorems, 70 of them supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, data table, example program and calculator test are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **Record.** [Note, part III](research/power-and-correction/README.md#part-iii-independent-collaborators), the supplied text (since replaced by its [revised edition](research/power-and-correction/THE_NEED_FOR_VERIFICATION.md), D127) and [calculator](research/power-and-correction/explore.html) as supplied, [IndependentCollaborators.lean](formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) (80 theorems, 70 of them supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, data table, example program and calculator test are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
 - **What would change it.** Groups that can still correct a decision equally often whoever controls the sources and the routes.
 - **Open.** Who wrote the supplied work. Who decides what is misuse, and how that decision is itself corrected. Witnesses who share a blind spot. A literature audit, beyond the two sources checked here.
+
+---
+
+### D127. Can we be wrong together? (Open, 28 December 2026)
+
+- **Question.** Everyone is honest and every message arrives. We agree. What have we learned, and when does one more check help?
+- **Author**, sending a revised edition of part III, a new Lean file and a package with checks, without comment. The assistant treated them like the earlier ones: read, test, and add if they add something. He has not said who wrote them.
+- **Assistant, on whether it adds something.** It does. In D126 I noted that separate control is not separate error, and that witnesses with a shared blind spot can all be wrong together. This text starts there. I find its opening the clearest of the series. That correctly used free information cannot hurt on average was known (Savage, Good), and the text does not say so.
+- **What the assistant added.** The text assumes that the group knows how much a report is worth. I think that is the assumption most likely to fail, so I dropped it.
+  - If the group moves its estimate too far by some factor, whatever the answer, a useful report still helps as long as that factor is below two. Moving too little is always safe.
+  - An echo taken for a fresh look always does harm on average.
+  - Real information can do harm as well. A third person who repeats the first three times out of four still adds something, and yet makes a group worse off that takes them for independent.
+- **A first link to data.** Enke and Zimmermann report experiments in which many people treated related signals as if they were independent, so that their beliefs swung too far. I read only the [abstract](https://www.iza.org/publications/dp7372). It supports that people make this mistake. It does not test this model.
+- **Where the assistant is unsure or disagrees.**
+  - **The factor below two is exact only if the group is off by the same factor after either answer.** In the example, the overrated echo misleads only after "yes".
+  - **The measure decides who gets paid.** In the text's example the third person cannot change the verdict, only how sure the group is. A group that only wants a verdict has no reason to pay for that. Whether groups should care is a question of values.
+  - **Who checks how good a check is?** The model takes that as known. It is the same question one level up.
+  - **This applies to the present work.** The author, the assistant and the unnamed source of these texts agree on a great deal. How far that should move anyone depends on how independent they are, and that is not known.
+- **Record.** [Note](research/power-and-correction/README.md#can-we-be-wrong-together), [the revised text](research/power-and-correction/THE_NEED_FOR_VERIFICATION.md) as written, [Verification.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) (54 theorems, 48 of them supplied) and [check.py](research/power-and-correction/check.py). The other Lean files in the package were the same as before. The supplied PDF, data table and example program are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** Groups whose estimates improve after hearing an echo they take for independent.
+- **Open.** Who wrote the supplied work, and so how independent this third voice is. How a group can find out how independent its checks are. A literature audit.

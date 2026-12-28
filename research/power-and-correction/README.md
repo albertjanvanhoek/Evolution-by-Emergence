@@ -1,10 +1,10 @@
 # Power and correction
 
-D124 to D126 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
+D124 to D127 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
 
 - **Part I:** [The paradox of waiting for certainty](THE_PARADOX_OF_WAITING.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean)
 - **Part II:** [Can success make us harder to correct?](CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean)
-- **Part III:** [Independent collaborators](INDEPENDENT_COLLABORATORS.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) · [Calculator](explore.html), to download and open in a browser
+- **Part III:** [The need for verification](THE_NEED_FOR_VERIFICATION.md) · [Lean, checks](../../formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) · [Lean, collaborators](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) · [Calculator](explore.html), to download and open in a browser
 - [Finite checks](check.py) for parts II and III
 
 **Someone who wants certainty before making it safe to speak may wait for ever.** In the model, the only sure way to learn what anyone would say without fear is one opening in which speaking carries no price.
@@ -78,6 +78,21 @@ Two people each know something the other needs. What they build together is also
 
 When does it pay to help someone else see and speak for themselves?
 
+### Can we be wrong together?
+
+You ask someone to check, and they agree. If you both read the same clock, you have learned little about the clock.
+
+- **A check helps when it can tell the answers apart.** Take everything the group already knows. If a report is then more likely under one answer than under the other, it lowers the expected error of the group's estimate (`gain_iff`). It can do that by making the group less sure.
+- **Doubt does not run out, but its price does.** If every report could be wrong, doubt never disappears (`finite_uncertainty`). Still, one question can only pay for so many checks (`budget`). New questions renew the need.
+- **How far you move matters as much as whether you ask.** This is an addition. The text assumes that the group knows what a report is worth. Suppose it does not, and moves its estimate too far or not far enough by the same factor whatever the answer. Then a useful report helps as long as the group moves **in the right direction and less than twice as far as it should** (`helps_iff`). Moving too little is safe. Moving more than twice as far is worse than not asking.
+- **An echo taken for a fresh look always does harm** on average (`echo_harms`). Even real information can do harm. In the example, C repeats A half of the time and is taken for independent: asking still helps. If C repeats A three times out of four, asking makes the group worse off, although C does add something (`Example.overtrust`).
+
+People make this mistake. In experiments, [many treated related signals as if they were independent](https://www.iza.org/publications/dp7372) and their beliefs swung too far (Enke and Zimmermann, published in 2019 in the Review of Economic Studies; only the abstract was read here).
+
+So a rule of thumb: if you do not know how independent a second opinion is, let it move you less.
+
+### How many separate voices are enough?
+
 1. **A new voice counts when it tells apart what the others cannot.** Take any two worlds that need different answers and count the separately controlled reports that differ between them. The answer survives `r` missing and `f` false reports exactly when that count is always above `r + 2f` (`Evidence.recovery_iff`).
 2. **Independence is about who can change or stop a report.** Two sources under one owner count as one (`Evidence.merge_exact`). Many sources behind one gate are lost with that gate (`Routes.common_gate`).
 3. **Fear hides itself, and that has a price.** This joins parts I and III. When someone is frightened, silence reads as "nothing is wrong", so nobody knows that a report is missing. Fear only turns an alarm into silence, never the reverse. So it costs at least as much as a missing report and at most as much as a false one. The exact condition: between any two worlds with different answers, more witnesses must raise the alarm in one of them and not in the other than there are frightened ones (`Fear.survives_fear_iff`).
@@ -90,18 +105,20 @@ When does it pay to help someone else see and speak for themselves?
 
 **What joins the three parts.** Safety and independent voices can partly replace each other. Part I says that one fully safe opening is enough. Part III says that enough independent voices are enough even when some are not safe.
 
-**What was known before.** The conditions in points 1 and 3 are known from the theory of error-correcting codes. Blaum's [short course](https://arxiv.org/abs/1908.09903) (problem 1.1.3) states that the first is sufficient. The second is the condition for errors that go one way only ([Grassl and others](https://arxiv.org/abs/1310.7536), theorem 1.2). The supplied text mentions neither. What differs is that only worlds with different answers need to be told apart, and that fear is the reason why reports go missing. Other parts may have precedents too; that has not been checked.
+**What was known before.** That free information cannot hurt on average, if one updates correctly, is a result of Savage and Good ([Graves 1989](https://www.cambridge.org/core/journals/philosophy-of-science/article/discussion-the-total-evidence-theorem-for-probability-kinematics/206A0FCB3AB8BB86C2F14E783234F891) states it in the abstract). The conditions in points 1 and 3 are known from the theory of error-correcting codes. Blaum's [short course](https://arxiv.org/abs/1908.09903) (problem 1.1.3) states that the first is sufficient. The second is the condition for errors that go one way only ([Grassl and others](https://arxiv.org/abs/1310.7536), theorem 1.2). The supplied text mentions none of these. What differs is that only worlds with different answers need to be told apart, and that fear is the reason why reports go missing. Other parts may have precedents too; that has not been checked.
 
 **Where to be careful with part III.**
 
-- **Separate control is not separate error.** Witnesses with the same blind spot can all be wrong together. For AI this matters: several assistants from one model family may share their mistakes and then count as one voice, not as several.
+- **Separate control is not separate error.** Witnesses with the same blind spot can all be wrong together. For AI this matters: several assistants from one model family may share their mistakes. Their agreement is then partly an echo, and should move the reader less.
+- **The value of a check depends on what the group wants.** In the text's example C cannot change the verdict, only how sure the group is. A group that only wants a verdict has no reason to pay C (`Example.same_verdict`).
+- **The chances are taken as known.** Someone has to estimate how good a check is, and that estimate needs checking too.
 - **Someone has to decide what counts as misuse.** The text assumes that a correction never sets off the response. Point 6 shows what is at stake if that fails.
 - **The gain from misuse is fixed.** If it shrinks with what is shared, more members need not make misuse pay (`Incentives.limited_exposure`).
 - **The results about fear keep one promise from part I:** people are truthful once it is safe.
 - **All facts are distinct, fresh and worth the same** in points 4 and 5.
 
-**What would count against it.** The supplied package proposes to keep the task and the number of observations the same, vary who controls the sources and the routes, and measure how often a decision can still be corrected after a source disappears. If control makes no difference, the count in point 1 measures the wrong thing. Not run.
+**What would count against it.** The supplied package proposes to keep the task and the number of observations the same, vary who controls the sources and the routes, and measure how often a decision can still be corrected after a source disappears. If control makes no difference, the count in point 1 measures the wrong thing. It also proposes to record a group's estimates before and after each report, and to compare their errors on cases that are settled later. If estimates get better after echoes, the first half is wrong. Not run.
 
 ## Checks
 
-The three modules need Lean 4.33.0 and no Mathlib. They have 84, 81 and 80 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II and III without using the proofs. The calculator is the supplied one, unchanged.
+The four modules need Lean 4.33.0 and no Mathlib. `PowerAndCorrection`, `CollectiveCapacity`, `IndependentCollaborators` and `Verification` have 84, 81, 80 and 54 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II and III without using the proofs. The calculator is the supplied one, unchanged.
