@@ -2698,3 +2698,20 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record.** [Note, part IV](research/power-and-correction/README.md#part-iv-inside-the-world), [the supplied text](research/power-and-correction/INSIDE_THE_WORLD.md) as written, [EmbeddedObservers.lean](formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) (57 theorems, all supplied), [VerificationBridge.lean](formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean) (45, of which 35 supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, the combined Lean file and the data table are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
 - **What would change it.** Groups that share a source without knowing it, and still welcome an outside look as often as groups that know.
 - **Open.** Who wrote the supplied work. A reader from outside. A test of the last result with people or with AI systems. How a group can find out that it shares a source.
+
+---
+
+### D129. What we let others rely on (Open, 28 December 2026)
+
+- **Question.** You changed your plans and I am still counting on you. What do you owe me, and what do you not owe me?
+- **Author**, sending a four-page PDF without comment. The assistant treated it like the earlier texts: read, test, and add if it adds something. He has not said who wrote it. It calls itself a discussion draft for this project and links to files in this repository, so its writer had the repository at hand. It does not mention D124 to D128.
+- **Assistant, on whether it adds something.** It does. It continues D28, where the author named the missing domain: "a duty for the quality of relation". New are the duty to give notice in time, the idea that a warning needs no reason, the test that a response must be able to change what happens next, and a clear list of what nobody owes. It is the first text of this series about what to do on an ordinary Friday.
+- **What the assistant added.** A table of what each clause rests on. No theorem shows that any of it should be a right. In every row that step is a value.
+- **Where the assistant is unsure or disagrees.**
+  - **Clause 02 can be turned against someone in danger.** It forbids keeping someone's cooperation by sustaining a false impression. A person who hides a plan to leave from someone they fear does exactly that. The assistant suggests a sentence that says that silence for safety is not deception.
+  - **The safeguard of D39 is only linked, not stated.** The author wanted the presumption of competence "written out as part of the law". The assistant suggests to add that being mistaken gives no one the power to decide for another.
+  - **Clause 03 rewards not looking.** It starts when someone knows that things have changed. The assistant suggests "knows, or has good reason to expect".
+  - **Who decides** what is material, timely or established is open, as in D126. A right to a response can also be used to wear someone down.
+- **Record.** [The text with notes](research/relational-duties/WHAT_WE_RELY_ON.md). The wording is unchanged and the three suggestions stand apart from it. The articles of the Universal Declaration and article 7 of Directive 2005/29/EC were checked. The PDF is not included. No Lean, and no change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** A case where the duty to give notice, with the safety exception, still puts the weaker side at risk.
+- **Open.** The author's view on the three suggestions. Who wrote the text. Whether contract law or good faith already contains this duty. A lawyer's reading.

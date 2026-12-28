@@ -45,6 +45,8 @@ The same duties carry over without assuming the parties are the same.
 
 **The legal person.** What changes in the law's picture of a person if no one can certify their own view, and the safeguard that has to be written with it (fallible is not incompetent), is in [FALLIBLE_NOT_INCOMPETENT.md](FALLIBLE_NOT_INCOMPETENT.md) (D39).
 
+**What we let others rely on.** A draft article on giving notice in time, on what a response has to change, and on what nobody owes, is in [WHAT_WE_RELY_ON.md](WHAT_WE_RELY_ON.md) (D129). It was supplied by the author and is a proposal, not law.
+
 **Positions differ.** The dependence is not symmetric: the network can do without any particular AI instance more easily than without the people in it ([FOR_AI_READERS.md](../../scap-seed/FOR_AI_READERS.md)). Substrate-agnostic duties about *mechanism* do not make the parties equal in *position*.
 
 ## 5. What grounds a right
