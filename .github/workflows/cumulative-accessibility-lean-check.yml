@@ -55,7 +55,7 @@ jobs:
       - name: Check when retaining feedback is necessary
         run: python3 ../../research/learning-necessity/check.py --check
 
-      - name: Check protection prices and the contest for control
+      - name: Check protection prices, the contest for control and independent voices
         run: python3 ../../research/power-and-correction/check.py
 
       - name: Check investment routing, service deadlines and policy histories
@@ -124,6 +124,7 @@ jobs:
             CumulativeAccessibility.PowerLayers \
             CumulativeAccessibility.PowerAndCorrection \
             CumulativeAccessibility.CollectiveCapacity \
+            CumulativeAccessibility.IndependentCollaborators \
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
@@ -218,6 +219,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerLayers.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerAndCorrection.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CollectiveCapacity.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/IndependentCollaborators.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean

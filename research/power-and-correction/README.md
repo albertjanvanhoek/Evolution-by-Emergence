@@ -1,9 +1,11 @@
 # Power and correction
 
-D124 and D125 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
+D124 to D126 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
 
 - **Part I:** [The paradox of waiting for certainty](THE_PARADOX_OF_WAITING.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean)
-- **Part II:** [Can success make us harder to correct?](CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean) · [Finite checks](check.py)
+- **Part II:** [Can success make us harder to correct?](CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean)
+- **Part III:** [Independent collaborators](INDEPENDENT_COLLABORATORS.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) · [Calculator](explore.html), to download and open in a browser
+- [Finite checks](check.py) for parts II and III
 
 **Someone who wants certainty before making it safe to speak may wait for ever.** In the model, the only sure way to learn what anyone would say without fear is one opening in which speaking carries no price.
 
@@ -72,6 +74,34 @@ Two people each know something the other needs. What they build together is also
 
 **What would count against it.** The text proposes to keep joint output the same, vary who can withdraw what, and measure how often known errors are corrected. If withdrawal rights make no difference, the step from power to silence fails there. Not run.
 
+## Part III: independent collaborators
+
+When does it pay to help someone else see and speak for themselves?
+
+1. **A new voice counts when it tells apart what the others cannot.** Take any two worlds that need different answers and count the separately controlled reports that differ between them. The answer survives `r` missing and `f` false reports exactly when that count is always above `r + 2f` (`Evidence.recovery_iff`).
+2. **Independence is about who can change or stop a report.** Two sources under one owner count as one (`Evidence.merge_exact`). Many sources behind one gate are lost with that gate (`Routes.common_gate`).
+3. **Fear hides itself, and that has a price.** This joins parts I and III. When someone is frightened, silence reads as "nothing is wrong", so nobody knows that a report is missing. Fear only turns an alarm into silence, never the reverse. So it costs at least as much as a missing report and at most as much as a false one. The exact condition: between any two worlds with different answers, more witnesses must raise the alarm in one of them and not in the other than there are frightened ones (`Fear.survives_fear_iff`).
+   - **A plain alarm is sturdy.** If the only question is whether something is wrong, one more witness than there are frightened ones is enough (`Fear.alarm_survives_iff`).
+   - **Where silence is also an answer, fear costs more.** The three observers of the two devices can lose one report they know is missing. They cannot lose one to fear (`Fear.three_do_not_survive_one`). Five can (`Fear.five_survive_one`).
+4. **Spread knowledge evenly.** What survives the worst single withdrawal is also what the best-informed member can still learn from the others (`Specialists.retained_iff`). Cheaper independence favours at least as many members (`Specialists.cheaper_means_at_least_as_many`).
+5. **More members can make misuse pay.** If the gain from misuse is fixed and only the person harmed responds, smaller members have less to withhold. One more person responding repairs it in the example (`Incentives.fourth_member`).
+6. **That response has a double edge.** If it can also be set off by a correction, it is a price on speaking, as in part I. It must then be strong enough to deter misuse and weak enough not to silence. Both are possible exactly when correcting is worth enough to the speaker (`Incentives.response_window`).
+7. **Two can have a reason to pay a third.** Each gains from the third's own view, and together they can cover a cost that neither would pay alone. Nobody can start it alone (`Training.cofinance_iff`, `Training.no_start`).
+
+**What joins the three parts.** Safety and independent voices can partly replace each other. Part I says that one fully safe opening is enough. Part III says that enough independent voices are enough even when some are not safe.
+
+**What was known before.** The conditions in points 1 and 3 are known from the theory of error-correcting codes. Blaum's [short course](https://arxiv.org/abs/1908.09903) (problem 1.1.3) states that the first is sufficient. The second is the condition for errors that go one way only ([Grassl and others](https://arxiv.org/abs/1310.7536), theorem 1.2). The supplied text mentions neither. What differs is that only worlds with different answers need to be told apart, and that fear is the reason why reports go missing. Other parts may have precedents too; that has not been checked.
+
+**Where to be careful with part III.**
+
+- **Separate control is not separate error.** Witnesses with the same blind spot can all be wrong together. For AI this matters: several assistants from one model family may share their mistakes and then count as one voice, not as several.
+- **Someone has to decide what counts as misuse.** The text assumes that a correction never sets off the response. Point 6 shows what is at stake if that fails.
+- **The gain from misuse is fixed.** If it shrinks with what is shared, more members need not make misuse pay (`Incentives.limited_exposure`).
+- **The results about fear keep one promise from part I:** people are truthful once it is safe.
+- **All facts are distinct, fresh and worth the same** in points 4 and 5.
+
+**What would count against it.** The supplied package proposes to keep the task and the number of observations the same, vary who controls the sources and the routes, and measure how often a decision can still be corrected after a source disappears. If control makes no difference, the count in point 1 measures the wrong thing. Not run.
+
 ## Checks
 
-Both modules need Lean 4.33.0 and no Mathlib. They have 84 and 81 theorems, no `sorry`, and use only the standard axioms. Both were also replayed with `leanchecker`. [check.py](check.py) checks small cases of part II without using the proofs.
+The three modules need Lean 4.33.0 and no Mathlib. They have 84, 81 and 80 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II and III without using the proofs. The calculator is the supplied one, unchanged.

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Finite checks beside CollectiveCapacity.lean (D125). Standard library only.
+"""Finite checks beside CollectiveCapacity.lean (D125) and
+IndependentCollaborators.lean (D126). Standard library only.
 
-The first two checks come from the verification script supplied with the text.
-The third was added here. None of them uses the Lean proofs. They illustrate the
-theorems on small numbers and prove nothing beyond the cases they run.
+protection_prices, contest_histories, recovery and best_counts come from the
+verification scripts supplied with the texts, shortened. The others were added
+here. None of them uses the Lean proofs. They illustrate the theorems on small
+numbers and prove nothing beyond the cases they run.
 """
-from itertools import product
+from itertools import combinations, product
 
 
 def decodes(outputs, targets):
@@ -85,9 +87,103 @@ def anyone_prices():
     return checks
 
 
+def recoverable(table, goal, r, f):
+    """Try every transcript with at most r known absences and f false reports."""
+    size = len(table[0])
+    for k in range(r + 1):
+        for lost in combinations(range(size), k):
+            live = [i for i in range(size) if i not in lost]
+            used = {}
+            for row, answer in zip(table, goal):
+                for j in range(min(f, len(live)) + 1):
+                    for altered in combinations(live, j):
+                        reply = tuple("?" if i in lost else x ^ (i in altered)
+                                      for i, x in enumerate(row))
+                        if used.setdefault(reply, answer) != answer:
+                            return False
+    return True
+
+
+def recovery():
+    """D > r + 2f, for every table of three worlds and three reports."""
+    checks = 0
+    for bits in product(range(2), repeat=9):
+        table = [bits[j:j + 3] for j in (0, 3, 6)]
+        for goal in [(0, 1, 2), (0, 0, 1)]:
+            gap = min(sum(a != b for a, b in zip(table[i], table[j]))
+                      for i, j in combinations(range(3), 2) if goal[i] != goal[j])
+            for r, f in product(range(3), repeat=2):
+                assert recoverable(table, goal, r, f) == (gap > r + 2 * f)
+                checks += 1
+    return checks
+
+
+def best_counts(m=144):
+    """The number of members with the smallest loss, for each cost per member."""
+    for c, winner in [(25, 2), (16, 3), (9, 4), (4, 6), (1, 12), (0, 144)]:
+        loss = {n: -(-m // n) + c * n for n in range(1, m + 1)}
+        assert [n for n in loss if loss[n] == min(loss.values())] == [winner]
+    return 6
+
+
+def one_way(table, goal, f):
+    """Can the answer be read off when at most f ones have turned into zeros?"""
+    used = {}
+    for row, answer in zip(table, goal):
+        ones = [i for i, x in enumerate(row) if x]
+        for k in range(min(f, len(ones)) + 1):
+            for quiet in combinations(ones, k):
+                heard = tuple(0 if i in quiet else x for i, x in enumerate(row))
+                if used.setdefault(heard, answer) != answer:
+                    return False
+    return True
+
+
+def fear():
+    """Fear turns an alarm into silence, never the reverse."""
+    checks = 0
+    for bits in product(range(2), repeat=9):
+        table = [bits[j:j + 3] for j in (0, 3, 6)]
+        for goal in [(0, 1, 2), (0, 0, 1)]:
+            pairs = [(table[i], table[j]) for i, j in combinations(range(3), 2)
+                     if goal[i] != goal[j]]
+            gap = min(max(sum(x > y for x, y in zip(u, v)), sum(y > x for x, y in zip(u, v)))
+                      for u, v in pairs)
+            for f in range(3):
+                assert one_way(table, goal, f) == (gap > f)
+                # Never cheaper than a missing report, never dearer than a false one.
+                assert recoverable(table, goal, 0, f) <= one_way(table, goal, f)
+                assert one_way(table, goal, f) <= recoverable(table, goal, f, 0)
+                checks += 1
+    # The three to five observers of the two devices: three survive one known
+    # absence, and only five survive one unnoticed silence.
+    worlds = [(x, y, x ^ y, x, y) for x, y in product(range(2), repeat=2)]
+    for n in range(2, 6):
+        assert recoverable([w[:n] for w in worlds], range(4), 1, 0) == (n >= 3)
+        assert one_way([w[:n] for w in worlds], range(4), 1) == (n >= 5)
+    # A plain alarm seen by n witnesses survives f frightened ones when f < n.
+    for n, f in product(range(1, 7), range(7)):
+        assert one_way([(0,) * n, (1,) * n], (0, 1), f) == (f < n)
+    return checks
+
+
+def response_window():
+    """A response that deters a gain g and does not silence a value of H."""
+    checks = 0
+    for p, q, g, h in product(range(1, 6), range(1, 7), range(8), range(1, 12)):
+        some = any(q * g <= p * w and w < h for w in range(h + 60))
+        assert some == (q * g <= p * (h - 1))
+        checks += 1
+    return checks
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so that the checks stay active.")
     print(protection_prices(), "settings with truthful speakers checked")
     print(contest_histories(), "optimal ten-project histories checked")
     print(anyone_prices(), "settings without that promise checked")
+    print(recovery(), "report tables, answers and fault budgets checked")
+    print(best_counts(), "costs per member checked against every count up to 144")
+    print(fear(), "report tables with frightened witnesses checked")
+    print(response_window(), "responses to misuse checked")
