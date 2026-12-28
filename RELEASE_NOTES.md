@@ -43,3 +43,7 @@ Nothing is removed. **This release should not be read as new theory.** The two e
 - **The definition of training in D122:** does recognising fallibility add anything that good error correction without it could not have? A test is described there and has not been designed or run.
 - **A human reader** for the three essays, and a literature audit of the two on artificial dumbness.
 - **Carried forward:** the open work of v24.1.
+
+## Since this release
+
+- [Power and correction](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean) (D124). A Lean module on why fear makes a listener blind, why force alone cannot give a true signal, and why an open door needs a check. It follows from a simple model of what speaking up costs, which has not been tested against data. The 96 core results are unchanged.

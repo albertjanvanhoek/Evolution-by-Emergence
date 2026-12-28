@@ -2573,3 +2573,38 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **Publishing cannot be undone** in the way a commit can. Zenodo archives the release under the author's name.
   - **The second essay speaks in the author's voice.** A note at its top says that only his quoted words are confirmed as his. He has said that he is happy with both essays; he has not commented on single claims.
   - **This is the fourth release in seven days, and it adds essays only.** A reader may take the number for progress in the theory. The notes say that it is not.
+
+---
+
+### D124. Power, fear and correction (Open, 28 December 2026)
+
+- **Question.** Why does power that works through fear fail to give what it is wanted for, and what is the logic of starting from uncertainty instead?
+- **Author.** "Power is sharing, hiding is toxic and for the weak. You only want to wield power to force people to collaborate, to share what they have, to be not afraid of you. So that wat to solve this is by preaching peace - not by preaching war. Preaching war and power is the first mistake. Start with something like: I am fundamentally uncertain, and I need you to correct me. This is a state both parties always have. It is reciprocal and therefore the basis for peace and collaboration. This also applies to AI - besides humans. It is the foundation for alignment."
+- **Assistant.** The sentence about uncertainty is the strongest part. I read the opening as working against it, because "for the weak" is itself power talk. I also saw two gaps: the uncertainty is mutual but admitting it may not be, and correction repairs errors, not conflicting interests. So I would say "a foundation", not "the foundation".
+- **Author.** "Exactly the paradox of the opening is the set-up for the landing. But what I am asking today is to help us build a better narrative for this position. The fundamental logic of this. As it is not common among humans to approach life this way."
+- **Assistant.** Then the chain that resolves the paradox is: power, fear, hiding, blindness. People who are afraid hide, and what they hide first is that you are wrong. Making others hide is what makes you weak.
+- **Author.** "I find this extremely logic and sound. Could we formalize this in Lean?"
+- **What the formalization changed.** The chain holds in the model. Two things the assistant had written did not.
+  - **"Never punish anyone for showing a mistake"** needs a check. Without one, someone who gains from false corrections drowns the true ones, and then some fear can do better than none. The assistant had dropped the check from its second draft. The check is close to the author's own answer to clashing views, that truth moves to the verification procedure (recorded in [CROSSING.md](research/tensor-prices-vortex/CROSSING.md)).
+  - **"It cannot be forced"** was too strong. Force can bring out truth where there is already some care, honesty or a check. It cannot replace them.
+- **Assistant's draft of the text, after that.** The author has not commented on this version.
+
+  > Why do you want power? Probably because you are not sure. You don't know what the other will do, so you want to force them: to work with you, to share, to not be afraid of you.
+  >
+  > But force makes people afraid, and people who are afraid hide. They hide what they have, what they know, and above all that you are wrong. In the end you are as uncertain as when you started, and the only one who doesn't know it.
+  >
+  > Hiding is toxic, and power is what makes people hide.
+  >
+  > So start at the other end. I am fundamentally uncertain, and I need you to correct me. This was always true of both of us. Let the one with the most power say it first.
+  >
+  > Then keep one rule: correct the mistake, and never punish anyone for showing it. And correct each other by what we can both check, or the loudest accuser wins.
+
+- **Where the assistant is unsure or disagrees.**
+  - **The main assumption is about people, not logic.** That fear acts like a price on speaking, weighed against care, is a simple picture. It needs data.
+  - **The check is free and never fails in the model.** Real checks cost something and can be captured. That is where I expect the argument to be hardest.
+  - **"Let the one with the most power say it first" is only partly supported.** The model shows that nobody else can open that person's ears. It does not show that the other side will follow, or that anyone will choose to go first.
+  - **The price can come late.** Someone who rules by fear can look right for any length of time. Only a world that keeps changing makes the gap grow without limit.
+  - **It is not yet peace.** Two sides can hear each other well and still need more than there is.
+- **Record.** [PowerAndCorrection.lean](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean), core Lean, 32 theorems. Part 1 restates results the repository already had. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **What would change it.** Groups where fear of speaking is high and mistakes are still reported as often as elsewhere. Checked and safe settings where false reports still drown the true ones.
+- **Open.** The author's view of the two corrections and of the text, a check that costs something or can be captured, parties who are honestly mistaken, a literature audit, and a reader from outside.
