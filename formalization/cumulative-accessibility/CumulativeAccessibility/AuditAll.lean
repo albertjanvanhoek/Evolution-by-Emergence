@@ -85,6 +85,7 @@ import CumulativeAccessibility.IndependentCollaborators
 import CumulativeAccessibility.Verification
 import CumulativeAccessibility.EmbeddedObservers
 import CumulativeAccessibility.VerificationBridge
+import CumulativeAccessibility.Cooperation
 import CumulativeAccessibility.CrossScaleLedger
 import CumulativeAccessibility.ModelOfLargerReality
 import CumulativeAccessibility.ForeseenFuture

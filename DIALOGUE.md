@@ -2715,3 +2715,23 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record.** [The text with notes](research/relational-duties/WHAT_WE_RELY_ON.md). The wording is unchanged and the three suggestions stand apart from it. The articles of the Universal Declaration and article 7 of Directive 2005/29/EC were checked. The PDF is not included. No Lean, and no change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
 - **What would change it.** A case where the duty to give notice, with the safety exception, still puts the weaker side at risk.
 - **Open.** The author's view on the three suggestions. Who wrote the text. Whether contract law or good faith already contains this duty. A lawyer's reading.
+
+---
+
+### D130. A constitution for cooperation, and is this a conclusion? (Open, 28 December 2026)
+
+- **Question.** What can two parties promise each other now, for the day when listening becomes difficult? And does that conclude the series that began with D124?
+- **Author**, sending a text, a Lean file, a PDF and a package with checks: "And even more. I think we came to a conclusion. What do you think?" He has not said who wrote them.
+- **Assistant, on whether it is a conclusion.** Of the argument, yes. D124 began with "I am fundamentally uncertain, and I need you to correct me". This text turns that sentence into a promise that the other can hold you to. It also says honestly where logic stops: the same words can be kept or ignored, both are stable, and no proof chooses. Someone has to begin. It is not a conclusion about people. Nothing in the series has been tested with anyone.
+- **What the assistant added.** The supplied model assumes that a challenge is raised. Part I was about people who do not dare to. I joined the two.
+  - If a review starts only when someone speaks, and silence counts as "all is well", then whoever is proven right also loses the next project. In the model they keep silent unless speaking is made good to them, and then nothing holds the other side back.
+  - A more accurate review does not lift that limit. Two things do: repair that is large enough, or a check that is done whether or not anyone complains.
+  - This answers part of a question left open in D125, who pays for protection. Without a rule about it, the one who speaks up pays.
+- **Where the assistant is unsure or disagrees.** Five changes are [suggested](research/power-and-correction/README.md#five-suggested-changes), apart from the text.
+  - **The opening line went back.** It says "Let the one with more power say it first". The author had agreed to "Let the one who can silence the other say it first" (D124).
+  - **Leaving can be the punishment.** Article 4 forbids punishing a concern, Article 9 lets anyone leave. For someone who depends on the relationship, that is a way around Article 4. I am unsure about my own suggestion, which puts the burden of proof on whoever controls the decision. It limits a freedom that I also want to protect.
+  - **Two points from D129 are still missing,** silence for safety and "fallible is not incompetent". The PDF was made within minutes of those suggestions, so this need not be a choice.
+  - **More protection can backfire.** In an experiment, protecting people who report led to more reports, but also to more false ones and to less follow-up. The assistant read that paper only in part.
+- **Record.** [Note, part V](research/power-and-correction/README.md#part-v-a-constitution-for-cooperation), [the supplied text](research/power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md) as written, [Cooperation.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean) (60 theorems, 47 of them supplied) and [check.py](research/power-and-correction/check.py). The PDF with forms is not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** Settings where complaints are the only trigger, complaining is costly and brings nothing, and concerns are still handled fairly as often as elsewhere.
+- **Open.** The author's view on the five changes. Who wrote the supplied texts. A first real use, on one decision. A reader from outside, a lawyer among them. A literature audit.

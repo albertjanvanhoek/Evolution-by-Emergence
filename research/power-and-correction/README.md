@@ -1,19 +1,21 @@
 # Power and correction
 
-D124 to D128 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
+D124 to D128 and D130 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
 
 - **Part I:** [The paradox of waiting for certainty](THE_PARADOX_OF_WAITING.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean)
 - **Part II:** [Can success make us harder to correct?](CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean)
 - **Part III:** [The need for verification](THE_NEED_FOR_VERIFICATION.md) · [Lean, checks](../../formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) · [Lean, collaborators](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) · [Calculator](explore.html), to download and open in a browser
 - **Part IV:** [Inside the world](INSIDE_THE_WORLD.md) · [Lean, exact](../../formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) · [Lean, in numbers](../../formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean)
-- [Finite checks](check.py) for parts II to IV
+- **Part V:** [A constitution for cooperation](A_CONSTITUTION_FOR_COOPERATION.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean)
+- [Finite checks](check.py) for parts II to V
 
-**The four parts in short.**
+**The five parts in short.**
 
 1. Power that works through fear makes people silent, and then nobody can tell you that you are wrong.
 2. Success can give people that power over each other, even while neither gets far ahead.
 3. More voices help only as far as they are separate. An echo taken for a fresh look does harm.
 4. A group that does not know that it shares one source stops listening to the one person who could correct it.
+5. A promise can make all this usable between two people. It cannot enforce itself, and it fails if the one who speaks up has to pay for it.
 
 **Someone who wants certainty before making it safe to speak may wait for ever.** In the model, the only sure way to learn what anyone would say without fear is one opening in which speaking carries no price.
 
@@ -166,6 +168,56 @@ The reason is general. **Whoever is nearly certain sees almost no value in any c
 
 **What would count against it.** The text proposes to compare, on questions that are settled later, how much a group's estimates improve with one more reader of the old source and with one new source at the same cost. If the new source does no better even when the old one is well known, point 2 fails there. Groups that do not know that they share a source should also turn down good outside advice more often than groups that do. Not run.
 
+## Part V: a constitution for cooperation
+
+The series began with one sentence: "I am fundamentally uncertain, and I need you to correct me." The [supplied text](A_CONSTITUTION_FOR_COOPERATION.md) turns it into a promise that someone can hold you to: ten short articles, two working forms and three small models. "Let me correct you" becomes "I will protect your freedom to tell me, especially when I have the power to ignore you."
+
+1. **A rule cannot stop someone with power. It can take away the word "we".** Once one side disputes a joint decision, only fresh assent from both restores it (`Record.renew_iff`). Someone may still act alone, and has to say so (`Record.separate_authority`). Later agreement does not change what was claimed before (`Record.later_agreement_cannot_rewrite`).
+2. **Whoever controls the record can hide the objection.** An outsider can tell the difference exactly when at least one route is allowed, affordable, fast enough and not blocked (`Witness.distinguish_iff`).
+3. **Someone with power can have a reason of their own to comply.** In the model that holds exactly when the gain from ignoring you is at most `(q − p) × V`: how much better the review can tell a bypass from fair handling, times what the next project is worth to the one with power (`Incentive.possible_iff`).
+4. **The same words can also be ignored.** Both futures are stable, and the text cannot choose between them (`Incentive.coexist`). Someone has to begin.
+
+### Who pays for speaking up?
+
+This is an addition, and it joins part V to part I. In the supplied model the review simply happens. The package says so itself: the model takes the existence of the challenge as given. But part I was about people who do not dare to raise one. So suppose that the review starts only when the partner speaks, and that silence counts as "all is well".
+
+Then the convention of the text has a cost that is easy to miss. If the review confirms that you were bypassed, both of you decline the next project. **You were right, and you lose the next project too.** Knowing that, you may keep silent, and then nothing holds the other side back.
+
+- **Speaking has to be made good.** Write `r` for what speaking brings you today: repair, minus trouble. You speak when `r` is at least `q × W`, the chance that your concern is confirmed times what the next project is worth to you (`Speaking.speaks_iff`). In the example of the text that is 1.4. Below it, the arrangement fails. From there on it holds (`Speaking.worked`).
+- **A better review does not solve this.** As long as silence counts as "all is well", no plan of any kind keeps the other side fair beyond `g × W ≤ r × V` (`Speaking.voice_bound`). The more you depend on the next project, the less protects you. And if speaking brings you nothing, then nothing in this model protects you at all (`Speaking.nothing_for_speaking`).
+- **The freedom to leave can be used as a punishment.** Ending the cooperation after *any* complaint is as stable afterwards as ending it after a confirmed one (`Speaking.shut_out`). The threat then costs you the whole next project, whether you were right or not.
+- **A check that waits for nobody's courage works without repair.** If both agree beforehand not to go on until a check has been done, asking for it costs nothing. The condition of the text returns, `(q − p) × V`, false reports included (`Speaking.check_first`).
+
+So repair, in Article 7, does more than make up for the harm. It is what makes the next warning possible.
+
+### Five suggested changes
+
+The text is unchanged. These are proposals to the author.
+
+1. **Opening line.** "Let the one with more power say it first" should be "Let the one who can silence the other say it first". The author agreed to that line in D124. Someone with less power can be the one who silences (`PowerAndCorrection.smaller_power_can_be_pivotal`).
+2. **Articles 5 and 7: do not let the system hang on courage.** Suggested: "We agree beforehand on moments when a check is done, whether or not anyone complains. Whoever raises a concern in good faith must not end up worse off for it, also when it is confirmed."
+3. **Articles 4 and 9 leave a gap.** Article 4 forbids punishment. Article 9 says that no one owes continued contact. For someone who depends on the relationship, being left is the punishment. Suggested, for whoever controls the decision only: "If I end or withhold our cooperation after a concern was raised, I must be able to show that the concern was not the reason."
+4. **Article 2 needs the exception for safety** that Article 3 has. Hiding a plan to leave from someone you fear is also "cultivating a false impression, including through silence". Suggested: "Keeping silent to protect oneself or others from harm or retaliation is not deception." In Article 3, "If I know" should be "If I know, or have good reason to expect".
+5. **Say that being mistaken makes no one unable to decide.** The author wanted this written out (D39). Suggested for Article 9: "Everyone can be mistaken. That gives no one the power to decide for another."
+
+Suggestions 4 and 5 were also made for [What we rely on](../relational-duties/WHAT_WE_RELY_ON.md) (D129).
+
+### What people do
+
+In a [laboratory experiment](https://www.wiso.uni-hamburg.de/fachbereich-vwl/professuren/muehlheusser/team/wp8.pdf) by Mechtenberg, Muehlheusser and Roider (working paper, 2020), protecting people who report misconduct led to more reports. It also led to more reports of things that had not happened, and those who had to act on reports did so less often. In the end a larger share of the misconduct went undetected, not a smaller one. The paper was read here through a tool that summarizes pages, and only in part. It is a warning for suggestion 2: making it safe to speak is needed, and somebody still has to listen. It does not test this model.
+
+**What was known before.** That later play can discipline earlier play when the later stage has more than one stable outcome is standard in the [theory of repeated games](https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/9902/9902001.pdf) (Benoît and Krishna; only the abstract and a few excerpts were read). The cost of reporting is a known subject too. No literature audit was done.
+
+**Where to be careful with part V.**
+
+- **It is a small game:** two parties, one decision, one later project, fixed plans, and payoffs that both know. Fear, conscience, reputation and outside protection are not in it. They may matter more than all of this.
+- **Both could agree to forget.** After a confirmed bypass, both would do better by going on anyway. The model does not let them talk about that.
+- **The check that is always done is free here,** and always independent. Real checks cost something and can be captured.
+- **Repair can invite false complaints.** The exact condition assumes that a complaint after fair handling brings little.
+- **Who decides what is "good faith"** is open. It is the same question as who decides what is misuse (part III).
+
+**What would count against it.** Groups in which complaints are the only trigger, complaining is costly and brings nothing, and people with power still handle concerns fairly as often as elsewhere. Not run.
+
 ## Checks
 
-The six modules need Lean 4.33.0 and no Mathlib. `PowerAndCorrection`, `CollectiveCapacity`, `IndependentCollaborators`, `Verification`, `EmbeddedObservers` and `VerificationBridge` have 84, 81, 80, 54, 57 and 45 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II to IV without using the proofs. The calculator is the supplied one, unchanged.
+The seven modules need Lean 4.33.0 and no Mathlib. `PowerAndCorrection`, `CollectiveCapacity`, `IndependentCollaborators`, `Verification`, `EmbeddedObservers`, `VerificationBridge` and `Cooperation` have 84, 81, 80, 54, 57, 45 and 60 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II to V without using the proofs. The calculator is the supplied one, unchanged.

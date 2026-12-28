@@ -128,6 +128,7 @@ jobs:
             CumulativeAccessibility.Verification \
             CumulativeAccessibility.EmbeddedObservers \
             CumulativeAccessibility.VerificationBridge \
+            CumulativeAccessibility.Cooperation \
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
@@ -226,6 +227,7 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/Verification.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/EmbeddedObservers.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/VerificationBridge.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/Cooperation.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean

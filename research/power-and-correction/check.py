@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite checks beside CollectiveCapacity.lean (D125),
-IndependentCollaborators.lean (D126), Verification.lean (D127) and
-VerificationBridge.lean (D128). Standard library only.
+IndependentCollaborators.lean (D126), Verification.lean (D127),
+VerificationBridge.lean (D128) and Cooperation.lean (D130). Standard library only.
 
 protection_prices, contest_histories, recovery and best_counts come from the
 verification scripts supplied with the texts, shortened. The others were added
@@ -251,6 +251,56 @@ def one_photograph(show=False):
     return 40
 
 
+def speaking():
+    """Part V. A review that starts only when the partner speaks (all plans)."""
+    seen = ("silence", "clear", "found")
+    courses = [dict(zip(seen, bits)) for bits in product((True, False), repeat=3)]
+    voices = list(product((False, True), repeat=2))
+    careful = dict(silence=True, clear=True, found=False)
+    first = dict(silence=False, clear=True, found=False)
+
+    def pay(mine, other, value):
+        return (value if other else -1) if mine else 0
+
+    count = 0
+    rates = [Fraction(n, 10) for n in (0, 1, 5, 7, 10)]
+    gains = [Fraction(n, 5) for n in (-5, 0, 3, 7, 10, 35, 50)]
+    for p, q in product(rates, repeat=2):
+        if p > q:
+            continue
+        for v, w, g, r in product((1, 2, 10), (2, 10), (1, 3), gains):
+            flag, brings = (p, q), (0, r)
+
+            def later(h, value, mine, other, speak):
+                def at(s):
+                    return pay(mine[s], other[s], value)
+                if not speak:
+                    return at("silence")
+                return (1 - flag[h]) * at("clear") + flag[h] * at("found")
+
+            def partner(h, plan, course, speak):
+                return (brings[h] if speak else 0) + later(h, w, plan, course, speak)
+
+            def holder(h, plan, course, speak):
+                return g * h + later(h, v, plan, course, speak)
+
+            def holds(course, voice):
+                return (all(partner(h, alt, course, s) <= partner(h, course, course, voice[h])
+                            for h in (0, 1) for s in (False, True) for alt in courses)
+                        and all(holder(h, alt, course, voice[h])
+                                <= holder(0, course, course, voice[0])
+                                for h in (0, 1) for alt in courses))
+
+            good = [(c, x) for c in courses for x in voices if holds(c, x)]
+            if any(c["silence"] for c, _ in good):
+                assert g * w <= r * v and r > 0
+            assert any(c == careful for c, _ in good) == (q * w <= r and g <= q * v)
+            if r >= 0:
+                assert ((first, (True, True)) in good) == (g <= (q - p) * v)
+            count += 1
+    return count
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so that the checks stay active.")
@@ -263,3 +313,4 @@ if __name__ == "__main__":
     print(response_window(), "responses to misuse checked")
     print(misjudged_checks(), "reports used with the right or the wrong trust checked")
     print(one_photograph(show=True), "numbers of agreeing readers of one photograph checked")
+    print(speaking(), "games in which someone has to speak first checked")
