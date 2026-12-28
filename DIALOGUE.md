@@ -2573,3 +2573,168 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **Publishing cannot be undone** in the way a commit can. Zenodo archives the release under the author's name.
   - **The second essay speaks in the author's voice.** A note at its top says that only his quoted words are confirmed as his. He has said that he is happy with both essays; he has not commented on single claims.
   - **This is the fourth release in seven days, and it adds essays only.** A reader may take the number for progress in the theory. The notes say that it is not.
+
+---
+
+### D124. Power, fear and correction (Open, 28 December 2026)
+
+- **Question.** Why does power that works through fear fail to give what it is wanted for, and what is the logic of starting from uncertainty instead?
+- **Author.** "Power is sharing, hiding is toxic and for the weak. You only want to wield power to force people to collaborate, to share what they have, to be not afraid of you. So that wat to solve this is by preaching peace - not by preaching war. Preaching war and power is the first mistake. Start with something like: I am fundamentally uncertain, and I need you to correct me. This is a state both parties always have. It is reciprocal and therefore the basis for peace and collaboration. This also applies to AI - besides humans. It is the foundation for alignment."
+- **Assistant.** The sentence about uncertainty is the strongest part. I read the opening as working against it, because "for the weak" is itself power talk. I also saw two gaps: the uncertainty is mutual but admitting it may not be, and correction repairs errors, not conflicting interests. So I would say "a foundation", not "the foundation".
+- **Author.** "Exactly the paradox of the opening is the set-up for the landing. But what I am asking today is to help us build a better narrative for this position. The fundamental logic of this. As it is not common among humans to approach life this way."
+- **Assistant.** Then the chain that resolves the paradox is: power, fear, hiding, blindness. People who are afraid hide, and what they hide first is that you are wrong. Making others hide is what makes you weak.
+- **Author.** "I find this extremely logic and sound. Could we formalize this in Lean?"
+- **What the formalization changed.** The chain holds in the model. Two things the assistant had written did not.
+  - **"Never punish anyone for showing a mistake"** needs a check. Without one, someone who gains from false corrections drowns the true ones, and then some fear can do better than none. The assistant had dropped the check from its second draft. The check is close to the author's own answer to clashing views, that truth moves to the verification procedure (recorded in [CROSSING.md](research/tensor-prices-vortex/CROSSING.md)).
+  - **"It cannot be forced"** was too strong. Force can bring out truth where there is already some care, honesty or a check. It cannot replace them.
+- **Assistant's draft of the text, after that.** One line was changed later, as described below. The author agreed to that change and has not commented on the rest.
+
+  > Why do you want power? Probably because you are not sure. You don't know what the other will do, so you want to force them: to work with you, to share, to not be afraid of you.
+  >
+  > But force makes people afraid, and people who are afraid hide. They hide what they have, what they know, and above all that you are wrong. In the end you are as uncertain as when you started, and the only one who doesn't know it.
+  >
+  > Hiding is toxic, and power is what makes people hide.
+  >
+  > So start at the other end. I am fundamentally uncertain, and I need you to correct me. This was always true of both of us. Let the one who can silence the other say it first.
+  >
+  > Then keep one rule: correct the mistake, and never punish anyone for showing it. And correct each other by what we can both check, or the loudest accuser wins.
+
+- **A second version, supplied by the author.** He sent a Lean file built on the first one, with a text, and wrote "Please read". Who wrote it is recorded in D130. It asks what happens when a listener wants to know what people will say once it is safe, before making it safe. If two possibilities answer every permitted test alike, that listener waits for ever. It also gives the exact way out, and shows that a reform can stay invisible.
+- **Assistant, on the second version.** It is stronger than mine, because it turns a chain of reasoning into a result with a condition. I compiled it and replayed the proofs. I had three objections.
+  - **It drops its own opening question.** It begins with someone who would stay silent even when it is safe. Its guarantee then assumes that everyone is truthful once it is safe. Without that assumption, partial protection is not enough at any known margin. One fully protected opening is needed, and one is enough.
+  - **The opening line says "stop controlling you".** The proofs only cover removing the price of speaking.
+  - **A test must get the same answer as the real situation.** The text assumes fixed replies. If a speaker can tell them apart and adapts, waiting never ends. For AI, this assistant included, that is the central case. Tests alone then give no certainty. That is no argument for letting go.
+- **What it corrected in the assistant's draft.** I had written "Let the one with the most power say it first." What counts is who can silence the other. A listener with less power can be the one who does.
+- **Author**, asked whether to combine the two versions with the two additions and the corrected line. "Yes add this to the PR"
+- **Where the assistant is unsure or disagrees.**
+  - **The main assumption is about people, not logic.** That fear acts like a price on speaking, weighed against care, is a simple picture. It needs data.
+  - **The check is free and never fails in the model.** Real checks cost something and can be captured. That is where I expect the argument to be hardest.
+  - **"Let the one who can silence the other say it first" is about ability, not willingness.** The model shows who can open the channel. It does not show that anyone will, or that the other side follows.
+  - **One safe opening shows what someone says in that case.** It does not show that it is true, or what they will say next time.
+  - **The price can come late.** Someone who rules by fear can look right for any length of time. Only a world that keeps changing makes the gap grow without limit.
+  - **It is not yet peace.** Two sides can hear each other well and still need more than there is.
+- **Record.** [Note](research/power-and-correction/README.md), [the supplied text](research/power-and-correction/THE_PARADOX_OF_WAITING.md) as written, and [PowerAndCorrection.lean](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean), core Lean, 84 theorems: the first version, the supplied file and the two additions. Some steps restate results the repository already had; the module says which. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **What would change it.** Groups where fear of speaking is high and mistakes are still reported as often as elsewhere. Checked and safe settings where false reports still drown the true ones.
+- **Open.** The author's view of the rest of the draft text. A check that costs something or can be captured, deciding at a level of confidence instead of certainty, a literature audit, and a test with people or with an AI system.
+
+---
+
+### D125. Can success make us harder to correct? (Open, 28 December 2026)
+
+- **Question.** Two parties need each other's knowledge. What they build together also gives each something to withhold. Can their own success take away the ability to correct each other?
+- **Author**, sending a text, a Lean file and a package with checks. "PLease read and add to the repo if it add anything". Who wrote them is recorded in D130.
+- **Assistant, on whether it adds something.** It does. `PowerDistribution` lists "several powerful parties, and how power is gained or lost" as not covered. This covers it for two parties and one way of gaining power. The result I find most useful is that the lead can stay at one unit while the largest threat keeps growing, so watching the gap is not enough. It also answers part of an open point in D124, whether anyone would choose to go first. In a separate game, one visible first contribution is enough, if both sides gain from sharing.
+- **What the assistant tested and added.**
+  - **The text promises that both speakers are truthful once it is safe.** That is the assumption I removed in D124. Without it, listening to one side at a time still costs less than hearing both at once: the larger of the two powers instead of their sum.
+  - **The text shows one example in which rising stakes make protection unnecessary.** The exact condition is that both sides can withstand the largest threat at every stage.
+- **Where the assistant is unsure or disagrees.**
+  - **The protection is given, not earned.** The text says that each correct entry "finances the next step". In the race both new services have already been claimed, so in the model the protection comes from outside. Who pays for it is open, and I think that is the hardest question here.
+  - **Fixed willingness carries the strongest claim.** That nearly everything must be protected in the end holds if willingness to speak does not grow with the stakes. People may speak up more when more is at stake, or less. That needs data.
+  - **It is a worst case.** Losing the guarantee does not mean that things go wrong.
+  - **The two parts are not one model.** Part I says who has to make it safe. Part II says who can take a first step once it is. No theorem connects them.
+- **Record.** [Note, part II](research/power-and-correction/README.md#part-ii-can-success-make-us-harder-to-correct), [the supplied text](research/power-and-correction/CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) as written, [CollectiveCapacity.lean](formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean) (81 theorems, 72 of them supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, data table and example program are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **What would change it.** Partnerships in which who can withdraw what makes no difference to how often known errors are corrected.
+- **Open.** Who pays for protection, and whether it can be paid from what the two build. More than two parties. A safeguard that is itself captured. A literature audit.
+
+---
+
+### D126. Independent collaborators (Open, 28 December 2026)
+
+- **Question.** When does it pay to help someone else stay able to see and speak for themselves, and how many separate voices are enough?
+- **Author**, sending a text, a Lean file, a calculator and a package with checks, after "PLease read and add to the repo if it add anything" (D125). "And the same for these". Who wrote them is recorded in D130.
+- **Assistant, on whether it adds something.** It does, but its central condition is not new. That an answer survives `r` missing and `f` false reports when more than `r + 2f` reports differ is the classical condition from coding theory, and the text does not say so. I checked this in [Blaum's course](https://arxiv.org/abs/1908.09903), problem 1.1.3. What I find useful is the step from there to people: independence is about who can change or stop a report, and one gate can cancel many sources.
+- **What the assistant added.** The text leaves two links to the earlier parts open, and both change how it reads.
+  - **Fear hides itself.** The text lets the listener know which reports are missing. In part I a frightened person is silent, and silence reads as "nothing is wrong". So nobody knows that a report is missing. The exact number of witnesses needed lies between the number for missing reports and the number for false ones. If the only question is whether something is wrong, one more witness than there are frightened ones is enough. Where silence is also an answer, it takes more.
+  - **A correction of my own.** I first wrote that fear costs as much as a lie. That is wrong. Fear turns an alarm into silence and never the reverse, which is weaker than a lie. I found this before publishing it, by looking for the exact condition instead of an example. That condition turned out to be known too, for errors that go one way ([Grassl and others](https://arxiv.org/abs/1310.7536), theorem 1.2).
+  - **The response to misuse has a double edge.** The text assumes that a correction never sets it off. If it can, the response is the threat of part I. In the worked example two people deter misuse by withholding 72. The same response silences everyone to whom correcting is worth 72 or less.
+- **Where the assistant is unsure or disagrees.**
+  - **Who decides what counts as misuse?** The text leaves this open, and I think it is the hardest point. Whoever decides can turn a correction into misuse.
+  - **Separate control is not separate error.** Several assistants from one model family may share their mistakes. Agreement between them is then one voice, not several. That also applies to my own checks here.
+  - **The fourth member weakens the pact only because the gain from misuse is fixed.** If the gain shrinks with what is shared, the effect can disappear.
+  - **Fear results keep the promise of truthfulness.** I have not shown what happens with frightened people who would also raise false alarms.
+- **Record.** [Note, part III](research/power-and-correction/README.md#part-iii-independent-collaborators), the supplied text (since replaced by its [revised edition](research/power-and-correction/THE_NEED_FOR_VERIFICATION.md), D127) and [calculator](research/power-and-correction/explore.html) as supplied, [IndependentCollaborators.lean](formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) (80 theorems, 70 of them supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, data table, example program and calculator test are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** Groups that can still correct a decision equally often whoever controls the sources and the routes.
+- **Open.** Who decides what is misuse, and how that decision is itself corrected. Witnesses who share a blind spot. A literature audit, beyond the two sources checked here.
+
+---
+
+### D127. Can we be wrong together? (Open, 28 December 2026)
+
+- **Question.** Everyone is honest and every message arrives. We agree. What have we learned, and when does one more check help?
+- **Author**, sending a revised edition of part III, a new Lean file and a package with checks, without comment. The assistant treated them like the earlier ones: read, test, and add if they add something. Who wrote them is recorded in D130.
+- **Assistant, on whether it adds something.** It does. In D126 I noted that separate control is not separate error, and that witnesses with a shared blind spot can all be wrong together. This text starts there. I find its opening the clearest of the series. That correctly used free information cannot hurt on average was known (Savage, Good), and the text does not say so.
+- **What the assistant added.** The text assumes that the group knows how much a report is worth. I think that is the assumption most likely to fail, so I dropped it.
+  - If the group moves its estimate too far by some factor, whatever the answer, a useful report still helps as long as that factor is below two. Moving too little is always safe.
+  - An echo taken for a fresh look always does harm on average.
+  - Real information can do harm as well. A third person who repeats the first three times out of four still adds something, and yet makes a group worse off that takes them for independent.
+- **A first link to data.** Enke and Zimmermann report experiments in which many people treated related signals as if they were independent, so that their beliefs swung too far. I read only the [abstract](https://www.iza.org/publications/dp7372). It supports that people make this mistake. It does not test this model.
+- **Where the assistant is unsure or disagrees.**
+  - **The factor below two is exact only if the group is off by the same factor after either answer.** In the example, the overrated echo misleads only after "yes".
+  - **The measure decides who gets paid.** In the text's example the third person cannot change the verdict, only how sure the group is. A group that only wants a verdict has no reason to pay for that. Whether groups should care is a question of values.
+  - **Who checks how good a check is?** The model takes that as known. It is the same question one level up.
+  - **This applies to the present work.** The author, the assistant and the writer of these texts agree on a great deal. How far that should move anyone depends on how independent they are, and that is not known.
+- **Record.** [Note](research/power-and-correction/README.md#can-we-be-wrong-together), [the revised text](research/power-and-correction/THE_NEED_FOR_VERIFICATION.md) as written, [Verification.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) (54 theorems, 48 of them supplied) and [check.py](research/power-and-correction/check.py). The other Lean files in the package were the same as before. The supplied PDF, data table and example program are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** Groups whose estimates improve after hearing an echo they take for independent.
+- **Open.** How independent the supplied work is from the rest (D130). How a group can find out how independent its checks are. A literature audit.
+
+---
+
+### D128. Who can still see that the photograph is out of date? (Open, 28 December 2026)
+
+- **Question.** Six people study one photograph of a lamp and agree. A seventh has a poor view of the lamp itself. When is it worth asking her, and will the six see that?
+- **Author**, sending a fourth text, a Lean file and a package with checks, without comment. The assistant treated them like the earlier ones. Who wrote them is recorded in D130. The text opens with his own line from D124: "I am fundamentally uncertain, and I need you to correct me."
+- **Assistant, on whether it adds something.** It does. It says what a shared source can no longer tell a group, and it corrects an easy mistake: being finite is not what makes us fallible. What matters is what can change in the world while everything we have stays the same.
+- **What the assistant added.** The text assumes that the six know that they share one photograph. I asked what happens if they do not.
+  - They become too sure, as in D127. They also stop seeing any use in the seventh person. In the example she seems worth 0.06 points after six readers, where 13.56 is right.
+  - At any price below what she keeps being worth, there is a number of agreeing readers after which the group turns her down for good.
+  - The general reason is short. Whoever is nearly certain sees almost no value in any check, whether the certainty is deserved or not. So this mistake protects itself. I think it is the most important result of the series, and the one I would most like to see tested.
+  - I also removed the assumption that the source errs equally often in both directions.
+- **A second link to data.** Lu, Yuan and McLeod summarize 65 studies in which groups mention far more of what all members know than of what only one knows, and often miss answers that depend on it. I read only the [abstract](https://journals.sagepub.com/doi/10.1177/1088868311417243). It fits. It does not test this model.
+- **Where the assistant is unsure or disagrees.**
+  - **"Know" is very strict in the exact part.** It means that every other answer is ruled out. Read quickly, those results sound more hopeless than they are.
+  - **The example follows one path.** Every reader says yes. A reader who says no would lower the false certainty.
+  - **Keeping track of sources helps only if people do it.** The text proposes it and does not show who would.
+  - **This applies to the present work.** The assistant had advised to find an outside reader before adding more. This part gives the reason. If the author, the assistant and the source of these texts read the same photograph, then our agreement makes an outside reader look less needed than one is.
+- **Record.** [Note, part IV](research/power-and-correction/README.md#part-iv-inside-the-world), [the supplied text](research/power-and-correction/INSIDE_THE_WORLD.md) as written, [EmbeddedObservers.lean](formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) (57 theorems, all supplied), [VerificationBridge.lean](formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean) (45, of which 35 supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, the combined Lean file and the data table are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **What would change it.** Groups that share a source without knowing it, and still welcome an outside look as often as groups that know.
+- **Open.** A reader from outside. A test of the last result with people or with AI systems. How a group can find out that it shares a source.
+
+---
+
+### D129. What we let others rely on (Open, 28 December 2026)
+
+- **Question.** You changed your plans and I am still counting on you. What do you owe me, and what do you not owe me?
+- **Author**, sending a four-page PDF without comment. The assistant treated it like the earlier texts: read, test, and add if it adds something. Who wrote it is recorded in D130. It calls itself a discussion draft for this project and links to files in this repository, so its writer had the repository at hand. It does not mention D124 to D128.
+- **Assistant, on whether it adds something.** It does. It continues D28, where the author named the missing domain: "a duty for the quality of relation". New are the duty to give notice in time, the idea that a warning needs no reason, the test that a response must be able to change what happens next, and a clear list of what nobody owes. It is the first text of this series about what to do on an ordinary Friday.
+- **What the assistant added.** A table of what each clause rests on. No theorem shows that any of it should be a right. In every row that step is a value.
+- **Where the assistant is unsure or disagrees.**
+  - **Clause 02 can be turned against someone in danger.** It forbids keeping someone's cooperation by sustaining a false impression. A person who hides a plan to leave from someone they fear does exactly that. The assistant suggests a sentence that says that silence for safety is not deception.
+  - **The safeguard of D39 is only linked, not stated.** The author wanted the presumption of competence "written out as part of the law". The assistant suggests to add that being mistaken gives no one the power to decide for another.
+  - **Clause 03 rewards not looking.** It starts when someone knows that things have changed. The assistant suggests "knows, or has good reason to expect".
+  - **Who decides** what is material, timely or established is open, as in D126. A right to a response can also be used to wear someone down.
+- **Record.** [The text with notes](research/relational-duties/WHAT_WE_RELY_ON.md). The wording is unchanged and the three suggestions stand apart from it. The articles of the Universal Declaration and article 7 of Directive 2005/29/EC were checked. The PDF is not included. No Lean, and no change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** A case where the duty to give notice, with the safety exception, still puts the weaker side at risk.
+- **Open.** The author's view on the three suggestions. Whether contract law or good faith already contains this duty. A lawyer's reading.
+
+---
+
+### D130. A constitution for cooperation, and is this a conclusion? (Open, 28 December 2026)
+
+- **Question.** What can two parties promise each other now, for the day when listening becomes difficult? And does that conclude the series that began with D124?
+- **Author**, sending a text, a Lean file, a PDF and a package with checks: "And even more. I think we came to a conclusion. What do you think?" Who wrote them is recorded in D130.
+- **Assistant, on whether it is a conclusion.** Of the argument, yes. D124 began with "I am fundamentally uncertain, and I need you to correct me". This text turns that sentence into a promise that the other can hold you to. It also says honestly where logic stops: the same words can be kept or ignored, both are stable, and no proof chooses. Someone has to begin. It is not a conclusion about people. Nothing in the series has been tested with anyone.
+- **What the assistant added.** The supplied model assumes that a challenge is raised. Part I was about people who do not dare to. I joined the two.
+  - If a review starts only when someone speaks, and silence counts as "all is well", then whoever is proven right also loses the next project. In the model they keep silent unless speaking is made good to them, and then nothing holds the other side back.
+  - A more accurate review does not lift that limit. Two things do: repair that is large enough, or a check that is done whether or not anyone complains.
+  - This answers part of a question left open in D125, who pays for protection. Without a rule about it, the one who speaks up pays.
+- **Where the assistant is unsure or disagrees.** Five changes are [suggested](research/power-and-correction/README.md#five-suggested-changes), apart from the text.
+  - **The opening line went back.** It says "Let the one with more power say it first". The author had agreed to "Let the one who can silence the other say it first" (D124).
+  - **Leaving can be the punishment.** Article 4 forbids punishing a concern, Article 9 lets anyone leave. For someone who depends on the relationship, that is a way around Article 4. I am unsure about my own suggestion, which puts the burden of proof on whoever controls the decision. It limits a freedom that I also want to protect.
+  - **Two points from D129 are still missing,** silence for safety and "fallible is not incompetent". The PDF was made within minutes of those suggestions, so this need not be a choice.
+  - **More protection can backfire.** In an experiment, protecting people who report led to more reports, but also to more false ones and to less follow-up. The assistant read that paper only in part.
+- **Author, on the five changes.** Asked whether to write a version 0.2 with them: "No". The text stays as supplied, and the changes stay suggestions.
+- **Author, on who wrote the supplied texts.** Asked before merging, he said that an assistant from another model family wrote them. The question covered all supplied texts in D124 to D130, and his answer is read that way. The name is left out, as agreed for this repository.
+- **Assistant, on what that changes.** It is a view from another model family, which the working agreements ask for, and it was useful: it corrected a line of mine (D124), and I found gaps in its work. It is not a view from outside. It worked for the same author, on the same questions, and at least once with this repository at hand (D129). How it was instructed is not recorded. So the agreement between the three of us still counts for less than it seems. The proofs do not depend on who wrote them.
+- **Record.** [Note, part V](research/power-and-correction/README.md#part-v-a-constitution-for-cooperation), [the supplied text](research/power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md) as written, [Cooperation.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean) (60 theorems, 47 of them supplied) and [check.py](research/power-and-correction/check.py). The PDF with forms is not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
+- **What would change it.** Settings where complaints are the only trigger, complaining is costly and brings nothing, and concerns are still handled fairly as often as elsewhere.
+- **Open.** The author's reasons for leaving the five changes out. How independent the supplied texts are. A first real use, on one decision. A reader from outside, a lawyer among them. A literature audit.

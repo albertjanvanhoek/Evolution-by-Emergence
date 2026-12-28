@@ -9,6 +9,7 @@ on:
       - "research/reciprocal-learning/**"
       - "research/rule-reciprocity/**"
       - "research/learning-necessity/**"
+      - "research/power-and-correction/**"
       - "research/ownership-and-shared-progress/**"
       - "research/capacity-clock/**"
       - "research/ring-memory/**"
@@ -23,6 +24,7 @@ on:
       - "research/reciprocal-learning/**"
       - "research/rule-reciprocity/**"
       - "research/learning-necessity/**"
+      - "research/power-and-correction/**"
       - "research/ownership-and-shared-progress/**"
       - "research/capacity-clock/**"
       - "research/ring-memory/**"
@@ -52,6 +54,9 @@ jobs:
 
       - name: Check when retaining feedback is necessary
         run: python3 ../../research/learning-necessity/check.py --check
+
+      - name: Check protection prices, the contest for control and independent voices
+        run: python3 ../../research/power-and-correction/check.py
 
       - name: Check investment routing, service deadlines and policy histories
         run: python3 ../../research/ownership-and-shared-progress/check.py --check
@@ -117,6 +122,13 @@ jobs:
             CumulativeAccessibility.ExistenceLemmas \
             CumulativeAccessibility.LearningNecessity \
             CumulativeAccessibility.PowerLayers \
+            CumulativeAccessibility.PowerAndCorrection \
+            CumulativeAccessibility.CollectiveCapacity \
+            CumulativeAccessibility.IndependentCollaborators \
+            CumulativeAccessibility.Verification \
+            CumulativeAccessibility.EmbeddedObservers \
+            CumulativeAccessibility.VerificationBridge \
+            CumulativeAccessibility.Cooperation \
             CumulativeAccessibility.CrossScaleLedger \
             CumulativeAccessibility.ModelOfLargerReality \
             CumulativeAccessibility.ForeseenFuture \
@@ -209,6 +221,13 @@ jobs:
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ExistenceLemmas.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/LearningNecessity.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerLayers.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/PowerAndCorrection.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/CollectiveCapacity.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/IndependentCollaborators.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/Verification.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/EmbeddedObservers.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/VerificationBridge.lean
+            $HOME/.elan/bin/lake env lean CumulativeAccessibility/Cooperation.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/CrossScaleLedger.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ModelOfLargerReality.lean
             $HOME/.elan/bin/lake env lean CumulativeAccessibility/ForeseenFuture.lean

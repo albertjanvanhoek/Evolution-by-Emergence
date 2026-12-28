@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>How many independent collaborators?</title>
+<style>
+:root{--ink:#172f39;--green:#006456;--low:#e2f2ed;--rust:#993b1c;--pale:#fbede6;--rule:#bfd2cd;--secondary:#43616a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f1f5f2;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1120px,100%);margin:auto;padding:28px 30px}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{font-size:.77rem;letter-spacing:.085em;text-transform:uppercase;font-weight:700;color:var(--green);padding:0 0 12px;border-bottom:1px solid var(--rule)}
+button,select,input{font:inherit;accent-color:var(--green);cursor:pointer}
+button,select{border:1px solid #82a9a0;background:white;color:var(--green);border-radius:6px;padding:.43em .72em;font-weight:650}
+button:hover{background:var(--low)}
+:focus-visible{outline:3px solid #c95d29;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.13}
+h1{font-size:clamp(2rem,4vw,2.85rem);margin:.55em 0 .25em;letter-spacing:-.03em}
+h2{font-size:1.42rem;margin:0 0 12px}
+p{margin:.4em 0 .9em}
+.intro{max-width:84ch;color:var(--secondary);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:minmax(275px,.42fr) minmax(0,1fr);gap:20px;align-items:stretch}
+aside,section,details{padding:21px 23px;background:white;border-radius:12px;border:1px solid #d5e0dc}
+label,.label{font-weight:650;font-size:.9rem}
+output{color:var(--green);font-weight:700}
+select{max-width:100%;width:100%;font-size:.89rem;margin:8px 0 13px}
+input[type=range]{width:100%;margin:12px 0 19px}
+small,.hint{color:var(--secondary);font-size:.86rem}
+.hint{margin-bottom:0}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-bottom:22px}
+.metric{padding:14px 16px;background:#edf2f2;border-radius:8px}
+.metric:nth-child(2){background:var(--low)}
+.metric strong{display:block;color:var(--ink);font:700 2rem/1.4 Georgia,serif}
+.metric:nth-child(2) strong{color:var(--green)}
+.metric button{font-size:.8rem;margin-top:8px;padding:4px 10px}
+.metric button:disabled{opacity:.55;cursor:default}
+#n{margin-bottom:10px}
+.legend{display:flex;justify-content:space-between;gap:8px;color:var(--secondary);font-size:.84rem;margin:0 0 15px}
+.bar{display:flex;height:35px;overflow:hidden;border-radius:5px;margin:6px 0}
+.bar span{background:var(--green);color:white;display:flex;align-items:center;justify-content:center;box-shadow:inset 1px 0 #ffffff66;font-size:.8rem;font-weight:bold}
+.bar span:nth-child(2n){background:#147d6c}
+.bar span:first-child{background:var(--rust)}
+.legend b:first-child{color:var(--rust)}
+.legend b:last-child{color:var(--green)}
+#result{border-left:4px solid var(--green);background:var(--low);padding:11px 15px;font-size:.94rem;margin:.5em 0 0}
+#result.bad{border-color:var(--rust);background:var(--pale)}
+#verdict{font-weight:bold;font-size:1rem}
+#math{margin:0}
+details{margin-top:16px;font-size:.93rem}
+summary{cursor:pointer;font-weight:650;color:var(--green)}
+details p:last-child{margin-bottom:0}
+.scroller{overflow:auto;max-height:300px}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:.86rem;white-space:nowrap;margin:10px 0}
+td,th{padding:7px 10px;text-align:right;border-bottom:1px solid var(--rule)}
+th{background:var(--ink);color:white;position:sticky;top:0;z-index:2}
+td:first-child,th:first-child{text-align:left}
+tr.selected{background:var(--low)}
+td button{font-size:.84rem;min-width:3rem;padding:3px 7px}
+footer{margin-top:20px;border:0;text-transform:none;font-weight:500;letter-spacing:0}
+@media(max-width:820px){main{padding:17px}.grid{grid-template-columns:1fr}aside,section,details{padding:17px}.metrics{gap:9px}.metric{padding:10px}.metric .label{font-size:.81rem}.metric strong{font-size:1.7rem}.metric small{font-size:.77rem}.intro{font-size:.95rem}footer{display:block}}
+@media(max-width:400px){.metrics{grid-template-columns:1fr 1fr}.metric strong{font-size:1.45rem}.legend{font-size:.76rem}main{padding:12px}aside,section{padding:14px}.label{font-size:.84rem}}
+</style>
+</head>
+<body>
+<main>
+<header>Power and correction &nbsp; / &nbsp; III <button id="reset">Reset</button></header>
+<h1>How many independent collaborators?</h1>
+<p class="intro">Divide 144 fresh observations as evenly as possible. Each participant can share directly with everyone else. Compare the design that preserves the most evidence after costs with the best design that also deters misuse.</p>
+<div class="grid">
+<aside>
+<h2>Set the conditions</h2>
+<div class="row"><label for="price">Cost per member</label><output id="outPrice" for="price"></output></div>
+<input type="range" min="0" max="36" id="price" value="9">
+<div class="row"><label for="gain">Gain from misuse</label><output id="outGain" for="gain"></output></div>
+<input type="range" min="0" max="90" id="gain" value="36">
+<div class="row"><label for="delta">Value of a future point</label><output id="outDelta" for="delta"></output></div>
+<input type="range" min="10" max="99" id="delta" value="90">
+<label for="response">Who responds to verified misuse?</label>
+<select id="response">
+<option value="1">Only the person harmed</option>
+<option value="2">That person and one ally</option>
+<option value="all">All other members</option>
+</select>
+<p class="hint">Responders withhold their next report from the offender for one round. Honest corrections never trigger this response. Try adding one ally, then lower the cost per member.</p>
+</aside>
+<section>
+<div class="metrics">
+<div class="metric"><div class="label">Best for evidence after costs</div><strong id="best"></strong><small id="bestNote"></small><br><button id="chooseBest">Inspect</button></div>
+<div class="metric"><div class="label">Best with deterrence</div><strong id="safe"></strong><small id="safeNote"></small><br><button id="chooseSafe">Inspect</button></div>
+</div>
+<div class="row"><label for="n">Inspect a network</label><output id="outN" for="n"></output></div>
+<input id="n" type="range" min="2" max="144" value="4">
+<div id="bar" class="bar" aria-hidden="true"></div>
+<div class="legend"><b id="lost"></b><b id="kept"></b></div>
+<div aria-live="polite">
+<p id="calculation"></p>
+<div id="result"><div id="verdict"></div><p id="math"></p></div>
+</div>
+</section>
+</div>
+<details id="details"><summary>Compare every network from 2 to 144 members</summary>
+<div class="scroller"><table><thead><tr><th>Members</th><th>Lost</th><th>Kept</th><th>Cost</th><th>Net</th><th>Misuse payoff</th><th>Deterred</th></tr></thead><tbody id="rows"></tbody></table></div>
+</details>
+<details><summary>What the comparison assumes</summary>
+<p>Each member controls disjoint facts of equal value. One member can withdraw. The evidence score counts what survives the worst single withdrawal minus all maintenance costs. The comparison requires at least two active units and uses the smallest count in a tie. Negative scores are possible. There is no outside option.</p>
+<p>The incentive calculation is separate. A verified misuse earns an immediate gain. The future loss is the discounted value of the next observations withheld from the offender. We use the smallest possible total for the stated number of responders. If only one partner is available, only one can respond. A tie means that misuse brings no positive gain.</p>
+<p>The illustrative rule assumes a binding response, no substitutes for withheld facts and a return to the original arrangement after one round. How to verify misuse and secure voluntary support remains open. This calculator uses the specialist model. It does not evaluate arbitrary networks of relays or overlapping observations.</p>
+</details>
+<footer><span>Independent collaborators &nbsp;·&nbsp; Numerical companion to parts 3–5 of the Lean proof</span><span>Runs offline</span></footer>
+</main>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const show=(id,x)=>{byId(id).textContent=x};
+const val=id=>Number(byId(id).value);
+const fmt=x=>Number(x.toFixed(2)).toString().replace('-','−');
+function model(n,c,g,d,mode){
+  const lo=Math.floor(144/n), high=144%n, largest=lo+(high>0?1:0);
+  const k=mode==='all'?n-1:Math.min(Number(mode),n-1);
+  const forgone=k*lo+Math.max(0,k-(n-high));
+  const payoff=100*g-d*forgone, kept=144-largest;
+  return {n,lo,high,largest,kept,k,forgone,payoff,net:kept-c*n,ok:payoff<=0};
+}
+function optimum(options){
+  return options.reduce((best,a)=>!best||a.net>best.net?a:best,null);
+}
+let current=[];
+function inspect(a){
+  if(!a)return;
+  byId('n').value=a.n;
+  render();
+}
+function render(){
+  const price=val('price'),gain=val('gain'),delta=val('delta'),n=val('n');
+  const mode=byId('response').value;
+  show('outPrice',price);show('outGain',gain);show('outDelta',(delta/100).toFixed(2));
+  current=Array.from({length:143},(_,i)=>model(i+2,price,gain,delta,mode));
+  const selected=current[n-2];
+  for (const [name,btn,choices] of [['best','chooseBest',current],['safe','chooseSafe',current.filter(a=>a.ok)]]){
+    const a=optimum(choices);
+    show(name,a?a.n+' members':'None');
+    const ties=a?choices.filter(b=>b.net===a.net).length:0;
+    show(name+'Note',a?'Net value '+fmt(a.net)+(ties>1?' · '+ties+' tied':''):'No eligible network');
+    byId(btn).onclick=()=>inspect(a);byId(btn).disabled=!a;
+  }
+  show('outN',n+' members');
+  const {lo,high,largest,kept,net,k,forgone,payoff,ok}=selected;
+  byId('bar').replaceChildren(...Array.from({length:n},(_,i)=>{
+    const x=lo+(i<high?1:0),el=document.createElement('span');
+    el.style.width=x*100/144+'%';el.textContent=n<=8?x:'';el.title='Member '+(i+1)+' controls '+x;return el;
+  }));
+  show('lost',largest+' lost if one withdraws');show('kept',kept+' retained');
+  show('calculation',kept+' retained − '+price*n+' in costs = '+fmt(net)+' net points. The best-informed member can still learn '+kept+' facts from the others.');
+  byId('result').classList.toggle('bad',!ok);
+  show('verdict',payoff===0?'Misuse breaks even':ok?'Misuse would lose '+fmt(-payoff/100)+' points':'Misuse would gain '+fmt(payoff/100)+' points');
+  show('math',k+(k===1?' responder withholds ':' responders withhold ')+forgone+' facts in the least costly case for the offender. That loss is worth '+fmt(forgone*delta/100)+' today, against an immediate gain of '+gain+'.');
+  if(byId('details').open)fill();
+}
+function fill(){
+  byId('rows').innerHTML=current.map(a=>'<tr class="'+(a.n===val('n')?'selected':'')+'"><td><button data-n="'+a.n+'">'+a.n+'</button></td><td>'+a.largest+'</td><td>'+a.kept+'</td><td>'+a.n*val('price')+'</td><td>'+fmt(a.net)+'</td><td>'+fmt(a.payoff/100)+'</td><td>'+(a.ok?'Yes':'No')+'</td></tr>').join('');
+}
+byId('rows').onclick=e=>{if(e.target.dataset.n){inspect(current[Number(e.target.dataset.n)-2]);byId('n').focus()}};
+byId('details').ontoggle=()=>{if(byId('details').open)fill()};
+for (const el of document.querySelectorAll('input,select')) el.oninput=render;
+byId('reset').onclick=()=>{
+  for(const [id,x] of Object.entries({price:9,gain:36,delta:90,n:4,response:1}))byId(id).value=x;
+  render();
+};
+render();
+</script>
+</body></html>
