@@ -2587,7 +2587,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **What the formalization changed.** The chain holds in the model. Two things the assistant had written did not.
   - **"Never punish anyone for showing a mistake"** needs a check. Without one, someone who gains from false corrections drowns the true ones, and then some fear can do better than none. The assistant had dropped the check from its second draft. The check is close to the author's own answer to clashing views, that truth moves to the verification procedure (recorded in [CROSSING.md](research/tensor-prices-vortex/CROSSING.md)).
   - **"It cannot be forced"** was too strong. Force can bring out truth where there is already some care, honesty or a check. It cannot replace them.
-- **Assistant's draft of the text, after that.** The author has not commented on this version.
+- **Assistant's draft of the text, after that.** One line was changed later, as described below. The author agreed to that change and has not commented on the rest.
 
   > Why do you want power? Probably because you are not sure. You don't know what the other will do, so you want to force them: to work with you, to share, to not be afraid of you.
   >
@@ -2595,16 +2595,24 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   >
   > Hiding is toxic, and power is what makes people hide.
   >
-  > So start at the other end. I am fundamentally uncertain, and I need you to correct me. This was always true of both of us. Let the one with the most power say it first.
+  > So start at the other end. I am fundamentally uncertain, and I need you to correct me. This was always true of both of us. Let the one who can silence the other say it first.
   >
   > Then keep one rule: correct the mistake, and never punish anyone for showing it. And correct each other by what we can both check, or the loudest accuser wins.
 
+- **A second version, supplied by the author.** He sent a Lean file built on the first one, with a text, and wrote "Please read". He has not said who wrote it. It asks what happens when a listener wants to know what people will say once it is safe, before making it safe. If two possibilities answer every permitted test alike, that listener waits for ever. It also gives the exact way out, and shows that a reform can stay invisible.
+- **Assistant, on the second version.** It is stronger than mine, because it turns a chain of reasoning into a result with a condition. I compiled it and replayed the proofs. I had three objections.
+  - **It drops its own opening question.** It begins with someone who would stay silent even when it is safe. Its guarantee then assumes that everyone is truthful once it is safe. Without that assumption, partial protection is not enough at any known margin. One fully protected opening is needed, and one is enough.
+  - **The opening line says "stop controlling you".** The proofs only cover removing the price of speaking.
+  - **A test must get the same answer as the real situation.** The text assumes fixed replies. If a speaker can tell them apart and adapts, waiting never ends. For AI, this assistant included, that is the central case. Tests alone then give no certainty. That is no argument for letting go.
+- **What it corrected in the assistant's draft.** I had written "Let the one with the most power say it first." What counts is who can silence the other. A listener with less power can be the one who does.
+- **Author**, asked whether to combine the two versions with the two additions and the corrected line. "Yes add this to the PR"
 - **Where the assistant is unsure or disagrees.**
   - **The main assumption is about people, not logic.** That fear acts like a price on speaking, weighed against care, is a simple picture. It needs data.
   - **The check is free and never fails in the model.** Real checks cost something and can be captured. That is where I expect the argument to be hardest.
-  - **"Let the one with the most power say it first" is only partly supported.** The model shows that nobody else can open that person's ears. It does not show that the other side will follow, or that anyone will choose to go first.
+  - **"Let the one who can silence the other say it first" is about ability, not willingness.** The model shows who can open the channel. It does not show that anyone will, or that the other side follows.
+  - **One safe opening shows what someone says in that case.** It does not show that it is true, or what they will say next time.
   - **The price can come late.** Someone who rules by fear can look right for any length of time. Only a world that keeps changing makes the gap grow without limit.
   - **It is not yet peace.** Two sides can hear each other well and still need more than there is.
-- **Record.** [PowerAndCorrection.lean](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean), core Lean, 32 theorems. Part 1 restates results the repository already had. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **Record.** [Note](research/power-and-correction/README.md), [the supplied text](research/power-and-correction/THE_PARADOX_OF_WAITING.md) as written, and [PowerAndCorrection.lean](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean), core Lean, 84 theorems: the first version, the supplied file and the two additions. Some steps restate results the repository already had; the module says which. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
 - **What would change it.** Groups where fear of speaking is high and mistakes are still reported as often as elsewhere. Checked and safe settings where false reports still drown the true ones.
-- **Open.** The author's view of the two corrections and of the text, a check that costs something or can be captured, parties who are honestly mistaken, a literature audit, and a reader from outside.
+- **Open.** Who wrote the second version, and so whether it counts as a view from outside. The author's view of the rest of the draft text. A check that costs something or can be captured, deciding at a level of confidence instead of certainty, a literature audit, and a test with people or with an AI system.

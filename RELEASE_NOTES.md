@@ -46,4 +46,4 @@ Nothing is removed. **This release should not be read as new theory.** The two e
 
 ## Since this release
 
-- [Power and correction](formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean) (D124). A Lean module on why fear makes a listener blind, why force alone cannot give a true signal, and why an open door needs a check. It follows from a simple model of what speaking up costs, which has not been tested against data. The 96 core results are unchanged.
+- [Power and correction](research/power-and-correction/README.md) (D124). Why someone who wants certainty before making it safe to speak may wait for ever, and how much protection ends the wait. A note, a text supplied by the author and a Lean module. It follows from a simple model of what speaking up costs, which has not been tested against data. The 96 core results are unchanged.
