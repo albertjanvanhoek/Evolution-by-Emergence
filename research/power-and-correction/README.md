@@ -1,11 +1,19 @@
 # Power and correction
 
-D124 to D127 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
+D124 to D128 · 28 December 2026 · [Dialogue](../../DIALOGUE.md)
 
 - **Part I:** [The paradox of waiting for certainty](THE_PARADOX_OF_WAITING.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/PowerAndCorrection.lean)
 - **Part II:** [Can success make us harder to correct?](CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md) · [Lean](../../formalization/cumulative-accessibility/CumulativeAccessibility/CollectiveCapacity.lean)
 - **Part III:** [The need for verification](THE_NEED_FOR_VERIFICATION.md) · [Lean, checks](../../formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) · [Lean, collaborators](../../formalization/cumulative-accessibility/CumulativeAccessibility/IndependentCollaborators.lean) · [Calculator](explore.html), to download and open in a browser
-- [Finite checks](check.py) for parts II and III
+- **Part IV:** [Inside the world](INSIDE_THE_WORLD.md) · [Lean, exact](../../formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) · [Lean, in numbers](../../formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean)
+- [Finite checks](check.py) for parts II to IV
+
+**The four parts in short.**
+
+1. Power that works through fear makes people silent, and then nobody can tell you that you are wrong.
+2. Success can give people that power over each other, even while neither gets far ahead.
+3. More voices help only as far as they are separate. An echo taken for a fresh look does harm.
+4. A group that does not know that it shares one source stops listening to the one person who could correct it.
 
 **Someone who wants certainty before making it safe to speak may wait for ever.** In the model, the only sure way to learn what anyone would say without fear is one opening in which speaking carries no price.
 
@@ -119,6 +127,45 @@ So a rule of thumb: if you do not know how independent a second opinion is, let 
 
 **What would count against it.** The supplied package proposes to keep the task and the number of observations the same, vary who controls the sources and the routes, and measure how often a decision can still be corrected after a source disappears. If control makes no difference, the count in point 1 measures the wrong thing. It also proposes to record a group's estimates before and after each report, and to compare their errors on cases that are settled later. If estimates get better after echoes, the first half is wrong. Not run.
 
+## Part IV: inside the world
+
+Six people study the same photograph of a lamp and agree that it is on. A seventh has a poor view of the lamp itself. Is it worth asking her?
+
+1. **Being finite is not what makes us fallible.** What matters is what can change in the world while everything we have stays the same (`Capacity.perfect_finite_observer`, `Capacity.free_external_bit`).
+2. **A shared source has a limit.** However well the six read the photograph, it can no longer tell them whether the lamp went out since. All further study of it can add only so much (`Bridge.ceiling_bound`). Once they know it well enough, one look at the lamp is worth more than everything left in the photograph, even if she sees less sharply than they do (`Bridge.near_certainty`; `Bridge.near_certainty_any` for a source that errs more in one direction).
+3. **Agreement leaves the truth open** exactly when everyone could be wrong in the reversed pattern (`Reports.mirror_iff`). Counting the votes again does not help.
+4. **You may need someone who makes another person's correction usable.** In a chain of comparisons no member solves anything alone, and without any one of them the answer is lost (`Team.whole_team_iff`). Paying only whoever delivers the final answer rewards waiting.
+
+### What if they do not know that they share a source?
+
+This is an addition, and it joins parts III and IV. The text assumes that the group knows that all six read one photograph. Suppose they do not know, and take each reader for a separate look at the lamp. Points are as in the text: one point is 0.0001 of expected squared error.
+
+| Readers who said yes | The group believes | Right would be | The seventh person seems worth | She is worth |
+| --- | --- | --- | --- | --- |
+| 1 | 70.0% | 70.0% | 71.01 | 71.01 |
+| 2 | 84.5% | 82.0% | 28.03 | 35.44 |
+| 3 | 92.7% | 87.1% | 7.54 | 20.54 |
+| 6 | 99.4% | 89.9% | 0.06 | 13.56 |
+
+At a price of 10 points the group turns her down from the third reader on, although she stays worth more than that. This is not a detail of the numbers. Take any price below what she keeps being worth. Once enough readers have agreed, the group turns her down at that price, and stays that way (`Unaware.stops_listening`). If she speaks anyway and says no, the group of six stays above 99%, where 85.6% would be right (`Unaware.after_six`).
+
+The reason is general. **Whoever is nearly certain sees almost no value in any check, whether the certainty is deserved or not** (`Bridge.certainty_sees_no_value`). So the mistake protects itself. It does not only make the group too sure. It also makes the person who could show this look useless.
+
+**What helps, in the model,** is to keep track of where each observation came from. The text proposes this as a practical step. This is a reason for it.
+
+**What people do.** A [meta-analysis of 65 studies](https://journals.sagepub.com/doi/10.1177/1088868311417243) of group decisions (Lu, Yuan and McLeod, published online in 2011) found that groups mention far more of what everyone already knows than of what only one member knows. Groups in which the answer depended on such separate knowledge were eight times less likely to find it than groups in which everyone had all the information. Only the abstract was read here. It fits this picture and does not test this model.
+
+**What was known before.** Point 2 is close to the data processing inequality of information theory: processing a signal [cannot add information](https://arxiv.org/abs/quant-ph/0011036) about what it came from. Point 1 rests on counting. Other parts may have precedents too; that has not been checked.
+
+**Where to be careful with part IV.**
+
+- **To "know" is meant very strictly here:** every other answer is ruled out. People can have good reasons to act long before that.
+- **Her view has to stay informative** given everything the group has heard. If she has seen the photograph too, that may no longer hold.
+- **The rates are invented,** and the table follows the path on which every reader says yes.
+- **For AI this may be the ordinary case.** Models trained on much the same material are readers of much the same photograph. How much they share is a question for measurement. Nothing here measures it.
+
+**What would count against it.** The text proposes to compare, on questions that are settled later, how much a group's estimates improve with one more reader of the old source and with one new source at the same cost. If the new source does no better even when the old one is well known, point 2 fails there. Groups that do not know that they share a source should also turn down good outside advice more often than groups that do. Not run.
+
 ## Checks
 
-The four modules need Lean 4.33.0 and no Mathlib. `PowerAndCorrection`, `CollectiveCapacity`, `IndependentCollaborators` and `Verification` have 84, 81, 80 and 54 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II and III without using the proofs. The calculator is the supplied one, unchanged.
+The six modules need Lean 4.33.0 and no Mathlib. `PowerAndCorrection`, `CollectiveCapacity`, `IndependentCollaborators`, `Verification`, `EmbeddedObservers` and `VerificationBridge` have 84, 81, 80, 54, 57 and 45 theorems, no `sorry`, and use only the standard axioms. All were also replayed with `leanchecker`. [check.py](check.py) checks small cases of parts II to IV without using the proofs. The calculator is the supplied one, unchanged.

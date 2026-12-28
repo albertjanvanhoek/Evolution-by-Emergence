@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite checks beside CollectiveCapacity.lean (D125),
-IndependentCollaborators.lean (D126) and Verification.lean (D127). Standard
-library only.
+IndependentCollaborators.lean (D126), Verification.lean (D127) and
+VerificationBridge.lean (D128). Standard library only.
 
 protection_prices, contest_histories, recovery and best_counts come from the
 verification scripts supplied with the texts, shortened. The others were added
@@ -217,6 +217,40 @@ def misjudged_checks():
     return checks
 
 
+def one_photograph(show=False):
+    """Six readers of one photograph, and a seventh person who looks at the lamp.
+
+    The photograph matches the lamp 9 times in 10, readers read it right 3 times
+    in 4, and the direct look is right 3 times in 5.
+    """
+    look = (Fraction(3, 5), Fraction(2, 5))
+    lasting = 4 * Fraction(9, 100) ** 2 * Fraction(1, 5) ** 2
+
+    def value(p):
+        return p * (1 - p) - error(p, *look, *beliefs(p, *look))
+
+    for n in range(40):
+        # Joint weights of (lamp, photograph) after n readers said yes.
+        weights = {(t, s): (9 if t == s else 1) * (3 ** n if s else 1)
+                   for t, s in product(range(2), repeat=2)}
+        total = sum(weights.values())
+        right = Fraction(weights[1, 0] + weights[1, 1], total)
+        # The group that takes each reader for a separate look, right 7 times in 10.
+        believed = Fraction(7 ** n, 7 ** n + 3 ** n)
+        assert value(right) >= lasting and value(believed) < believed * (1 - believed)
+        assert (1 - believed) * (n + 2) <= 1
+        # At a price of 10 points the unaware group turns her down from n = 3 on.
+        assert value(right) > Fraction(1, 1000)
+        assert (value(believed) < Fraction(1, 1000)) == (n >= 3)
+        if show and n in (1, 2, 3, 6):
+            print(f"  {n}  {float(believed):.3f} {float(right):.3f}"
+                  f"  {float(value(believed)) * 1e4:.2f} {float(value(right)) * 1e4:.2f}")
+        if n == 6:
+            assert beliefs(believed, *look)[1] > Fraction(99, 100)
+            assert beliefs(right, *look)[1] < Fraction(86, 100)
+    return 40
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so that the checks stay active.")
@@ -228,3 +262,4 @@ if __name__ == "__main__":
     print(fear(), "report tables with frightened witnesses checked")
     print(response_window(), "responses to misuse checked")
     print(misjudged_checks(), "reports used with the right or the wrong trust checked")
+    print(one_photograph(show=True), "numbers of agreeing readers of one photograph checked")

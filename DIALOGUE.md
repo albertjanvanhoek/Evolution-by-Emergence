@@ -2676,3 +2676,25 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record.** [Note](research/power-and-correction/README.md#can-we-be-wrong-together), [the revised text](research/power-and-correction/THE_NEED_FOR_VERIFICATION.md) as written, [Verification.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Verification.lean) (54 theorems, 48 of them supplied) and [check.py](research/power-and-correction/check.py). The other Lean files in the package were the same as before. The supplied PDF, data table and example program are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
 - **What would change it.** Groups whose estimates improve after hearing an echo they take for independent.
 - **Open.** Who wrote the supplied work, and so how independent this third voice is. How a group can find out how independent its checks are. A literature audit.
+
+---
+
+### D128. Who can still see that the photograph is out of date? (Open, 28 December 2026)
+
+- **Question.** Six people study one photograph of a lamp and agree. A seventh has a poor view of the lamp itself. When is it worth asking her, and will the six see that?
+- **Author**, sending a fourth text, a Lean file and a package with checks, without comment. The assistant treated them like the earlier ones. He has not said who wrote them. The text opens with his own line from D124: "I am fundamentally uncertain, and I need you to correct me."
+- **Assistant, on whether it adds something.** It does. It says what a shared source can no longer tell a group, and it corrects an easy mistake: being finite is not what makes us fallible. What matters is what can change in the world while everything we have stays the same.
+- **What the assistant added.** The text assumes that the six know that they share one photograph. I asked what happens if they do not.
+  - They become too sure, as in D127. They also stop seeing any use in the seventh person. In the example she seems worth 0.06 points after six readers, where 13.56 is right.
+  - At any price below what she keeps being worth, there is a number of agreeing readers after which the group turns her down for good.
+  - The general reason is short. Whoever is nearly certain sees almost no value in any check, whether the certainty is deserved or not. So this mistake protects itself. I think it is the most important result of the series, and the one I would most like to see tested.
+  - I also removed the assumption that the source errs equally often in both directions.
+- **A second link to data.** Lu, Yuan and McLeod summarize 65 studies in which groups mention far more of what all members know than of what only one knows, and often miss answers that depend on it. I read only the [abstract](https://journals.sagepub.com/doi/10.1177/1088868311417243). It fits. It does not test this model.
+- **Where the assistant is unsure or disagrees.**
+  - **"Know" is very strict in the exact part.** It means that every other answer is ruled out. Read quickly, those results sound more hopeless than they are.
+  - **The example follows one path.** Every reader says yes. A reader who says no would lower the false certainty.
+  - **Keeping track of sources helps only if people do it.** The text proposes it and does not show who would.
+  - **This applies to the present work.** The assistant had advised to find an outside reader before adding more. This part gives the reason. If the author, the assistant and the source of these texts read the same photograph, then our agreement makes an outside reader look less needed than one is.
+- **Record.** [Note, part IV](research/power-and-correction/README.md#part-iv-inside-the-world), [the supplied text](research/power-and-correction/INSIDE_THE_WORLD.md) as written, [EmbeddedObservers.lean](formalization/cumulative-accessibility/CumulativeAccessibility/EmbeddedObservers.lean) (57 theorems, all supplied), [VerificationBridge.lean](formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean) (45, of which 35 supplied) and [check.py](research/power-and-correction/check.py). The supplied PDF, the combined Lean file and the data table are not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md). No literature audit, so no claim that any of it is new.
+- **What would change it.** Groups that share a source without knowing it, and still welcome an outside look as often as groups that know.
+- **Open.** Who wrote the supplied work. A reader from outside. A test of the last result with people or with AI systems. How a group can find out that it shares a source.
