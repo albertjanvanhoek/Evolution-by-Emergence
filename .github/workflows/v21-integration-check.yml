@@ -59,14 +59,19 @@ jobs:
         uses: citation-file-format/cffconvert-github-action@2.0.0
         with:
           args: '--validate'
-      - name: Check v24.2, README, core front door and Zenodo metadata
+      - name: Check the release, README, core and Zenodo metadata
         shell: bash
         run: |
           set -euo pipefail
           VERSION="$(tr -d '[:space:]' < RELEASE_VERSION)"
-          test "$VERSION" = "v24.2"
-          test "$(cat RELEASE_TITLE)" = "Love is not just an emotion, it is a way of life"
-          grep -q '^# Love is not just an emotion, it is a way of life$' RELEASE_NOTES.md
+          case "$VERSION" in
+            v24.2) expected="Love is not just an emotion, it is a way of life" ;;
+            v24.3) expected="Evolution by Emergence — Learning, persistence and AI alignment in networks" ;;
+            *) echo "Unexpected release $VERSION" >&2; exit 1 ;;
+          esac
+          test "$(cat RELEASE_TITLE)" = "$expected"
+          test "$(head -n 1 RELEASE_NOTES.md)" = "# $expected"
+          grep -qF "$VERSION" RELEASE_NOTES.md
           grep -q '^# Welcome to the Real World$' README.md
           test -s THEORY_CORE_V21.md
           test -s FORMAL_THEORY_MAP.md
@@ -106,6 +111,12 @@ jobs:
               'Learning, and Correctable Intelligence'
           )
 
+          if version == 'v24.3':
+              expected_title = 'Evolution by Emergence — Learning, persistence and AI alignment in networks'
+              for term in ('AI alignment', 'AI oversight', 'collective intelligence', 'multi-agent systems'):
+                  if term not in zenodo['keywords'] or f'  - {term}' not in cff:
+                      raise SystemExit(f'Missing release keyword {term}')
+
           if f'version: "{version}"' not in cff:
               raise SystemExit('CITATION.cff version does not match RELEASE_VERSION')
           if f'title: "{expected_title}"' not in cff:
@@ -133,6 +144,8 @@ jobs:
           expected_release_title = (
               'Love is not just an emotion, it is a way of life'
           )
+          if version == 'v24.3':
+              expected_release_title = expected_title
           if release_title != expected_release_title:
               raise SystemExit('RELEASE_TITLE does not match the confirmed display title')
 

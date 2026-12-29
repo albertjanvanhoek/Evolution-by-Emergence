@@ -36,3 +36,13 @@ Run this in a disposable checkout. Conversion writes generated files under `docs
 - Repeat GitHub searches with `user:albertjanvanhoek "AI alignment"` and `user:albertjanvanhoek "AI alignment" in:readme` after indexing. Record whether the repository appears. Topic matches and global rank answer different questions.
 - Compare equivalent 14-day windows in [GitHub traffic](https://github.com/albertjanvanhoek/Evolution-by-Emergence/graphs/traffic). Keep visitor counts, referral sources and popular paths private. Record publicity during each window. A click cannot tell us whether someone understood a claim.
 - After [independent review](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/221), ask five new readers to find a runnable example in 90 seconds, then identify a premise, a failed comparison and one observation that would count against the claim. Try this without hints. The proposed target is four of five. Record misunderstandings without identifying participants. This is a proposed test, with no reader results yet.
+
+## Archive the next version
+
+The live metadata continues to describe v24.2. The [candidate builder](prepare_discovery_release.py) stages v24.3 for review with a project-first title, focused keywords, research links and a record of what changed. It leaves the working tree and the published record alone.
+
+```sh
+python3 scripts/prepare_discovery_release.py ../ebe-candidate --date "$RELEASE_DATE"
+```
+
+Supply the release date as YYYY-MM-DD. Review all five files, including the hidden `.zenodo.json`, before using them in a release change. The integration and publication checks recognise both sets of metadata. The publication workflow includes the short alignment guide as a separate GitHub release asset for v24.3. It never replaces an existing release. Cite the new version DOI only once Zenodo has assigned it.
