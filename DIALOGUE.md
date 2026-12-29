@@ -2738,3 +2738,25 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record.** [Note, part V](research/power-and-correction/README.md#part-v-a-constitution-for-cooperation), [the supplied text](research/power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md) as written, [Cooperation.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean) (60 theorems, 47 of them supplied) and [check.py](research/power-and-correction/check.py). The PDF with forms is not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
 - **What would change it.** Settings where complaints are the only trigger, complaining is costly and brings nothing, and concerns are still handled fairly as often as elsewhere.
 - **Open.** The author's reasons for leaving the five changes out. How independent the supplied texts are. A first real use, on one decision. A reader from outside, a lawyer among them. A literature audit.
+
+---
+
+### D131. One result on two pages, for readers from outside (Open, 29 December 2026)
+
+- **Question.** How do you show this work to people in AI alignment who have never seen it, and what will they notice first?
+- **Author.** He finds that the repository now holds much about alignment between people, between people and AI, and between AI systems, and wants to share it with people who work on that. After the assistant proposed a two-page note: "Yes draft that next - and add all the relevant material to the repo."
+- **Assistant, on where it disagrees.** The author sees the density as a reason to share. I think it is the main obstacle. A stranger gives this a few minutes, so I would show one result that can be checked in that time, and ask one question.
+- **Assistant, on what an outside reader would notice first.** Three things, and this entry deals with them.
+  - **The closest work in the field was not cited.** I found almost none of it by name. It is now in [RELATED_WORK.md](research/shared-blind-spot/RELATED_WORK.md), with what differs.
+  - **P5 had no baseline.** Whether models agree too much depends on what is taken as independent. P5 now says what to fix before a test.
+  - **"Seed", "transmission" and "a virus in a good way" look like a known warning sign.** People pass around AI-written prompts that bring back a persona, and in some cases this has done harm. [The experiments page](experiments/README.md) now says what is different here, and also what is not: nobody has tested whether the safeguards in the version 4 note survive copying.
+- **What the note says.** [The error nobody in the room can see](research/shared-blind-spot/README.md) takes the shared-layer result (`GlobalLayer.lean`) and joins it to a method from epidemiology: estimating what registers miss from their overlap. With invented rates, three reviewers who share a source seem to find 93.6% of the errors and find 74.9%. One weak outsider shows the difference. Swapping her for a fourth copy raises the first kind of number and lowers what the team finds.
+- **What the search changed.** I had thought that the step from epidemiology was the new part. It is not. Several people applied overlap counts to AI systems in 2026, and one preprint from this month already counts what human reviewers raise and a panel of models misses. The note says so. What I have not found is the limit case stated exactly and used as a rule for changing a team: before you remove a reviewer, list the errors that only they found.
+- **Where the assistant is unsure.**
+  - **The limit case may be too far from real models to matter.** That is the question the note ends with.
+  - **The rule may be common practice somewhere.** I searched for research, not for handbooks on audit or safety.
+  - **I read the papers through a tool that summarizes them,** four of them only as abstracts and one only in part. The note and the related-work page say which.
+  - **This reading is not independent** (working agreement 7). No one from the field has seen it.
+- **Record.** [The note](research/shared-blind-spot/README.md), [check.py](research/shared-blind-spot/check.py), [related work](research/shared-blind-spot/RELATED_WORK.md), [the experiments page](experiments/README.md), and additions to P5 in [PREDICTIONS.md](PREDICTIONS.md), to [ANCHOR_SAFETY.md](research/anchored-correctability/ANCHOR_SAFETY.md) and to the related work in [CORE.md](CORE.md). No new Lean, and no change to the 96 core results.
+- **What would change it.** A reader who knows the result under another name, or data in which copies of one model miss no more together than a mixed team does.
+- **Open.** The author's view on the note, which carries his name, and on the experiments page. A first reader from the field. The test in section 5, which belongs to [#223](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/223).
