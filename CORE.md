@@ -1,5 +1,7 @@
 # The core of Evolution by Emergence
 
+[Current theory](#the-core-in-one-paragraph) · [Proofs](#where-each-step-is-proved) · [Limits](#what-this-page-does-and-does-not-claim) · [Research map](RESEARCH_MAP.md)
+
 **One simple model of learning, read as a network, and what follows when it is taken seriously.** Everything else in this repository refines, applies or records the history of what is on this page. The formal backbone is collected in one Lean file, [`formalization/ebe-core/EbECore.lean`](formalization/ebe-core/EbECore.lean), which states every result below, in the same order, and is checked by CI.
 
 ## What the theory is about: world models, and what makes one functional

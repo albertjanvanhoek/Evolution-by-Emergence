@@ -1,75 +1,103 @@
 site_name: Evolution by Emergence
 site_url: https://albertjanvanhoek.github.io/Evolution-by-Emergence/
+site_description: How networks persist, learn and correct mistakes. Research on human cooperation, AI alignment and multi-agent oversight, with Lean proofs and reproducible examples.
 use_directory_urls: true
-
 docs_dir: docs
 site_dir: site
-
-theme:
-  name: material
-  palette:
-    primary: blue
-    accent: light blue
-  features:
-    - navigation.instant     # live‐update on sidebar clicks
-    - navigation.sections    # group headings in sidebar
-    - search.highlight       # highlight search terms
-
-# if you want a GitHub link in the header
 repo_url: https://github.com/albertjanvanhoek/Evolution-by-Emergence
 repo_name: GitHub
 
+theme:
+  name: material
+  custom_dir: docs-theme
+  font: false
+  logo: images/ebe.svg
+  favicon: images/ebe.svg
+  palette:
+    primary: custom
+    accent: custom
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - search.highlight
+    - content.code.copy
 
-# —————————————  HIER BEGINNEN DE MATH‑SECTIES  —————————————
+plugins:
+  - search:
+      lang: en
+
+hooks:
+  - scripts/research_site.py
+
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
-
   - attr_list
+  - md_in_html
+  - tables
+  - fenced_code
 
 extra_css:
   - https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.css
   - styles/figures.css
-  - styles/hide-fences.css 
+  - styles/hide-fences.css
+  - styles/research.css
 
 extra_javascript:
-  - javascripts/katex.js     # zelf aanmaken in docs/javascripts/
   - https://cdn.jsdelivr.net/npm/katex@0/dist/katex.min.js
   - https://cdn.jsdelivr.net/npm/katex@0/dist/contrib/auto-render.min.js
-# ————————————————————————————————————————————————
-
+  - javascripts/katex.js
+  - javascripts/photograph.js
 
 nav:
-  - Front Matter:
-      - Index: index.md  
-      - Preface: Frontmatter/Preface.md
-      - Writing Process: Frontmatter/Writing_process.md
-      - Persistence Summary (HTML): persistence_learning_systems_summary.html
-
-  - Chapters:
-      - Chapter 1: Chapters/Chapter_1.md
-      - Chapter 2: Chapters/Chapter_2.md
-      - Chapter 3: Chapters/Chapter_3.md
-      - Chapter 4: Chapters/Chapter_4.md
-      - Chapter 5: Chapters/Chapter_5.md
-      - Chapter 6: Chapters/Chapter_6.md
-      - Chapter 7: Chapters/Chapter_7.md
-      - Chapter 8: Chapters/Chapter_8.md
-      - Chapter 9: Chapters/Chapter_9.md
-      - Chapter 10: Chapters/Chapter_10.md
-      - Chapter 11: Chapters/Chapter_11.md
-      - Chapter 12: Chapters/Chapter_12.md
-      - Chapter 13: Chapters/Chapter_13.md
-
-  - Epilogue & Appendix:
-      - Epilogue: Backmatter/Epilogue.md
-      - Appendix: Backmatter/Appendix.md
-      - Appendix II: Backmatter/AppendixII.md
-      - Appendix III: Backmatter/AppendixIII.md
-      - Appendix IV: Backmatter/AppendixIV.md
-      - Appendix V: Backmatter/AppendixV.md
-      - Appendix VI: Backmatter/AppendixVI.md
-      - Appendix VII: Backmatter/AppendixVII.md
-      - Appendix VIII: Backmatter/AppendixVIII.md
-      - Appendix IX: Backmatter/AppendixIX.md
-      - Literature: Backmatter/Literature.md
+  - Home: index.md
+  - Current research:
+      - Research map: research/index.md
+      - Current theory: research/core.md
+      - Papers and manuscripts: papers/index.md
+      - Predictions: research/predictions.md
+  - AI alignment:
+      - Fourteen research questions: alignment/index.md
+      - Six readers, one photograph: alignment/photograph.md
+      - Who can still correct us?: alignment/guide.md
+      - The shared blind spot: alignment/reviewers.md
+      - Power and correction: alignment/power.md
+      - A constitution for cooperation: alignment/cooperation.md
+      - Related work: alignment/related.md
+  - Proofs and tests: verify.md
+  - Book:
+      - Historical edition: book/index.md
+      - Front matter:
+          - Preface: Frontmatter/Preface.md
+          - Writing process: Frontmatter/Writing_process.md
+          - Persistence summary: persistence_learning_systems_summary.html
+      - Chapters:
+          - 1 · Networks and emergence: Chapters/Chapter_1.md
+          - 2 · The network of life: Chapters/Chapter_2.md
+          - 3 · Reinforcement learning: Chapters/Chapter_3.md
+          - 4 · Species and ecosystems: Chapters/Chapter_4.md
+          - 5 · Ideologies and values: Chapters/Chapter_5.md
+          - 6 · Game theory and cooperation: Chapters/Chapter_6.md
+          - 7 · Competition in the brain: Chapters/Chapter_7.md
+          - 8 · Survival of the fittest: Chapters/Chapter_8.md
+          - 8.5 · Mortality and turnover: Chapters/Chapter_8_5.md
+          - 9 · Minerals as networks: Chapters/Chapter_9.md
+          - 10 · The experience of the divine: Chapters/Chapter_10.md
+          - 11 · Cosmic responsibility: Chapters/Chapter_11.md
+          - 12 · Integration and reflections: Chapters/Chapter_12.md
+          - 13 · Artificial minds: Chapters/Chapter_13.md
+          - 14 · Primes and reciprocity: Chapters/Chapter_14.md
+      - Epilogue and appendices:
+          - Epilogue: Backmatter/Epilogue.md
+          - Appendix: Backmatter/Appendix.md
+          - Appendix II: Backmatter/AppendixII.md
+          - Appendix III: Backmatter/AppendixIII.md
+          - Appendix IV: Backmatter/AppendixIV.md
+          - Appendix V: Backmatter/AppendixV.md
+          - Appendix VI: Backmatter/AppendixVI.md
+          - Appendix VII: Backmatter/AppendixVII.md
+          - Appendix VIII: Backmatter/AppendixVIII.md
+          - Appendix IX: Backmatter/AppendixIX.md
+          - Literature: Backmatter/Literature.md
+  - Cite: cite.md

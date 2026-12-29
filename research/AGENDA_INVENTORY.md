@@ -1,5 +1,7 @@
 # Where the research questions came from
 
+> **Historical inventory · v24.0, 21 December 2026.** The [current research map](../RESEARCH_MAP.md) covers later work.
+
 [Agenda](../RESEARCH_AGENDA.md) · [Live checklist](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213) · [Predictions](#prediction-index) · [Research folders](#research-folders-and-dialogue) · [Lean sources](#lean-sources) · [Papers](#papers)
 
 On 21 December 2026 we mapped the [v24.0 snapshot](https://github.com/albertjanvanhoek/Evolution-by-Emergence/tree/bb15660821daa7d8a6d8907affb3e59dcb8a1325) to the research agenda. A row identifies the most relevant open investigation. Its scope can be narrower than the source material. For status, results and the next deliverable, follow the issue.

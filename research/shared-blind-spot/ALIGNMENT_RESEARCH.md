@@ -1,4 +1,6 @@
-# How Evolution by Emergence connects to alignment research
+# AI alignment and shared blind spots in multi-agent oversight
+
+[Research map](../../RESEARCH_MAP.md) · [The two calculations](#reproduce-the-two-numerical-examples) · [What would count against the wider claim?](#what-would-count-against-the-wider-claim)
 
 Two teams publish the same report. In the first, the lead and reviewer both support it. In the second, the reviewer spots an error, objects and withdraws support. Both summaries say “We agreed.” What would a new team member need in order to tell the two histories apart?
 
@@ -16,6 +18,20 @@ In [participatory disease surveillance](https://doi.org/10.1371/journal.pone.030
 Each question pairs a study, a preprint or a design document with an EbE model or proposal. **The proposed tests below have yet to be run as part of this work.** The formal results apply under their stated assumptions. This is a selective reading guide prepared with AI assistance, and some links were checked at the abstract level.
 
 [Three-page guide](EbE-Alignment-Guide.pdf) · [Read it online](EbE-Alignment-Guide.md) · [One worked example](README.md) · [Further related work](RELATED_WORK.md)
+
+## One correction across three relationships
+
+Last Friday a volunteer agreed to cover a shift. This Friday the roster still says “covered”. The substitute can only wait until noon. The proposed [constitution for cooperation](../power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md#one-commitment-three-relationships) asks how a correction can reach the decision in time.
+
+| Relationship | Which inference went wrong? | What could still change? |
+| --- | --- | --- |
+| Human–human | The organiser remembers a standing offer. | Record the disagreement and keep the substitute available. No one needs the volunteer’s private reason. |
+| Human–AI | An assistant treats one message as permission to fill four shifts. | Show the message and flag the disputed dates for review. |
+| AI–AI | A scheduler tells the transport agent the shift is covered. | Pass the dispute and its scope downstream before an irreversible booking. |
+
+This example illustrates a proposal. A test could hold the original information and deadline fixed and vary who can challenge a booking. Score both the correction of disputed shifts and the loss of genuinely authorised bookings.
+
+**Scope of corrigibility.** [Anchor-Safety](../anchored-correctability/ANCHOR_SAFETY.md) asks whether a mistake could become impossible to discover. An agent could preserve the evidence and still refuse to be corrected. Willingness to accept intervention, shutdown and changes of goals needs separate analysis.
 
 ## Can anyone afford to object?
 
@@ -133,6 +149,10 @@ Match teams on initial accuracy, time and resources. Give them a mix of valid an
 Even a positive result could have other explanations. A team can also correct its errors while pursuing a harmful goal. Deciding whose interests count and which goals are permissible remains a separate alignment problem.
 
 ## Reproduce the two numerical examples
+
+[Photograph assumptions and table](../power-and-correction/README.md#what-if-they-do-not-know-that-they-share-a-source) · [Photograph code](../power-and-correction/check.py) · [Proof and numerical bounds](../../formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean#L562-L590)
+
+[Reviewer substitution model](README.md) · [Reviewer code](check.py) · [A comparison corrected under review](../cooperative-correction/README.md#2-what-review-a-changed)
 
 From the repository root, with Python 3 and the standard library, run the two scripts separately.
 

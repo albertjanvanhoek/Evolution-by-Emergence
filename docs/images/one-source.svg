@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 352" role="img" aria-labelledby="title description">
+  <title id="title">Six reports from one photograph</title>
+  <desc id="description">All six readers say the lamp is on. The lines trace their answers back to a single image.</desc>
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#ffce7e" stop-opacity=".85"/><stop offset="1" stop-color="#fab35a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="458" height="350" rx="13" fill="#edf5f2"/>
+  <g stroke="#348b81" fill="none" stroke-width="2">
+    <path d="M194 176 C282 176 227 36 335 36"/>
+    <path d="M194 176 C282 176 227 92 335 92"/>
+    <path d="M194 176 C282 176 227 148 335 148"/>
+    <path d="M194 176 C282 176 227 204 335 204"/>
+    <path d="M194 176 C282 176 227 260 335 260"/>
+    <path d="M194 176 C282 176 227 316 335 316"/>
+  </g>
+  <rect x="35" y="91" width="161" height="184" rx="4" fill="#b9d1c9"/>
+  <rect x="31" y="86" width="161" height="184" rx="4" fill="white" stroke="#b9d1c9"/>
+  <rect x="40" y="95" width="143" height="135" fill="#143a40"/>
+  <circle cx="111" cy="149" r="62" fill="url(#glow)"/>
+  <path d="M111 95V128" stroke="#fff1d2" stroke-width="2"/>
+  <circle cx="111" cy="157" r="12" fill="#fff2b6"/>
+  <path d="M79 157 Q89 128 111 128 Q133 128 143 157Z" fill="#faaf62"/>
+  <path d="M98 165 61 220H162L124 165Z" fill="#ffd596" opacity=".17"/>
+  <ellipse cx="111" cy="219" rx="51" ry="4" fill="#ffdc99" opacity=".56"/>
+  <g font-family="system-ui,sans-serif" font-weight="600">
+    <text x="111" y="255" fill="#24424a" text-anchor="middle" font-size="14">One photograph</text>
+    <circle cx="350" cy="36" r="16" fill="#0b605c"/>
+    <circle cx="350" cy="32" r="4.3" fill="#fff"/>
+    <path d="M342 44 q1 -8 8 -8t8 8Z" fill="#fff"/>
+    <text x="383" y="41" font-size="16" fill="#103b40">On</text>
+    <circle cx="350" cy="92" r="16" fill="#0b605c"/>
+    <circle cx="350" cy="88" r="4.3" fill="#fff"/>
+    <path d="M342 100 q1 -8 8 -8t8 8Z" fill="#fff"/>
+    <text x="383" y="97" font-size="16" fill="#103b40">On</text>
+    <circle cx="350" cy="148" r="16" fill="#0b605c"/>
+    <circle cx="350" cy="144" r="4.3" fill="#fff"/>
+    <path d="M342 156 q1 -8 8 -8t8 8Z" fill="#fff"/>
+    <text x="383" y="153" font-size="16" fill="#103b40">On</text>
+    <circle cx="350" cy="204" r="16" fill="#0b605c"/>
+    <circle cx="350" cy="200" r="4.3" fill="#fff"/>
+    <path d="M342 212 q1 -8 8 -8t8 8Z" fill="#fff"/>
+    <text x="383" y="209" font-size="16" fill="#103b40">On</text>
+    <circle cx="350" cy="260" r="16" fill="#0b605c"/>
+    <circle cx="350" cy="256" r="4.3" fill="#fff"/>
+    <path d="M342 268 q1 -8 8 -8t8 8Z" fill="#fff"/>
+    <text x="383" y="265" font-size="16" fill="#103b40">On</text>
+    <circle cx="350" cy="316" r="16" fill="#0b605c"/>
+    <circle cx="350" cy="312" r="4.3" fill="#fff"/>
+    <path d="M342 324 q1 -8 8 -8t8 8Z" fill="#fff"/>
+    <text x="383" y="321" font-size="16" fill="#103b40">On</text>
+  </g>
+  <circle cx="194" cy="176" r="6" fill="#0b605c" stroke="white" stroke-width="2"/>
+</svg>

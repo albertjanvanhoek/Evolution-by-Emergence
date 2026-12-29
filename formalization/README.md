@@ -1,15 +1,17 @@
 # Formalization map
 
+[Current proof map](../CORE.md#where-each-step-is-proved) · [Research by question](../RESEARCH_MAP.md) · [Paper-specific checks](../verification/README.md)
+
 This directory contains the machine-checked components that support the current
 **Evolution by Emergence** theory.
 
 Start with:
 
-- [../CORE.md](../CORE.md) — the core dynamic on one page, checked in one file: [ebe-core/EbECore.lean](ebe-core/EbECore.lean).
-- [../THEORY_CORE_V20.md](../THEORY_CORE_V20.md) — current peer-review theory core.
+- [../CORE.md](../CORE.md) — the current theory, checked in one file: [ebe-core/EbECore.lean](ebe-core/EbECore.lean).
+- [../THEORY_CORE_V20.md](../THEORY_CORE_V20.md) — historical v20 review core.
 - [../PEER_REVIEW_PROMPT.md](../PEER_REVIEW_PROMPT.md) — adversarial review protocol.
 - [../FORMAL_THEORY_ENDPOINT.md](../FORMAL_THEORY_ENDPOINT.md) — review-readiness target.
-- [../FORMAL_THEORY_MAP.md](../FORMAL_THEORY_MAP.md) — claim-to-theorem map.
+- [../FORMAL_THEORY_MAP.md](../FORMAL_THEORY_MAP.md) — historical v21 claim-to-theorem map.
 - [../THEORY.md](../THEORY.md) — broader synthesis around the formal core.
 - [../DYNAMIC_OVERVIEW.md](../DYNAMIC_OVERVIEW.md) — complementary v16 resource/dynamic-vortex layer.
 
@@ -154,3 +156,59 @@ The v17 recursive-emergence modules remain historical/supporting layers and comp
 For the broader v16 resource/maintenance integration, then inspect `DynamicVortex.lean`, `DynamicVortexWitness.lean`, and the supporting maintenance/response modules.
 
 The globally finite `EvolutionByEmergenceCore.lean` remains part of the dependency history and finite diagnostic surface; it is not the canonical v17 open-ended certificate.
+
+## Reproduce the checks
+
+The principal packages use **`leanprover/lean4:v4.33.0`**. Start each check from the repository root.
+
+**EbE core**
+
+The commands below print the statements and axioms of the 96 results behind [CORE.md](../CORE.md). The [package guide](../formalization/ebe-core/README.md) also explains how to use them as a Lean dependency.
+
+```bash
+cd formalization/ebe-core
+lake update
+lake exe cache get
+lake build EbECore
+lake env lean EbECore.lean
+```
+
+**Cumulative accessibility**
+
+```bash
+cd formalization/cumulative-accessibility
+lake update
+lake exe cache get
+lake build CumulativeAccessibility.AuditAll CumulativeAccessibility.VerificationSurface
+lake env lean CumulativeAccessibility/VerificationSurface.lean
+```
+
+**Anchored Correctability**
+
+```bash
+cd research/anchored-correctability/lean
+lake build
+```
+
+The audit files in `lean/AnchoredEvolution/` list the declarations checked for each topic. CI verifies the counts and rejects `sorryAx`.
+
+| Audit | Declarations checked |
+|---|---:|
+| `Audit.lean` | 227 |
+| `AnchorSafetyAudit.lean` | 16 |
+| `SelfModelAudit.lean` | 11 |
+| `GlobalLayerAudit.lean` | 4 |
+| `SharedLayerDynamicsAudit.lean` | 11 |
+| `CorrectionTransitionAudit.lean` | 16 |
+| [`SCAPTransmissionAudit.lean`](../research/anchored-correctability/lean/AnchoredEvolution/SCAPTransmissionAudit.lean) · [Handover checks](../research/anchored-correctability/SCAP_CHECKS.md) | 82 |
+
+Within the 16-result **Anchor-Safety** audit, 15 results are axiom-free; `anchorSafe_iff_cuts_separated` uses classical logic in one direction. Other older formal surfaces have their own explicit axiom reports; machine checking proves implications under stated premises, not empirical truth.
+
+Two further packages have their own checks. Each command runs in a Bash subshell.
+
+| Package | Command |
+| --- | --- |
+| [Cumulative Reproduction Model](../research/cumulative-reproduction/) | `(cd research/cumulative-reproduction/lean && lean CumulativeReproduction.lean)` |
+| [SCAP Seed](../scap-seed/) | `(cd scap-seed && scripts/verify.sh)` |
+
+The seed audits **184 headline results**. The integrated release matrix is [.github/workflows/v21-integration-check.yml](../.github/workflows/v21-integration-check.yml); the deep package has its own [anchored-correctability workflow](../.github/workflows/anchored-correctability-check.yml).

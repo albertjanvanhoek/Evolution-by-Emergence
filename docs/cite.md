@@ -1,0 +1,36 @@
+---
+title: Cite Evolution by Emergence
+description: Distinguish the project DOI, the fixed v24.2 archive and newer work. Find citation examples, manuscript sources and licence terms.
+---
+
+# Cite and reuse the research
+
+## Which version did you read?
+
+| Material | Stable reference |
+| --- | --- |
+| The evolving collection | [Project DOI 10.5281/zenodo.15207807](https://doi.org/10.5281/zenodo.15207807) |
+| The software archive of 26 December 2026 | [v24.2 on Zenodo](https://doi.org/10.5281/zenodo.25654144) · [Browse its files on GitHub](https://github.com/albertjanvanhoek/Evolution-by-Emergence/tree/v24.2) |
+| *Power and correction* and the shared blind spot example | These were added after v24.2. Use the exact source revision shown on the research page. |
+| A manuscript | Cite its own title, version, authors and date where recorded. Use the source revision if bibliographic details are pending. |
+
+A GitHub file link containing `main` follows later edits. Open the file on GitHub and press `y` to obtain a link to that exact revision. Record the path, revision and any parameters you changed. The [release history](https://github.com/albertjanvanhoek/Evolution-by-Emergence/releases) identifies later archives.
+
+## Citation for v24.2
+
+```bibtex
+@software{vanhoek_evolution_by_emergence_v24_2,
+  author  = {van Hoek, Albert Jan},
+  title   = {Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence},
+  version = {v24.2},
+  year    = {2026},
+  doi     = {10.5281/zenodo.25654144},
+  url     = {https://zenodo.org/records/25654144}
+}
+```
+
+[Archived citation file](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/v24.2/CITATION.cff) · [Current citation file](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/main/CITATION.cff)
+
+## Reuse
+
+Original material is available under CC BY 4.0 or Apache-2.0, subject to file-specific and third-party notices. See the [licence guide](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/main/DUAL-LICENSING.md). The project records AI assistance and distinguishes proof, simulation and interpretation. Please preserve those distinctions when reusing results.
