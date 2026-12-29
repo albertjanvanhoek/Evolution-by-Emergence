@@ -2798,3 +2798,4 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **A long list of fields can look like a claim to have solved all of them.** That is why each line asks a question and does not announce a result, and why the Yang–Mills line says that there is none.
   - **Publishing cannot be undone.** This is the fifth release since 20 December. A reader may take the number for progress in the theory.
   - **Section 6 of the two-page note** still needs a check by someone other than the assistant (D131).
+- **After the release.** The author checked the Zenodo record and wrote: "This is perfect - I checked Zenodo and it was fine". The DOI of v24.3 is [10.5281/zenodo.25751442](https://doi.org/10.5281/zenodo.25751442). It is now on the citation page.

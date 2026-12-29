@@ -60,6 +60,6 @@ A counterexample, an earlier source for a result, or a test on real data is wort
 
 ## Cite
 
-Albert Jan van Hoek (2026). *Evolution by Emergence — Learning, persistence and AI alignment in networks* (v24.3). [doi.org/10.5281/zenodo.15207807](https://doi.org/10.5281/zenodo.15207807). This DOI covers all versions. Zenodo gives v24.3 its own DOI when it archives the release. [More ways to cite](docs/cite.md)
+Albert Jan van Hoek (2026). *Evolution by Emergence — Learning, persistence and AI alignment in networks* (v24.3). [doi.org/10.5281/zenodo.25751442](https://doi.org/10.5281/zenodo.25751442). The [project DOI](https://doi.org/10.5281/zenodo.15207807) covers all versions. [More ways to cite](docs/cite.md)
 
 Original material may be used under CC BY 4.0 or Apache-2.0, subject to the [local notices](DUAL-LICENSING.md). Developed with AI assistance. The previous release was called [*Love is not just an emotion, it is a way of life*](https://doi.org/10.5281/zenodo.25654144) and stays available under that name.
