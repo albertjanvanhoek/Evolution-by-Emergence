@@ -1,32 +1,68 @@
 ---
-title: Home
+title: Learning, persistence and AI alignment in networks
+description: Explore Evolution by Emergence through a question about human and AI reviewers. Try a model, read the core theory or inspect a Lean proof.
+hide:
+  - navigation
+  - toc
 ---
 
-# Evolution by Emergence
+<div class="ebe-home" markdown="1">
+<div class="ebe-feature" markdown="1">
+<div markdown="1">
 
-**Authors:** Albert Jan van Hoek & ChatGPT & Gemini  
-**Version:** 0.88 (April 13, 2025)
+<span class="ebe-eyebrow">Evolution by Emergence</span>
 
-Welcome to the online edition of *Evolution by Emergence: A Universal Theory of Networks, Life, and Mind*.
+# What can a team still learn when everyone agrees?
 
-> **Current theory:** this online book is the historical conceptual edition. The current theory is on one page in the repository: [CORE.md](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/main/CORE.md), a theory of persistence in eight steps, with every result checked in one Lean file. The proof map is [FORMAL_THEORY_MAP.md](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/main/FORMAL_THEORY_MAP.md).
-  
+Six people agree that a lamp is on. All six saw the same photograph. Would you pay for a seventh person to look at the lamp?
 
-[**This webpage is automatically compiled from the LaTeX code for the book**](https://github.com/albertjanvanhoek/Evolution-by-Emergence)
+[Try the calculation](alignment/photograph.md){ .ebe-action } [Read the theory](../CORE.md#the-core-in-one-paragraph){ .ebe-other }
 
-## You can also listen to a Podcast (NotebookLM generated): 
-* [**Podcast on the book**](https://soundcloud.com/emergence-223803727/podcast-on-evolution-by-emergence)          
-* [**Podcast on the SCAP-prorocol and its implementation**](https://soundcloud.com/emergence-223803727/podcast-on-scap-the-appendices-of-evolution-by-emergence)
+</div>
+<figure class="ebe-figure" markdown="1">
 
-Use the navigation on the left to explore:
+![A single photograph of a lamp feeds six reports that all say “on”.](images/one-source.svg)
 
-- **Front Matter**: Preface & Writing Process  
-- **Chapters**: Chapter 1 → Chapter 13  
-- **Back Matter**: Epilogue, Appendix, Literature
+<figcaption>Six reports. One source of evidence.</figcaption>
+</figure>
+</div>
 
----
+## Explore the research
 
-> “A universal framework for evolution across networks, life, and mind.”  
-> — Albert Jan van Hoek et al.
+Evolution by Emergence asks how a network persists, learns and gains new capabilities. A team can reach the right decision today and lose the ability to discover a mistake tomorrow. What changes between those two moments?
 
-*Click on any section in the sidebar to get started!*  
+<div class="ebe-routes" markdown="1">
+<section markdown="1">
+
+### [Current research](../RESEARCH_MAP.md)
+
+How can two networks with identical resources end up with different futures?
+
+[Browse the papers](../papers/README.md)
+
+</section>
+<section markdown="1">
+
+### [AI alignment](../research/shared-blind-spot/ALIGNMENT_RESEARCH.md)
+
+Can a correction still reach the next decision when people and AI agents share evidence or delegate authority?
+
+[Read the short guide](../research/shared-blind-spot/EbE-Alignment-Guide.md)
+
+</section>
+<section markdown="1">
+
+### [Proofs and tests](verify.md)
+
+Which assumptions carry a result? What did a review overturn, and which prediction could fail?
+
+[Inspect the predictions](../PREDICTIONS.md)
+
+</section>
+</div>
+
+**About this work.** This is an independent research programme developed with AI assistance. Lean checks deductions under stated assumptions. The examples on this page use constructed cases. The scope of the theory in the world remains an open question.
+
+[Historical book](book/index.md) · [Citation and reuse](cite.md) · [Open research questions](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213) · [Source repository](https://github.com/albertjanvanhoek/Evolution-by-Emergence)
+
+</div>

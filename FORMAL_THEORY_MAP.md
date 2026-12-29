@@ -1,5 +1,7 @@
 # Formal Theory Map — v21 Review Surface
 
+> **Historical map for v21.** See the [current proofs](CORE.md#where-each-step-is-proved) and [research map](RESEARCH_MAP.md).
+
 **Purpose:** trace the v21 universal synthesis and its intelligent-system specialization to their exact verification surfaces, while keeping model boundaries explicit.
 
 > **Core first:** the model of learning read as a network, its eight steps and the results that carry them are collected on one page in [`CORE.md`](CORE.md) and checked together in [`formalization/ebe-core/EbECore.lean`](formalization/ebe-core/EbECore.lean). The current core puts persistence at the centre; what retained organization opens up next is how the vortex turns (step 5), not a separate centre. The map below traces the full v21 review surface, centred on accessibility; its results remain valid, read through CORE.md.
@@ -8,7 +10,7 @@
 
 ### Universal theory
 
-- `THEORY_CORE_V21.md` — current universal synthesis.
+- `THEORY_CORE_V21.md` — the v21 universal synthesis.
 - `formalization/cumulative-accessibility/` — identity-sensitive retained-organization/accessibility core inherited from v20.
 - `research/cumulative-reproduction/` — reviewed count-level production/loss/resource dynamics.
 

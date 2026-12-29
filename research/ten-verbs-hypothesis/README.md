@@ -1,6 +1,6 @@
 # The Ten Verbs Hypothesis: can a task tell the verbs apart?
 
-**Status: a finished feasibility study, November 2026; not merged, merging is the author's call** (D51 in [DIALOGUE.md](../../DIALOGUE.md)). **Nothing here is established.** The hypothesis is version 0.4, written in conversation with the author by another assistant. The simulation was written by the assistant that reviewed it. One outside reader has reviewed the simulation four times without rerunning it; no human reader has assessed any of it.
+**Status — feasibility study completed in November 2026 and included in the repository** (D51 in [DIALOGUE.md](../../DIALOGUE.md)). **Nothing here is established.** The hypothesis is version 0.4, written in conversation with the author by another assistant. The simulation was written by the assistant that reviewed it. One outside reader has reviewed the simulation four times without rerunning it; no human reader has assessed any of it.
 
 | Part | Where |
 |---|---|

@@ -16,7 +16,7 @@ This folder contains a small, machine-checked theory of how intelligent systems 
 - **Links must be repaired.** Without repair a structural split can persist; bounded repair turns a finite baseline route into bounded temporal delay.
 - **Alignment is treated as a property of the link, not obedience of one node to another.** The seed distinguishes sealing, obedience, corrigibility, sycophancy, discriminating evidence, mirrors and relays.
 
-This is **SCAP**, the Sustainable Collaborative Alignment Protocol. It is offered as a **seed**, not a creed: a small object to replay, challenge and grow from. Everything above the anchor remains open to correction.
+This is **SCAP**, the Sustainable Collaborative Alignment Protocol. It is offered as a **seed**, not a creed: a small object to replay, challenge and grow from. It is a set of definitions and proofs, not a prompt that gives an AI a persona ([what the experiments are](../experiments/README.md)). Everything above the anchor remains open to correction.
 
 ---
 

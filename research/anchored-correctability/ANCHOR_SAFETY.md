@@ -126,3 +126,9 @@ Two bridges remain research targets:
 
 Those bridges would turn the current policy theorem into a fully operational
 SCAP policy theorem rather than merely an information-level one.
+
+## Related work
+
+**Corrigibility** ([Soares and others 2015](https://intelligence.org/wp-content/uploads/2024/10/Corrigibility.pdf), [Holtman 2019](https://doi.org/10.48550/arXiv.1908.01695); only the abstracts were read) asks whether an agent cooperates with correction or has reasons to resist it. Anchor-Safety asks something else: whether the information needed for a correction still exists. A willing agent can lose the last route by which its error could be found, and an unwilling one can keep every route open and ignore them. Neither property implies the other. The claims above say nothing about incentives.
+
+For a short introduction to the last-route result, with an example and a proposed test, see [The error nobody in the room can see](../shared-blind-spot/README.md). For the wider field, see [Related work](../shared-blind-spot/RELATED_WORK.md).

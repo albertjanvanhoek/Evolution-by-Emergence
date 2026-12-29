@@ -61,9 +61,12 @@ jobs:
               'Learning, and Correctable Intelligence'
           )
 
+          if version == 'v24.3':
+              expected_release_title = 'Evolution by Emergence — Learning, persistence and AI alignment in networks'
+              expected_archive_title = expected_release_title
           if title != expected_release_title:
               raise SystemExit('RELEASE_TITLE does not match the confirmed public title')
-          if not notes.startswith('# Love is not just an emotion, it is a way of life\n') or version not in notes:
+          if not notes.startswith(f'# {expected_release_title}\n') or version not in notes:
               raise SystemExit('Release notes do not match the confirmed title/version')
           if f'version: "{version}"' not in cff:
               raise SystemExit('CITATION.cff version does not match RELEASE_VERSION')
@@ -110,6 +113,13 @@ jobs:
             exit 0
           fi
 
+          assets=()
+          if [[ "$VERSION" = "v24.3" ]]; then
+            guide=research/shared-blind-spot/EbE-Alignment-Guide.pdf
+            test -s "$guide"
+            assets+=("$guide")
+          fi
+
           git fetch --tags --force
 
           # A tag without a corresponding published release is treated as a
@@ -127,7 +137,7 @@ jobs:
             git push origin "refs/tags/$VERSION"
           fi
 
-          gh release create "$VERSION" \
+          gh release create "$VERSION" "${assets[@]}" \
             --verify-tag \
             --title "$RELEASE_TITLE" \
             --notes-file RELEASE_NOTES.md

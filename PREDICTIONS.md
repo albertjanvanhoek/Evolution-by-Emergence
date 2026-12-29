@@ -65,6 +65,10 @@ The predictions are therefore of the form **"what persists will have this archit
 
 **Would count against it.** Collectives converging on one shared AI layer that detect errors on that layer's blind spots at the same rate as collectives with independent sources.
 
+**Baseline.** Whether models agree "too much" depends on what is taken as independent ([Jo and others 2026](https://doi.org/10.48550/arXiv.2602.24086)). So fix this before a test, and report at least two baselines: one that allows for each member's accuracy, and one that also allows for how hard each error is. Plant the errors, so that the ones everyone missed can be counted.
+
+**Neighbours.** Research on algorithmic monoculture predicts the same direction, and shared errors between models have been measured ([Goel and others 2025](https://doi.org/10.48550/arXiv.2502.04313), [Kim and others 2025](https://doi.org/10.48550/arXiv.2506.07962), [Wei and others 2026](https://doi.org/10.48550/arXiv.2612.05742)). In AI models, hearing one reading repeated can push the stated probability past the point where another measurement still seems worth buying ([Gao and others 2026](https://arxiv.org/abs/2612.15557), abstract only). A positive result would therefore support P5, not this framework in particular. [The shared blind spot](research/shared-blind-spot/README.md) gives the exact case, an example and a test on two pages.
+
 ### P6. Repair mechanisms
 
 **Prediction.** Persisting collectives have ways to repair broken links — reconciliation, re-engagement, forgiveness, re-admission. Without repair, splits become permanent; with bounded repair, they become delays.

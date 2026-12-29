@@ -1,16 +1,16 @@
-# Evolution by Emergence — Research Guide
+# Evolution by Emergence — Historical research guide, v21
 
 > **Start with [CORE.md](CORE.md).** This document is lineage: it states the theory as of v21, routing the corpus around the v21 core. The current core puts persistence at the centre: a configuration exists while it pays its way through its connections, lasts in a changing world only by learning, and its learning loop becomes the vortex; the whole's balance, the commons, is the vortex of the whole. What retained organization opens up next is how the vortex turns (CORE.md, step 5), not a separate centre. The results stated here remain valid; read their framing through CORE.md.
 
-> A routing document for the current theory, formalizations, specializations and historical corpus.
+> **Historical version.** The word “current” below refers to v21. For later work, use the [research map](RESEARCH_MAP.md) and [proof map](CORE.md#where-each-step-is-proved).
 
 This repository is an active research corpus by **Albert Jan van Hoek, with AI collaboration**. It contains a universal candidate architecture for cumulative evolution, several formal and numerical specializations, and a separate intelligent-system programme about corrigibility and persistent learning networks.
 
 This guide tells you **what to read for which question**. It is not evidence that the claims are true.
 
-## Current review object — v21
+## Review object at v21
 
-The current release route is:
+The v21 release used the following route.
 
 1. `THEORY_CORE_V21.md` — universal synthesis.
 2. `FORMAL_THEORY_MAP.md` — theorem/model map.

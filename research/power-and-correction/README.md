@@ -157,6 +157,8 @@ The reason is general. **Whoever is nearly certain sees almost no value in any c
 
 **What people do.** A [meta-analysis of 65 studies](https://journals.sagepub.com/doi/10.1177/1088868311417243) of group decisions (Lu, Yuan and McLeod, published online in 2011) found that groups mention far more of what everyone already knows than of what only one member knows. Groups in which the answer depended on such separate knowledge were eight times less likely to find it than groups in which everyone had all the information. Only the abstract was read here. It fits this picture and does not test this model.
 
+**What AI models do.** A [2026 preprint](https://arxiv.org/abs/2612.15557) comes close to a test. Three families of AI models combined sensor reports and could pay for one more measurement. Repeating a single reading pushed the probability they stated past the point where buying makes sense, on most items where the measurement was worth its cost. Stating each reading once repaired this. Only the abstract was read here. It speaks of repeated copies of one reading. The table above is about separate readings of one photograph.
+
 **What was known before.** Point 2 is close to the data processing inequality of information theory: processing a signal [cannot add information](https://arxiv.org/abs/quant-ph/0011036) about what it came from. Point 1 rests on counting. Other parts may have precedents too; that has not been checked.
 
 **Where to be careful with part IV.**
@@ -164,7 +166,7 @@ The reason is general. **Whoever is nearly certain sees almost no value in any c
 - **To "know" is meant very strictly here:** every other answer is ruled out. People can have good reasons to act long before that.
 - **Her view has to stay informative** given everything the group has heard. If she has seen the photograph too, that may no longer hold.
 - **The rates are invented,** and the table follows the path on which every reader says yes.
-- **For AI this may be the ordinary case.** Models trained on much the same material are readers of much the same photograph. How much they share is a question for measurement. Nothing here measures it.
+- **For AI this may be the ordinary case.** Models trained on much the same material are readers of much the same photograph. How much they share is a question for measurement. Nothing here measures it. [Others have begun to](../shared-blind-spot/RELATED_WORK.md).
 
 **What would count against it.** The text proposes to compare, on questions that are settled later, how much a group's estimates improve with one more reader of the old source and with one new source at the same cost. If the new source does no better even when the old one is well known, point 2 fails there. Groups that do not know that they share a source should also turn down good outside advice more often than groups that do. Not run.
 

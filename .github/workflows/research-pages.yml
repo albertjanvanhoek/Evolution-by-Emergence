@@ -1,0 +1,68 @@
+name: Research pages
+on:
+  pull_request:
+    paths:
+      - 'RESEARCH_MAP.md'
+      - 'CORE.md'
+      - 'PREDICTIONS.md'
+      - 'papers/**'
+      - '**/*.tex'
+      - 'filters/**'
+      - 'README.md'
+      - 'research/**/README.md'
+      - 'research/README.md'
+      - 'research/shared-blind-spot/**'
+      - 'research/power-and-correction/**'
+      - 'mkdocs.yml'
+      - 'docs/**'
+      - 'docs-theme/**'
+      - 'scripts/*research*'
+      - 'scripts/coupled-abstract.txt'
+      - '.github/workflows/research-pages.yml'
+      - '.github/workflows/deploy.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    name: Research map, site search and links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install documentation dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc
+          python3 -m pip install 'mkdocs-material>=9.6,<10' 'mkdocs>=1.6,<2'
+      - name: Build current pages with book navigation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/research_index.py --check
+          export BOOK_VERSION="$(cat RELEASE_VERSION)"
+          while IFS= read -r -d '' tex; do
+            rel="${tex#./}"
+            out="docs/${rel%.tex}.md"
+            mkdir -p "$(dirname "$out")"
+            pandoc "$tex" --from=latex --to=markdown+fenced_divs \
+              --standalone --mathjax --wrap=none \
+              --lua-filter=filters/pdf2svg.lua --lua-filter=filters/add_yaml.lua -o "$out"
+          # Keep this list the same as in deploy.yml, so the check covers what goes live.
+          done < <(
+            find . \
+              -type f -name '*.tex' \
+              ! -name 'main.tex' \
+              ! -name 'Instructions_to_complile_the_book.tex' \
+              ! -path './docs/figures/*' \
+              ! -path './verification/*' \
+              ! -path './.github/*' \
+              ! -path './.git/*' \
+              -print0
+          )
+          mkdocs build --strict

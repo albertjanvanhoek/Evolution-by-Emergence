@@ -2738,3 +2738,47 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Record.** [Note, part V](research/power-and-correction/README.md#part-v-a-constitution-for-cooperation), [the supplied text](research/power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md) as written, [Cooperation.lean](formalization/cumulative-accessibility/CumulativeAccessibility/Cooperation.lean) (60 theorems, 47 of them supplied) and [check.py](research/power-and-correction/check.py). The PDF with forms is not included. No change to the core or to [PREDICTIONS.md](PREDICTIONS.md).
 - **What would change it.** Settings where complaints are the only trigger, complaining is costly and brings nothing, and concerns are still handled fairly as often as elsewhere.
 - **Open.** The author's reasons for leaving the five changes out. How independent the supplied texts are. A first real use, on one decision. A reader from outside, a lawyer among them. A literature audit.
+
+---
+
+### D131. One result on two pages, for readers from outside (Open, 29 December 2026)
+
+- **Question.** How do you show this work to people in AI alignment who have never seen it, and what will they notice first?
+- **Author.** He finds that the repository now holds much about alignment between people, between people and AI, and between AI systems, and wants to share it with people who work on that. After the assistant proposed a two-page note: "Yes draft that next - and add all the relevant material to the repo."
+- **Assistant, on where it disagrees.** The author sees the density as a reason to share. I think it is the main obstacle. A stranger gives this a few minutes, so I would show one result that can be checked in that time, and ask one question.
+- **Assistant, on what an outside reader would notice first.** Three things, and this entry deals with them.
+  - **The closest work in the field was not cited.** I found almost none of it by name. It is now in [RELATED_WORK.md](research/shared-blind-spot/RELATED_WORK.md), with what differs.
+  - **P5 had no baseline.** Whether models agree too much depends on what is taken as independent. P5 now says what to fix before a test.
+  - **"Seed", "transmission" and "a virus in a good way" look like a known warning sign.** People pass around AI-written prompts that bring back a persona, and in some cases this has done harm. [The experiments page](experiments/README.md) now says what is different here, and also what is not: nobody has tested whether the safeguards in the version 4 note survive copying.
+- **What the note says.** [The error nobody in the room can see](research/shared-blind-spot/README.md) takes the shared-layer result (`GlobalLayer.lean`) and joins it to a method from epidemiology: estimating what registers miss from their overlap. With invented rates, three reviewers who share a source seem to find 93.6% of the errors and find 74.9%. One weak outsider shows the difference. Swapping her for a fourth copy raises the first kind of number and lowers what the team finds.
+- **What the search changed.** I had thought that the step from epidemiology was the new part. It is not. Several people applied overlap counts to AI systems in 2026, and one preprint from this month already counts what human reviewers raise and a panel of models misses. The note says so. What I have not found is the limit case stated exactly and used as a rule for changing a team: before you remove a reviewer, list the errors that only they found.
+- **A real setting, added the same day.** The author sent a post from an alignment forum about recent events at AI companies and asked whether it was an opening. The report behind it, by METR, plants attacks in one company's monitoring and counts what each step catches. That is close to how disease surveillance is evaluated, so the note now has a section on it.
+  - Two layers seem to miss the same attacks, and the five that human reviewers flagged had already been blocked. That fits the note. It fits another explanation as well: easy attacks are easy for every layer. The note says both.
+  - The post says that reviewers flagged none of the attacks. That holds for the first of two rounds.
+  - **The assistant has an interest here.** It is made by the company that METR assessed, and models of its own line did part of the monitoring. The note tells readers the first part. Someone else should read section 6 against the report.
+- **Where the assistant is unsure.**
+  - **The limit case may be too far from real models to matter.** That is the question the note ends with.
+  - **The rule may be common practice somewhere.** I searched for research, not for handbooks on audit or safety.
+  - **I read the papers through a tool that summarizes them,** four of them only as abstracts and one only in part. The note and the related-work page say which.
+  - **This reading is not independent** (working agreement 7). No one from the field has seen it.
+- **A second way in.** At the author’s request, [Who can still correct us?](research/shared-blind-spot/EbE-Alignment-Guide.md) and [fourteen questions for alignment research](research/shared-blind-spot/ALIGNMENT_RESEARCH.md) connect the example to work on human cooperation, AI oversight and interactions between agents. The proposed tests are open. (Others have run part of two of them: see D132.)
+- **Record.** [The note](research/shared-blind-spot/README.md), [check.py](research/shared-blind-spot/check.py), [related work](research/shared-blind-spot/RELATED_WORK.md), [the experiments page](experiments/README.md), and additions to P5 in [PREDICTIONS.md](PREDICTIONS.md), to [ANCHOR_SAFETY.md](research/anchored-correctability/ANCHOR_SAFETY.md) and to the related work in [CORE.md](CORE.md). No new Lean, and no change to the 96 core results.
+- **What would change it.** A reader who knows the result under another name, or data in which copies of one model miss no more together than a mixed team does.
+- **The author, on the rule and the experiments page.** The assistant asked whether he stands behind the rule in section 3 of the note, and whether the experiments page is fair to what he meant by "a virus in a good way". It quoted the rule and his own words, summarized the page, and said that the page mostly reassures where he had stressed a text that causes its own reproduction. His answer: "Both are fine to me."
+- **Open.** A first reader from the field. Someone other than the assistant to check section 6 against the report. The test in section 5, which belongs to [#223](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/223).
+
+### D132. Can someone find a result without knowing our vocabulary? (Open, 29 December 2026)
+
+- **The author.** “PLease evaluate the structure/settings/readme/content of the repo for maximal findability.” After the review, “PLease implement everything you suggests. Only report back when it is done.”
+- **My reading.** Someone asking about agreement between reviewers should be able to reach a calculation before learning the vocabulary of the theory. Someone studying persistence needs an equally direct route. I used the photograph, the review that corrected a source-weighting claim and a prediction with an explicit failure condition.
+- **What changed.** The [entry page](README.md) offers four routes. A [map of research questions](RESEARCH_MAP.md) connects the notes and papers to a searchable website. The historic book and the v21 guides keep their place. The DOI for v24.2 refers to the work it archived.
+- **Where I am unsure.** Starting with oversight could hide the wider question of how networks acquire capacities. Search results cannot tell us whether readers understand the limits. [Issue 222](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/222) still needs independent readers. No response from them or judgement from the author about this design has been recorded.
+- **A second look, the same day.** The author sent the map and the audit back: "PLease check what is done - if there are still outstanding tasks please execute them". The assistant compared every recommendation with the repository. Nearly all were done. These were not, and now are:
+  - **We called something open that others had partly measured.** The pages said that the photograph example had not been tested in AI teams. [One preprint from this month](https://arxiv.org/abs/2612.15557) comes close to it for AI models that receive copies, and [another](https://arxiv.org/abs/2609.01873) measures separate readings of one document. The questions, the related work, P5 and the website now say so.
+  - **The check on pull requests built less than the live site does.** It skipped the essays and older archives, so a fault there would have shown only after a merge. Both now use the same file list and the same tool versions.
+  - **[CLAUDE.md](CLAUDE.md) did not mention the research map,** so a later session could have added a study that nobody finds.
+  - **The build instructions in [formalization/README.md](formalization/README.md) did not display as code.** Stray backslashes, removed.
+- **Where the assistant is unsure about the second look.**
+  - It read the first preprint only as an abstract, and the second through a tool that summarizes the text.
+  - It was not a systematic search. These two turned up in a quick one, so there may be more.
+  - The three-page guide and its PDF are unchanged. They cite the second preprint and not the first.
