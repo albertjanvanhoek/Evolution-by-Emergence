@@ -38,7 +38,7 @@ Evolution by Emergence asks how a network persists, learns and gains new capabil
 
 How can two networks with identical resources end up with different futures?
 
-[Browse the papers](../papers/README.md)
+[Find your field](../RESEARCH_MAP.md#find-your-field) · [Browse the papers](../papers/README.md)
 
 </section>
 <section markdown="1">

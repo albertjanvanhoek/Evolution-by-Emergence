@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this Evolution by Emergence release, please cite this repository and the exact release you reviewed."
-title: "Love is not just an emotion, it is a way of life. Evolution by Emergence: A Theory of Persistence, Emergence, Learning, and Correctable Intelligence"
+title: "Evolution by Emergence — Learning, persistence and AI alignment in networks"
 type: software
 authors:
   - family-names: "van Hoek"
     given-names: "Albert Jan"
     orcid: "https://orcid.org/0000-0002-9244-0489"
-version: "v24.2"
-date-released: 2026-12-26
+version: "v24.3"
+date-released: 2026-12-29
 doi: "10.5281/zenodo.15207807"
 repository-code: "https://github.com/albertjanvanhoek/Evolution-by-Emergence"
 url: "https://albertjanvanhoek.github.io/Evolution-by-Emergence/"
@@ -15,69 +15,66 @@ license:
   - CC-BY-4.0
   - Apache-2.0
 abstract: >-
-  Evolution by Emergence is an open research corpus and machine-auditable
-  candidate architecture for resource-constrained cumulative evolution.
-  Version v24.2 keeps everything in v24.1: CORE.md follows one model of
-  learning, read as a network, in eight steps, and
-  formalization/ebe-core/EbECore.lean audits 96 machine-checked results,
-  unchanged. v24.2 adds three essays and no new results. Two essays on
-  ‘artificial dumbness’ answer the same brief, which an AI assistant wrote
-  at the author's request: what follows for the training and organisation of
-  an intelligence when it recognises that it can always be wrong. The first
-  separates what an intelligence may do now from what it can achieve over
-  time. The second argues that knowing one is fallible never says which
-  belief is wrong, so that it helps only once it is built into an
-  organisation that finds errors; it comes with a small simulation whose
-  outcome follows from its rules. The two differ on whether constraints
-  arise from recognising fallibility, and that question is open. Both were
-  drafted by AI assistants and are not independent of each other. A third
-  essay asks whether a network in a changing environment needs to keep the
-  capacity to undo its own centralization; its curves are hypothetical. None
-  of the three is evidence for the theory, no review by a human expert is
-  recorded, and no literature audit has been done. DIALOGUE.md records how
-  the author and AI assistants build the model together. The release title
-  is the author's, carried over from v24.1, and names a way of living, not a
-  measured result. Formal verification establishes implications under
-  explicit premises; empirical, causal, political and normative
-  interpretations remain open. The original repository material is
-  dual-licensed under CC BY 4.0 OR Apache-2.0 as documented in
-  DUAL-LICENSING.md; CC BY 4.0 is supplied here as the single Zenodo
-  archival metadata value because the GitHub-Zenodo metadata path accepts
-  one license value.
+  Evolution by Emergence asks how networks of people, AI agents and other
+  systems persist, learn, cooperate and stay able to correct their mistakes.
+  This open collection holds the theory, Lean 4 proofs, simulations, data
+  analyses, working papers and a research map by question and by field. New in
+  v24.3 is work on correction and AI oversight. Reviewers or AI agents that rely
+  on one source can agree with each other, miss the same errors, and see almost
+  no value in the fresh look that could show them. Seven Lean modules study when
+  fear of speaking up, growing success or shared evidence ends a group’s ability
+  to correct itself, and what can prevent that. Fourteen questions connect this
+  to research on AI alignment and human cooperation. Fields: AI alignment and AI
+  safety (corrigibility, AI oversight, correlated errors, multi-agent systems);
+  machine learning (continual learning, learning to learn, world models);
+  collective intelligence and organisations (speaking up, group decisions, trust
+  and repair); evolution and complex systems (cumulative evolution,
+  evolvability, cooperation, self-maintenance); economics and institutions
+  (commons, ownership, pricing); open-source software and the science of science
+  (dependency networks, reuse, upkeep); resilience, maintenance and control
+  (maintenance backlog, regulation, recovery); network dynamics (rhythms, memory
+  and restart in small networks); epidemiology and public health
+  (capture–recapture, measuring health); law, human rights and ethics
+  (neurorights, freedom of conscience, duties in relationships); philosophy of
+  knowledge (fallibility, disagreement); formal verification (Lean 4, reusable
+  theorems). This is a candidate theory. Lean checks that conclusions follow
+  from stated premises, not that real systems meet them. The new examples use
+  invented numbers. The core is unchanged, with 96 audited results. No review of
+  the new work by an outside expert is recorded. Original material is available
+  under CC BY 4.0 or Apache-2.0, subject to local notices. This archive lists CC
+  BY 4.0 as its single licence value. Developed with AI assistance.
 keywords:
-  - cumulative evolution
-  - emergence
-  - retained organization
-  - accessibility
-  - complex systems
-  - Lean
+  - Evolution by Emergence
+  - AI alignment
+  - AI safety
+  - AI oversight
   - corrigibility
-  - Anchor-Safety
-  - self-model
-  - shared intelligence
-  - SCAP
-  - dynamic vortex
-  - network ledger
-  - identity
-  - neurorights
-  - human rights
-  - world model
-  - Yang–Mills
-  - lattice gauge theory
-  - sigma model
-  - learning
-  - legal capacity
-  - network model
-  - hysteresis
-  - prime numbers
-  - reciprocity
-  - open-source ecosystems
-  - learning to learn
+  - multi-agent systems
+  - correlated errors
+  - correlation neglect
+  - human-AI interaction
+  - collective intelligence
+  - group decision-making
+  - human cooperation
+  - evolution of cooperation
+  - cumulative evolution
   - evolvability
-  - institutional memory
-  - succession
-  - coupled learners
-  - repair
-  - alignment
+  - emergence
+  - complex systems
+  - network science
+  - self-maintenance
+  - resilience
+  - continual learning
+  - learning to learn
+  - world models
+  - commons
+  - institutions
+  - open-source ecosystems
+  - capture-recapture
+  - human rights
+  - neurorights
+  - ethics
+  - epistemology
   - fallibility
-  - epistemic maturity
+  - formal verification
+  - Lean 4

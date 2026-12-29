@@ -1,58 +1,65 @@
-# Love is not just an emotion, it is a way of life
+# Evolution by Emergence — Learning, persistence and AI alignment in networks
 
-**Evolution by Emergence v24.2** · 26 December 2026
+**v24.3 · 29 December 2026**
 
-**A Theory of Persistence, Emergence, Learning, and Correctable Intelligence**
+Evolution by Emergence asks how networks of people, AI agents and other systems persist, learn, cooperate and stay able to correct their mistakes. This release brings the theory, its machine-checked proofs, simulations, data analyses and working papers together, with a guide for researchers from different fields.
 
-v24.2 keeps everything in v24.1 and adds three essays: pull requests #247 and #248. None of it enters the core. [`CORE.md`](CORE.md) and [`EbECore.lean`](formalization/ebe-core/EbECore.lean) are unchanged; the core still audits **96** results.
+**[Website](https://albertjanvanhoek.github.io/Evolution-by-Emergence/) · [Try the example](https://albertjanvanhoek.github.io/Evolution-by-Emergence/alignment/photograph/) · [Research map](https://albertjanvanhoek.github.io/Evolution-by-Emergence/research/) · [AI alignment](https://albertjanvanhoek.github.io/Evolution-by-Emergence/alignment/) · [What is proved and what is not](https://albertjanvanhoek.github.io/Evolution-by-Emergence/verify/)**
 
-**One question runs through them:** how should an intelligence, or a network, be organised if it can always be wrong?
+## Find your field
 
-Nothing is removed. **This release should not be read as new theory.** The two essays on artificial dumbness were drafted by AI assistants and are not independent. **No review by a human expert is recorded for any of the three.** The title is the author's, carried over from v24.1. It names a way of living, not a measured result.
+| Field and search terms | One question | Start here |
+| --- | --- | --- |
+| **AI alignment and AI safety**<br>corrigibility, AI oversight, correlated errors, multi-agent systems | When do reviewers who share a source all miss the same mistake? | [Fourteen questions](research/shared-blind-spot/ALIGNMENT_RESEARCH.md) · [Two-page note](research/shared-blind-spot/README.md) · [Closest existing work](research/shared-blind-spot/RELATED_WORK.md) · [Proofs on correctability](research/anchored-correctability/README.md) |
+| **Machine learning**<br>continual learning, learning to learn, world models | What must a learner keep rebuilding so that it can go on learning? | [Continual learning](research/continual-learning/README.md) · [Learning a test that helps to learn the next](research/learning-capacity/README.md) · [World models](research/world-model/README.md) |
+| **Collective intelligence and organisations**<br>speaking up, group decisions, trust and repair | When do fear or success leave nobody able to say that the group is wrong? | [Power and correction](research/power-and-correction/README.md) · [Sufficient alignment](papers/sufficient-alignment/README.md) · [Repair after harm](papers/coupled-learners/README.md) |
+| **Evolution and complex systems**<br>cumulative evolution, evolvability, cooperation, self-maintenance | When does a change widen what can happen next? | [Cumulative change](papers/when-does-change-become-cumulative/README.md) · [Evolving cooperation](research/evolving-cooperation/README.md) · [Persistence is not function](papers/persistence-does-not-measure-function/README.md) · [Self-maintaining network](research/self-maintaining-network/README.md) |
+| **Economics and institutions**<br>commons, ownership, pricing | How can two societies with the same accounts have different futures? | [Ownership and shared progress](research/ownership-and-shared-progress/README.md) · [Transparent pricing](research/transparent-pricing/README.md) · [Collective capability](research/collective-capability/README.md) |
+| **Open-source software and the science of science**<br>dependency networks, reuse, upkeep | Does each new package lead to more than one other? On conda-forge, under the main measure of a pre-registered test, it did not. | [Package reuse](research/package-vortex/README.md) |
+| **Resilience, maintenance and control**<br>maintenance backlog, regulation, recovery | Can a system recover and still lose the ability to recover again? | [A second loss](research/second-loss/README.md) · [Maintenance debt](papers/when-does-maintenance-debt-stabilize/README.md) · [When regulation pays](papers/when-does-regulation-pay/README.md) |
+| **Network dynamics**<br>rhythms, memory and restart in small networks | Can a living partner restart a rhythm that has died? | [Two clocks](research/two-clocks/README.md) · [Learned clocks](research/learned-clocks/README.md) · [Ring memory](research/ring-memory/README.md) |
+| **Epidemiology and public health**<br>capture–recapture, measuring health | Can the overlap between reviewers show what all of them missed? | [What the overlap hides](research/shared-blind-spot/README.md#2-what-the-teams-own-numbers-hide) · [Health of intelligence and of the commons, a proposal](research/health-of-intelligence/README.md) |
+| **Law, human rights and ethics**<br>neurorights, freedom of conscience, duties in relationships | What do people owe each other’s ability to understand the world? | [Integrity of world models](research/world-model-integrity/README.md) · [What we rely on](research/relational-duties/WHAT_WE_RELY_ON.md) · [A constitution for cooperation](research/power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md) |
+| **Philosophy of knowledge**<br>fallibility, disagreement | What can people agree on when each may be wrong and none can tell from the inside? | [The Room](papers/the-room-learning-constitution/README.md) · [Artificial dumbness](research/artificial-dumbness/README.md) |
+| **Formal verification**<br>Lean 4, reusable theorems | Which steps are machine-checked, and how much does each one say? | [Core package](formalization/ebe-core/README.md) · [All Lean packages](formalization/README.md) · [What is and is not claimed](CORE.md#what-this-page-does-and-does-not-claim) |
+| **Mathematical physics**<br>lattice gauge theory | A separate workspace, outside the theory. It has no mass-gap result and claims none. | [Yang–Mills mass gap](research/yang-mills-mass-gap/README.md) |
 
-## 1. Artificial dumbness: two essays on one brief (D122)
+The parts differ in maturity. Each page states its own status. An AI system reading this can start with [For AI readers](scap-seed/FOR_AI_READERS.md).
 
-[`research/artificial-dumbness/`](research/artificial-dumbness/). The author's starting point: "I only have one single certainy, and that is that I know for sure that I can always be wrong." The [brief](research/artificial-dumbness/BRIEF.md), which an assistant wrote at his request, asks what follows from that for training and organising an intelligence. That assistant answered it, and so did a second one that had not seen the first answer.
+## New since v24.2: who can still correct a mistake?
 
-- **[The first essay](research/artificial-dumbness/ESSAY.md)** separates what an intelligence may do at this moment from what it can achieve over time. Giving up some of the first can add to the second, but only under stated costs, risks and time limits.
-- **[The second essay](research/artificial-dumbness/SECOND_ESSAY.md)** argues that the knowledge of being fallible has no address. It never says which belief is wrong, so it helps only once it is built into an organisation that finds errors. A [commentary](research/artificial-dumbness/SECOND_ESSAY_COMMENTARY.md) lists its strongest and weakest claims.
-- **Where they differ:** the brief says constraints arise from recognising fallibility. The second essay rejects that. Constraint comes first, and recognition may only make it open to revision. This is open.
-- **A toy simulation:** three communities that differ only in what they do with contrary readings. The one that recovers fastest when the world changes is also the one that adopts a falsehood when most observers repeat it. This follows from the rules of the model and is no evidence about real communities.
-- **Status:** essays. The name and several of the ideas have close precedents, listed in the essays. No literature audit has been done. In the second essay, references whose text was not opened are marked, and what is said about them is unverified. Agreement between the two is not independent confirmation, since both follow one brief.
+**When people rely on one source**
 
-## 2. No god in the system
+- **[Six readers, one photograph](research/power-and-correction/README.md#what-if-they-do-not-know-that-they-share-a-source)** (D128). A group that does not know that it shares a source becomes too sure, and stops listening to the one person who could correct it. In the example a fresh look seems worth 0.06 points and is worth 13.56. The rates are invented.
+- **[The error nobody in the room can see](research/shared-blind-spot/README.md)** (D131). Two pages for people who work on AI oversight. Replace the one independent reviewer with another copy, and the team’s own estimate rises from 93.6% to 97.4% while it finds fewer errors: 78.0% instead of 82.4%. Invented rates again, and nearly all of it was known. The note says by whom.
+- **[Fourteen questions for AI alignment](research/shared-blind-spot/ALIGNMENT_RESEARCH.md)** (D131). Each pairs existing research with a model and a proposed test. Others have already run part of two of them.
+- **[The need for verification](research/power-and-correction/THE_NEED_FOR_VERIFICATION.md)** (D126, D127). When one more check helps a group that may be wrong together, and why an echo taken for a fresh look does harm on average.
 
-[The essay](Individual_essays/No-god-in-the-system.md), 25 December 2026. What a network can do belongs to its organization and not to one part. Centralization is something a network does, and can be useful. The question is whether the network can still undo it.
+**When speaking up has a price**
 
-- **Status:** an essay. Its performance curves are hypothetical and labelled so. It states a hypothesis that could fail: that a network, in an environment that changes enough, may need to keep the capacity to reorganize its own centralization. The repository does not record how the essay was drafted.
+- **[The paradox of waiting](research/power-and-correction/THE_PARADOX_OF_WAITING.md)** (D124). Whoever wants certainty before making it safe to speak may wait for ever.
+- **[Can success make us harder to correct?](research/power-and-correction/CAN_SUCCESS_MAKE_US_HARDER_TO_CORRECT.md)** (D125). Two parties who build something together can each gain the power to withhold it.
+- **[A constitution for cooperation](research/power-and-correction/A_CONSTITUTION_FOR_COOPERATION.md)** (D130) and **[What we rely on](research/relational-duties/WHAT_WE_RELY_ON.md)** (D129). Ten articles that turn “I need you to correct me” into a promise, and a draft on what people owe each other while they count on one another. Proposals, not law.
 
-## 3. Front door and metadata
+**Easier to find and check**
 
-- The README lists the three essays.
-- `RELEASE_VERSION`, `CITATION.cff`, `.zenodo.json`, the README citation, the `ebe_core` dependency example and the integration checks are synchronized to v24.2. Two keywords are added: fallibility, epistemic maturity.
-- The stable Zenodo DOI used across the release lineage is `10.5281/zenodo.15207807`. Zenodo assigns the exact v24.2 version DOI when this GitHub release is archived.
+- **[A new website](https://albertjanvanhoek.github.io/Evolution-by-Emergence/) and [research map](RESEARCH_MAP.md)** (D132). 79 studies and papers, listed by question and now also by field.
+- **[Related alignment research](research/shared-blind-spot/RELATED_WORK.md)** and an **[explanation of the AI-to-AI experiments](experiments/README.md)**, including what has not been tested.
 
-## 4. Status of the claims
+## What this does and does not show
 
-- **Proved in Lean:** nothing new.
-- **Numerical:** the toy simulation in section 1, for the rules written in it.
-- **Not proved:** everything else in this release.
+- **Proved in Lean:** seven new modules, for the models they describe. Lean checks that a conclusion follows from its premises. It does not check that real teams meet them.
+- **The core is unchanged.** It still audits **96** results. Several are close to their definitions, and [CORE.md](CORE.md#what-this-page-does-and-does-not-claim) says which.
+- **Not tested on real teams.** The new examples use invented numbers.
+- **Not reviewed.** No review of the new work by an outside expert is recorded. An AI assistant that helped to write it is made by the company discussed in section 6 of the two-page note, so that section needs an independent check.
+- **Some tests went against us.** The [conda-forge study](research/package-vortex/RESULTS.md) failed its first prediction, [cumulative compression](research/cumulative-compression/RESULTS.md) missed its criterion, and a [review overturned an early result](research/cooperative-correction/README.md#2-what-review-a-changed) on cooperation.
 
-## 5. Open work
+## Help wanted
 
-- **The definition of training in D122:** does recognising fallibility add anything that good error correction without it could not have? A test is described there and has not been designed or run.
-- **A human reader** for the three essays, and a literature audit of the two on artificial dumbness.
-- **Carried forward:** the open work of v24.1.
+A counterexample, an earlier source for a result, or a test on real data is worth more than agreement. [Report one](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/new?template=research-feedback.md), see the [open questions](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213), or read [what would count against the theory](PREDICTIONS.md).
 
-## Since this release
+## Cite
 
-- [Power and correction](research/power-and-correction/README.md) (D124). Why someone who wants certainty before making it safe to speak may wait for ever, and how much protection ends the wait. A note, a text supplied by the author and a Lean module. It follows from a simple model of what speaking up costs, which has not been tested against data. The 96 core results are unchanged.
-- [Can success make us harder to correct?](research/power-and-correction/README.md#part-ii-can-success-make-us-harder-to-correct) (D125). Two parties who need each other's knowledge build something that each can then withhold. When that takes away the guarantee that they can keep correcting each other, how much protection prevents it, and why listening to one side at a time is cheaper. A text supplied by the author, a Lean module and a finite check. Two parties, worst case, no data. The 96 core results are unchanged.
-- [Independent collaborators](research/power-and-correction/README.md#part-iii-independent-collaborators) (D126). How many separate voices it takes to keep an answer correctable, what it takes to survive frightened silences that nobody notices, and why a response to misuse can also silence corrections. A text and a calculator supplied by the author, a Lean module and a finite check. The central conditions are known from coding theory. The 96 core results are unchanged.
-- [The need for verification](research/power-and-correction/README.md#can-we-be-wrong-together) (D127). When one more check helps a group that may be wrong together, and when it does harm: a useful report helps as long as the group moves less than twice as far as it should, and an echo taken for a fresh look always does harm on average. A revised text supplied by the author and a Lean module. The 96 core results are unchanged.
-- [Inside the world](research/power-and-correction/README.md#part-iv-inside-the-world) (D128). What a shared source can no longer tell a group, when one weaker but separate look is worth more, and why a group that does not know that it shares a source stops listening to the person who could correct it. A text supplied by the author and two Lean modules. The rates in the example are invented. The 96 core results are unchanged.
-- [What we rely on](research/relational-duties/WHAT_WE_RELY_ON.md) (D129). A draft article, supplied by the author, on what people owe each other while they count on one another: notice in time, a response that can change what happens next, and freedom to leave. An ethical proposal, not law and not a result. With notes on what each clause rests on and three suggested changes.
-- [A constitution for cooperation](research/power-and-correction/README.md#part-v-a-constitution-for-cooperation) (D130). Ten articles, supplied by the author, that turn "I need you to correct me" into a promise someone can invoke, with a Lean module on what such a rule can and cannot do. Added: in this model the promise fails when the person who speaks up has to pay for it, and two ways to prevent that. A voluntary proposal, not law.
-- [The error nobody in the room can see](research/shared-blind-spot/README.md) (D131). Two pages for readers who work on AI oversight: what all reviewers miss when they share one source, why their agreement hides it, and why swapping an outsider for another copy can look like progress. The example uses invented rates and nearly all of it was known; the note says by whom. With a check script, a [map of related alignment research](research/shared-blind-spot/RELATED_WORK.md), a baseline for prediction P5, and an [explanation of what the experiments are](experiments/README.md). The 96 core results are unchanged.
+Albert Jan van Hoek (2026). *Evolution by Emergence — Learning, persistence and AI alignment in networks* (v24.3). [doi.org/10.5281/zenodo.15207807](https://doi.org/10.5281/zenodo.15207807). This DOI covers all versions. Zenodo gives v24.3 its own DOI when it archives the release. [More ways to cite](docs/cite.md)
 
-- [Research map](RESEARCH_MAP.md) and [website](docs/index.md) (D132). A short route from the shared photograph to the assumptions, checks and open tests. The map indexes research and papers by question. The website distinguishes current work from the [historical book](docs/book/index.md). These changes affect navigation and presentation. The 96 core results are unchanged. The pages also name two preprints that measured part of the photograph example in AI models.
+Original material may be used under CC BY 4.0 or Apache-2.0, subject to the [local notices](DUAL-LICENSING.md). Developed with AI assistance. The previous release was called [*Love is not just an emotion, it is a way of life*](https://doi.org/10.5281/zenodo.25654144) and stays available under that name.

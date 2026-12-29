@@ -37,12 +37,11 @@ Run this in a disposable checkout. Conversion writes generated files under `docs
 - Compare equivalent 14-day windows in [GitHub traffic](https://github.com/albertjanvanhoek/Evolution-by-Emergence/graphs/traffic). Keep visitor counts, referral sources and popular paths private. Record publicity during each window. A click cannot tell us whether someone understood a claim.
 - After [independent review](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/221), ask five new readers to find a runnable example in 90 seconds, then identify a premise, a failed comparison and one observation that would count against the claim. Try this without hints. The proposed target is four of five. Record misunderstandings without identifying participants. This is a proposed test, with no reader results yet.
 
-## Archive the next version
+## Make the next release
 
-The live metadata continues to describe v24.2. The [candidate builder](prepare_discovery_release.py) stages v24.3 for review with a project-first title, focused keywords, research links and a record of what changed. It leaves the working tree and the published record alone.
+Merging a change of `RELEASE_VERSION` to `main` publishes a release: once the site has deployed, the [publication workflow](../.github/workflows/publish-release.yml) makes the tag and the GitHub release, and Zenodo archives it. This cannot be undone, so the author decides.
 
-```sh
-python3 scripts/prepare_discovery_release.py ../ebe-candidate --date "$RELEASE_DATE"
-```
-
-Supply the release date as YYYY-MM-DD. Review all five files, including the hidden `.zenodo.json`, before using them in a release change. The integration and publication checks recognise both sets of metadata. The publication workflow includes the short alignment guide as a separate GitHub release asset for v24.3. It never replaces an existing release. Cite the new version DOI only once Zenodo has assigned it.
+1. Update `RELEASE_VERSION`, `RELEASE_TITLE`, `RELEASE_NOTES.md`, `CITATION.cff` and `.zenodo.json` together. The description in `.zenodo.json` may contain simple HTML, such as links and lists. Use only keywords for subjects that the repository has work on.
+2. Add the version and its title to the two workflows that check them: [the integration check](../.github/workflows/v21-integration-check.yml) and the publication workflow.
+3. Update `rev` in the [core package guide](../formalization/ebe-core/README.md), the [citation page](../docs/cite.md) and the Cite section of the [README](../README.md).
+4. Keep the field guide in the [research map](../RESEARCH_MAP.md#find-your-field) and the one in the release notes the same.

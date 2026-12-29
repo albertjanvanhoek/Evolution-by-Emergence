@@ -2782,3 +2782,19 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - It read the first preprint only as an abstract, and the second through a tool that summarizes the text.
   - It was not a systematic search. These two turned up in a quick one, so there may be more.
   - The three-page guide and its PDF are unchanged. They cite the second preprint and not the first.
+
+### D133. Release v24.3: can each reader find their own part? (Decided, 29 December 2026)
+
+- **Author.** "Do the merge - and do also a new release. As many things has been added - Also for this release - maximize the findability, and phrase it such that people can find it - and the relevant sections. The repo has become so complete that multiple researchers might want to read it - so phrase it such that they can find it."
+- **Assistant, what was done.** #251 was merged as a merge commit with all 16 checks passed. The release was prepared on top. `CORE.md` and the 96 core results are unchanged.
+  - **A guide by field.** The [research map](RESEARCH_MAP.md#find-your-field), the release notes and the Zenodo description now list thirteen fields. Each has the words that field uses, one question and where to start.
+  - **The text for search.** The title, the first sentence and the keywords use terms from the fields instead of our own. Terms such as "SCAP" and "dynamic vortex" are no longer keywords, because they are our own words. Each new keyword names a subject that the repository has work on.
+  - **One script removed.** `prepare_discovery_release.py` could only prepare this one release. [The site guide](scripts/RESEARCH_SITE.md) now says how to make the next.
+- **Choices the assistant made.**
+  - **The number.** v24.3, a minor release, because nothing entered the core.
+  - **The title.** "Evolution by Emergence — Learning, persistence and AI alignment in networks" replaces "Love is not just an emotion, it is a way of life". The new title was prepared in #251. The author asked for a release that people can find and has not commented on the title itself. The notes name and link the earlier one.
+- **Where the assistant is unsure or disagrees.**
+  - **"Complete" is not the word I would use.** The author finds the repository so complete that several kinds of researchers might want to read it. I agree that there is something for each of them. But the parts differ in maturity: some are proofs, some are essays, and no outside expert has reviewed the new work. The release says so.
+  - **A long list of fields can look like a claim to have solved all of them.** That is why each line asks a question and does not announce a result, and why the Yang–Mills line says that there is none.
+  - **Publishing cannot be undone.** This is the fifth release since 20 December. A reader may take the number for progress in the theory.
+  - **Section 6 of the two-page note** still needs a check by someone other than the assistant (D131).
