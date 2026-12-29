@@ -17,6 +17,8 @@ Six people agree that a lamp is on. All six saw the same photograph. Would you p
 | Check a formal result | [Assumptions and Lean proofs](CORE.md#where-each-step-is-proved) |
 | Challenge the theory | [Predictions and what would count against them](PREDICTIONS.md) |
 
+**Coming from a particular field?** [Find your field](RESEARCH_MAP.md#find-your-field) lists where to start for AI alignment and AI safety, machine learning, collective intelligence, evolution and complex systems, economics and institutions, open-source software, resilience and maintenance, network dynamics, epidemiology and public health, human rights and ethics, philosophy of knowledge, and formal verification in Lean 4.
+
 This is a candidate theory. Lean 4 checks deductions under stated assumptions. The examples illustrate what can happen in a model. Others have [measured part of the first one in AI models](https://arxiv.org/abs/2612.15557). Tests of the wider predictions in human and AI teams remain open.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15207807.svg)](https://doi.org/10.5281/zenodo.15207807)
@@ -74,7 +76,7 @@ lake env lean EbECore.lean
 
 ## Cite
 
-Use the [project DOI](https://doi.org/10.5281/zenodo.15207807) for the collection. [Zenodo v24.2](https://doi.org/10.5281/zenodo.25654144) is a fixed archive from 26 December 2026. It predates *Power and correction* and the shared blind spot study. For work since that release, open the relevant GitHub file and press `y` to copy a permanent link to the exact commit.
+Use the [project DOI](https://doi.org/10.5281/zenodo.15207807) for the collection. It lists every archived version. The latest release is v24.3 of 29 December 2026, the first to include *Power and correction* and the shared blind spot study. To cite a single file, open the relevant GitHub file and press `y` to copy a permanent link to the exact commit.
 
 [Machine-readable citation](CITATION.cff) · [Citation examples and version history](docs/cite.md) · [Release notes](RELEASE_NOTES.md)
 

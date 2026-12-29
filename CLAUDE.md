@@ -51,7 +51,7 @@ Each has a reason in [DIALOGUE.md](DIALOGUE.md).
      - the result count in `.github/workflows/ebe-core-check.yml`, `README.md`, `formalization/ebe-core/README.md` and `RELEASE_NOTES.md`;
      - a row in the table in `CORE.md`;
   5. a bullet in `formalization/cumulative-accessibility/README.md`;
-  6. the "Since this release" section of `RELEASE_NOTES.md`.
+  6. the "Since this release" section at the end of `RELEASE_NOTES.md` (add it if the last release removed it).
 - **Checks that are cheap to run locally:**
   - compile a core-Lean file with `lean` if a toolchain is available;
   - check that relative Markdown links resolve;
