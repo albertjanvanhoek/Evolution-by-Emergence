@@ -76,7 +76,7 @@ lake env lean EbECore.lean
 
 ## Cite
 
-Use the [project DOI](https://doi.org/10.5281/zenodo.15207807) for the collection. It lists every archived version. The latest release is v24.3 of 29 December 2026, the first to include *Power and correction* and the shared blind spot study. To cite a single file, open the relevant GitHub file and press `y` to copy a permanent link to the exact commit.
+Use the [project DOI](https://doi.org/10.5281/zenodo.15207807) for the collection. It lists every archived version. The latest release is [v24.3 of 29 December 2026](https://doi.org/10.5281/zenodo.25751442), the first to include *Power and correction* and the shared blind spot study. To cite a single file, open the relevant GitHub file and press `y` to copy a permanent link to the exact commit.
 
 [Machine-readable citation](CITATION.cff) · [Citation examples and version history](docs/cite.md) · [Release notes](RELEASE_NOTES.md)
 
