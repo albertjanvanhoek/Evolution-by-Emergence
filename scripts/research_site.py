@@ -228,6 +228,19 @@ def on_page_markdown(markdown, page, **kwargs):
         page.meta["search"] = {"boost": 0.2}
     if page.file.src_uri in {"index.md", "alignment/photograph.md", "verify.md", "book/index.md"}:
         markdown = relink(markdown, "docs/" + page.file.src_uri, page.file.src_uri)
+    if page.file.src_uri == "Instructions_to_complile_the_book.md":
+        # The combined 2025 edition has raw HTML cross-references but lost the six TeX label IDs.
+        # Add aliases alongside its existing heading slugs without modifying the original book.
+        page.meta["search"] = {"boost": 0.2}
+        for alias, heading in {
+            "app:SCAP": "# Sustainable Collaborative Alignment Protocol",
+            "sec:introduction": "## Introduction: Defining the Paradigm",
+            "sec:networks": "## Networks and Emergence: The Foundation for Iterative Change",
+            "sec:game_theory": "## Game Theory and the Evolution of Cooperation",
+            "sec:social_norms": "## Emergence of Social Norms and Ethical Values",
+            "sec:cosmic_ethics": "## Cosmic Ethics and Responsibility: Emergence at the Largest Scale",
+        }.items():
+            markdown = markdown.replace("\n" + heading + "\n", f'\n<span id="{alias}"></span>\n\n{heading}\n', 1)
     if page.file.src_uri == "Chapters/Chapter_6.md":
         markdown = markdown.replace("![image](docs/figures/layers)",
                                     "![Four layers of interdependence](../figures/layers.svg)")
