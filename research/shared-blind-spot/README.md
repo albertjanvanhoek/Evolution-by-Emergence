@@ -48,7 +48,8 @@ Nearly all of it.
 - **AI reviewers share errors.** More capable models make more similar mistakes [3]. On one benchmark, two models that were both wrong gave the same wrong answer about 60% of the time, where chance would give a third [4].
 - **The outsider's count has been done.** Eight models from eight families together missed 33% to 47% of the weaknesses that human reviewers of the same papers had raised [5].
 - **Separate development does not guarantee separate errors.** Twenty-seven versions of one program, written independently, failed together far more often than independence allows [6].
-- **Overlap counts have been tried on AI agents.** The study asks for a witness of another kind, and warns that the estimate does not show when it fails [7].
+- **The same reports can come from one source or from two.** The right answer then differs [11].
+- **Overlap counts have been tried on AI agents.** The estimate does not show when it fails [7].
 - **A copy can also fail on purpose.** A model can be told to ignore faults in the work of its own copy [8]. Nothing here covers a reviewer who hides what it sees.
 
 We have not found the limit case stated exactly and used as such a rule. We did not search systematically.
@@ -72,7 +73,7 @@ This fits the limit case. It also fits a simpler explanation: an attack that is 
 
 ## 7. The question
 
-Is there a setting in AI oversight where dependence on one source comes close enough to complete for this to matter? And how would you tell a shared source from errors that are hard for everyone? If the result is known under another name, a reference is as welcome as an objection. [Open an issue](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues).
+Is there a setting in AI oversight where dependence on one source comes close enough to complete for this to matter? And how would you tell a shared source from errors that are hard for everyone? References to earlier work and objections are both welcome: [open an issue](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues).
 
 ## References
 
@@ -86,6 +87,7 @@ Is there a setting in AI oversight where dependence on one source comes close en
 8. Greenblatt and others (2023). [AI control: improving safety despite intentional subversion](https://doi.org/10.48550/arXiv.2312.06942). ICML 2024.
 9. Jo, Garg and Raghavan (2026). [The subjectivity of monoculture](https://doi.org/10.48550/arXiv.2602.24086). NeurIPS.
 10. Rein, Cooper Stickland and Wijk (2026). [Independent assessment of Anthropic's agent control and monitoring systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/). METR.
+11. Bara (2026). [Epistemic Sybil resistance](https://doi.org/10.48550/arXiv.2609.01873). Preprint.
 
 **Check it.** The numbers: `python research/shared-blind-spot/check.py`. The proofs: `cd research/anchored-correctability/lean && lake build`. The three statements of section 1 are `hub_determined_network_inherits_blind_spot`, `independent_node_pivotal_at_hub_blind_spot` and `losing_independent_node_seals`, in that order.
 

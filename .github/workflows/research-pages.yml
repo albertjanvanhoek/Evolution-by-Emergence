@@ -6,6 +6,9 @@ on:
       - 'CORE.md'
       - 'PREDICTIONS.md'
       - 'papers/**'
+      - '**/*.tex'
+      - 'filters/**'
+      - 'README.md'
       - 'research/**/README.md'
       - 'research/README.md'
       - 'research/shared-blind-spot/**'
@@ -16,6 +19,7 @@ on:
       - 'scripts/*research*'
       - 'scripts/coupled-abstract.txt'
       - '.github/workflows/research-pages.yml'
+      - '.github/workflows/deploy.yml'
 
 permissions:
   contents: read
@@ -43,10 +47,22 @@ jobs:
           python3 scripts/research_index.py --check
           export BOOK_VERSION="$(cat RELEASE_VERSION)"
           while IFS= read -r -d '' tex; do
-            out="docs/${tex%.tex}.md"
+            rel="${tex#./}"
+            out="docs/${rel%.tex}.md"
             mkdir -p "$(dirname "$out")"
             pandoc "$tex" --from=latex --to=markdown+fenced_divs \
               --standalone --mathjax --wrap=none \
               --lua-filter=filters/pdf2svg.lua --lua-filter=filters/add_yaml.lua -o "$out"
-          done < <(find Chapters Frontmatter Backmatter papers -name '*.tex' -print0)
+          # Keep this list the same as in deploy.yml, so the check covers what goes live.
+          done < <(
+            find . \
+              -type f -name '*.tex' \
+              ! -name 'main.tex' \
+              ! -name 'Instructions_to_complile_the_book.tex' \
+              ! -path './docs/figures/*' \
+              ! -path './verification/*' \
+              ! -path './.github/*' \
+              ! -path './.git/*' \
+              -print0
+          )
           mkdocs build --strict

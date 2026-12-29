@@ -41,6 +41,7 @@ Each has a reason in [DIALOGUE.md](DIALOGUE.md).
   - CI runs Lean builds, audits and README checks, and every check must pass.
 - **Dialogue numbers:** before taking a D-number, check `DIALOGUE.md` on `main` and the open pull requests. When two branches still collide, the later one gets a "b" on merging, with a line in the merge entry (D106).
 - **The transfer test** ([experiments/transfer-test/](experiments/transfer-test/)) carries a canary string. Never show its materials to a reader before a test.
+- **Adding a study:** give its folder a README and add one row to [RESEARCH_MAP.md](RESEARCH_MAP.md). Then run `python3 scripts/research_index.py`, which rewrites `research/README.md` and `papers/README.md`; do not edit those two by hand. CI checks them (D132). [scripts/RESEARCH_SITE.md](scripts/RESEARCH_SITE.md) explains the website.
 - **Adding a Lean module:** prefer core Lean with no Mathlib, include a witness theorem, and update all of these places together:
   1. the module list and the `lake env lean` lines in `.github/workflows/cumulative-accessibility-lean-check.yml`;
   2. the import in `formalization/cumulative-accessibility/CumulativeAccessibility/AuditAll.lean`;
@@ -54,7 +55,8 @@ Each has a reason in [DIALOGUE.md](DIALOGUE.md).
 - **Checks that are cheap to run locally:**
   - compile a core-Lean file with `lean` if a toolchain is available;
   - check that relative Markdown links resolve;
-  - keep `README.md` at 250 lines or fewer (CI enforces this).
+  - keep `README.md` at 250 lines or fewer (CI enforces this);
+  - run `python3 scripts/research_index.py --check`.
 
 ## Open questions
 

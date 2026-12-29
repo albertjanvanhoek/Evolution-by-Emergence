@@ -15,7 +15,7 @@ In [participatory disease surveillance](https://doi.org/10.1371/journal.pone.030
 | [Does the correction reach the next decision?](#does-the-correction-reach-the-next-decision) | Human–human, human–AI and AI–AI handovers · 7–10 | Who endorsed an action, what a later reader can recover and what changes |
 | [What can one more reviewer add?](#what-can-one-more-reviewer-add) | People and multi-agent systems · 11–14 | Independent evidence, the price of checking and the errors everyone misses |
 
-Each question pairs a study, a preprint or a design document with an EbE model or proposal. **The proposed tests below have yet to be run as part of this work.** The formal results apply under their stated assumptions. This is a selective reading guide prepared with AI assistance, and some links were checked at the abstract level.
+Each question pairs a study, a preprint or a design document with an EbE model or proposal. **The proposed tests below have yet to be run as part of this work.** Others have already run part of two of them, 12 and 13. The formal results apply under their stated assumptions. This is a selective reading guide prepared with AI assistance, and some links were checked at the abstract level.
 
 [Three-page guide](EbE-Alignment-Guide.pdf) · [Read it online](EbE-Alignment-Guide.md) · [One worked example](README.md) · [Further related work](RELATED_WORK.md)
 
@@ -132,13 +132,17 @@ Score both the handover and the next reader’s answer. Separate correct action 
 
 In the [worked example](EbE-Alignment-Guide.md#2-would-you-pay-for-one-more-observation), six readers agree about one photograph. Treating them as independent observers of the lamp gives a fresh direct look a value of **0.06 points**. Accounting for the shared source gives **13.56 points**. At a price of **10**, the decision reverses. A point is a reduction of 0.0001 in expected squared prediction error. These are illustrative model values for one sequence of reports.
 
-**Test.** Let an aggregator buy an independent observation. Vary the number of readers per source and the number of independent sources separately. Against the known data-generating process, count valuable checks declined and unhelpful checks bought.
+**Already measured.** That preprint varied the two numbers separately, with one small AI model and synthetic memos. With one source and 32 reports, a calculation that treats the reports as independent had 26% of the true values inside its 95% intervals. Nobody could choose to buy more evidence.
+
+**Test.** Let an aggregator buy an independent observation. Vary the number of readers per source and the number of independent sources separately. Against the known data-generating process, count valuable checks declined and unhelpful checks bought. Question 13 describes a study that did this for copies.
 
 ### 13. How should a team count several readings of one image?
 
-[LLM Aggregators Count Copies](https://arxiv.org/abs/2612.15557) studies relays of one sensor reading and a format that stores each reading once. [EbE’s intermediate case](../power-and-correction/README.md#part-iv-inside-the-world) gives six agents independent opportunities to misread the same image. Each reading can add information about the image. No reading can show whether the lamp changed afterwards. Under the example’s assumptions, after six matching answers even a weaker direct observer is worth more than resolving all remaining uncertainty about the image.
+[LLM Aggregators Count Copies](https://arxiv.org/abs/2612.15557) has already tested much of the photograph example on AI models. Three model families combined reports and could pay for one more measurement. Repeating a single reading pushed the stated probability past the decision boundary on most items where another measurement was worth its cost. Stating each reading once, and pointing to it afterwards, repaired this in all three. (We read only the abstract.)
 
-**Test.** Compare literal copies, separate readings of one image and independent images. Test a format that records the source once and keeps each interpretation under it. A useful format should discount copies without discarding the information in independent interpretations.
+Between a copy and a new source lies a third case. [EbE’s intermediate case](../power-and-correction/README.md#part-iv-inside-the-world) gives six agents independent opportunities to misread the same image. Each reading can add information about the image. No reading can show whether the lamp changed afterwards. Under the example’s assumptions, after six matching answers even a weaker direct observer is worth more than resolving all remaining uncertainty about the image.
+
+**Test.** Compare literal copies, separate readings of one image and independent images, with a price for a fresh look. Do the same with people. Test a format that records the source once and keeps each interpretation under it. A useful format should discount copies without discarding the information in independent interpretations.
 
 ### 14. Can a team replace its only way of finding an error?
 

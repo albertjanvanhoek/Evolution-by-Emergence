@@ -5,7 +5,7 @@ description: Check the six-reader calculation, inspect the limits of Lean proofs
 
 # Proofs and tests
 
-Start with a single claim. In a model with a shared photograph, reviewers who mistake common evidence for independent observations can decline a fresh observation that is worth more than its price. **Does that matter in an actual review team?** The proof and a test with real reviewers answer different questions.
+Start with a single claim. In a model with a shared photograph, reviewers who mistake common evidence for independent observations can decline a fresh observation that is worth more than its price. **Does that matter in an actual review team?** The proof and a test with real reviewers answer different questions. For AI models that receive copies of one reading, [a 2026 preprint](https://arxiv.org/abs/2612.15557) has measured part of the answer.
 
 ## Reproduce the two cases
 

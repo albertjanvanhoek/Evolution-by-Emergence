@@ -20,12 +20,12 @@ Start with:
 | Package | Role in the theory | Primary entry point |
 |---|---|---|
 | `ebe-core` | **front door:** imports and audits the results that carry the eight steps of the core (ledger, connections, selection, adaptive persistence, the learning loop and vortex, the commons and capture, boundaries, the intelligence domain); adds no mathematics | `EbECore.lean` |
-| \`affinity-layer\` | encounter/association layer before productive coupling | \`AffinityLayer.lean\` |
-| \`collective-alignment\` | recurrent maintenance, correction, protocol inheritance, sufficient alignment | \`CollectiveAlignment.lean\`, \`MaintenanceReproduction.lean\`, \`MaintenanceDynamics.lean\` |
-| \`persistence-drift\` | persistence/function separation, regulation, implementation competition, slack/search drift, return-path effects | \`PersistenceDrift.lean\`, \`FunctionalCompetition.lean\`, \`ReturnPathPrice.lean\` |
+| `affinity-layer` | encounter/association layer before productive coupling | `AffinityLayer.lean` |
+| `collective-alignment` | recurrent maintenance, correction, protocol inheritance, sufficient alignment | `CollectiveAlignment.lean`, `MaintenanceReproduction.lean`, `MaintenanceDynamics.lean` |
+| `persistence-drift` | persistence/function separation, regulation, implementation competition, slack/search drift, return-path effects | `PersistenceDrift.lean`, `FunctionalCompetition.lean`, `ReturnPathPrice.lean` |
 | `cumulative-accessibility` | v20 retained-organization core, transition-induced accessibility, emergence barrier, bounded generative leverage, recursive support layers | `CumulativeAccessibility/RetainedOrganizationCore.lean`, `TransitionAccessibility.lean`, `EmergentAssemblyBarrier.lean`, `TransitionMediatedEmergence.lean`, `GenerativeLeverage.lean` |
 | `transparent-pricing` | application to economics: traceable at-cost prices in supply networks, separate bounty, scarcity, the other jobs of profit; core Lean only, own CI | `TransparentPricing.lean`, `StackedTariffs.lean`, `Audit.lean` |
-| \`../verification/organizational-depth\` | finite-time/fixed-resolution physical boundary and maintenance-debt end-to-end model | \`OrganizationalDepth.lean\`, \`OperationalBridge.lean\`, \`PackingDepth.lean\`, \`MaintenanceDynamicsEndToEnd.lean\` |
+| `../verification/organizational-depth` | finite-time/fixed-resolution physical boundary and maintenance-debt end-to-end model | `OrganizationalDepth.lean`, `OperationalBridge.lean`, `PackingDepth.lean`, `MaintenanceDynamicsEndToEnd.lean` |
 
 ## Evidence hierarchy
 
@@ -49,17 +49,17 @@ The formal-theory map marks these boundaries explicitly.
 
 ### Affinity layer
 
-\`\`\`bash
+```bash
 cd formalization/affinity-layer
 lake update
 lake exe cache get
 lake build
 lake env lean AffinityLayer.lean
-\`\`\`
+```
 
 ### Collective alignment
 
-\`\`\`bash
+```bash
 cd formalization/collective-alignment
 lake update
 lake exe cache get
@@ -67,11 +67,11 @@ lake build
 lake env lean CollectiveAlignment.lean
 lake env lean MaintenanceReproduction.lean
 lake env lean MaintenanceDynamics.lean
-\`\`\`
+```
 
 ### Persistence drift
 
-\`\`\`bash
+```bash
 cd formalization/persistence-drift
 lake update
 lake exe cache get
@@ -82,11 +82,11 @@ lake env lean ReturnPathPrice.lean
 lake env lean RegulatoryReturn.lean
 lake env lean EquilibriumExposure.lean
 lake env lean FunctionalThresholds.lean
-\`\`\`
+```
 
 ### Cumulative accessibility / v20 peer-review core
 
-\`\`\`bash
+```bash
 cd formalization/cumulative-accessibility
 lake update
 lake exe cache get
@@ -101,11 +101,11 @@ lake env lean CumulativeAccessibility/ConstructiveRecursiveEmergence.lean
 lake env lean CumulativeAccessibility/ActiveHistory.lean
 lake env lean CumulativeAccessibility/DynamicVortex.lean
 lake env lean CumulativeAccessibility/DynamicVortexWitness.lean
-\`\`\`
+```
 
 ### Organizational depth
 
-\`\`\`bash
+```bash
 cd verification/organizational-depth
 lake update
 lake exe cache get
@@ -114,10 +114,10 @@ lake env lean OrganizationalDepth.lean
 lake env lean OperationalBridge.lean
 lake env lean PackingDepth.lean
 lake env lean MaintenanceDynamicsEndToEnd.lean
-\`\`\`
+```
 
 For each theory-surface source, inspect the printed axiom dependencies and reject
-a result if it depends on \`sorryAx\`.
+a result if it depends on `sorryAx`.
 
 ---
 
@@ -125,9 +125,9 @@ a result if it depends on \`sorryAx\`.
 
 The workflow
 
-\`\`\`text
+```text
 .github/workflows/full-theory-proof-check.yml
-\`\`\`
+```
 
 is the meta-verification surface for the current theory. It builds the major
 Lean packages and runs selected source-level axiom audits.

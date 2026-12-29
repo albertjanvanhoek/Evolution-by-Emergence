@@ -55,6 +55,10 @@ python3 research/power-and-correction/check.py
 
 Read the [source](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/main/research/power-and-correction/check.py), the [original table](../../research/power-and-correction/README.md#what-if-they-do-not-know-that-they-share-a-source) and the [formal result](https://github.com/albertjanvanhoek/Evolution-by-Emergence/blob/main/formalization/cumulative-accessibility/CumulativeAccessibility/VerificationBridge.lean#L562-L590). The calculation gives rounded values. The theorem gives bounds and conditions for the decision to persist.
 
+## Has anyone seen this happen?
+
+Partly. In a [2026 preprint](https://arxiv.org/abs/2612.15557), three families of AI models could pay for one more measurement. Repeating a single reading pushed the probability they stated past the point where buying makes sense, on most items where the measurement was worth its cost. Stating each reading once repaired this. We read only the abstract. That study repeats copies of one reading. Here, six people each read the photograph separately, which adds some information and still cannot reveal that the lamp has changed.
+
 ## What would count against the wider claim?
 
 Hold the budget and starting accuracy fixed. Give one team a fresh source of evidence and another more readings from a shared source. Test recovery from errors that the shared source hides. If a well-powered test excludes a useful gain, that counts against [prediction H2](../../PREDICTIONS.md#h2-independent-sources-beat-copies-of-one-source). This model alone cannot tell us how often real teams share evidence.

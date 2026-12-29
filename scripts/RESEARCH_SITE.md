@@ -28,7 +28,7 @@ mkdocs build --strict
 python3 -m http.server 8000 --directory site
 ```
 
-Run this in a disposable checkout. Conversion writes generated files under `docs/`. The production build also renders figures and the additional LaTeX archives. Commit the sources only. Existing book addresses are preserved. For equations or theorem labels lost during conversion, the site links to the labelled source lines. The reference to `thm:evolution` in Appendix 36 is unresolved in the original, so its link identifies the source reference without attributing it to a different theorem. The [share image](../docs/images/social.png) uses the [same diagram](../docs/images/one-source.svg) as the home page. GitHub’s repository social preview is configured separately.
+Run this in a disposable checkout. Conversion writes generated files under `docs/`. This short version leaves out the essays and older LaTeX archives. The [pull-request check](../.github/workflows/research-pages.yml) converts them too, with the same file list as the live site. Only the production build renders the figures. Commit the sources only. Existing book addresses are preserved. For equations or theorem labels lost during conversion, the site links to the labelled source lines. The reference to `thm:evolution` in Appendix 36 is unresolved in the original, so its link identifies the source reference without attributing it to a different theorem. The [share image](../docs/images/social.png) uses the [same diagram](../docs/images/one-source.svg) as the home page. GitHub’s repository social preview is configured separately.
 
 ## Check the visitor experience
 
