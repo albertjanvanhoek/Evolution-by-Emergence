@@ -31,7 +31,11 @@ Last Friday a volunteer agreed to cover a shift. This Friday the roster still sa
 
 This example illustrates a proposal. A test could hold the original information and deadline fixed and vary who can challenge a booking. Score both the correction of disputed shifts and the loss of genuinely authorised bookings.
 
-**Scope of corrigibility.** [Anchor-Safety](../anchored-correctability/ANCHOR_SAFETY.md) asks whether a mistake could become impossible to discover. An agent could preserve the evidence and still refuse to be corrected. Willingness to accept intervention, shutdown and changes of goals needs separate analysis.
+## Corrigibility and the limits of AI oversight
+
+[Anchor-Safety](../anchored-correctability/ANCHOR_SAFETY.md) asks whether a mistake could become impossible to discover. An agent could preserve the evidence and still refuse to be corrected. Willingness to accept intervention, shutdown and changes of goals needs separate analysis.
+
+Consider two systems that retain the same objection. One suspends a booking when the person affected disputes it. The other logs the objection and books anyway. Both leave an audit trail. Only one changes what happens before the deadline. Score three outcomes separately. Could the reviewer see the evidence? Did a valid objection change the action in time? Did a misleading objection cause an unnecessary reversal? [Related work on corrigibility](../anchored-correctability/ANCHOR_SAFETY.md#related-work) explains the distinction.
 
 ## Can anyone afford to object?
 

@@ -35,14 +35,8 @@ def check(site):
     errors = set()
     pages = 0
     citations = set()
-    # Restrict the test to the research pages. Archive pages retain their historical anchors.
-    paths = [site / "index.html"]
-    for folder in ("research", "alignment", "papers", "book", "verify", "cite"):
-        paths.extend((site / folder).rglob("index.html"))
-    for path in paths:
+    for path in site.rglob("index.html"):
         name = path.relative_to(site).as_posix()
-        if name.startswith("papers/the-room-learning-constitution/"):
-            continue  # historical LaTeX conversions
         page = read(path)
         pages += 1
         for key in ("description", "og:title", "og:image"):
@@ -69,6 +63,8 @@ def check(site):
                           ("research/", "Research map"), ("verify/", "Proofs and tests")]:
         if not any(d["location"].split("#")[0] == route and phrase.lower() in d["title"].lower() for d in docs):
             errors.add(f"Missing search result for {phrase} at {route}")
+    if not any(d["location"].startswith("alignment/") and "corrigibility" in d["title"].lower() for d in docs):
+        errors.add("The alignment guide needs a searchable discussion of corrigibility")
     if not citations or not (site / "images/social.png").is_file():
         errors.add("Missing manuscript metadata or site preview image")
     if errors:

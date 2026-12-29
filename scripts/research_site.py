@@ -189,14 +189,50 @@ def on_files(files, config):
     return files
 
 
+def historical_refs(uri, markdown):
+    """Preserve chapter links. Route labels lost in LaTeX conversion to the exact source lines."""
+    tex = str(Path(uri).with_suffix(".tex"))
+    if not (ROOT / tex).is_file():
+        return markdown
+    if uri == "Chapters/Chapter_14.md":
+        markdown = markdown.replace(r"[\[ch:GameTheory\]](#ch:GameTheory)", "[6](Chapter_6.md#ch:GameTheory)")
+    if uri == "Backmatter/Epilogue.md":
+        markdown = markdown.replace(r"[\[app:SCAP\]](#app:SCAP)", "[SCAP](Appendix.md#app:SCAP)")
+    # Pandoc emits references to divs and equations whose identifiers do not survive Markdown.
+    headings = set(re.findall(r"(?m)^#.*?\{#([^\s}]+)", markdown))
+    lines = (ROOT / tex).read_text(encoding="utf-8").splitlines()
+    labels = {key: n for n, line in enumerate(lines, 1)
+              for key in re.findall(r"\\label\{([^}]+)\}", line)}
+
+    def route(match):
+        key = match[1]
+        if key in headings:
+            return match[0]
+        if uri == "Backmatter/appendix36.md" and key == "thm:evolution":
+            # The source references this theorem but never declares that label.
+            at = next((i for i, line in enumerate(lines, 1)
+                       if r"\ref{thm:evolution}" in line and "Evolutionary Game Theory" in line), 1)
+            return "](" + source(tex) + f'#L{at} "Unresolved reference in the original source")'
+        targets = key.split(",")
+        if not all(name in labels for name in targets):
+            return match[0]
+        numbers = sorted(labels[name] for name in targets)
+        span = f"#L{numbers[0]}" + (f"-L{numbers[-1]}" if len(numbers) > 1 else "")
+        return "](" + source(tex) + span + ' "See the labelled source")'
+
+    return re.sub(r"\]\(#([^\s)]+)\)(?=\{reference-type=)", route, markdown)
+
+
 def on_page_markdown(markdown, page, **kwargs):
     if page.file.src_uri.startswith(("Original linkedIN posts/", "Individual_essays/", "Paper/")):
         page.meta["search"] = {"boost": 0.2}
     if page.file.src_uri in {"index.md", "alignment/photograph.md", "verify.md", "book/index.md"}:
         markdown = relink(markdown, "docs/" + page.file.src_uri, page.file.src_uri)
-    if page.file.src_uri == "Chapters/Chapter_14.md":
-        # Pandoc emits a document-local reference for a label in chapter 6.
-        markdown = markdown.replace(r"[\[ch:GameTheory\]](#ch:GameTheory)", "[6](Chapter_6.md#ch:GameTheory)")
+    if page.file.src_uri == "Chapters/Chapter_6.md":
+        markdown = markdown.replace("![image](docs/figures/layers)",
+                                    "![Four layers of interdependence](../figures/layers.svg)")
+    if "{reference-type=" in markdown:
+        markdown = historical_refs(page.file.src_uri, markdown)
     if REF != "main":
         markdown = markdown.replace(REPO + "/blob/main/", REPO + "/blob/" + REF + "/")
         markdown = markdown.replace(REPO + "/tree/main/", REPO + "/tree/" + REF + "/")
