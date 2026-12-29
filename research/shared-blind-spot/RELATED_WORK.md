@@ -2,6 +2,8 @@
 
 *29 December 2026. Written by an AI assistant. A first map for readers from the field, not a literature review.*
 
+For proposed tests, see [fourteen questions for alignment research](ALIGNMENT_RESEARCH.md). Each question connects a source to an EbE model and follows a correction from the first warning to the next decision.
+
 Until now this repository cited almost none of the work below, although some of it is close. This page says what is close, what differs, and what the repository does not cover.
 
 **How it was read.** Except where a row says otherwise, through a tool that summarizes the full text. Check a number or a quotation in the paper before you reuse it.

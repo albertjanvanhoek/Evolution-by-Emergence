@@ -89,4 +89,6 @@ Is there a setting in AI oversight where dependence on one source comes close en
 
 **Check it.** The numbers: `python research/shared-blind-spot/check.py`. The proofs: `cd research/anchored-correctability/lean && lake build`. The three statements of section 1 are `hub_determined_network_inherits_blind_spot`, `independent_node_pivotal_at_hub_blind_spot` and `losing_independent_node_seals`, in that order.
 
-An AI assistant read these papers through a tool that summarizes the full text. Check a number against the paper before you reuse it. Where this note sits in the wider field: [RELATED_WORK.md](RELATED_WORK.md).
+An AI assistant read these papers through a tool that summarizes the full text. Check a number against the paper before you reuse it. For the wider context, see [related work](RELATED_WORK.md).
+
+**What happens after someone spots an error?** [Who can still correct us?](EbE-Alignment-Guide.md) ([three-page PDF](EbE-Alignment-Guide.pdf)) connects this example to the costs of speaking up and the fate of objections. [Fourteen questions for alignment research](ALIGNMENT_RESEARCH.md) pair existing work with tests for human and AI teams.

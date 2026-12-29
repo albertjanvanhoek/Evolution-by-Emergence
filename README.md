@@ -22,7 +22,7 @@
 
 | If you want to… | Go to |
 |---|---|
-| read one result on two pages, if you work on AI oversight | [The error nobody in the room can see](research/shared-blind-spot/README.md), and [how this relates to alignment research](research/shared-blind-spot/RELATED_WORK.md) |
+| explore AI oversight and alignment in human and AI teams | [The error nobody in the room can see](research/shared-blind-spot/README.md) (two pages) · [Related work](research/shared-blind-spot/RELATED_WORK.md) · [Who can still correct us?](research/shared-blind-spot/EbE-Alignment-Guide.md) ([PDF](research/shared-blind-spot/EbE-Alignment-Guide.pdf)) · [14 research questions](research/shared-blind-spot/ALIGNMENT_RESEARCH.md) |
 | see the core dynamic on one page | [CORE.md](CORE.md), checked in one Lean file: [EbECore.lean](formalization/ebe-core/EbECore.lean) |
 | see what the framework predicts, and how it could be wrong | [PREDICTIONS.md](PREDICTIONS.md) |
 | choose an open question and see what it depends on | [Research agenda](RESEARCH_AGENDA.md) · [Live checklist](https://github.com/albertjanvanhoek/Evolution-by-Emergence/issues/213) · [Source inventory](research/AGENDA_INVENTORY.md) |
