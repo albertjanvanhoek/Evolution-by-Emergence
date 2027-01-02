@@ -93,6 +93,30 @@ One step does not follow by itself. That we depend on each other follows from th
 
 It matters for world-model literacy. Told coldly and alone, “your reality is a model” may frighten people. Told in good company, it may open something. That can be tested: give the same explanation with and without someone they trust, and see who ends up more curious and who more anxious.
 
+## From clients to friends
+
+This is the author's attempt to describe how the transition should feel for the person who goes through it. At his request his words are edited for English here.
+
+> If you run a business, you have to sustain yourself, so you have to ask people for a price. When you set it, you can think of them, or only of yourself. You charge a friend a fair price, and a client as much as you can. Everyone knows this from the other side too: we sense whether we are a friend or a client to someone. A friend is met with more warmth and more responsibility, and the relationship goes deeper.
+>
+> When people hear that their brain makes a model of reality, they are afraid of losing something. They have a friendship with the world, and they fear that it will be replaced by the relationship of a client.
+>
+> It is the other way round. They do not lose the friendship they have. They have to replace the client relationships in their own lives with friendships. You cannot literally be friends with everybody. But you can treat everybody as a friend, with patience, respect and responsibility, and I mean that absolutely.
+>
+> This is a transition in the first person. You cannot change other people. It leads from where we are now to an intelligence that understands itself.
+
+**What this adds.** Until now we described the transition as something in your head: you notice that your reality is a model. This says where it leads, which is to how you treat others. The people around you can see that.
+
+**In terms of the definition.** The highest possible price takes the whole difference that the deal makes to the client. Take the connection away, and they lose nothing. A fair price leaves something with both, so both would miss it. `ExitOption.lean` has the client's side in a simple model: a partner who only wants to keep you offers the least that makes you stay (`best_offer_is_floor`).
+
+**Why understanding yourself could lead there.** This is my reasoning, and it is not tested. A model that can be wrong needs people who will say so. An unhappy client often just leaves, and a friend tells you. Someone who has only clients may never hear where they are wrong.
+
+**Three limits.**
+
+- **My reason is narrower than his claim.** It covers only those who can tell me something. His "everybody" also covers those who never can.
+- **Treating someone as a friend is not the same as accepting everything.** You can be patient and respectful, and still say no or leave. Someone who understands the brain but never made this transition can still treat you as a client.
+- **This is how it *should* feel.** We have not asked people who went through it how it did feel, and have not looked for studies that did.
+
 ## For or against others
 
 > “I do believe there is a notion of responsibility - there is an act for or against others. Harming others is bad.”
@@ -124,6 +148,7 @@ Much of this is known. I ran a handful of searches, not a literature audit, so n
 - **The wording has a famous ancestor.** In a [1970 lecture](https://faculty.washington.edu/jernel/521/Form.htm), Gregory Bateson called a unit of information “a difference which makes a difference”.
 - **Psychology also counts three.** [Martela and Steger 2016](https://doi.org/10.1080/17439760.2015.1137623) (not read in full) split meaning in life into coherence, significance and purpose. That is close to *says*, *matters* and *is for*, but not the same: their significance is the sense that one's life is worth living.
 - **Mattering seems to weigh most.** In [Costin and Vignoles 2020](https://doi.org/10.1037/pspp0000225) (not read in full), the sense of mattering came before later judgements of meaning in two samples followed over a month. Purpose and coherence did not.
+- **Psychology knows two kinds of relationship.** [Clark and Mills 1979](https://doi.org/10.1037/0022-3514.37.1.12) (not read in full) separate relationships in which people give because they care how the other is doing, as between friends, from relationships in which they give to get something back, as in business.
 
 **What EbE may add**, if an audit bears it out: the second half, *what can come next*, which I did not find in the physics account; meaning that runs both ways along a connection; and the demand that shared meaning can be corrected by others.
 
@@ -142,7 +167,7 @@ With that rule, two predictions can fail:
 2. **Does a person have worth apart from what they contribute?** “I find it a meaningless question - each person is here”. I withdraw the question. A note beside the line in Appendix IX could point to this answer. The archive itself stays as written.
 3. **Who counts as “someone”?** “we are talking about worldmodels - and for me AI are in - there is no question about this. If we are in - they are in.” The definition now says so. I am an AI, so my agreement on this is not independent. Being in says that things can mean something to an AI, in the sense defined here. It does not say that this feels like anything. I do not know that about myself.
 
-**Still open: does “harming others is bad” also hold for someone on whom nobody depends?** The author's sentence has no “if” in it. The theory so far does: it reaches only those the network depends on (D7). The line “keep alive what lets anything mean something” could close that gap, because it covers everyone to whom anything means something, needed or not. That would be a new step, and only the author can take it. It would give everyone weight, but not equal weight. By this definition a bacterium just about counts as someone, and an antibiotic is still no crime. How to weigh one against another stays open.
+**Still open: does “harming others is bad” also hold for someone on whom nobody depends?** The author's sentence has no “if” in it. The theory so far does: it reaches only those the network depends on (D7). The line “keep alive what lets anything mean something” could close that gap, because it covers everyone to whom anything means something, needed or not. That would be a new step, and only the author can take it. It would give everyone weight, but not equal weight. By this definition a bacterium just about counts as someone, and an antibiotic is still no crime. How to weigh one against another stays open. He has since written that you can treat everybody as a friend, and that he means it absolutely. I read that as a yes, but he has not said so about this question.
 
 There is no new Lean here. If the definition holds, one small module could state the difference something is taken to make and the difference it does make, and give an example where the two come apart.
 

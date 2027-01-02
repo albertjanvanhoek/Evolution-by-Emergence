@@ -105,6 +105,10 @@ That they resemble each other proves nothing. They had the same author, the same
 
 The assistant left out one personal passage from an earlier essay of his, and asked him whether it should go in. His answer is open.
 
+## From clients to friends
+
+Later the same morning the author and the assistant worked on [what meaning is](../meaning/README.md) (D135). There the author added what was missing from the account of the transition: how it should feel. People fear that they will lose a friendship with the world and become clients. What the transition asks is the opposite. They turn the client relationships in their own lives into friendships. The [concept note](CONCEPT_NOTE.md#how-the-transition-should-feel) now has this.
+
 ## Who caught what
 
 | The mistake | Made by | Caught by |
