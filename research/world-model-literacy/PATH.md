@@ -95,7 +95,7 @@ On the same morning each agent wrote an essay in the author's voice, without see
 
 That they resemble each other proves nothing. They had the same author, the same notes and each other's reviews.
 
-**Where the shorter essay says more than the author is recorded as saying.** He asked for it to be added, and has not commented on these points.
+**Where the shorter essay says more than the author is recorded as saying.** When he asked for it to be added, he had yet to comment on these points.
 - Doubt is a freedom that nobody may take away and nobody may demand. He had called it the only freedom.
 - Human rights fall short, and the change only adds. He had spoken of a clash.
 - His definition of an adult is something to grow towards and never a test.
@@ -104,6 +104,14 @@ That they resemble each other proves nothing. They had the same author, the same
 - He notices the phrase "as far as I can tell" himself. It was the assistant's suggestion.
 
 The assistant left out one personal passage from an earlier essay of his, and asked him whether it should go in. His answer is open.
+
+## The third essay
+
+After reading both drafts, the author wanted to keep both names. A crisis of reality and a crisis of identity can be linked. He asked the second agent to explore what meaning, belonging and the arts have to do with that link.
+
+While the essay was being written, he added that learning can be a way of embracing a reason for existence. That changed the question. What might we look forward to discovering about one another, even when it means letting go of a cherished belief?
+
+[The breath before we sing](The-Breath-Before-We-Sing.md) ([PDF](The-Breath-Before-We-Sing.pdf)) follows a mother and daughter who sing in a church choir. The choir and the school play are imagined. Both earlier essays remain as they were.
 
 ## Who caught what
 
