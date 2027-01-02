@@ -57,6 +57,7 @@ The first step is well supported in its general form. How the brain does it is s
 
 - **[Integrity of world models](../world-model-integrity/README.md) (D33)** asks what others owe your model. This folder asks what you are entitled to know about it.
 - **[What makes a world model functional](../world-model/WORLD_MODEL.md) (D34)** defines a world model for any learner. The texts here use the word for people only, including how the model feels from the inside. What an AI system is, is the subject of [another note](../identity/WHAT_AN_AI_IS.md).
+- **[Meaning](../meaning/README.md) (D135)** asks what this finding means to us: a cold world, or one full of warmth and wonder. It suggests that the company in which people hear it makes the difference, which could be tested.
 - **[Fallible is not incompetent](../relational-duties/FALLIBLE_NOT_INCOMPETENT.md) (D39)** is the safeguard. Being able to be wrong takes away no one's right to decide.
 - **[The Room](../../papers/the-room-learning-constitution/README.md)** is the first story to test. The paper has three people in it, and the note has four.
 - **[The error nobody in the room can see](../shared-blind-spot/README.md) (D131)** and [can we be wrong together?](../power-and-correction/README.md#can-we-be-wrong-together) (D127) treat the case in which everyone agrees. They are results about models. They do not show how often this happens among people.

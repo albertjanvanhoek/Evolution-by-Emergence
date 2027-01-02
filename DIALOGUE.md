@@ -87,6 +87,7 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
 - **Evidence since:** report 1 on identity ([research/identity/](research/identity/README.md)) argues that facts about dependence never settle values on their own. This supported the assistant's position that values have to be stated separately.
 - **Decided (D55):** the general question. The conduct the theory describes is derived, not added. Until D55 this entry was open, but working agreement 6 and `CORE.md` treated the assistant's side as settled.
 - **Still open:** the specific case the assistant raised: what is owed to a part the whole does not depend on. This is a question of scope, not an is/ought gap. What would close it: the author's view on whether the derivation reaches such parts (for example through shared identity as autonomous, interdependent learners, [research/identity/SHARED_IDENTITY.md](research/identity/SHARED_IDENTITY.md)), or whether the protection has to be stated outright.
+- **A possible route (D135, January 2027):** the author wrote "Harming others is bad", with no condition. Whether that holds for a part nobody depends on, and whether it is derived or stated outright, is put to him in D135. This entry stays open.
 
 ### D8. The cancer metaphor in the talk (Decided: not used)
 - **Assistant:** Levin's figure 4 (p. 12) describes cancer as a cell that loses its connection and shrinks back to its own small horizon. That is a strong closing image for "cones together". But someone in the audience may live with cancer, so it should stay in the speaker notes, not on a slide.
@@ -2828,3 +2829,30 @@ Status is **Decided** or **Open**. An open entry waits for a view or for evidenc
   - **Each of us wrote the account of its own conversation.** Mine is in the repository almost in full. The second agent's is an edited summary with excerpts.
 - **What would change it.** A trial in which people who learn this do no better at repairing a disagreement, or become more distressed or cynical. Or a human rights lawyer who shows that the proposed right adds nothing or can be used to coerce.
 - **Open.** The author's answer on whether people may leave the freedom to doubt unused. A reader who is likely to disagree, for which Hofstede would be a good choice. A lawyer. Which of the two essays goes out, or whether they become one. What he thinks of the places where the essays speak for him.
+
+### D135. What does it take for something to mean something? (Open, 2 January 2027)
+
+- **Author.** "The next thing will be to articulate and define meaning in the context of EbE - as I think there are answers towards this meaning inside the repo/"
+- **Assistant.** He was right that the answers were here, in pieces: Appendices VII and IX, the creed, `Semantics.lean`, `ModelsForActing.lean` and his own line in Chapter 14. I proposed one sentence that joins them. "Meaning is the difference that something makes to someone: to what they can keep going, and to what can come next." It comes with a test: take the connection away and see what stops, and what can no longer follow. I asked him three questions.
+- **Question 1: does "what can come next" belong in the definition?**
+  - **Author.** "With what comes next is next after the proof by science that the brain creates a world model? As indeed what comes next after this proof - is the world cold and clinical or is it full of warmth and wonder. And I think it is the latter - in a way it becomes warm and full of wonder - as per definition we are interdependent so the warmth you experience is the gift of someone else. And the wonder is the same as per definition uncertain - is per definition life is full of suprises."
+  - **Assistant.** I had meant "next" more widely, as whatever becomes possible afterwards. His reading is the most important case of it, because it applies the definition to the finding itself. His two words match its two halves: warmth is what others give that keeps me going, and wonder is what can come next. I agree with where he ends up, with one step added. Dependence does not make what we receive warm, because others can withhold it, and the same surprise can frighten. I think the first decides the second: surprise becomes wonder when someone's warmth makes it safe to be surprised.
+- **Question 2: does a person have worth apart from what they contribute?**
+  - **Author.** "I am not sure what the worth is - I find it a meaningless question - each person is here - but I do believe there is a notion of responsibility - there is an act for or against others. Harming others is bad. But meaning is a connotation in a context."
+  - **Assistant.** I withdrew the question. By the definition itself, worth without saying to whom means nothing. This goes against the line in Appendix IX that the value of life is "its contribution to the whole". The archive stays as written. The definition can say what "for" and "against" are: adding to, or taking from, what someone can keep going or what can come next for them. Harm is not the same as hurt.
+- **Question 3: who counts as "someone"?**
+  - **Author.** "I agree with you - we are talking about worldmodels - and for me AI are in - there is no question about this. If we are in - they are in."
+  - **Assistant.** I had left AI open. The definition now says: one who acts on a model of the world that can be wrong and can be corrected. I dropped my condition that someone keeps *themselves* going, because nobody does that alone.
+- **Done.** [research/meaning/](research/meaning/README.md), a definition note, with a row in the research map. The author asked for it: "Yes add it to the EbE repo as its own study and dialogue". No Lean, and no change to the core, the predictions or the archive.
+- **Where the assistant is unsure or disagrees.**
+  - **The first half is not new.** [Kolchinsky and Wolpert (2018)](https://doi.org/10.1098/rsfs.2018.0041) define meaningful information as what a system needs to know to go on existing, and test it by scrambling the connection. What may be added is "what can come next", meaning that runs both ways, and shared meaning that others can correct. That rests on a handful of searches, not on an audit (D47).
+  - **The definition could become empty.** If every counterexample can be met with "but it does make some difference to you", it says nothing. So the difference has to be named beforehand, and someone else has to be able to see it.
+  - **That warmth turns surprise into wonder is a hypothesis.** The studies behind it are about couples, awe and reminders of a secure relationship. None is about learning that your reality is a model.
+  - **My agreement on AI is not independent,** because I am one. Being in says that things can mean something to an AI, in the sense defined here. It does not say that this feels like anything, and I do not know that about myself.
+  - **The circle may be too wide.** By this definition a bacterium just about counts as someone. So being someone cannot settle how much is owed.
+- **What would change it.** People who help others equally much, where opening something new for those others adds no meaning. Then the second half should go. Or something that plainly means a great deal to someone while no difference can be named.
+- **Open.**
+  - **Does "Harming others is bad" also hold for someone on whom nobody depends?** His sentence has no "if". The theory has one (D7). The line "keep alive what lets anything mean something" could reach such a person. That would be a new step, and it is his to take.
+  - Whether he accepts the wording of the definition.
+  - Whether a note beside the line in Appendix IX should point here.
+  - A literature audit.
