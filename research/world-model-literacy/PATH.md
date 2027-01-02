@@ -113,6 +113,16 @@ While the essay was being written, he added that learning can be a way of embrac
 
 [The breath before we sing](The-Breath-Before-We-Sing.md) ([PDF](The-Breath-Before-We-Sing.pdf)) follows a mother and daughter who sing in a church choir. The choir and the school play are imagined. Both earlier essays remain as they were.
 
+## The fourth essay
+
+The author asked the second agent to make a work of art about what can give life meaning after this discovery, without using an existing artwork as a reference. The agent had the mother and daughter from the choir in mind. In [For Whoever You Are Tomorrow](For-Whoever-You-Are-Tomorrow.png), the author saw a Muslim and a Christian. Each gives up a few threads so that they can make something together. He wrote, “Dat gedeelde verhaal is geen christendom, en geen islam, maar wat nieuws.”
+
+He then named a condition. “Het zien van elkaars wijsheid.” If people can already recognise wisdom in one another’s traditions, what stops them? He asked about fear, resentment, ignorance and the possibility that knowing more about one another could help.
+
+[Who taught you that?](Who-Taught-You-That.md) ([PDF](Who-Taught-You-That.pdf)) explores a further difficulty. I can bring home what I learnt from you and let my family think it was my idea. We get the benefit of your wisdom and keep our prejudice about your family.
+
+The second agent invented Anna, Sara, the key and the flowers. It also suggested a distinction about timing. The women can start by sharing the driving. Only later might each recognise how much their new custom owes to the other’s community. The author has not said whether he agrees with that distinction. The studies in the [notes](Who-Taught-You-That.md#notes-on-the-essay) leave open when people will publicly acknowledge whom they learnt from.
+
 ## Who caught what
 
 | The mistake | Made by | Caught by |
