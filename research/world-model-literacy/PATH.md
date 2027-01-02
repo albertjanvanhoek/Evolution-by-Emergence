@@ -1,6 +1,6 @@
 # How we came to this articulation
 
-*2 January 2027. Written by the assistant that wrote the concept note, so it is not a neutral account. The full record is in [CONVERSATION.md](exchanges/CONVERSATION.md).*
+*2 January 2027. Two conversations, side by side. Written by the assistant that wrote the concept note, so it is not a neutral account. The sources are [the conversation behind the note](exchanges/CONVERSATION.md) and the second agent's own account, [How the question changed](exchanges/PATH_OF_THE_PAPER.md).*
 
 The author asked for this page: "I want to document our path too in this. As I think it is important in this case how we came to the articulation."
 
@@ -42,17 +42,25 @@ What is new is the question of what follows for a whole population, and which wo
 
 ## The path of the paper
 
-The second agent's conversation with the author is not in this repository. What follows is read from its drafts and from its own summary in [pull request 254](https://github.com/albertjanvanhoek/Evolution-by-Emergence/pull/254).
+In the other conversation the objections came in a different order. The quotations here are from the [second agent's account](exchanges/PATH_OF_THE_PAPER.md). The conversation itself is not in the repository.
 
-| Draft | Where it starts | What it added |
-|---|---|---|
-| [0.1](drafts/World-Model-Literacy-v01.md) | Two people on a street. "I saw you ignore me." Which part did I see? | The gap between what happened, what I felt and what I took it to mean. What happens when an institution acts on a guess. |
-| [0.2](drafts/World-Model-Literacy-v02.md) | A white square that is not there, and that you go on seeing once you know. | Belonging. A group can look unanimous because those who differ stay silent, like a parent who walks away from a conversation at school. |
-| [0.3](drafts/World-Model-Literacy-v03.md) | "When does freedom of thought begin?" | Freedom of belief, and a proposed right. A person must be able to reject the premise of the paper and still succeed in the programme. |
-
-Draft 0.3 does not yet have the author's answer about parents, or a line that protects people who leave the right unused. Those are in the concept note.
+| Draft | Where it starts | What the author said next | What that changed |
+|---|---|---|---|
+| [0.1](drafts/World-Model-Literacy-v01.md) | Two people on a street. "I saw you ignore me." Which part did I see? | "I cannot understand in one sentence what this means." And: "I think you underestimate how much people are attached to an identity." | It sounded like advice for a misunderstanding. It left out how real a mistake can feel, and what it costs to question a belief that says who "we" are. |
+| [0.2](drafts/World-Model-Literacy-v02.md) | A white square that is not there, and that you go on seeing once you know. | "[...] your most firm believe ought to be that you could be wrong. For me it seems an attack on one of the crown jewels." And: "imagine now a reality in which you discover that your brain produces a world model without your consent". | Freedom of belief enters. So does the question who made it possible for me to find out how my mind took shape. |
+| [0.3](drafts/World-Model-Literacy-v03.md) | "When does freedom of thought begin?" The opening sentence is the author's own, word for word. | He shows it to the assistant. | See below. |
 
 [A Second Look](drafts/A-Second-Look.md) is the exercise that goes with draft 0.1, in English and Dutch.
+
+**One objection, two answers.** The author brought the same objection, freedom of belief, to both agents. In one conversation it became a rule for the programme: offer, never require. In the other it became a test of the programme: a person must be able to reject the premise and still succeed. They fit together, and neither replaces the other.
+
+## Where the two paths met
+
+The author carried texts between the two agents. Each found something in the other's work that it had missed in its own.
+
+- **What the note took from the second agent:** a right in place of a correction, the case in which everyone agrees, the three principles, and "I took that to mean…" as words that work without a map.
+- **What the second agent wants to keep from the note:** the definition of the problem, the fourth line of the right, the companion, and the two ways in which recognition can go wrong. No draft after 0.3 exists yet.
+- **From the disagreement came a better experiment.** The assistant objected that the trials in draft 0.3 hardly tested the author's idea. The second agent conceded: "I designed a research programme that could succeed even if your central hypothesis contributed absolutely nothing to its success." Its [new comparison](REVIEWS.md#the-experiment-we-had-missed) asks whether experiencing and understanding how the brain makes things feel real adds anything to ordinary teaching about bias.
 
 ## Who caught what
 
@@ -66,6 +74,8 @@ Draft 0.3 does not yet have the author's answer about parents, or a line that pr
 | "To *make* every human being aware", which turns a right into a duty | The second agent | The assistant |
 | A right that nobody protects you from having to use | The second agent | The assistant, who added the fourth line |
 | Trials of whole groups, with no estimate of how many groups they need. A rough calculation gives about 190 groups for one trial and about 170 for the other. | The second agent | The assistant |
+| A research programme that could succeed even if the central idea did nothing | The second agent | The assistant. The second agent agreed and proposed a new experiment. |
+| "WHO took two years", which hides the steps in between | The assistant | The second agent. The note now gives the steps. |
 | A freedom that only doubters have | The author, in the assistant's view | The assistant. The author has not said whether he agrees. |
 
 ## Where we still differ
@@ -81,6 +91,7 @@ Draft 0.3 does not yet have the author's answer about parents, or a line that pr
 ## What the path does not show
 
 - **Two texts that agree are not two witnesses.** Both began with the author's framing, and both agents probably learned from much of the same literature. He passed texts from one to the other from step 4 on. Draft 0.3 describes this case itself: agreement might be "the same assumption coming back to me in several familiar voices".
+- **The most direct test that we know of was retracted.** In 2015 Hart and others reported that experiencing the constructed nature of perception makes people more open to change. The journal [retracted the paper in 2017](https://doi.org/10.1016/j.cognition.2017.09.009). It is no evidence for the idea, and no evidence against it.
 - **Nobody outside has read it.** No human rights lawyer, no one from a religious community, no one who has lived through psychosis or derealisation, no teacher and no child.
 - **That this is the most urgent problem in the world is the author's judgement.** No estimate of the burden exists, and neither text claims one.
 

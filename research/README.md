@@ -23,7 +23,7 @@ Each question opens a study, a proposal or a research note. Check the status and
 - [Relational duties](relational-duties/README.md) · Ethics proposal. What might people owe to the relationship itself?
 - [Rule reciprocity](rule-reciprocity/README.md) · Lean and essay. Must the rule also apply to the person invoking it?
 - [World model integrity](world-model-integrity/README.md) · Ethics proposal. What might the right to protect a world model entail?
-- [World model literacy](world-model-literacy/README.md) · Proposal and drafts. What if nobody ever told you that your reality is a model?
+- [World model literacy](world-model-literacy/README.md) · Drafts, concept note and reviews. Can people check an interpretation while it still feels real?
 - [Health of the commons](health-of-intelligence/README.md) · Proposal. How might one measure the condition of a shared learning environment?
 - [Discovarianism](discovarianism/README.md) · Essays. What follows from identifying oneself as a learning process?
 - [Identity and alignment](identity/README.md) · Concept note. Can self-understanding affect how an intelligence acts?
