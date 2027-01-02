@@ -319,7 +319,7 @@ Fourteen concepts cover the whole path. Numbers 8, 9 and 10 are easy to overlook
 | 4 | Immersion | Being inside the model without noticing that it is one. Everyone’s normal state for most of the day. |
 | 5 | First recognition | The moment you notice that what felt like the world was your model. It can happen many times. |
 | 6 | Awareness | Living in the model while knowing it is one, and acting on that by asking, checking and correcting. |
-| 7 | The transition | The path from immersion to awareness, with setbacks. |
+| 7 | The transition | The path from immersion to awareness, with setbacks. It shows in how you treat others. |
 | 8 | The false exit | Stopping at “everyone has their own truth”. The model is noticed, and fit is given up. |
 | 9 | Loss of footing | The world or the self stops feeling real, or feels so overwhelmingly real that nobody else can get through any more. A reason to pause and get support. |
 | 10 | Comparing | Laying models side by side and agreeing on how to check them. |
@@ -386,6 +386,22 @@ The map has one serious weakness: you can lay a map aside, and you cannot lay yo
 Recognition alone is not the goal. In a study of 129 people, nearly all adults had left “there is one truth” behind, yet at most half reached the stage of weighing opinions by evidence, whatever the topic. The exception was a group of five PhD candidates in philosophy of education ([Kuhn 2000](https://doi.org/10.1016/S0885-2014%2800%2900030-7)). So the programme should put most of its effort after the map moment.
 
 **A limit of that study.** It scored everyone who said “only one of them can be right” as being at the certainty stage. Someone who thinks “they cannot both be right, and I don’t know which one is” gets the same score, although that is exactly the position of the Room. So the study probably undercounts careful thinkers, and a new question set must tell the two apart. The diagram is a proposal that still needs testing.
+
+### How the transition should feel
+
+The diagram shows what happens to your model. It does not show what it is like to go through it. One picture may help: the difference between a client and a friend.
+
+If you run a business, you have to sustain yourself, so there is always a price. When you set it, you can think of the other person, or only of yourself. People sense which of the two you did, and so whether they are a friend or a client to you.
+
+- **Before.** You feel at home in the world, as with a friend.
+- **The fear.** If this is only a model made by my brain, I lose that friendship. What is left is a client relationship with the world.
+- **What the transition asks.** The opposite. You do not lose the friendship you have. You replace the client relationships in your own life with friendships. You cannot literally be friends with everybody, but you can treat everybody as a friend: with patience, respect and responsibility.
+
+This is a transition in the first person. Nobody can make it for you, and you cannot make it for anyone else. That is one more reason to offer and never to require.
+
+Two things follow for the programme. People need company at the moment when the fear comes, because the map moment alone can feel like a loss. And the transition shows in how someone treats others, so a study should ask the people around them as well.
+
+**What is not known.** This describes how the transition should feel. How it does feel to people who go through it still has to be asked, and studies that did so have not been looked for. The [note on meaning](../meaning/README.md#from-clients-to-friends) has the longer version and its limits.
 
 ## Aim and goals
 

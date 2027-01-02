@@ -35,6 +35,7 @@ Each question opens a study, a proposal or a research note. Check the status and
 
 - [Functional world models](world-model/README.md) · Research notes. What keeps a model useful as the world changes?
 - [Reflective doubt](reflective-doubt/README.md) · Lean proofs. Can a network question its own way of reading a signal?
+- [Meaning](meaning/README.md) · Definition note. What does it take for something to mean something to someone?
 - [Making time](making-time/README.md) · Lean example. How does revising a past interpretation differ from changing the future?
 - [Structural epistemic dynamics](structural-epistemic-dynamics/README.md) · Proposal. How might a network change the way a second network learns?
 - [Informing and learning](informing-and-learning/README.md) · Concept note. What separates information sent from information learned?
