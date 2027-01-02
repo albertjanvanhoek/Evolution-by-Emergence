@@ -16,14 +16,15 @@ This folder asks whether that is a public health problem, which words people wou
 
 | If you want | Read |
 |---|---|
-| to experience the point first | [World model literacy, draft 0.3](drafts/World-Model-Literacy-v03.md) ([PDF](drafts/World-Model-Literacy-v03.pdf)). It has the drawing of a square that is not there, moves to belonging and silence, and proposes a right. |
+| the standalone essay | [How real would it feel if I were wrong?](World-Model-Literacy-Essay.md) ([PDF](World-Model-Literacy-Essay.pdf)). From the edge of a white square to a parent's silence and a public health agency's duty to correct its advice. |
+| the earlier paper and its proposed studies | [World model literacy, draft 0.3](drafts/World-Model-Literacy-v03.md) ([PDF](drafts/World-Model-Literacy-v03.pdf)). It has the drawing of a square that is not there, moves to belonging and silence, and proposes a right. |
 | the definition, the words in English and Dutch, the human rights argument, a plan and the risks | [Living inside a world model](CONCEPT_NOTE.md), the concept note |
 | to try it with someone | [A Second Look / Wat heb ik eigenlijk gezien?](drafts/A-Second-Look.md) ([PDF](drafts/A-Second-Look.pdf)), two pages |
 | to see how the argument came about, who objected to what, and where we still differ | [PATH.md](PATH.md) |
 | the two agents' reviews of each other, and the experiment that came out of them | [REVIEWS.md](REVIEWS.md) |
 | the sources | [The conversation behind the note](exchanges/CONVERSATION.md), the second agent's [account of the conversation behind the paper](exchanges/PATH_OF_THE_PAPER.md), its [text on a right to understand](exchanges/A_RIGHT_TO_UNDERSTAND.md) and its [full review of the note](exchanges/REVIEW_OF_THE_NOTE.md) |
 
-The paper and the note were written in parallel, by two different AI agents, each in conversation with the author. They are not yet one text. Both are kept as they were on this day.
+The author developed the paper and the concept note in parallel with two AI assistants. The essay followed the exchange of reviews. It takes up the question of what learning about perception adds to learning about bias. The earlier texts remain available below.
 
 ## The drafts in order
 
@@ -35,6 +36,7 @@ The paper and the note were written in parallel, by two different AI agents, eac
 | 0.3 · When does freedom of thought begin? | The premise above, the objection from conscience and a proposed right | [Text](drafts/World-Model-Literacy-v03.md) · [PDF](drafts/World-Model-Literacy-v03.pdf) |
 | Living inside a world model, before the review | The parallel concept note, as the second agent read it | [PDF](drafts/Living-inside-a-world-model.pdf) |
 | Living inside a world model, after the review | The group that agrees, three principles and the limits of one study | [Text](CONCEPT_NOTE.md) |
+| How real would it feel if I were wrong? | The essay turns the question back on the epidemiologist and ends with an imagined family conversation | [Text](World-Model-Literacy-Essay.md) · [PDF](World-Model-Literacy-Essay.pdf) |
 
 ## The argument in six steps
 
@@ -74,4 +76,4 @@ Also open:
 - Who can be harmed by this, and how would we notice in time?
 - What would a human rights lawyer, a person of firm faith and a person who has lived through psychosis say?
 
-**Next.** The assistant proposed three separate pieces, and the author answered "Exactly": an essay of about six pages for a general reader, the concept note as background, and the trial protocol on its own. The essay should go to someone who is likely to disagree before it is polished further.
+**Next.** The essay is ready for a reader who is likely to disagree. The [concept note](CONCEPT_NOTE.md) gives the background. A separate trial protocol remains to be written.
