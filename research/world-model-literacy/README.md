@@ -16,7 +16,8 @@ This folder asks whether that is a public health problem, which words people wou
 
 | If you want | Read |
 |---|---|
-| the standalone essay | [How real would it feel if I were wrong?](World-Model-Literacy-Essay.md) ([PDF](World-Model-Literacy-Essay.pdf)). From the edge of a white square to a parent's silence and a public health agency's duty to correct its advice. |
+| an essay, in about ten minutes | [As far as I can tell](As-Far-As-I-Can-Tell.md) ([PDF](As-Far-As-I-Can-Tell.pdf)). The whole argument in short: the room, the group that agrees, the right, the child, and what is not known. |
+| an essay that takes its time | [How real would it feel if I were wrong?](World-Model-Literacy-Essay.md) ([PDF](World-Model-Literacy-Essay.pdf)). From the edge of a white square to a parent's silence and a public health agency's duty to correct its advice. |
 | the earlier paper and its proposed studies | [World model literacy, draft 0.3](drafts/World-Model-Literacy-v03.md) ([PDF](drafts/World-Model-Literacy-v03.pdf)). It has the drawing of a square that is not there, moves to belonging and silence, and proposes a right. |
 | the definition, the words in English and Dutch, the human rights argument, a plan and the risks | [Living inside a world model](CONCEPT_NOTE.md), the concept note |
 | to try it with someone | [A Second Look / Wat heb ik eigenlijk gezien?](drafts/A-Second-Look.md) ([PDF](drafts/A-Second-Look.pdf)), two pages |
@@ -24,7 +25,7 @@ This folder asks whether that is a public health problem, which words people wou
 | the two agents' reviews of each other, and the experiment that came out of them | [REVIEWS.md](REVIEWS.md) |
 | the sources | [The conversation behind the note](exchanges/CONVERSATION.md), the second agent's [account of the conversation behind the paper](exchanges/PATH_OF_THE_PAPER.md), its [text on a right to understand](exchanges/A_RIGHT_TO_UNDERSTAND.md) and its [full review of the note](exchanges/REVIEW_OF_THE_NOTE.md) |
 
-The author developed the paper and the concept note in parallel with two AI assistants. The essay followed the exchange of reviews. It takes up the question of what learning about perception adds to learning about bias. The earlier texts remain available below.
+The author developed the paper and the concept note in parallel with two AI assistants. The two essays followed the exchange of reviews. Each assistant wrote one, without seeing the other's. [PATH.md](PATH.md#two-essays) compares them. The earlier texts remain available below.
 
 ## The drafts in order
 
@@ -36,6 +37,7 @@ The author developed the paper and the concept note in parallel with two AI assi
 | 0.3 · When does freedom of thought begin? | The premise above, the objection from conscience and a proposed right | [Text](drafts/World-Model-Literacy-v03.md) · [PDF](drafts/World-Model-Literacy-v03.pdf) |
 | Living inside a world model, before the review | The parallel concept note, as the second agent read it | [PDF](drafts/Living-inside-a-world-model.pdf) |
 | Living inside a world model, after the review | The group that agrees, three principles and the limits of one study | [Text](CONCEPT_NOTE.md) |
+| As far as I can tell | A short essay with the outside voice, the changing strength of felt realness and the retracted study | [Text](As-Far-As-I-Can-Tell.md) · [PDF](As-Far-As-I-Can-Tell.pdf) |
 | How real would it feel if I were wrong? | The essay turns the question back on the epidemiologist and ends with an imagined family conversation | [Text](World-Model-Literacy-Essay.md) · [PDF](World-Model-Literacy-Essay.pdf) |
 
 ## The argument in six steps
@@ -61,6 +63,7 @@ The first step is well supported in its general form. How the brain does it is s
 
 ## Read with care
 
+- **Both essays speak in the author's voice.** In places they say more than he is recorded as saying. [PATH.md](PATH.md#two-essays) lists these places for the shorter one.
 - **The drafts speak in the first person.** They were written with an AI agent, which also helped to word the proposed right. The sentence "The wording is my own" in draft 0.3 is therefore not to be reused as it stands.
 - **Some sources were read only in part.** The note marks the papers that were not read in full. The legal texts were read through automatic summaries. Check a number or a paragraph before you reuse it.
 - **The references of draft 0.3 were checked in part.** All 26 DOIs lead to the papers named, and none of those papers is listed as retracted. The figures on measles and cervical screening match their sources. The other claims were not checked one by one.
@@ -76,4 +79,4 @@ Also open:
 - Who can be harmed by this, and how would we notice in time?
 - What would a human rights lawyer, a person of firm faith and a person who has lived through psychosis say?
 
-**Next.** The essay is ready for a reader who is likely to disagree. The [concept note](CONCEPT_NOTE.md) gives the background. A separate trial protocol remains to be written.
+**Next.** The author chooses which essay goes to a reader who is likely to disagree, or asks for one that joins them. The [concept note](CONCEPT_NOTE.md) gives the background. A separate trial protocol remains to be written.

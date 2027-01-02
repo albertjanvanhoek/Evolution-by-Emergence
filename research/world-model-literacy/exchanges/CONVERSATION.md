@@ -230,8 +230,20 @@ This folder is the answer.
 
 ---
 
-## 10. An essay in De Correspondent
+## 10. An article in De Correspondent
 
 **Author**, sending the text of an essay. Ik lees net dit artikel - en het is heel erg relevant voor dit stuk:
 
 A minute later he sent the link: [De harde splitsing tussen echt en onecht berooft ons van wat waar is - De Correspondent](https://decorrespondent.nl/17513/de-harde-splitsing-tussen-echt-en-onecht-berooft-ons-van-wat-waar-is/d13a9529-390b-0db6-1430-33977ac87e05). The text itself is not reproduced here. What the note took from it, and where the assistant disagrees, is in [PATH.md](../PATH.md#a-voice-from-outside).
+
+---
+
+## 11. The essay
+
+The assistant asked whether it should write the essay now, in Dutch.
+
+**Author.** Ja schrijf het essay - maar in het Engels.
+
+The assistant wrote [As far as I can tell](../As-Far-As-I-Can-Tell.md). It listed the places where the text says more than he had said, which are in [PATH.md](../PATH.md#two-essays), and asked whether a personal passage from an earlier essay should go in.
+
+**Author.** please add to the repo

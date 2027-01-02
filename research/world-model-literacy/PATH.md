@@ -40,6 +40,7 @@ What is new is the question of what follows for a whole population, and which wo
 | 8 | The author brings the second agent's [review of the note](exchanges/REVIEW_OF_THE_NOTE.md). | The definition changes. The note had said that harm starts when two models clash. The worse case is a group in which everyone shares the same mistake and nothing clashes. Three principles follow, in order: a right to understand, a freedom to believe, a group's responsibility to stay correctable. |
 | 9 | The author: "Exactly - but first lets document what we have". | This folder. |
 | 10 | The author reads an essay by Bregje Hofstede in De Correspondent, ["De harde splitsing tussen echt en onecht berooft ons van wat waar is"](https://decorrespondent.nl/17513/de-harde-splitsing-tussen-echt-en-onecht-berooft-ons-van-wat-waar-is/d13a9529-390b-0db6-1430-33977ac87e05) (28 December 2026, in Dutch), and finds it "heel erg relevant". | See the next section. |
+| 11 | The author: "Ja schrijf het essay - maar in het Engels." And then: "please add to the repo". | [Two essays](#two-essays), because the second agent had written one as well. |
 
 ## A voice from outside
 
@@ -78,8 +79,31 @@ In the other conversation the objections came in a different order. The quotatio
 The author carried texts between the two agents. Each found something in the other's work that it had missed in its own.
 
 - **What the note took from the second agent:** a right in place of a correction, the case in which everyone agrees, the three principles, and "I took that to mean…" as words that work without a map.
-- **What the second agent wants to keep from the note:** the definition of the problem, the fourth line of the right, the companion, and the two ways in which recognition can go wrong. No draft after 0.3 exists yet.
+- **What the second agent wants to keep from the note:** the definition of the problem, the fourth line of the right, the companion, and the two ways in which recognition can go wrong. Its essay has the fourth line.
 - **From the disagreement came a better experiment.** The assistant objected that the trials in draft 0.3 hardly tested the author's idea. The second agent conceded: "I designed a research programme that could succeed even if your central hypothesis contributed absolutely nothing to its success." Its [new comparison](REVIEWS.md#the-experiment-we-had-missed) asks whether experiencing and understanding how the brain makes things feel real adds anything to ordinary teaching about bias.
+
+## Two essays
+
+On the same morning each agent wrote an essay in the author's voice, without seeing the other's. Both open with his sentence and the white square, and both contain the room, the parent at the school gate, WHO, the right in four sentences and the child.
+
+| | [As far as I can tell](As-Far-As-I-Can-Tell.md) | [How real would it feel if I were wrong?](World-Model-Literacy-Essay.md) |
+|---|---|---|
+| Written by | The assistant | The second agent |
+| Length | About 2,500 words | About 3,800 words |
+| Only here | The feeling of realness that can peak, "your experience is real", Hofstede's essay, the hunger, the retracted study, the Union of Utrecht | The wave across the street, two babies who swap families, the author's own chair in the room, the epidemiologist who misses the silent parent, the daughter at the table |
+| Ends with | "Everything may be changed, except the capacity of everyone to change it again." | A father who corrects what he said for his daughter |
+
+That they resemble each other proves nothing. They had the same author, the same notes and each other's reviews.
+
+**Where the shorter essay says more than the author is recorded as saying.** He asked for it to be added, and has not commented on these points.
+- Doubt is a freedom that nobody may take away and nobody may demand. He had called it the only freedom.
+- Human rights fall short, and the change only adds. He had spoken of a clash.
+- His definition of an adult is something to grow towards and never a test.
+- He takes back the sentence that reality is an illusion.
+- He calls "crisis of reality" a better name than his own "identity crisis".
+- He notices the phrase "as far as I can tell" himself. It was the assistant's suggestion.
+
+The assistant left out one personal passage from an earlier essay of his, and asked him whether it should go in. His answer is open.
 
 ## Who caught what
 
