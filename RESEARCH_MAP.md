@@ -67,6 +67,7 @@ Each line gives the words your field might use, one question, and where to start
 | What might people owe to the relationship itself? | [Relational duties](research/relational-duties/README.md) | Ethics proposal |
 | Must the rule also apply to the person invoking it? | [Rule reciprocity](research/rule-reciprocity/README.md) | Lean and essay |
 | What might the right to protect a world model entail? | [World model integrity](research/world-model-integrity/README.md) | Ethics proposal |
+| Can people check an interpretation while it still feels real? | [World model literacy](research/world-model-literacy/README.md) | Public health drafts and cross-reviews |
 | How might one measure the condition of a shared learning environment? | [Health of the commons](research/health-of-intelligence/README.md) | Proposal |
 | What follows from identifying oneself as a learning process? | [Discovarianism](research/discovarianism/README.md) | Essays |
 | Can self-understanding affect how an intelligence acts? | [Identity and alignment](research/identity/README.md) | Concept note |
