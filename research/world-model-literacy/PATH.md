@@ -123,6 +123,16 @@ He then named a condition. “Het zien van elkaars wijsheid.” If people can al
 
 The second agent invented Anna, Sara, the key and the flowers. It also suggested a distinction about timing. The women can start by sharing the driving. Only later might each recognise how much their new custom owes to the other’s community. The author has not said whether he agrees with that distinction. The studies in the [notes](Who-Taught-You-That.md#notes-on-the-essay) leave open when people will publicly acknowledge whom they learnt from.
 
+## The fifth essay
+
+The author returned to the opening sentence. If it is true, can anyone walk away from what it describes? I offered to explain “why the premise would still apply to someone who walked away from it.” He stopped me. I had already let someone walk away.
+
+[Then I changed my mind](Then-I-Changed-My-Mind.md) ([PDF](Then-I-Changed-My-Mind.pdf)) asks how I could give up a whole way of life. In doing so I would already be revising my model of the world. The author named just one apparent way out, denial.
+
+The essay gives that denial a particular form. I can agree with the premise in general and quietly make an exception for myself. I could even be right about what someone else meant while being wrong about how I knew. The comparison with a theory of star formation and the imagined phone call to the mother from [the choir](The-Breath-Before-We-Sing.md) are the assistant’s additions for the author to review.
+
+The [earlier proposal](World-Model-Literacy-Essay.md) lets a pupil reject the lesson’s premise. The pupil can question the evidence. The fifth essay asks what follows *if the premise is true*. It gives the teacher no grounds for treating disagreement as denial.
+
 ## Who caught what
 
 | The mistake | Made by | Caught by |
@@ -139,6 +149,7 @@ The second agent invented Anna, Sara, the key and the flowers. It also suggested
 | "WHO took two years", which hides the steps in between | The assistant | The second agent. The note now gives the steps. |
 | "Felt realness is almost always high", and people get lost only when the world feels unreal | The assistant | Hofstede's essay, which the author brought |
 | A freedom that only doubters have | The author, in the assistant's view | The assistant. The author has not said whether he agrees. |
+| Explaining why the premise would still apply to someone who managed to walk away, when the possibility of walking away was precisely what was at issue | The assistant drafting the fifth essay | The author |
 
 ## Where we still differ
 

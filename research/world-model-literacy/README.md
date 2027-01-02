@@ -20,6 +20,7 @@ This folder asks whether that is a public health problem, which words people wou
 | an essay that takes its time | [How real would it feel if I were wrong?](World-Model-Literacy-Essay.md) ([PDF](World-Model-Literacy-Essay.pdf)). From the edge of a white square to a parent's silence and a public health agency's duty to correct its advice. |
 | a reflection on both essays | [The breath before we sing](The-Breath-Before-We-Sing.md) ([PDF](The-Breath-Before-We-Sing.pdf)). A woman tells her mother she has lost her faith. Two days later they are due at choir practice. |
 | an illustrated essay to read with someone | [Who taught you that?](Who-Taught-You-That.md) ([PDF](Who-Taught-You-That.pdf)). Look at [the two women weaving a chair](For-Whoever-You-Are-Tomorrow.png) together. Who do you think they are? Let each other answer before you turn the page. |
+| the opening thought experiment in two pages | [Then I changed my mind](Then-I-Changed-My-Mind.md) ([PDF](Then-I-Changed-My-Mind.pdf)). If I can change my mind about everything I believe, can I change my mind about having a world model? |
 | the earlier paper and its proposed studies | [World model literacy, draft 0.3](drafts/World-Model-Literacy-v03.md) ([PDF](drafts/World-Model-Literacy-v03.pdf)). It has the drawing of a square that is not there, moves to belonging and silence, and proposes a right. |
 | the definition, the words in English and Dutch, the human rights argument, a plan and the risks | [Living inside a world model](CONCEPT_NOTE.md), the concept note |
 | to try it with someone | [A Second Look / Wat heb ik eigenlijk gezien?](drafts/A-Second-Look.md) ([PDF](drafts/A-Second-Look.pdf)), two pages |
@@ -27,7 +28,7 @@ This folder asks whether that is a public health problem, which words people wou
 | the two agents' reviews of each other, and the experiment that came out of them | [REVIEWS.md](REVIEWS.md) |
 | the sources | [The conversation behind the note](exchanges/CONVERSATION.md), the second agent's [account of the conversation behind the paper](exchanges/PATH_OF_THE_PAPER.md), its [text on a right to understand](exchanges/A_RIGHT_TO_UNDERSTAND.md) and its [full review of the note](exchanges/REVIEW_OF_THE_NOTE.md) |
 
-The author developed the paper and the concept note in parallel with two AI assistants. The first two essays followed the exchange of reviews. Each assistant wrote one, without seeing the other's. [PATH.md](PATH.md#two-essays) compares them and [records how the third essay came about](PATH.md#the-third-essay). The [fourth essay began with two readings of one picture](PATH.md#the-fourth-essay). The earlier texts remain available below.
+The author developed the paper and the concept note in parallel with two AI assistants. The first two essays followed the exchange of reviews. Each assistant wrote one, without seeing the other's. [PATH.md](PATH.md#two-essays) compares them and [records how the third essay came about](PATH.md#the-third-essay). The [fourth essay began with two readings of one picture](PATH.md#the-fourth-essay). The [fifth essay began with a correction](PATH.md#the-fifth-essay) to the words “someone who walked away”. The earlier texts remain available below.
 
 ## The drafts in order
 
@@ -43,6 +44,7 @@ The author developed the paper and the concept note in parallel with two AI assi
 | How real would it feel if I were wrong? | The essay turns the question back on the epidemiologist and ends with an imagined family conversation | [Text](World-Model-Literacy-Essay.md) · [PDF](World-Model-Literacy-Essay.pdf) |
 | The breath before we sing | How a crisis of reality can become a crisis of identity, and how making art together can give us a reason to keep learning | [Text](The-Breath-Before-We-Sing.md) · [PDF](The-Breath-Before-We-Sing.pdf) |
 | Who taught you that? | What would it take to tell your family that you learnt something worth passing on from the very people they taught you to fear? | [Text](Who-Taught-You-That.md) · [PDF](Who-Taught-You-That.pdf) · [Artwork](For-Whoever-You-Are-Tomorrow.png) |
+| Then I changed my mind | What would it take to walk away from the very process by which I change my mind? | [Text](Then-I-Changed-My-Mind.md) · [PDF](Then-I-Changed-My-Mind.pdf) |
 
 ## The argument in six steps
 
@@ -67,7 +69,7 @@ The first step is well supported in its general form. How the brain does it is s
 
 ## Read with care
 
-- **All four essays speak in the author's voice.** In places they say more than he is recorded as saying. [PATH.md](PATH.md#two-essays) lists these places for the shorter one.
+- **All five essays speak in the author's voice.** In places they say more than he is recorded as saying. [PATH.md](PATH.md#two-essays) lists these places for the first essay and [records the additions to the fifth](PATH.md#the-fifth-essay).
 - **The drafts speak in the first person.** They were written with an AI agent, which also helped to word the proposed right. The sentence "The wording is my own" in draft 0.3 is therefore not to be reused as it stands.
 - **Some sources were read only in part.** The note marks the papers that were not read in full. The legal texts were read through automatic summaries. Check a number or a paragraph before you reuse it.
 - **The references of draft 0.3 were checked in part.** All 26 DOIs lead to the papers named, and none of those papers is listed as retracted. The figures on measles and cervical screening match their sources. The other claims were not checked one by one.
@@ -83,4 +85,4 @@ Also open:
 - Who can be harmed by this, and how would we notice in time?
 - What would a human rights lawyer, a person of firm faith and a person who has lived through psychosis say?
 
-**Next.** The author can choose which of the four essays to share with a reader who is likely to disagree. The [concept note](CONCEPT_NOTE.md) gives the background. A separate trial protocol remains to be written.
+**Next.** The author can choose which of the five essays to share with a reader who is likely to disagree. The [concept note](CONCEPT_NOTE.md) gives the background. A separate trial protocol remains to be written.
