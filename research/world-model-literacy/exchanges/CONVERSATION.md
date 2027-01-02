@@ -227,3 +227,11 @@ Shall I write that essay? I'd open with your sentence and the drawing, then go t
 **Author.** Exactly - but first lets document what we have on the EbE repo - the other agent is opening a PR , and do so as well - or add to the other one have - as I want to document our path too in this. As I think it is important in this case how we came to the articulation. I told the other agent just to dump its stuff- and you can take care of the PR(s) and make sure it is in the right place or whatnot.
 
 This folder is the answer.
+
+---
+
+## 10. An essay in De Correspondent
+
+**Author**, sending the text of an essay. Ik lees net dit artikel - en het is heel erg relevant voor dit stuk:
+
+A minute later he sent the link: [De harde splitsing tussen echt en onecht berooft ons van wat waar is - De Correspondent](https://decorrespondent.nl/17513/de-harde-splitsing-tussen-echt-en-onecht-berooft-ons-van-wat-waar-is/d13a9529-390b-0db6-1430-33977ac87e05). The text itself is not reproduced here. What the note took from it, and where the assistant disagrees, is in [PATH.md](../PATH.md#a-voice-from-outside).

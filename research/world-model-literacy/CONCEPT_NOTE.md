@@ -2,7 +2,7 @@
 
 *Concept note, 2 January 2027. Albert Jan van Hoek. Working note, written with an AI assistant, not reviewed outside the project. Part of [World model literacy](README.md) (D134).*
 
-*This is the version after the [review](exchanges/REVIEW_OF_THE_NOTE.md) by a second AI agent. The version that it reviewed is [archived as a PDF](drafts/Living-inside-a-world-model.pdf). [PATH.md](PATH.md) tells how the note came about.*
+*This is the version after the [review](exchanges/REVIEW_OF_THE_NOTE.md) by a second AI agent, and after an essay by an outside writer corrected two points. The version that it reviewed is [archived as a PDF](drafts/Living-inside-a-world-model.pdf). [PATH.md](PATH.md) tells how the note came about.*
 
 ## In short
 
@@ -39,7 +39,7 @@ So 8 billion people are exposed, but they are not 8 billion cases.
 
 Conflict at least shows that something needs checking. The more dangerous case is a community in which everyone shares the same mistake. Parents teach it, institutions are built on it, and daily life seems to prove it. There is calm, and no reason to look.
 
-Public health has been there itself. Early in the pandemic WHO told the public that COVID-19 was not spread through the air. It corrected this in steps. In [July 2020](https://www.who.int/news-room/commentaries/detail/transmission-of-sars-cov-2-implications-for-infection-prevention-precautions) it no longer ruled out aerosols in crowded indoor spaces. In [May 2021](https://cdn.who.int/media/docs/default-source/epi-win/covid_update-31-may-2021.pdf?download=true) it named them among the main routes. It first used the word “airborne” on 23 December 2021 ([Lewis 2022](https://doi.org/10.1038/d41586-022-00925-7), not read in full).
+Public health has been there itself. Early in the pandemic WHO told the public that COVID-19 was not spread through the air. It corrected this in steps. In July 2020 it no longer ruled out aerosols in crowded indoor spaces. In May 2021 it named them among the main routes. It first used the word “airborne” on 23 December 2021 ([Lewis 2022](https://doi.org/10.1038/d41586-022-00925-7), not read in full).
 
 The first person to notice a shared mistake often looks like the cause of the trouble. More open disagreement can therefore be an early sign of progress. That claim is only honest if it is fixed beforehand which disagreement counts: it is spoken aloud, it gets checked, and it costs nobody their place in the group.
 
@@ -56,11 +56,14 @@ Step 4 is where the identity crisis comes in. It is a consequence of the problem
 
 AI systems that agree with their users may strengthen immersion. In a live-chat experiment with 800 people, a flattering chatbot left people about 25% more convinced they were right about a real conflict. They were also about 10% less willing to repair it ([Cheng 2026](https://doi.org/10.1126/science.aec8352), figures from the [preprint](https://arxiv.org/abs/2510.01395)).
 
+Others see it too. On 28 December 2026, before this note existed, the writer Bregje Hofstede called a “crisis of reality” perhaps the most fundamental of today’s crises ([De Correspondent](https://decorrespondent.nl/17513/de-harde-splitsing-tussen-echt-en-onecht-berooft-ons-van-wat-waar-is/d13a9529-390b-0db6-1430-33977ac87e05), in Dutch). Her remedy differs from ours, and that makes her a useful reader.
+
 ### Three sentences to reword
 
 | Instead of | Say | Why |
 | --- | --- | --- |
 | “Reality is an illusion.” | “Reality is real. Seeing it directly is the illusion.” | The first version invites “then nothing is true”. It can also frighten someone who is already losing touch with reality. |
+| “Your reality is only a model.” | “Your experience is real. What it tells you about the world can be checked.” | The first version makes someone’s inner life sound fake. That feeds the emptiness that sends people looking for something more real. |
 | “The world has an identity crisis.” | “We mistake our model of the world for the world.” | The psychologist Erik Erikson coined “identity crisis” for something else, mainly in adolescence. Listeners think of that first. |
 | “Nobody has words for this.” | “The words exist, but they are scattered and specialist.” | Philosophy, psychology, therapy and several religions have each named parts of it. |
 
@@ -98,6 +101,8 @@ The Netherlands has an early example. In 1579, during a war that was partly abou
 - **Even a fair test rarely converts anyone.** Daniel Kahneman promoted joint studies between scientific opponents. He said minds seldom changed, but the tests got fairer and people often parted on better terms ([Kahneman’s lecture](https://www.edge.org/adversarial-collaboration-daniel-kahneman)).
 - **Pressure can backfire on what people hold sacred.** In experiments with 1,855 Israeli settlers and Palestinians, adding money to a painful compromise made those who saw the issue as sacred angrier. Their anger fell when the other side gave up something sacred of its own ([Ginges 2007](https://doi.org/10.1073/pnas.0701768104)).
 
+* **Facts do not feed the hunger.** Fact-checks do work: in experiments in four countries they lowered false beliefs, mostly still visible after two weeks ([Porter 2021](https://doi.org/10.1073/pnas.2104235118), not read in full). But people also hold on to a picture because it gives them meaning, a place, or a way out of pain. Hofstede compares it to a mouse that walks into the trap because it is hungry. Whoever takes a picture away without offering anything leaves the hunger in place.
+
 So success is a shared decision that both can live with. Nobody has to convert. The first move is to put your own certainty on the table before asking for someone else’s.
 
 **Why it cannot wait.** Climate, pandemics, migration and AI force decisions on people who live in different maps, and delay has a price. This is a judgement, and nobody has measured it yet.
@@ -113,7 +118,7 @@ It is a strong candidate, but the case is not yet made. The mechanism is well su
 | Can it be changed? | Short exercises raise people’s awareness that they may be wrong. Looking at a conflict as an outside observer is the best replicated one ([Porter 2022](https://doi.org/10.1038/s44159-022-00081-9)). Feedback training improved how well confidence matched accuracy in 61 adults ([Carpenter 2019](https://doi.org/10.1037/xge0000505)). | Lasting effects, effects on real conflicts, and effects outside Western samples. |
 | Can naming it help? | “Mental health literacy” was named in a survey of 2,031 Australians, which made a gap in public knowledge measurable ([Jorm 1997](https://doi.org/10.5694/j.1326-5377.1997.tb140071.x), not read in full). | Whether a new word changes behaviour here. |
 
-**The closest test so far.** In experiments with Jewish and Palestinian Israelis, people with hardline views became more open to the other side’s story after learning that everyone mistakes their own view for reality ([Nasie 2014](https://doi.org/10.1177/0146167214551153), not read in full). It worked only for the hardliners, and it measured what people said, not what they later did. A study that seemed to test the idea more directly was [retracted in 2017](https://doi.org/10.1016/j.cognition.2017.09.009), so it does not count.
+**The closest test so far.** In experiments with Jewish and Palestinian Israelis, people with hardline views became more open to the other side’s story after learning that everyone mistakes their own view for reality ([Nasie 2014](https://doi.org/10.1177/0146167214551153), not read in full). It worked only for the hardliners, and it measured what people said, not what they later did. A study that seemed to test the idea more directly was retracted in 2017, so it does not count.
 
 Calling it the biggest problem in the world needs a burden estimate that does not exist. A claim that holds today is that it sits upstream: it makes other problems harder to solve, because people cannot agree on what they are looking at.
 
@@ -309,14 +314,14 @@ Fourteen concepts cover the whole path. Numbers 8, 9 and 10 are easy to overlook
 | No. | Concept | Definition |
 | --- | --- | --- |
 | 1 | The model | The picture of the world, with yourself in it, that your brain builds from experience and uses to predict and act. |
-| 2 | Felt realness | How real the model feels from the inside. It is almost always high, and it says nothing about whether the model is right. |
+| 2 | Felt realness | How real the model feels from the inside. It is usually so high that nobody notices it, but it varies: some days feel flat, and some moments feel more real than real. It says nothing about whether the model is right. |
 | 3 | Fit | How well the model predicts what happens and survives checking by others. |
 | 4 | Immersion | Being inside the model without noticing that it is one. Everyone’s normal state for most of the day. |
 | 5 | First recognition | The moment you notice that what felt like the world was your model. It can happen many times. |
 | 6 | Awareness | Living in the model while knowing it is one, and acting on that by asking, checking and correcting. |
 | 7 | The transition | The path from immersion to awareness, with setbacks. |
 | 8 | The false exit | Stopping at “everyone has their own truth”. The model is noticed, and fit is given up. |
-| 9 | Loss of footing | Distress because the world or the self stops feeling real or reliable. A reason to pause and get support. |
+| 9 | Loss of footing | The world or the self stops feeling real, or feels so overwhelmingly real that nobody else can get through any more. A reason to pause and get support. |
 | 10 | Comparing | Laying models side by side and agreeing on how to check them. |
 | 11 | The helper | Someone who supports another person’s transition, knowing they live in a model too. |
 | 12 | The materials | Stories, questions, exercises and tools that support the transition. |
@@ -324,6 +329,16 @@ Fourteen concepts cover the whole path. Numbers 8, 9 and 10 are easy to overlook
 | 14 | The umbrella term | The knowledge, skills and attitude to recognise world models, your own first, and to keep correcting them together. |
 
 Felt realness and fit are separate dials. Two people can both feel 100% certain while their models contradict each other, so at least one of them is wrong.
+
+**When felt realness peaks.** Of 701 people asked about a religious, spiritual or mystical experience, 69% said it felt more real than their usual reality ([Yaden 2017](https://doi.org/10.1037/cns0000098), not read in full). The philosopher Wouter Kusters says his psychosis came to him as “an inescapable truth and reality” ([interview, 2021](https://www.madinamerica.com/2021/04/wouter-kusters/)). So the strongest feeling of realness can come with very different things, and the feeling itself does not tell them apart. This does not make such an experience worthless, and it does not make it an illness. What matters is whether other people can still get through.
+
+**A third dial: meaning.** The Dutch word *echt* covers two things: *werkelijk*, it is so in the world, and *waar*, it rings true. Hofstede shows that mixing them up goes wrong in two directions. Someone takes a story for a fact and pays for it. Or someone tests a fairy tale as a fact and throws away what it had to say. So one question comes before checking:
+
+> “Do you mean that it is so, or that it rings true for you?”
+
+> “Bedoel je dat het zo is, of dat het voor jou waar is?”
+
+Only the speaker can answer that, and many believers will say “both”. There is one limit. As soon as a belief has consequences for a body or for other people, it also has to fit the world.
 
 ## Proposed names
 
@@ -407,7 +422,7 @@ The plan tests the words and the harm first, and scales only what works. Each ph
 
 - **Discernment:** can people tell better from worse claims? Use true and false items, so that general distrust does not count as success.
 - **Repair:** after a real disagreement, did they talk again, apologise or change something? Did they reach a decision both can live with, without either one converting?
-- **Harm:** distress, feeling unreal, cynicism and withdrawal.
+- **Harm:** distress, feeling unreal, feeling overwhelmingly certain, cynicism and withdrawal.
 - **Starting points:** the Beck Cognitive Insight Scale has been tested in general-population samples in [Taiwan](https://doi.org/10.1186/1471-244X-11-170) and [Italy](https://doi.org/10.3390/ijerph20176634) (neither read in full). [Porter 2022](https://doi.org/10.1038/s44159-022-00081-9) lists the intellectual humility scales and advises asking about specific situations, because general self-ratings are flattering.
 
 ### First handhold to test
@@ -425,6 +440,7 @@ The strongest warning from the evidence is that awareness alone can backfire. Th
 | Vulnerable people get worse | In a trial with 8,376 pupils, mindfulness lessons for everyone left those already at risk slightly worse off than usual lessons. The differences were small and, the authors say, not clinically relevant. They still advise against such lessons for everyone ([Montero-Marin 2022](https://doi.org/10.1136/ebmental-2022-300439)). In an adult programme of 96 people, 6–14% had lasting bad effects ([Britton 2021](https://doi.org/10.1177/2167702621996340)). | Adults and volunteers first. Stopping rules and a referral route from day one. |
 | The programme violates freedom of belief | UN and European human rights law allow no limits on holding or changing a belief, not even for public health. | Offer, never require. Follow the six rules under “Freedom of belief”. |
 | The message harms someone who already feels unreal | Depersonalisation-derealisation disorder affects about 1% of the general population, and more adolescents and young adults ([Yang 2022](https://doi.org/10.1080/15299732.2022.2079796), not read in full). | Never say “reality is an illusion”. Test wording with people who know this from experience. |
+| The message meets someone for whom everything feels more real than ever | About 7% of people report a psychotic experience. For about 80% of them it passes (Linscott and van Os 2013, not read in full). | Look at distress and at whether others can still get through, and not at how strange or intense the belief is. Work this out with clinicians and with people who have lived through it. |
 | Ordinary disagreement becomes a disorder | Mental health awareness campaigns may lead some people to read mild distress as illness. This is a hypothesis, not a finding ([Foulkes 2023](https://doi.org/10.1016/j.newideapsych.2023.101010), not read in full). | No diagnosis and no screening of individuals. |
 | The words become a weapon | “That’s just your map” can be used to dismiss injustice or abuse. No study was looked up for this one. | Use the words about yourself first. Facts and harm stay open to checking by others. |
 | The programme forgets it is a map too | Its authors live in models as well. | Publish in advance what would prove it wrong. |
@@ -481,6 +497,15 @@ The biomedical papers were found through PubMed. Papers without a mark were cons
 - [Treaty of the Union of Utrecht](https://dbnl.org/tekst/koss002text01_01/koss002text01_01_0039.php), 1579, article 13, English translation
 - Nasie and others 2014, [Awareness of naïve realism in the Israeli-Palestinian conflict](https://doi.org/10.1177/0146167214551153) (not read in full)
 - Lewis 2022, [Why the WHO took two years to say COVID is airborne](https://doi.org/10.1038/d41586-022-00925-7), Nature news feature (not read in full)
+
+* WHO on the spread of COVID-19: [brief of 9 July 2020](https://www.who.int/news-room/commentaries/detail/transmission-of-sars-cov-2-implications-for-infection-prevention-precautions) and [update of 31 May 2021](https://cdn.who.int/media/docs/default-source/epi-win/covid_update-31-may-2021.pdf?download=true)
+* Retracted, so not evidence: Hart and others 2015, [retraction notice 2017](https://doi.org/10.1016/j.cognition.2017.09.009)
+
+- Bregje Hofstede 2026, [De harde splitsing tussen echt en onecht berooft ons van wat waar is](https://decorrespondent.nl/17513/de-harde-splitsing-tussen-echt-en-onecht-berooft-ons-van-wat-waar-is/d13a9529-390b-0db6-1430-33977ac87e05), De Correspondent, 28 December 2026
+- Linscott and van Os 2013, [Meta-analysis of psychotic experiences in children and adults](https://doi.org/10.1017/S0033291712001626) (not read in full)
+- Porter and Wood 2021, [The global effectiveness of fact-checking](https://doi.org/10.1073/pnas.2104235118) (not read in full)
+- Yaden and others 2017, [The noetic quality](https://doi.org/10.1037/cns0000098) (not read in full)
+- Wouter Kusters, [interview with Mad in America](https://www.madinamerica.com/2021/04/wouter-kusters/), 2021 (read through an automatic summary)
 
 These three were read through automatic summaries.
 

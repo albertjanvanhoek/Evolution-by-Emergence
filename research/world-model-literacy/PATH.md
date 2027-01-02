@@ -1,6 +1,6 @@
 # How we came to this articulation
 
-*2 January 2027. Two conversations, side by side. Written by the assistant that wrote the concept note, so it is not a neutral account. The sources are [the conversation behind the note](exchanges/CONVERSATION.md) and the second agent's own account, [How the question changed](exchanges/PATH_OF_THE_PAPER.md).*
+*2 January 2027. Two conversations side by side, and one voice from outside. Written by the assistant that wrote the concept note, so it is not a neutral account. The sources are [the conversation behind the note](exchanges/CONVERSATION.md) and the second agent's own account, [How the question changed](exchanges/PATH_OF_THE_PAPER.md).*
 
 The author asked for this page: "I want to document our path too in this. As I think it is important in this case how we came to the articulation."
 
@@ -39,6 +39,25 @@ What is new is the question of what follows for a whole population, and which wo
 | 7 | The author brings the second agent's [draft 0.3](drafts/World-Model-Literacy-v03.md). | The assistant finds it the better text and lists six things to repair. It also finds a study that its own note had missed. |
 | 8 | The author brings the second agent's [review of the note](exchanges/REVIEW_OF_THE_NOTE.md). | The definition changes. The note had said that harm starts when two models clash. The worse case is a group in which everyone shares the same mistake and nothing clashes. Three principles follow, in order: a right to understand, a freedom to believe, a group's responsibility to stay correctable. |
 | 9 | The author: "Exactly - but first lets document what we have". | This folder. |
+| 10 | The author reads an essay by Bregje Hofstede in De Correspondent, ["De harde splitsing tussen echt en onecht berooft ons van wat waar is"](https://decorrespondent.nl/17513/de-harde-splitsing-tussen-echt-en-onecht-berooft-ons-van-wat-waar-is/d13a9529-390b-0db6-1430-33977ac87e05) (28 December 2026, in Dutch), and finds it "heel erg relevant". | See the next section. |
+
+## A voice from outside
+
+Hofstede published her essay five days before this exchange, and she too speaks of a crisis of reality. So on the diagnosis there is now one witness who did not start from the author's framing. That says that the question is alive. It does not say that the answer here is right, and hers is a different one: more familiarity with art, philosophy and spirituality, more than endless fact-checking.
+
+**What her essay corrected in the note**
+- **The feeling of realness is not always high.** It varies. It can be flat, and it can rise above the ordinary in art, in mystical experience and in psychosis. That makes the central point sharper: the feeling can be at its strongest when the picture is furthest off.
+- **People can get lost in two directions.** The note knew only the world that stops feeling real. The world can also feel too real to question. The sign to watch is then whether others can still get through, and not how strange or intense the experience is.
+
+**What it added**
+- **"Your experience is real. What it tells you about the world can be checked."** Saying that someone's reality is only a model can make their inner life sound fake.
+- **"Bedoel je dat het zo is, of dat het voor jou waar is?"** *Echt* means two things, and mixing them up does harm both ways.
+- **The hunger.** Taking a picture away does not help someone who holds on to it for meaning or belonging.
+
+**Where the assistant disagrees with her**
+- She writes that fact-checking does not work. [Experiments in four countries](https://doi.org/10.1073/pnas.2104235118) found that it does lower false beliefs, mostly still after two weeks (abstract only). What it leaves untouched is why someone wanted to believe.
+- That something "rings true" cannot shelter a belief that has consequences for a body or for other people. The memoir that she discusses shows this.
+- That spiritual traditions can protect people is her conviction, and she says so. The philosopher she relies on, Wouter Kusters, is [more careful elsewhere](https://www.madinamerica.com/2021/04/wouter-kusters/): he calls philosophising itself a risk.
 
 ## The path of the paper
 
@@ -76,6 +95,7 @@ The author carried texts between the two agents. Each found something in the oth
 | Trials of whole groups, with no estimate of how many groups they need. A rough calculation gives about 190 groups for one trial and about 170 for the other. | The second agent | The assistant |
 | A research programme that could succeed even if the central idea did nothing | The second agent | The assistant. The second agent agreed and proposed a new experiment. |
 | "WHO took two years", which hides the steps in between | The assistant | The second agent. The note now gives the steps. |
+| "Felt realness is almost always high", and people get lost only when the world feels unreal | The assistant | Hofstede's essay, which the author brought |
 | A freedom that only doubters have | The author, in the assistant's view | The assistant. The author has not said whether he agrees. |
 
 ## Where we still differ
@@ -92,7 +112,7 @@ The author carried texts between the two agents. Each found something in the oth
 
 - **Two texts that agree are not two witnesses.** Both began with the author's framing, and both agents probably learned from much of the same literature. He passed texts from one to the other from step 4 on. Draft 0.3 describes this case itself: agreement might be "the same assumption coming back to me in several familiar voices".
 - **The most direct test that we know of was retracted.** In 2015 Hart and others reported that experiencing the constructed nature of perception makes people more open to change. The journal [retracted the paper in 2017](https://doi.org/10.1016/j.cognition.2017.09.009). It is no evidence for the idea, and no evidence against it.
-- **Nobody outside has read it.** No human rights lawyer, no one from a religious community, no one who has lived through psychosis or derealisation, no teacher and no child.
+- **Nobody outside has read it.** Hofstede wrote about the same question, not about these texts. No human rights lawyer, no one from a religious community, no one who has lived through psychosis or derealisation, no teacher and no child.
 - **That this is the most urgent problem in the world is the author's judgement.** No estimate of the burden exists, and neither text claims one.
 
 The same rule applies to this page. The next useful step is a reader who is likely to disagree.
